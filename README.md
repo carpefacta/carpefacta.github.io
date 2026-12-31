@@ -9,3 +9,7 @@ What medical papers claim, one claim at a time, each tied to the exact words in 
 - `mcp/worker.js`: the MCP server at https://mcp.carpefacta.org/mcp (read-only, no sign-in)
 
 Found a mistake? Open an issue with the claim link.
+
+## License
+
+Records and pages: CC BY 4.0, free to reuse with credit. Short quotes keep the license of the paper they come from. See `LICENSE`.

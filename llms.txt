@@ -3,6 +3,7 @@
 > What medical papers claim, one claim at a time, each tied to the exact words. Early test: 50 papers on ARFID, pica and related feeding problems, read by AI, not expert-reviewed. Not medical advice.
 
 - MCP (read-only, no sign-in): https://mcp.carpefacta.org/mcp
+- License: CC BY 4.0 for the records; quotes keep the license of their paper
 - Papers: https://carpefacta.org/data/papers.json
 - Claims: https://carpefacta.org/data/search.json
 - One record: https://carpefacta.org/data/papers/PMC11603679.json
