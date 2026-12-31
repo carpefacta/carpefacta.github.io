@@ -1113,7 +1113,7 @@
   {
    "id": "c22",
    "kind": "finding",
-   "statement": "The prevalence of iron deficiency, with (p = 0.1495) or without anemia (p = 0.0720), did not differ significantly between patients with and without reports of pica; the percentages and counts printed for these rows do not match each other.",
+   "statement": "The prevalence of iron deficiency, with (p = 0.1495) or without anemia (p = 0.0720), did not differ significantly between patients with and without reports of pica.",
    "quote": "The prevalence of iron deficiency, with or without anemia, did not differ significantly between patients with and without pica reports.",
    "block": 154,
    "more_blocks": [
@@ -1398,7 +1398,7 @@
   {
    "id": "c28",
    "kind": "finding",
-   "statement": "Among patients with pica, mean MCV (73.8 vs 82.7 fL, p = 0.0026) and the prevalence of thrombocytosis (16.5% vs 46.7%, p = 0.0067) were lower in those with ice pica than in those with non-ice pica; other characteristics did not differ significantly.",
+   "statement": "Among patients with pica, mean MCV (73.8 vs 82.7 fL, p = 0.0026) and the prevalence of thrombocytosis (16.5% vs 46.7%, p = 0.0067) were lower in those with ice pica than in those with non-ice pica; apart from these, epithelial manifestations and chronic malabsorption, the characteristics compared did not differ significantly.",
    "quote": "Mean MCV and the prevalence of thrombocytosis were lower in patients with pagophagia than in patients with non-ice pica. Other characteristics did not differ significantly between the two patient groups (Table 2).",
    "block": 65,
    "more_blocks": [
