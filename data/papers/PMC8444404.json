@@ -1,0 +1,280 @@
+{
+ "paper": {
+  "pmcid": "PMC8444404",
+  "pmid": "34530936",
+  "doi": "10.1186/s40337-021-00472-y",
+  "title": "Pica behaviors in schizophrenia: a call for further research",
+  "year": 2021,
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "letter",
+  "subjects": "human",
+  "funding": "The author received no specific funding for this work.",
+  "conflicts": "The author declares that he has no competing interests.",
+  "terms_used": [
+   "pica behaviors",
+   "pica eating disorder",
+   "pica",
+   "schizophrenia",
+   "criteria not stated"
+  ],
+  "topics": [
+   "pica",
+   "other"
+  ],
+  "conflicts_inside": [],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Patients with schizophrenia, as discussed in the letter (no original sample)",
+   "n": "not stated",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "not stated",
+   "how_identified": "not stated"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "interpretation",
+   "statement": "The author states that underestimation, and sometimes ignorance, of pica behaviors among patients with schizophrenia may lead to clinical complications such as electrolyte disturbances, intestinal obstruction, and heavy metal poisoning.",
+   "quote": "underestimation and sometimes ignorance of these unusual behaviors among patients with schizophrenia may lead to clinical complications such as electrolyte disturbances, intestinal obstruction, and heavy metal poisoning",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c2",
+   "kind": "interpretation",
+   "statement": "The author states that maladaptive eating behaviors in patients with schizophrenia, which occur at different stages of psychosis, may complicate the diagnostic process by mimicking feeding and eating disorders.",
+   "quote": "These pathological behaviors, which occur at different stages of psychosis (i.e., premorbid, active, or residual phases), may complicate the diagnostic process by mimicking feeding and eating disorders.",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c3",
+   "kind": "interpretation",
+   "statement": "The author states that the causes of pica behaviors in patients with schizophrenia are still poorly known.",
+   "quote": "the etiologies of pica behaviors are still poorly known in this group of patients",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c7"
+  },
+  {
+   "id": "c4",
+   "kind": "interpretation",
+   "statement": "From limited data, the author lists possible causes of pica behaviors in schizophrenia: compulsive eating of inedible materials induced by psychotropic drugs, prolonged malnutrition or micronutrient deficiency, comorbid obsessive-compulsive disorder, hematopoietic inhibition from chronic schizophrenia or chronic psychotropic use, hyperorality with cognitive deficits and temporal lesions, disorganization, and delusional beliefs.",
+   "quote": "According to the limited data in the area, some possible causes of pica behaviors in schizophrenia include: (1) Psychotropic-induced compulsive eating behavior of inedible materials",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c5",
+   "kind": "interpretation",
+   "statement": "The author states that no clinical trials have yet evaluated pharmacological or cognitive-behavioral treatments in patients with schizophrenia who have pica behaviors, and that the available evidence is limited to a few initial case reports.",
+   "quote": "no clinical trials have yet been conducted to evaluate the effectiveness of pharmacological and cognitive-behavioral treatments among patients with schizophrenia suffering from pica behaviors; and the evidence available to health care decision-makers and clinicians is limited to few initial case reports",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c8"
+  },
+  {
+   "id": "c6",
+   "kind": "interpretation",
+   "statement": "The author states that very little research has been devoted to the biopsychopathology of pica among patients with schizophrenia, and expects continued debate about the prevalence, etiology, and most effective treatments of pica behaviors in these patients.",
+   "quote": "very little research has been devoted to discovering the biopsychopathology of pica among patients with schizophrenia. So, it is not unreasonable to expect that there will still be legitimate debates about the prevalence, etiology, and most effective treatments of pica behaviors in patients with schizophrenia.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c7",
+   "kind": "recommendation",
+   "statement": "The authors recommend further research to clarify the etiology, mechanisms, and treatments of pica behaviors among patients with schizophrenia.",
+   "quote": "Further research is needed to clarify the etiology, mechanisms, and treatments of pica behaviors among patients with schizophrenia due to negative impact on physical functioning and serious medical consequences.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c9"
+  },
+  {
+   "id": "c8",
+   "kind": "cited",
+   "statement": "Osuji and Onu, assessing 206 incident cases of schizophrenia, reported a rate of pica behaviors of 14.3% in the early stages of schizophrenia.",
+   "quote": "Osuji and Onu reported an elevated rate of these incompatible behaviors (14.3%) in the early stages of schizophrenia by assessing 206 incident cases of schizophrenia",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rate of pica behaviors in incident schizophrenia",
+     "value": "14.3%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "1. Osuji PN, Onu JU. Feeding behaviors among incident cases of schizophrenia in a psychiatric hospital: association with dimensions of psychopathology and social support. Clin Nutr ESPEN 2019;34:125-129",
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c9",
+   "kind": "cited",
+   "statement": "The abstract describes comorbidity of pica eating disorder with schizophrenia as rare (1.5%) and pica behaviors in patients with schizophrenia as relatively common (14.3%).",
+   "quote": "Despite the rare comorbidity of pica eating disorder and schizophrenia, pica behaviors are relatively common in this group of patients (1.5% vs. 14.3%).",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "pica eating disorder vs pica behaviors",
+   "result": [
+    {
+     "measure": "pica eating disorder with schizophrenia",
+     "value": "1.5%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "pica behaviors in schizophrenia",
+     "value": "14.3%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "No reference is given in the abstract; the main text attributes the 14.3% to reference 1 (Osuji and Onu 2019) and gives no source for the 1.5%",
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c10",
+   "kind": "cited",
+   "statement": "Pica behaviors among patients with schizophrenia have been reported in various forms, such as lead poisoning (saturnism), eating feces (coprophagia), drinking excessive amounts of beverages (potomania), and deliberate foreign body ingestion.",
+   "quote": "pica behaviors have been previously reported in various forms such as saturnism (lead poisoning), coprophagia (ingestion of feces), potomania (drinking excessive amounts of beverages, around 8–10 L per day), or even deliberate foreign body ingestion among patients with schizophrenia",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "2. Khosravi M. Key factors involved in the feeding and eating disorders among schizophrenic patients and non-clinical controls. Arch Psychiatry Psychother 2021;23:43-52; 4. Almeida BJ, Almeida HS, Fonseca C. A coin crisis: a case report of pica with minireview. Eat Weight Disord 2020;25:1125-1128",
+   "from": "B:c7"
+  },
+  {
+   "id": "c11",
+   "kind": "cited",
+   "statement": "A case report described pica behaviors following continuous, chronic olanzapine treatment, attributed to cortico-basal ganglia dysfunction via blocking of 5-HT2a receptors and increased dopamine release in the mid-brain and frontal cortex.",
+   "quote": "a case report of pica behaviors following continuous, chronic olanzapine treatment attributed to cortico-basal ganglia dysfunction via blocking the 5-HT2a receptors and increase of dopamine release in the mid-brain and frontal cortex",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "References 3-5 are given together for the list of causes; the matching title is 5. Huang JH, Shiah IS, Lee WK, Tzang RF, Chang KJ. Olanzapine-associated pica in a schizophrenia patient. Psychiatry Clin Neurosci 2010;64:444",
+   "from": "A:c5 B:c6"
+  },
+  {
+   "id": "c12",
+   "kind": "cited",
+   "statement": "Therapy for these behaviors can include two separate approaches, pharmacological and cognitive-behavioral, which seem to vary with the characteristics of the patient and the specific behaviors involved.",
+   "quote": "Therapy can include two separate approaches, namely pharmacological and cognitive-behavioral treatments, which seem to vary with patients’ characteristics and the specific behaviors involved",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "6. Khosravi M. Biopsychosocial factors associated with disordered eating behaviors in schizophrenia. Ann Gen Psychiatry 2020;19:67",
+   "from": "new"
+  }
+ ]
+}

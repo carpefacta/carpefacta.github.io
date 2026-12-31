@@ -1,0 +1,9 @@
+(()=>{const $=i=>document.getElementById(i),K={finding:"Study finding",case:"Seen in a patient",interpretation:"What the authors think",recommendation:"Authors recommend",limitation:"Stated weakness",cited:"Repeated from another paper"};let D=null,M={},lim=25;
+const w=s=>s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9. ]+/g," ");
+async function load(){if(D)return;$("n").textContent="Loading...";const [a,b]=await Promise.all(["data/search.json","data/papers.json"].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()})));b.papers.forEach(p=>M[p.pmcid]=p);a.forEach(c=>c.w=w(c.s+" "+M[c.p].title));D=a}
+async function go(){const q=w($("q").value).split(" ").filter(Boolean),t=$("t").value,k=$("k").value,o=$("out");o.textContent="";if(!q.length&&!t&&!k){$("n").textContent="";return}
+try{await load()}catch(e){$("n").textContent="The claims didn't load. Reload the page to try again.";return}
+const r=D.filter(c=>q.every(x=>c.w.includes(x))&&(!t||c.t.includes(t))&&(!k||c.k===k));$("n").textContent=r.length?r.length+(r.length===1?" claim":" claims"):"No claims match. Try fewer or different words.";
+r.slice(0,lim).forEach(c=>{const m=M[c.p],d=document.createElement("div");d.className="claim";const p=document.createElement("p");p.textContent=c.s;const s=document.createElement("small"),a=document.createElement("a");a.href="papers/"+c.p+".html#"+c.i;a.textContent="See the exact words";s.append(K[c.k]+(m.subjects==="animal"?", lab animals":"")+". "+m.journal+", "+m.year+". ",a);d.append(p,s);o.append(d)});
+if(r.length>lim){const b=document.createElement("button");b.textContent="Show more";b.style.cssText="font:inherit;padding:.6rem 1rem;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink)";b.onclick=()=>{lim+=50;go()};o.append(b)}}
+let h;$("q").oninput=()=>{lim=25;clearTimeout(h);h=setTimeout(go,180)};$("t").onchange=$("k").onchange=()=>{lim=25;go()};if($("q").value||$("t").value||$("k").value)go()})();

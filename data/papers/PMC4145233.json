@@ -1,0 +1,1809 @@
+{
+ "paper": {
+  "pmcid": "PMC4145233",
+  "pmid": "25165558",
+  "doi": "10.1186/s40337-014-0021-3",
+  "title": "Prevalence and characteristics of avoidant/restrictive food intake disorder in a cohort of young patients in day treatment for eating disorders",
+  "year": "2014",
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "No funding sources.",
+  "conflicts": "None of the authors have any competing interests relative to the publication of this manuscript.",
+  "terms_used": "Avoidant/Restrictive Food Intake Disorder (ARFID) by proposed DSM-5 criteria (applied retrospectively; described as almost identical to published DSM-5); anorexia nervosa, bulimia nervosa, Other Specified Feeding or Eating Disorder/Unspecified Feeding or Eating Disorder (OSFED/UFED); initial diagnoses by DSM-IV-TR (EDNOS); Feeding Disorder of Infancy or Early Childhood (DSM-IV); Great Ormond Street categories named in background",
+  "topics": [
+   "arfid",
+   "other-eating-disorder",
+   "older-feeding-diagnosis",
+   "autism",
+   "intellectual-disability"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract says similar degrees of weight loss were found between groups; the results text and Table 2 say patients with AN lost a greater percentage of their premorbid weight than the other groups, including ARFID (18.5% vs 10.5%).",
+    "blocks": [
+     5,
+     36,
+     43
+    ]
+   },
+   {
+    "note": "The text gives depression in 23% of the ARFID group; Table 2 lists mood disorder in 33% of the ARFID group.",
+    "blocks": [
+     65,
+     56
+    ]
+   },
+   {
+    "note": "The text says 26.1% of patients with other eating disorders had seen other medical specialists; Table 2 lists 19%, 20% and 33% for AN (93 patients), BN (20) and OSFED/UFED (21), which together come to about 21%.",
+    "blocks": [
+     66,
+     54,
+     39
+    ]
+   },
+   {
+    "note": "Table 2 marks the ARFID value for Attention Deficit Disorder as a significant post-hoc finding but gives the overall p-value as N.S.",
+    "blocks": [
+     59,
+     62
+    ]
+   },
+   {
+    "note": "Table 2 heads the comorbidity rows as percentages, but lists 1 and 2 for BN (20 patients) and 1 for OSFED/UFED (21 patients) on attention deficit and learning disorder, less than one patient's share of those groups.",
+    "blocks": [
+     39,
+     55,
+     59,
+     60
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Children and adolescents in day treatment for an eating disorder, all (after 4 exclusions)",
+   "n": "173",
+   "age": "7.2-16.9 years, mean 13.5 (SD 2.03)",
+   "sex": "92% female",
+   "country": "not stated (approved by the Penn State Hershey Medical Center review board)",
+   "setting": "day program for children and adolescents with eating disorders, 2008-2012, one centre",
+   "how_identified": "records search: retrospective chart review; DSM-5 diagnoses assigned retrospectively by clinicians using a checklist of proposed DSM-5 criteria, not blinded. Patients with longstanding feeding issues and autism are not typically admitted to this program"
+  },
+  {
+   "id": "g2",
+   "label": "ARFID group (proposed DSM-5 criteria)",
+   "n": "39",
+   "age": "mean 11.1 years (SD 1.7)",
+   "sex": "79.5% female, 20.5% male",
+   "country": "not stated",
+   "setting": "same day program",
+   "how_identified": "retrospective clinician diagnosis from chart review using proposed DSM-5 criteria"
+  },
+  {
+   "id": "g3",
+   "label": "Anorexia nervosa group",
+   "n": "93",
+   "age": "mean 14.0 years (SD 1.5) (Table 2)",
+   "sex": "95.7% female",
+   "country": "not stated",
+   "setting": "same day program",
+   "how_identified": "retrospective clinician diagnosis from chart review using proposed DSM-5 criteria"
+  },
+  {
+   "id": "g4",
+   "label": "Bulimia nervosa group",
+   "n": "20",
+   "age": "mean 14.9 years (SD 1.1) (Table 2)",
+   "sex": "100% female",
+   "country": "not stated",
+   "setting": "same day program",
+   "how_identified": "retrospective clinician diagnosis from chart review using proposed DSM-5 criteria"
+  },
+  {
+   "id": "g5",
+   "label": "OSFED/UFED group",
+   "n": "21",
+   "age": "mean 14.2 years (SD 1.7) (Table 2)",
+   "sex": "90.5% female",
+   "country": "not stated",
+   "setting": "same day program",
+   "how_identified": "retrospective clinician diagnosis from chart review using proposed DSM-5 criteria"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "In a retrospective chart review of 173 children and adolescents in a day treatment program for eating disorders, 39 (22.5%) met proposed DSM-5 criteria for ARFID, 93 (53.8%) for anorexia nervosa, 20 (11.6%) for bulimia nervosa and 21 (12.1%) for OSFED/UFED.",
+   "quote": "39 (22.5%) patients met criteria for ARFID, 93 (53.8%) for AN, 20 (11.6%) for BN, and 21 (12.1%) for OSFED/UFED",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "met DSM-5 criteria for the diagnosis",
+     "value": "22.5%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "39/173"
+    },
+    {
+     "measure": "met DSM-5 criteria for the diagnosis",
+     "value": "53.8%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "93/173"
+    },
+    {
+     "measure": "met DSM-5 criteria for the diagnosis",
+     "value": "11.6%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "20/173"
+    },
+    {
+     "measure": "met DSM-5 criteria for the diagnosis",
+     "value": "12.1%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "21/173"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "All patients diagnosed with ARFID carried a DSM-IV diagnosis of EDNOS. None had a DSM-IV diagnosis of Feeding Disorder of Infancy or Early Childhood, because all were over six years old at intake.",
+   "quote": "all patients diagnosed with ARFID carried a DSM-IV diagnosis of EDNOS. None were diagnosed with DSM-IV Feeding Disorder of Infancy or Early Childhood, as all were over six years old at intake.",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "The 173 patients were 92% female and 95% Caucasian, with a mean age of 13.5 years (range 7.2 to 16.9).",
+   "quote": "Of the 173 participants included, 92% were female with a mean age of 13.5 years (SD = 2.03) (range 7.2 -16.9 years). The cohort was predominantly Caucasian (95%)",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "female",
+     "value": "92%",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "mean age, years",
+     "value": "13.5 (SD 2.03)",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Caucasian",
+     "value": "95%",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Patients with ARFID were younger than patients with other eating disorders (11.1 years, SD 1.7 vs 14.2 years, SD 1.5).",
+   "quote": "Patients with ARFID were found to be younger than those with other EDs (11.1 years, SD = 1.7 vs. 14.2 years, SD = 1.5; p < 0.0001)",
+   "block": 36,
+   "more_blocks": [
+    41
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "patients with other eating disorders in the same day program",
+   "result": [
+    {
+     "measure": "mean age, years",
+     "value": "11.1 (SD 1.7)",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    },
+    {
+     "measure": "mean age, years, other eating disorders combined",
+     "value": "14.2 (SD 1.5)",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    },
+    {
+     "measure": "mean age, years (Table 2)",
+     "value": "14.0 (SD 1.5)",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    },
+    {
+     "measure": "mean age, years (Table 2)",
+     "value": "14.9 (SD 1.1)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    },
+    {
+     "measure": "mean age, years (Table 2)",
+     "value": "14.2 (SD 1.7)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "The ARFID group had a greater percentage of males than the other eating disorder groups (20.5% vs 4.5%).",
+   "quote": "to have a greater percentage of males (20.5% vs 4.5%; p = 0.008)",
+   "block": 36,
+   "more_blocks": [
+    45,
+    46
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "patients with other eating disorders",
+   "result": [
+    {
+     "measure": "male",
+     "value": "20.5%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "0.008"
+    },
+    {
+     "measure": "male, other eating disorders combined",
+     "value": "4.5%",
+     "ci": "not stated",
+     "p": "0.008"
+    },
+    {
+     "measure": "male (Table 2)",
+     "value": "4.3%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "male (Table 2)",
+     "value": "0%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "male (Table 2)",
+     "value": "9.5%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "There was no significant difference in duration of illness between patients with ARFID and the other eating disorder groups.",
+   "quote": "There was no significant difference in duration of illness between those patients with ARFID and the other ED groups.",
+   "block": 35,
+   "more_blocks": [
+    44
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "length of illness, months, mean (SD)",
+     "value": "9.8 (13.2)",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "length of illness, months, mean (SD)",
+     "value": "8.6 (7.9)",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "length of illness, months, mean (SD)",
+     "value": "15.9 (11.9)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "length of illness, months, mean (SD)",
+     "value": "9.8 (4.9)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "N.S."
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c6"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Among patients who had lost weight, those with AN lost a greater percentage of their premorbid weight than the other groups including ARFID (Table 2: AN 18.5% vs ARFID 10.5%).",
+   "quote": "those with AN lost a greater percentage of their premorbid weight than the other ED groups, including those with ARFID (Table 2)",
+   "block": 36,
+   "more_blocks": [
+    43
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "AN, BN and OSFED/UFED groups",
+   "result": [
+    {
+     "measure": "body weight lost, %, mean (SD)",
+     "value": "10.5 (8.4)",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    },
+    {
+     "measure": "body weight lost, %, mean (SD)",
+     "value": "18.5 (10.2)",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    },
+    {
+     "measure": "body weight lost, %, mean (SD)",
+     "value": "6.4 (6.5)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    },
+    {
+     "measure": "body weight lost, %, mean (SD)",
+     "value": "14.8 (12.2)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "A:c6 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Percent median body weight differed significantly between ARFID and BN, but not between ARFID and AN or OSFED/UFED; the degree of malnutrition in ARFID was similar to that of AN.",
+   "quote": "There was a significant difference found in %MBW between those with ARFID and BN, but not between ARFID and AN, or OSFED/UFED (Table 2).",
+   "block": 36,
+   "more_blocks": [
+    42
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "AN, BN, OSFED/UFED groups",
+   "result": [
+    {
+     "measure": "% median body weight, mean (SD)",
+     "value": "87.1 (13.0)",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    },
+    {
+     "measure": "% median body weight, mean (SD)",
+     "value": "82.6 (9.2)",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    },
+    {
+     "measure": "% median body weight, mean (SD)",
+     "value": "108.1 (19.5)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    },
+    {
+     "measure": "% median body weight, mean (SD)",
+     "value": "93.2 (6.8)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001",
+     "p_note": "across the four groups"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c7 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Patients with ARFID had a greater dependence on nutritional supplements than patients with other eating disorders: enteral supplement use was 46% in ARFID, 20% in AN, 0% in BN and 0% in OSFED/UFED.",
+   "quote": "those with ARFID were found to have a greater dependence on nutritional supplements, fears of vomiting and/or choking, and texture/sensory issues pertaining to food (all p < 0.0001).",
+   "block": 36,
+   "more_blocks": [
+    48
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "AN, BN, OSFED/UFED groups",
+   "result": [
+    {
+     "measure": "enteral supplement use",
+     "value": "46%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "enteral supplement use",
+     "value": "20%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "enteral supplement use",
+     "value": "0%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "enteral supplement use",
+     "value": "0%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c7"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Fears of vomiting and/or choking (44% in ARFID, 1% in AN) and texture or sensory issues with food (26% in ARFID, 1% in AN) were more common in patients with ARFID than in those with other eating disorders.",
+   "quote": "those with ARFID were found to have a greater dependence on nutritional supplements, fears of vomiting and/or choking, and texture/sensory issues pertaining to food (all p < 0.0001).",
+   "block": 36,
+   "more_blocks": [
+    52,
+    53
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "AN, BN, OSFED/UFED groups",
+   "result": [
+    {
+     "measure": "fear of choking or vomiting",
+     "value": "44%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "fear of choking or vomiting",
+     "value": "1%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "fear of choking or vomiting",
+     "value": "0%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "fear of choking or vomiting",
+     "value": "0%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "sensory issues",
+     "value": "26%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "sensory issues",
+     "value": "1%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "sensory issues",
+     "value": "0%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "sensory issues",
+     "value": "0%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c7"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Patients with ARFID were less likely to report purging behaviors and excessive exercise at the intake interview than patients with other eating disorders.",
+   "quote": "Patients with ARFID were less likely to report typical ED symptoms, e.g. purging behaviors and excessive exercise, during intake interview (all p <0.0001).",
+   "block": 63,
+   "more_blocks": [
+    49,
+    50
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "purge-vomit",
+     "value": "0%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "purge-vomit",
+     "value": "6%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "purge-vomit",
+     "value": "95%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "purge-vomit",
+     "value": "38%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "excessive exercise",
+     "value": "15%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "excessive exercise",
+     "value": "68%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "excessive exercise",
+     "value": "65%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "excessive exercise",
+     "value": "52%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c9 B:c8"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "A history of food allergy did not differ significantly between the ARFID, AN, BN and OSFED/UFED groups (20%, 5%, 10% and 5%).",
+   "quote": "Food allergy | 20 | 5 | 10 | 5 | N.S.",
+   "block": 51,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "AN, BN, OSFED/UFED groups",
+   "result": [
+    {
+     "measure": "food allergy",
+     "value": "20%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "food allergy",
+     "value": "5%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "food allergy",
+     "value": "10%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "food allergy",
+     "value": "5%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "N.S."
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c9"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "Patients with ARFID had significantly lower total scores on the Children's Eating Attitudes Test (ChEAT) than the remaining patients (14.86, SD 2.10 vs 27.51, SD 17.28).",
+   "quote": "they had significantly lower total scores on the ChEAT (14.86, SD = 2.10) than those of the remaining patients overall (27.51, SD = 17.28) (p < 0.0001) (Figure 1)",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "remaining patients (other eating disorders)",
+   "result": [
+    {
+     "measure": "ChEAT total score, mean",
+     "value": "14.86 (SD 2.10)",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    },
+    {
+     "measure": "ChEAT total score, mean, remaining patients overall",
+     "value": "27.51 (SD 17.28)",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c10"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "On the ChEAT, patients with ARFID scored significantly lower on the Dieting and Bulimia/Food Preoccupation subscales, with no significant difference between groups on the Oral Control subscale.",
+   "quote": "patients with ARFID also had significantly lower scores on both the Dieting and Bulimia Nervosa/Food Preoccupation subscales (p < 0.0001), there was no significant difference between groups on the Oral Control subscale",
+   "block": 63,
+   "more_blocks": [
+    64
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "ChEAT Dieting and Bulimia/Food Preoccupation subscales",
+     "value": "figure only",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    },
+    {
+     "measure": "ChEAT Oral Control subscale",
+     "value": "figure only",
+     "ci": "not stated",
+     "p": "N.S."
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c10"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "On chart review, 21% of patients with ARFID exhibited body preoccupation with somatic concerns, though they did not have true body image distortion as seen in AN.",
+   "quote": "while patients with ARFID did not have true body image distortion, as seen in AN, 21% exhibited body preoccupation with somatic concerns",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "body preoccupation with somatic concerns",
+     "value": "21%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c11"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Anxiety disorders diagnosed by clinicians were more frequent in patients with ARFID (72%) than in the other eating disorder groups (31%).",
+   "quote": "There was a significantly higher comorbidity of anxiety disorders in patients with ARFID (72%) than the other ED groups (31%), as determined by clinician diagnosis (p < 0.0001).",
+   "block": 65,
+   "more_blocks": [
+    57
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "anxiety disorder, clinician diagnosis",
+     "value": "72%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    },
+    {
+     "measure": "anxiety disorder, clinician diagnosis, other groups combined",
+     "value": "31%",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    },
+    {
+     "measure": "anxiety disorder (Table 2)",
+     "value": "37%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "anxiety disorder (Table 2)",
+     "value": "25%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "anxiety disorder (Table 2)",
+     "value": "14%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c12"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Parent report on the Child Behavior Checklist (CBCL) supported the higher anxiety found in patients with ARFID than in the other eating disorder groups.",
+   "quote": "significantly higher comorbidity of anxiety disorders in patients with ARFID (72%) than the other ED groups (31%), as determined by clinician diagnosis (p < 0.0001). Furthermore, this was supported by parental report on the CBCL (p =0.005).",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "CBCL anxiety (parent report)",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.005"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c12"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "There were no significant differences between groups on the total score of the Revised Children's Manifest Anxiety Scale (RCMAS), a self-report measure.",
+   "quote": "However, there were no significant differences between groups on the total RCMAS score.",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "RCMAS total score",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "no significant difference"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c12"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Autism spectrum disorder (13% in ARFID, 0% in the other groups), learning disorders and cognitive impairment were seen more frequently in patients with ARFID, based on past history reported at initial assessment.",
+   "quote": "Autism spectrum disorder (p = 0.001), learning disorders (p < 0.0001), and cognitive impairment (p < 0.0001) were also seen more frequently in the patients with ARFID, based on past history reported at initial assessment (Table 2).",
+   "block": 65,
+   "more_blocks": [
+    58,
+    60,
+    61
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "autism spectrum disorder",
+     "value": "13%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "autism spectrum disorder",
+     "value": "0%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "autism spectrum disorder",
+     "value": "0%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "autism spectrum disorder",
+     "value": "0%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "learning disorder",
+     "value": "10%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "learning disorder",
+     "value": "2%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "learning disorder",
+     "value": "2%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "learning disorder",
+     "value": "0%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "cognitive impairment",
+     "value": "26%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "cognitive impairment",
+     "value": "2%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "cognitive impairment",
+     "value": "10%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "cognitive impairment",
+     "value": "0%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c13"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "Attention Deficit Disorder comorbidity did not differ significantly between the groups (ARFID 4%, AN 0%, BN 1%, OSFED/UFED 1%).",
+   "quote": "Attention Deficit Disorder | 4* | 0 | 1 | 1 | N.S.",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "attention deficit disorder",
+     "value": "4%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "attention deficit disorder",
+     "value": "0%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "attention deficit disorder",
+     "value": "1%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "attention deficit disorder",
+     "value": "1%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "N.S."
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "On the parent-completed CBCL, children with ARFID had significantly more social problems and attention problems than children with AN.",
+   "quote": "On the CBCL, children with ARFID had significantly more social problems (p = 0.001) and attention problems (p < 0.0001) than those with AN.",
+   "block": 65,
+   "more_blocks": [
+    32
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "AN group",
+   "result": [
+    {
+     "measure": "CBCL social problems",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "CBCL attention problems",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c14"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "Diagnosed depression was less common in children with ARFID (23%) than in those with other eating disorders (57%).",
+   "quote": "There was a lower comorbidity of depression diagnosed in children with ARFID (23%) than the other EDs (57%) (p < 0.0001)",
+   "block": 65,
+   "more_blocks": [
+    56
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "depression diagnosed",
+     "value": "23%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    },
+    {
+     "measure": "depression diagnosed, other groups combined",
+     "value": "57%",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    },
+    {
+     "measure": "mood disorder (Table 2)",
+     "value": "33%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "mood disorder (Table 2)",
+     "value": "48%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "mood disorder (Table 2)",
+     "value": "80%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "<0.0001"
+    },
+    {
+     "measure": "mood disorder (Table 2)",
+     "value": "76%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "<0.0001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c15"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "Total Children's Depression Inventory (CDI) scores were lower in the ARFID group than in the other eating disorder groups (54.4 vs 60.0, p = 0.05).",
+   "quote": "There was a lower comorbidity of depression diagnosed in children with ARFID (23%) than the other EDs (57%) (p < 0.0001), and total CDI scores were lower in this group as well (54.4 vs. 60.0, p = 0.05).",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "CDI total score",
+     "value": "54.4",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "0.05"
+    },
+    {
+     "measure": "CDI total score, other groups combined",
+     "value": "60.0",
+     "ci": "not stated",
+     "p": "0.05"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c15"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "Children with ARFID had significantly lower scores on the CDI subscales Negative Mood and Negative Self Esteem. There were no significant differences on the Interpersonal Problems, Ineffectiveness or Anhedonia subscales.",
+   "quote": "children with ARFID were found to have significantly lower scores on the CDI subscales Negative Mood (p =0.02) and Negative Self Esteem (p < 0.0001). There were no significant differences between the groups on the Interpersonal Problems, Ineffectiveness, or Anhedonia subscales",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "CDI Negative Mood",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.02"
+    },
+    {
+     "measure": "CDI Negative Self Esteem",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< 0.0001"
+    },
+    {
+     "measure": "CDI Interpersonal Problems, Ineffectiveness and Anhedonia",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "no significant differences"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c15"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "A smaller percentage of children with ARFID (35%) had sought outpatient psychotherapy before the program than patients in the other groups (AN 60.22%, EDNOS 75%, BN 80%).",
+   "quote": "A smaller percentage of children with ARFID (35%) sought outpatient psychotherapy before coming to the program, compared to patients in the other ED groups (AN = 60.22%, EDNOS = 75%, BN = 80%; p = 0.002).",
+   "block": 66,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "prior outpatient psychotherapy",
+     "value": "35%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "0.002"
+    },
+    {
+     "measure": "prior outpatient psychotherapy",
+     "value": "60.22%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "0.002"
+    },
+    {
+     "measure": "prior outpatient psychotherapy (group called EDNOS in this passage)",
+     "value": "75%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "0.002"
+    },
+    {
+     "measure": "prior outpatient psychotherapy",
+     "value": "80%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "0.002"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c16"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "There were no differences between ARFID and the other eating disorder groups in past history of higher levels of psychiatric care, such as inpatient, residential or day treatment.",
+   "quote": "there were no differences in the past history of higher levels of psychiatric care, e.g. inpatient, residential, or day treatment",
+   "block": 66,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "past higher levels of psychiatric care",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "no differences"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c16"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "More children with ARFID (46.2%) than children with other eating disorders (26.1%) had seen other medical specialists before the program, but this did not reach statistical significance after Bonferroni correction.",
+   "quote": "more children with ARFID (46.2%) had seen other medical specialists for consultation (e.g. gastroenterology, endocrinology) before coming to program than those with other EDs (26.1%), although this did not reach statistical significance with the Bonferroni correction (p = 0.02)",
+   "block": 66,
+   "more_blocks": [
+    54
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [
+    {
+     "measure": "seen other medical specialists",
+     "value": "46.2%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "0.02",
+     "p_note": "not significant with the Bonferroni correction"
+    },
+    {
+     "measure": "seen other medical specialists, other groups combined",
+     "value": "26.1%",
+     "ci": "not stated",
+     "p": "0.02",
+     "p_note": "not significant with the Bonferroni correction"
+    },
+    {
+     "measure": "recent medical specialist consult (Table 2)",
+     "value": "46%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "recent medical specialist consult (Table 2)",
+     "value": "19%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "recent medical specialist consult (Table 2)",
+     "value": "20%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "N.S."
+    },
+    {
+     "measure": "recent medical specialist consult (Table 2)",
+     "value": "33%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "N.S."
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 A:c10 B:c17 B:c9"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say that almost a quarter of their patients being diagnosed with ARFID illustrates a significant prevalence of the disorder among children and adolescents needing an intensive level of eating disorder treatment in a tertiary care setting.",
+   "quote": "almost a quarter of our patients were diagnosed with ARFID, which illustrates the significant prevalence of this disorder amongst children and adolescents requiring an intensive level of ED treatment in a tertiary care setting",
+   "block": 67,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors suggest the higher ARFID prevalence than in a multicentre study (14%) and a Canadian review (5%) might be explained by the day treatment setting and four-year recruitment, by the younger age range of their sample, by increasing referral of younger patients with atypical eating disorders, or by many children with ARFID presenting acutely and significantly malnourished.",
+   "quote": "which might be accounted for by the fact that our patients were encountered over four years in a day treatment setting, as opposed to all ED patients presenting for initial evaluation over a one-year period",
+   "block": 67,
+   "more_blocks": [
+    22
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "earlier studies reporting 14% and 5% ARFID prevalence",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c18"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors suggest that the lack of a difference in % median body weight between ARFID and AN, with greater percentage weight lost in AN, may be because patients with ARFID, notably those with acute food refusal, presented sooner after illness onset; they note the data may not fully bear this out.",
+   "quote": "our patients with ARFID, notably those with the acute food refusal seen in functional dysphagia, may have presented sooner after the onset of illness than those with AN. The data may not fully bear this out",
+   "block": 70,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "AN group",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c19"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors suggest the absence of between-group differences on the self-reported RCMAS could be due to generally high anxiety comorbidity in eating disorders, or to younger patients having had a harder time understanding the questions or acknowledging anxiety symptoms.",
+   "quote": "There were no self-reported significant differences found between children with ARFID and those with other EDs on the RCMAS or any of its subscales, which could be due to the generally high comorbidity of anxiety symptoms in EDs.",
+   "block": 71,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c20"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say ARFID is not simply a type of anxiety disorder, because the severity of the eating disturbance exceeds what might be seen in an anxiety disorder.",
+   "quote": "It is important to clarify that ARFID is not simply a type of anxiety disorder, as the severity of the eating disturbance exceeds that which might be seen in an anxiety disorder and necessitates further clinical attention",
+   "block": 71,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c20"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors suggest children with ARFID may be more likely to be seen as medically ill at first, so that early referrals tend toward medical rather than mental health care; the trend in their data was not significant.",
+   "quote": "children with ARFID may be more likely seen as medically ill initially, and the early referrals may tend to gravitate toward the medical as opposed to mental health arena, as a trend in our data revealed, although it was not significant",
+   "block": 72,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors conclude that children and adolescents with ARFID are distinct from those with other eating disorders, and that the study provides support for ARFID as a separate diagnostic category.",
+   "quote": "Children and adolescents with ARFID are clearly distinct from those with other EDs and can now be identified and labeled more specifically and accurately.",
+   "block": 75,
+   "more_blocks": [
+    74
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other eating disorder groups",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c21"
+  },
+  {
+   "id": "c35",
+   "kind": "interpretation",
+   "statement": "The authors say the relatively high prevalence of ARFID in this treatment setting may indicate a need for an intensive level of care for many of these children and adolescents, depending on initial presentation.",
+   "quote": "The relatively high prevalence of patients with ARFID in this treatment setting may indicate the need for an intensive level of care for many of these children and adolescents, depending on their initial presentation.",
+   "block": 75,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c22"
+  },
+  {
+   "id": "c36",
+   "kind": "recommendation",
+   "statement": "The authors recommend probing about body concerns when evaluating a young patient with possible ARFID versus AN, because such concerns need to be distinguished from body image distortion.",
+   "quote": "During evaluation of a young patient with possible ARFID versus AN, it is critical to probe about body concerns that need to be distinguished from body image distortion.",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c23"
+  },
+  {
+   "id": "c37",
+   "kind": "recommendation",
+   "statement": "The authors recommend that future research on ARFID address course, prognosis and treatment.",
+   "quote": "Future research on ARFID, with respect to course, prognosis and treatment is warranted.",
+   "block": 75,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c23"
+  },
+  {
+   "id": "c38",
+   "kind": "limitation",
+   "statement": "The study was retrospective, and diagnoses used DSM-5 criteria that had not been formalized when the study was completed. The authors state the published criteria were essentially the same.",
+   "quote": "The retrospective nature of this study, and the fact that diagnoses were made on DSM-5 criteria that had not yet been formalized by the time of its completion, need to be taken into consideration.",
+   "block": 74,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c24"
+  },
+  {
+   "id": "c39",
+   "kind": "limitation",
+   "statement": "Diagnoses were agreed by discussion among clinicians, which did not allow direct assessment of inter-rater reliability. The absence of blinding may have introduced bias, possibly leading to a higher prevalence of ARFID than in other studies.",
+   "quote": "this did not allow for direct assessment of inter-rater reliability. The absence of blinding of the clinicians may have introduced bias to the outcome of the study, possibly leading to a higher prevalence of ARFID than previously seen in other studies.",
+   "block": 74,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c24 B:c25"
+  },
+  {
+   "id": "c40",
+   "kind": "limitation",
+   "statement": "Because the patients were in day treatment, which implies a certain severity of illness, the results may not generalize to patients in other settings or to non-clinical populations.",
+   "quote": "our patients were undergoing day treatment, which implies a certain severity of illness, and may limit the generalizability to patients in other settings, or non-clinical populations",
+   "block": 74,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c26"
+  },
+  {
+   "id": "c41",
+   "kind": "limitation",
+   "statement": "The authors note that the sample was young and relatively treatment-naive, so the rate of past mental health admissions would be very different in an older population of patients.",
+   "quote": "ours is a young, relatively treatment-naïve population, and that the rate of past mental health admissions would be very different when looking at an older population of patients",
+   "block": 72,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c33"
+  },
+  {
+   "id": "c42",
+   "kind": "cited",
+   "statement": "A large multicenter study of children and adolescents presenting as new patients to adolescent medicine eating disorder programs reported a 14% prevalence of ARFID, with younger age and more males.",
+   "quote": "a large multicenter study of children and adolescents presenting as new patients to adolescent medicine ED programs, revealed a 14% prevalence of ARFID, with unique clinical characteristics, including younger age and a greater number of males",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c34",
+   "cites": "14. Ornstein RM et al. Distribution of eating disorders in children and adolescents using the proposed DSM-5 criteria for feeding and eating disorders. J Adolesc Health 2013; 15. Fisher MM et al. Characteristics of avoidant/restrictive food intake disorder in children and adolescents: a new disorder in DSM-5. J Adolesc Health 2014"
+  },
+  {
+   "id": "c43",
+   "kind": "cited",
+   "statement": "An 11-year retrospective chart review of adolescent eating disorder patients in Canada reported a 5% prevalence of ARFID, with ARFID patients younger and more likely male than matched AN patients.",
+   "quote": "An 11-year retrospective chart review of adolescent ED patients in Canada reported a 5% prevalence of ARFID",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c35",
+   "cites": "16. Norris ML et al. Exploring avoidant/restrictive food intake disorder in eating disordered patients: a descriptive study. Int J Eat Disord 2013"
+  },
+  {
+   "id": "c44",
+   "kind": "cited",
+   "statement": "Feeding Disorder of Infancy or Early Childhood (DSM-IV) is described as a non-specific diagnostic category that was rarely used in practice and for which there was insufficient literature.",
+   "quote": "This was a non-specific diagnostic category that was rarely used in practice and for which there was insufficient literature",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "4. Bryant-Waugh R, Markham L, Kreipe RE, Walsh BT. Feeding and eating disorders in childhood. Int J Eat Disord 2010"
+  },
+  {
+   "id": "c45",
+   "kind": "cited",
+   "statement": "Studies have shown a higher prevalence of boys among children with selective eating, as well as a high degree of co-morbid anxiety.",
+   "quote": "Studies have shown a higher prevalence of boys with selective eating, as well as a high degree of co-morbid anxiety",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "11. Timimi S et al. Selective eaters: a retrospective case note study. Child Care Health Dev 1997; 12. Nicholls D et al. Selective eating: symptom, disorder or normal variant. Clin Child Psychol Psychiatry 2001"
+  }
+ ]
+}

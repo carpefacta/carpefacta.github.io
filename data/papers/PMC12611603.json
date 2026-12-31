@@ -1,0 +1,1171 @@
+{
+ "paper": {
+  "pmcid": "PMC12611603",
+  "pmid": "41245046",
+  "doi": "10.1002/jpr3.70070",
+  "title": "Long-term outcomes of intensive multidisciplinary intervention for feeding tube dependence and chronic food refusal",
+  "year": "2025",
+  "journal": "JPGN Rep",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [
+   "Follow-up of the cohort in Sharp et al. 2020, J Pediatr 223:73-80.e2"
+  ],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "None",
+  "conflicts": "The authors declare no conflicts of interest.",
+  "terms_used": "feeding tube dependence and chronic food refusal; pediatric feeding disorder (PFD); avoidant restrictive food intake disorder (ARFID), original-study inclusion required meeting diagnostic criteria for ARFID (A3a) per DSM-5 (American Psychiatric Association, 2013) based on dependence on enteral feeding",
+  "topics": [
+   "arfid"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract says 80% of patients fully weaned at program discharge maintained their wean. The Results say 20 of 24 patients (83%) fully weaned at last follow-up maintained it. Percentage and starting point both differ.",
+    "blocks": [
+     6,
+     65
+    ]
+   },
+   {
+    "note": "The Results say 12 patients left the program without a full wean. Table 1 shows 14 of the 36 respondents weaned at discharge (so 22 not) and 24 weaned at last follow-up (so 12 not).",
+    "blocks": [
+     60,
+     61,
+     65
+    ]
+   },
+   {
+    "note": "The text gives 75 eligible patients and 36 respondents. Table 1 has an overall N of 76, with 40 non-respondents and 36 respondents.",
+    "blocks": [
+     6,
+     20,
+     23
+    ]
+   },
+   {
+    "note": "The text gives an average age of 10.6 years and 6.6 years since discharge right after describing the 36 respondents. In Table 1 those values belong to all 76 patients; respondents alone are 10.3 and 6.5.",
+    "blocks": [
+     20,
+     26,
+     28
+    ]
+   },
+   {
+    "note": "The text says respondents and non-respondents did not differ in demographics or discharge status and that respondents appear representative. Table 1 shows gastroesophageal reflux disease in 69% of respondents and 90% of non-respondents (p = 0.025).",
+    "blocks": [
+     20,
+     49,
+     108
+    ]
+   },
+   {
+    "note": "Table 2 prints hospitalizations in the past year as Yes 1 (97%) and No 35 (3%); the text says only one caregiver reported one.",
+    "blocks": [
+     90,
+     91,
+     106
+    ]
+   },
+   {
+    "note": "The Introduction gives the original cohort's age range as 10-19 years. Table 1 gives an age at arrival of 3.8 years, and eligibility required an age under 18 years at the survey.",
+    "blocks": [
+     12,
+     17,
+     25
+    ]
+   },
+   {
+    "note": "The Table 1 note says statistics are median (IQR), while the text gives the same figures as average and SD, and the Methods name t tests where the table note names the Wilcoxon rank-sum test.",
+    "blocks": [
+     19,
+     20,
+     26,
+     28,
+     64
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Caregivers (and their children) who completed the long-term survey after intensive day treatment for feeding tube dependence and chronic food refusal",
+   "n": "36",
+   "age": "10.3 years at survey (Table 1); 3.7 years at arrival; the text gives an average of 10.6 (range 6-16)",
+   "sex": "children: 15 female, 21 male",
+   "country": "United States (southeastern US program)",
+   "setting": "survey of caregivers about 4-8 years (average 6.6 years) after a multidisciplinary day treatment program, treatment 2014 to 2019",
+   "how_identified": "participants of the original outcome cohort (81 patients meeting criteria for ARFID based on enteral feeding dependence); survey sent to caregivers by email and phone follow-up"
+  },
+  {
+   "id": "g2",
+   "label": "Eligible patients whose caregivers did not return the survey",
+   "n": "40 (Table 1); text implies 39 (75 eligible minus 36)",
+   "age": "mean age at arrival 3.9 years",
+   "sex": "16 female, 24 male",
+   "country": "United States",
+   "setting": "same treatment program",
+   "how_identified": "same original cohort; no survey returned"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Of 81 patients in the original outcome study, 75 were eligible; caregivers of 36 (48%) completed the survey.",
+   "quote": "Of the 81 potential participants, 75 were eligible for participation (see Figure 1). Of these, 36 caregivers (48%) completed the survey.",
+   "block": 20,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "survey response",
+     "value": "48%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "36/75"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The authors report no significant difference between survey respondents and non-respondents in patient demographics or status at discharge.",
+   "quote": "Overall, there was no significant difference in patient demographics or status at discharge among respondents compared to nonrespondents.",
+   "block": 20,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "non-respondents",
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Among respondents, 14 of 36 patients (39%) had been weaned at discharge and 24 (67%) at last follow-up in the earlier study; among non-respondents, 11 of 40 (28%) and 30 (75%). Neither difference was significant (p = 0.291 and p = 0.424).",
+   "quote": "Weaned at follow‐up? | 54 (71%) | 30 (75%) | 24 (67%) | 0.424",
+   "block": 61,
+   "more_blocks": [
+    23,
+    60
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "non-respondents",
+   "result": [
+    {
+     "measure": "weaned at discharge",
+     "value": "39%",
+     "ci": "not stated",
+     "p": "0.291",
+     "group": "g1",
+     "count": "14/36"
+    },
+    {
+     "measure": "weaned at discharge",
+     "value": "28%",
+     "ci": "not stated",
+     "p": "0.291",
+     "group": "g2",
+     "count": "11/40"
+    },
+    {
+     "measure": "weaned at follow-up",
+     "value": "67%",
+     "ci": "not stated",
+     "p": "0.424",
+     "group": "g1",
+     "count": "24/36"
+    },
+    {
+     "measure": "weaned at follow-up",
+     "value": "75%",
+     "ci": "not stated",
+     "p": "0.424",
+     "group": "g2",
+     "count": "30/40"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "The share of calories taken orally at discharge did not differ significantly between respondents (84%) and non-respondents (71%) (p = 0.624).",
+   "quote": "% Oral calories at discharge | 76 (54–100) | 71 (54–100) | 84 (54–100) | 0.624",
+   "block": 62,
+   "more_blocks": [
+    23,
+    64
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "non-respondents",
+   "result": [
+    {
+     "measure": "% oral calories at discharge, median (IQR)",
+     "value": "84 (54-100)",
+     "ci": "not stated",
+     "p": "0.624",
+     "group": "g1"
+    },
+    {
+     "measure": "% oral calories at discharge, median (IQR)",
+     "value": "71 (54-100)",
+     "ci": "not stated",
+     "p": "0.624",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": true,
+   "from": "B:c2"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Gastroesophageal reflux disease was less common among respondents (25 of 36, 69%) than non-respondents (36 of 40, 90%) (p = 0.025). The other medical complexities in the table did not differ significantly.",
+   "quote": "Gastroesophageal reflux disease | 61 (80%) | 36 (90%) | 25 (69%) | 0.025",
+   "block": 49,
+   "more_blocks": [
+    23,
+    43,
+    44,
+    48,
+    50,
+    51,
+    52,
+    53,
+    57,
+    58
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "non-respondents",
+   "result": [
+    {
+     "measure": "gastroesophageal reflux disease",
+     "value": "69%",
+     "ci": "not stated",
+     "p": "0.025",
+     "group": "g1",
+     "count": "25/36"
+    },
+    {
+     "measure": "gastroesophageal reflux disease",
+     "value": "90%",
+     "ci": "not stated",
+     "p": "0.025",
+     "group": "g2",
+     "count": "36/40"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Among the 36 patients whose caregivers responded, 22 (61%) had been born prematurely, 10 (28%) had failure to thrive, 8 (22%) bronchopulmonary dysplasia and 7 (19%) autism.",
+   "quote": "Prematurity | 42 (55%) | 20 (50%) | 22 (61%) | 0.331",
+   "block": 48,
+   "more_blocks": [
+    23,
+    43,
+    51,
+    52
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prematurity",
+     "value": "61%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "22/36"
+    },
+    {
+     "measure": "failure to thrive",
+     "value": "28%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "10/36"
+    },
+    {
+     "measure": "bronchopulmonary dysplasia",
+     "value": "22%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "8/36"
+    },
+    {
+     "measure": "autism",
+     "value": "19%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "7/36"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "The average patient age was 10.6 years at the time of the survey (range 6-16), and the average time since discharge was 6.6 years (range 4-8). Mothers were the most common respondents (92%).",
+   "quote": "The average patient age was 10.6 years at the time of the survey (range: 6–16 years; SD: 2.6 years). The average time since discharge from the intensive program was 6.6 years (range: 4–8 years; SD: 1.2 years). Mothers represented the most common respondents (92%).",
+   "block": 20,
+   "more_blocks": [
+    26,
+    28
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "age at survey (years)",
+     "value": "10.6 (SD 2.6)",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "time since discharge (years)",
+     "value": "6.6 (SD 1.2)",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "mothers among respondents",
+     "value": "92%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Caregivers described their child's current relationship with food as good (64%), neutral (25%) or bad (11%).",
+   "quote": "64% of caregivers described the relationship as “good,” 25% as “neutral,” and 11% as “bad” (Table 2).",
+   "block": 65,
+   "more_blocks": [
+    66,
+    69,
+    70,
+    71
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "relationship with food: good",
+     "value": "64%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "23/36"
+    },
+    {
+     "measure": "relationship with food: neutral",
+     "value": "25%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "9/36"
+    },
+    {
+     "measure": "relationship with food: bad",
+     "value": "11%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "4/36"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Caregivers of 26 of 36 children (72%) reported the child did not require tube feeding at the survey; 10 (28%) still used a feeding tube, from 100% of needs to an as-needed basis.",
+   "quote": "A majority of the sample reported their child did not require tube feeding (72%). For patients who continued to use a feeding tube, the percentage of use varied from 100% of needs to an “as needed” basis.",
+   "block": 65,
+   "more_blocks": [
+    73,
+    74,
+    66
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "no feeding tube use",
+     "value": "72%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "26/36"
+    },
+    {
+     "measure": "feeding tube use",
+     "value": "28%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "10/36"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c6"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Of the 10 children still using a feeding tube, caregivers reported that 4 relied on it for 100% of needs, 4 for 50% to 90%, and 2 used it as needed.",
+   "quote": "100% | 4",
+   "block": 76,
+   "more_blocks": [
+    73,
+    77,
+    78,
+    79,
+    80,
+    81,
+    65
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "tube use 100%",
+     "value": "4",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    },
+    {
+     "measure": "tube use 90%",
+     "value": "1",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    },
+    {
+     "measure": "tube use 80%",
+     "value": "1",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    },
+    {
+     "measure": "tube use 60%",
+     "value": "1",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    },
+    {
+     "measure": "tube use 50%",
+     "value": "1",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    },
+    {
+     "measure": "tube use as needed",
+     "value": "2",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Of 26 children no longer needing a tube, 21 (81%) had a 'good' and 5 a 'neutral' relationship with food; of 10 still needing a tube, 4 (40%) were described as 'bad', 4 (40%) 'neutral' and 2 'good'.",
+   "quote": "Of the 26 patients no longer requiring feeding tube use, 21 (81%) were noted to have a “good” relationship with food, and the remaining 5 patients were described as having a “neutral” relationship. Of the 10 patients still requiring tube feeding, 4 (40%) were described as having a “bad” relationship with food, [...] and 2 a “good” relationship.",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children with and without current tube feeding",
+   "result": [
+    {
+     "measure": "good relationship, no longer tube fed",
+     "value": "81%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "21/26"
+    },
+    {
+     "measure": "neutral relationship, no longer tube fed",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "5/26"
+    },
+    {
+     "measure": "bad relationship, still tube fed",
+     "value": "40%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "4/10"
+    },
+    {
+     "measure": "neutral relationship, still tube fed",
+     "value": "40%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "4/10"
+    },
+    {
+     "measure": "good relationship, still tube fed",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "2/10"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c7"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Of 24 patients fully weaned from tube feeding at last follow-up in the earlier study, 20 (83%) maintained their wean at the time of the survey and 4 (17%) had resumed tube feeding, by caregiver report.",
+   "quote": "Of the 24 patients fully weaned at last follow‐up, 20 (83%) maintained their wean status at the time of the survey. Four patients (17%) had resumed tube feeding.",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "wean status at last follow-up in the earlier study",
+   "result": [
+    {
+     "measure": "maintained wean",
+     "value": "83%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "20/24"
+    },
+    {
+     "measure": "resumed tube feeding",
+     "value": "17%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "4/24"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c8"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The abstract states that 80% of patients who achieved a full wean from feeding tube dependence at program discharge maintained it at the time of the survey.",
+   "quote": "Most patients (80%) who achieved full wean from feeding tube dependence at program discharge maintained their wean at the time of the survey.",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "maintained wean, of those fully weaned at discharge",
+     "value": "80%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Of 12 patients who left the program without a full wean, caregivers of 6 (50%) reported that the child no longer required tube feeding at the survey.",
+   "quote": "Of the 12 patients who left the program without achieving a full wean, caregivers of 6 patients (50%) reported that their child no longer required tube feeding.",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "no longer required tube feeding",
+     "value": "50%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "6/12"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c9"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Thirteen caregivers (36%) reported concerns about their child's growth, and 12 of the 13 said the child was underweight.",
+   "quote": "Thirteen caregivers (36%) reported concerns regarding their child's growth status, with the majority indicating their child was underweight.",
+   "block": 106,
+   "more_blocks": [
+    83,
+    86
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "caregiver-reported growth concern",
+     "value": "36%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "13/36"
+    },
+    {
+     "measure": "underweight, of those with a concern",
+     "value": "92%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "12/13"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c10"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Only one caregiver reported that the child had been hospitalized in the past year due to not eating.",
+   "quote": "Only one caregiver reported that their child required hospitalization in the past year due to not eating.",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "hospitalization in the past year due to not eating",
+     "value": "1 caregiver",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c11"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Seven caregivers (19%) reported that the child had needed additional medical procedures since leaving the feeding program.",
+   "quote": "Seven caregivers (19%) reported that their child required additional medical procedures since leaving the feeding program.",
+   "block": 106,
+   "more_blocks": [
+    93
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "additional medical procedures",
+     "value": "19%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "7/36"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c11"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Thirteen caregivers (36%) said the child currently received a feeding-related medication.",
+   "quote": "Thirteen caregivers (36%) indicated that their child currently received a feeding‐related medication.",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "feeding-related medication",
+     "value": "36%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "13/36"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c11"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Three participants (8%) reported enrollment in another feeding program since discharge, and one reported current participation in feeding therapy.",
+   "quote": "Three participants (8%) reported enrollment in another feeding program since program discharge; one participant indicated current participation in feeding therapy.",
+   "block": 106,
+   "more_blocks": [
+    99,
+    102
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "enrolled in another feeding program since discharge",
+     "value": "8%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "3/36"
+    },
+    {
+     "measure": "current feeding therapy",
+     "value": "3%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "1/36"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c12"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors say the results provide provisional evidence that treatment benefits endured for most patients, since most patients fully weaned after the program remained fully weaned and most caregivers described the relationship with food as good or neutral.",
+   "quote": "results provide provisional evidence that treatment benefits endured for the majority of patients. Most patients who were fully weaned following intervention remained fully weaned at the time of this survey, and most caregivers describe their child's relationship with food as “good” or “neutral.”",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c13"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors conclude the findings provide provisional evidence of long-term effectiveness of their intensive multidisciplinary model in promoting oral intake and reducing tube dependence among young children with chronic food refusal.",
+   "quote": "Our findings provide provisional evidence of the long‐term effectiveness of our intensive multidisciplinary model in promoting oral intake and reducing tube dependence among young children with chronic food refusal.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors say that a few patients still required ongoing feeding-related therapeutic support this long after discharge.",
+   "quote": "a few patients required ongoing feeding‐related therapeutic support at this distal point from discharge from intensive feeding intervention",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors state that the 36 respondents appear representative of the larger sample and similar in status at discharge.",
+   "quote": "the 36 respondents appear representative of the larger sample.",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c14"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors state that the 48% participation rate and the similarity of respondents and non-respondents provide some assurance against high response bias, given the time since the program.",
+   "quote": "achieving a 48% participation rate combined with the similarity between respondents and non‐respondents provides some assurances against high response bias.",
+   "block": 109,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c14"
+  },
+  {
+   "id": "c25",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future work include prospective, longitudinal research to better document long-term outcomes.",
+   "quote": "Future work should seek to include prospective, longitudinal research to better document long‐term outcomes.",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c15"
+  },
+  {
+   "id": "c26",
+   "kind": "recommendation",
+   "statement": "The authors suggest comparing this model of care with other models of tube weaning, such as a play-based model practiced primarily in Europe.",
+   "quote": "it will be important to consider how this model of care compares to other models of tube weaning, as there is an emerging line of long‐term outcome research involving a play‐based model of care primarily practiced in Europe",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c15"
+  },
+  {
+   "id": "c27",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future research seek to better understand which patients benefit most from this model of care and which parts of the therapy help most.",
+   "quote": "There also remains the need to better understand which patients benefit most from this model of care and what components of the therapy hold the most benefit.",
+   "block": 109,
+   "more_blocks": [
+    8
+   ],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c16"
+  },
+  {
+   "id": "c28",
+   "kind": "recommendation",
+   "statement": "The authors suggest collecting in-depth interviews with a subset of respondents to understand the patient journey following participation in the program.",
+   "quote": "A logical next step is to collect in‐depth interviews with a subset of respondents to understand the patient journey following participation in the program.",
+   "block": 109,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c16"
+  },
+  {
+   "id": "c29",
+   "kind": "recommendation",
+   "statement": "The authors suggest partnering with caregivers to plan longitudinal research on program outcomes.",
+   "quote": "Research should also partner with caregivers to plan longitudinal programmatic outcome research",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c30",
+   "kind": "limitation",
+   "statement": "The authors state that survey research has potential weaknesses including sampling bias and reliance on self-reported data, and that nutrition status was self-reported.",
+   "quote": "Survey research is known to have potential weaknesses, including sampling bias and reliance on self‐reported data. Limitations also include self‐reported nutrition status.",
+   "block": 109,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c17"
+  },
+  {
+   "id": "c31",
+   "kind": "limitation",
+   "statement": "The authors state that results were limited by the depth and breadth of the survey, leaving questions about why some patients could not transition fully to oral feeding or why some resumed tube feeding after a full wean.",
+   "quote": "Results were also limited by the depth and breadth of the survey, including remaining questions about factors contributing to some patients' inability to transition fully to oral feeding or why some resumed tube feeding following a full wean.",
+   "block": 109,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c18"
+  },
+  {
+   "id": "c32",
+   "kind": "cited",
+   "statement": "A cited systematic review and meta-analysis reported that 71% of patients (95% CI 54%-83%) were successfully weaned from feeding tube dependence at program discharge after intensive intervention, and 80% (95% CI 66%-89%) were weaned at last follow-up; the most frequent follow-up length was 12 months (range 1-24 months).",
+   "quote": "intensive intervention is associated with 71% of patients (95% confidence interval [CI]: 54%–83%) successfully weaning from feeding tube dependence at program discharge. 4 These benefits remain at last follow‐up, with 80% of patients (95% CI: 66%–89%) weaned from tube feeding",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "weaned at program discharge (pooled)",
+     "value": "71%",
+     "ci": "54%-83%",
+     "p": "not stated"
+    },
+    {
+     "measure": "weaned at last follow-up (pooled)",
+     "value": "80%",
+     "ci": "66%-89%",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c20",
+   "cites": "4. Sharp WG, Volkert VM, Scahill L, McCracken CE, McElhanon B (2017). A systematic review and meta-analysis of intensive multidisciplinary intervention for pediatric feeding disorders: how standard is the standard of care? J Pediatr 181:116-124.e4"
+  },
+  {
+   "id": "c33",
+   "kind": "cited",
+   "statement": "The earlier cohort study of 81 patients reported oral intake improved by 70.5% at discharge, 27 patients (33%) were completely weaned from tube feeding at discharge, and 58 (72%) were weaned at last follow-up (12.7 ± 10 months after discharge).",
+   "quote": "At discharge, oral intake improved by 70.5%, and 27 patients (33%) were completely weaned from tube feeding. Treatment gains continued following discharge, with 58 patients (72%) weaned from tube feeding at last follow‐up",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "improvement in oral intake at discharge",
+     "value": "70.5%",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "completely weaned at discharge",
+     "value": "33%",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "27/81"
+    },
+    {
+     "measure": "weaned at last follow-up",
+     "value": "72%",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "58/81"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c21",
+   "cites": "8. Sharp WG, Volkert VM, Stubbs KH, et al. (2020). Intensive multidisciplinary intervention for young children with feeding tube dependence and chronic food refusal: an electronic health record review. J Pediatr 223:73-80.e2"
+  },
+  {
+   "id": "c34",
+   "kind": "cited",
+   "statement": "Before this survey, 24 months was the longest follow-up reported after intensive feeding intervention, according to a systematic review.",
+   "quote": "Before the current survey, 24 months represented the longest timeframe for follow‐up based on a previous systematic review.",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "4. Sharp WG, Volkert VM, Scahill L, McCracken CE, McElhanon B (2017). J Pediatr 181:116-124.e4"
+  }
+ ]
+}

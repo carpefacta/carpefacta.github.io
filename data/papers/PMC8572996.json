@@ -1,0 +1,1098 @@
+{
+ "paper": {
+  "pmcid": "PMC8572996",
+  "pmid": "34743482",
+  "doi": "10.5535/arm.21076",
+  "title": "Sensory Based Feeding Intervention for Toddlers With Food Refusal: A Randomized Controlled Trial",
+  "year": "2021",
+  "journal": "Ann Rehabil Med",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "trial-randomized",
+  "subjects": "human",
+  "funding": "This work was supported by a grant from Samsung Medical Center.",
+  "conflicts": "No potential conflict of interest relevant to this article was reported.",
+  "terms_used": "food refusal; feeding disorder / 'abnormal feeding disorder' (inclusion criterion); criteria not stated",
+  "topics": [
+   "older-feeding-diagnosis"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract and conclusion call the intervention effective for improving mealtime behavior in toddlers, and the abstract reports improvement in child and parent subscales. In Table 3 the change differed between groups only for parent behavior mean intensity (p<0.01), not for child behavior intensity (p = 0.66), child behavior frequency (p = 0.72) or parent behavior frequency (p = 0.88).",
+    "blocks": [
+     5,
+     6,
+     21,
+     30,
+     63,
+     64,
+     66,
+     67
+    ]
+   },
+   {
+    "note": "The text says 12 control toddlers were analysed; Table 4 gives n=11 for the control group after treatment.",
+    "blocks": [
+     18,
+     71
+    ]
+   },
+   {
+    "note": "The Discussion says there are no controlled studies for children with food refusal, then names one randomly assigned trial, and later says there are only a few controlled studies.",
+    "blocks": [
+     24,
+     27
+    ]
+   },
+   {
+    "note": "The Methods give 25 child items and 10 parent items scored 1 to 5 for intensity, and yes/no counts for problems. In Table 3 the rows called frequency of problems hold means of 68.71 and 27.57, above the number of items, while the rows called mean intensity hold 11.43 and 5.36. The row names do not fit the scoring described.",
+    "blocks": [
+     15,
+     63,
+     64,
+     66,
+     67
+    ]
+   },
+   {
+    "note": "The text says weight and height improved in both groups; in Table 2 the control group's weight-for-age z-score change was not significant (p = 0.14), while its weight, height and height-for-age changes were.",
+    "blocks": [
+     20,
+     54,
+     55,
+     56,
+     57
+    ]
+   },
+   {
+    "note": "The Table 4 note says mark a is the McNemar before-after test and mark b the comparison between groups, but the columns marked a sit beside the two groups at one time point and the columns marked b are split by group.",
+    "blocks": [
+     70,
+     71,
+     77
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Toddlers with food refusal, sensory-based feeding intervention (SOS Approach) plus nutrition education",
+   "n": "16 randomized; 14 analysed",
+   "age": "12 to 36 months at entry; mean 25.21 months (SD 9.53) among 14 analysed",
+   "sex": "5 male, 9 female (14 analysed)",
+   "country": "not stated",
+   "setting": "feeding disorder clinic at a tertiary hospital",
+   "how_identified": "clinic visit for food refusal; persistent food refusal >1 month; physical examination and chart review; excluded pervasive developmental disorder, tube feeding, milk allergy, bowel disease, eosinophilic esophagitis"
+  },
+  {
+   "id": "g2",
+   "label": "Toddlers with food refusal, control: nutrition education only",
+   "n": "16 randomized; 12 analysed (11 at post-treatment in Table 4)",
+   "age": "12 to 36 months at entry; mean 20.58 months (SD 7.14) among 12 analysed",
+   "sex": "4 male, 8 female (12 analysed)",
+   "country": "not stated",
+   "setting": "feeding disorder clinic at a tertiary hospital",
+   "how_identified": "same criteria as intervention group"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Sixteen toddlers were randomized to each group; two in the intervention group (one moved abroad, one lost to follow-up) and four in the control group (all lost to follow-up) were excluded, leaving 14 and 12 for analysis.",
+   "quote": "Two in the intervention group (1 movement abroad and 1 lack of follow-up) and four in the control group (4 lack of follow-up) were excluded (Fig. 1) which resulted in a final analysis of 14 toddlers in the intervention group and 12 toddlers in the control group.",
+   "block": 18,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c7"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "No significant differences were found between the groups before the intervention in sex, age, weight, height, gestational age, birth weight, or mental and motor development, and no significant difference in mealtime behavior at the pre-treatment evaluation.",
+   "quote": "No significant differences were found between the groups in the following measures before the intervention: child’s sex, age, weight, height, gestational age, birth weight, and mental and motor development (Table 1).",
+   "block": 19,
+   "more_blocks": [
+    21,
+    40,
+    45,
+    48,
+    49
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "between groups at baseline",
+   "result": [
+    {
+     "measure": "age (months), intervention vs control",
+     "value": "25.21±9.53 vs 20.58±7.14",
+     "ci": "not stated",
+     "p": "0.18",
+     "time": "baseline"
+    },
+    {
+     "measure": "gestational age (weeks), intervention vs control",
+     "value": "34.86±5.16 vs 34.58±6.01",
+     "ci": "not stated",
+     "p": "0.90",
+     "time": "baseline"
+    },
+    {
+     "measure": "Mental Development Index, intervention vs control",
+     "value": "88.14±20.28 vs 85.17±16.17",
+     "ci": "not stated",
+     "p": "0.69",
+     "time": "baseline"
+    },
+    {
+     "measure": "Psychomotor Development Index, intervention vs control",
+     "value": "76.50±18.97 vs 78.42±18.15",
+     "ci": "not stated",
+     "p": "0.80",
+     "time": "baseline"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c6"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "In the intervention group, all four parent-rated scores on the Behavioral Pediatrics Feeding Assessment Scale (BPFAS) improved significantly from entry to 12 weeks (higher scores mean greater problem severity): child behavior mean intensity 11.43 to 7.69 and frequency of problems 68.71 to 61.85; parent behavior mean intensity 5.36 to 2.92 and frequency of problems 27.57 to 25.00.",
+   "quote": "Significant improvements in both mean intensity ratings and frequency of problems on the BPFAS were observed in the intervention group.",
+   "block": 21,
+   "more_blocks": [
+    15,
+    63,
+    64,
+    66,
+    67,
+    12
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same group before treatment (paired t-test)",
+   "result": [
+    {
+     "measure": "child behavior, mean intensity of ratings",
+     "value": "11.43±5.98",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "child behavior, mean intensity of ratings",
+     "value": "7.69±7.33",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "child behavior, frequency of problems",
+     "value": "68.71±10.22",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "child behavior, frequency of problems",
+     "value": "61.85±10.51",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "parent behavior, mean intensity of ratings",
+     "value": "5.36±3.13",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "parent behavior, mean intensity of ratings",
+     "value": "2.92±2.75",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "parent behavior, frequency of problems",
+     "value": "27.57±4.72",
+     "ci": "not stated",
+     "p": "0.01",
+     "group": "g1",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "parent behavior, frequency of problems",
+     "value": "25.00±5.18",
+     "ci": "not stated",
+     "p": "0.01",
+     "group": "g1",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c1"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "In the nutrition-education-only control group, none of the four BPFAS scores changed significantly between entry and 12 weeks (p = 0.27, 0.43, 0.68 and 0.26).",
+   "quote": "In contrast, there were no significant improvements in any of the BPFAS scores in the control group.",
+   "block": 21,
+   "more_blocks": [
+    63,
+    64,
+    66,
+    67,
+    12
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "same group before treatment (paired t-test)",
+   "result": [
+    {
+     "measure": "child behavior, mean intensity of ratings",
+     "value": "13.50±14.89",
+     "ci": "not stated",
+     "p": "0.27",
+     "group": "g2",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "child behavior, mean intensity of ratings",
+     "value": "8.45±4.85",
+     "ci": "not stated",
+     "p": "0.27",
+     "group": "g2",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "child behavior, frequency of problems",
+     "value": "70.08±8.47",
+     "ci": "not stated",
+     "p": "0.43",
+     "group": "g2",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "child behavior, frequency of problems",
+     "value": "66.27±20.63",
+     "ci": "not stated",
+     "p": "0.43",
+     "group": "g2",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "parent behavior, mean intensity of ratings",
+     "value": "3.67±2.42",
+     "ci": "not stated",
+     "p": "0.68",
+     "group": "g2",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "parent behavior, mean intensity of ratings",
+     "value": "3.73±2.24",
+     "ci": "not stated",
+     "p": "0.68",
+     "group": "g2",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "parent behavior, frequency of problems",
+     "value": "29.25±4.96",
+     "ci": "not stated",
+     "p": "0.26",
+     "group": "g2",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "parent behavior, frequency of problems",
+     "value": "26.36±7.20",
+     "ci": "not stated",
+     "p": "0.26",
+     "group": "g2",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c2"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Comparing the change between groups, only the BPFAS parent behavior mean intensity score changed significantly more in the intervention group than in the control group (p<0.01). The change did not differ significantly between groups for child behavior intensity (p = 0.66), child behavior frequency (p = 0.72) or parent behavior frequency (p = 0.88).",
+   "quote": "the change in the mean intensity ratings of problems on the parent subscale was significantly larger in the intervention group than that in the control group (Table 3)",
+   "block": 21,
+   "more_blocks": [
+    63,
+    64,
+    66,
+    67
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "change in control group (independent t-test of changes)",
+   "result": [
+    {
+     "measure": "parent behavior mean intensity, between-group difference in change",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "<0.01"
+    },
+    {
+     "measure": "child behavior mean intensity, between-group difference in change",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.66"
+    },
+    {
+     "measure": "child behavior frequency, between-group difference in change",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.72"
+    },
+    {
+     "measure": "parent behavior frequency, between-group difference in change",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.88"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Height and weight rose in both groups after the intervention, with no significant difference between groups in the changes (weight p = 0.72, weight-for-age z-score p = 0.53, height p = 0.77, height-for-age z-score p = 0.64).",
+   "quote": "Improvements in the height and weight in both groups were noted after the intervention. However, there were no significant differences in changes in the anthropometric data between experimental and control groups (Table 2).",
+   "block": 20,
+   "more_blocks": [
+    54,
+    55,
+    56,
+    57
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "control group change (independent t-test)",
+   "result": [
+    {
+     "measure": "weight change, between groups",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.72"
+    },
+    {
+     "measure": "weight-for-age z-score change, between groups",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.53"
+    },
+    {
+     "measure": "height change, between groups",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.77"
+    },
+    {
+     "measure": "height-for-age z-score change, between groups",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.64"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Before the intervention the mean weight-for-age z-score was -2.17 in the intervention group and -2.08 in the control group. After it, the score was significantly higher in the intervention group (-1.71, p<0.01) but not in the control group (-1.69, p = 0.14).",
+   "quote": "Weight for age (z-score)c) | -2.17±1.08 | -1.71±1.17 | <0.01* | -2.08±0.75 | -1.69±0.71 | 0.14 | 0.53",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "same group before treatment",
+   "result": [
+    {
+     "measure": "weight-for-age z-score",
+     "value": "-2.17±1.08",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "weight-for-age z-score",
+     "value": "-1.71±1.17",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "weight-for-age z-score",
+     "value": "-2.08±0.75",
+     "ci": "not stated",
+     "p": "0.14",
+     "group": "g2",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "weight-for-age z-score",
+     "value": "-1.69±0.71",
+     "ci": "not stated",
+     "p": "0.14",
+     "group": "g2",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": true,
+   "from": "A:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Weight, height and height-for-age z-score each increased significantly from before to after treatment in both the intervention group and the nutrition-education control group.",
+   "quote": "Weight (kg) | 9.30±2.07 | 10.36±2.29 | <0.01* | 8.73±1.66 | 9.68±0.66 | <0.01* | 0.72",
+   "block": 54,
+   "more_blocks": [
+    20,
+    56,
+    57
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "same group before treatment",
+   "result": [
+    {
+     "measure": "weight (kg)",
+     "value": "9.30±2.07",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "weight (kg)",
+     "value": "10.36±2.29",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "weight (kg)",
+     "value": "8.73±1.66",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g2",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "weight (kg)",
+     "value": "9.68±0.66",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g2",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "height (cm)",
+     "value": "80.93±9.63",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "height (cm)",
+     "value": "84.35±8.77",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g1",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "height (cm)",
+     "value": "76.63±7.39",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g2",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "height (cm)",
+     "value": "80.22±6.84",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g2",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "height-for-age z-score",
+     "value": "-2.01±1.65",
+     "ci": "not stated",
+     "p": "0.02",
+     "group": "g1",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "height-for-age z-score",
+     "value": "-1.61±1.51",
+     "ci": "not stated",
+     "p": "0.02",
+     "group": "g1",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "height-for-age z-score",
+     "value": "-2.15±1.13",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g2",
+     "time": "pre",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "height-for-age z-score",
+     "value": "-1.82±1.17",
+     "ci": "not stated",
+     "p": "<0.01",
+     "group": "g2",
+     "time": "post (12 weeks)",
+     "p_note": "p is for pre vs post in this group"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": true,
+   "from": "new"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "There were no significant differences in the numbers of toddlers with atypical performance in any of the five Infant/Toddler Sensory Profile sections (auditory, visual, tactile, vestibular, oral) between groups or within groups, before or after treatment.",
+   "quote": "There were no significant differences in the numbers of atypical performance in all five sensory sections of the ITSP between inter- and intra-groups at pre- and post-treatment evaluations (Table 4).",
+   "block": 22,
+   "more_blocks": [
+    72,
+    73,
+    74,
+    75,
+    76
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "control group and pre-treatment",
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c5"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "In the intervention group, the number of children with atypical performance in the oral sensory section of the Infant/Toddler Sensory Profile went from 9 of 14 to 6 of 14 after treatment; this decrease was not statistically significant (p = 0.38).",
+   "quote": "the number of children who showed atypical performances decreased in the oral sensory processing area of ITSP, but this result was not statistically significant.",
+   "block": 26,
+   "more_blocks": [
+    71,
+    76
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same group before treatment",
+   "result": [
+    {
+     "measure": "atypical oral sensory performance",
+     "value": "64.3%",
+     "ci": "not stated",
+     "p": "0.38",
+     "group": "g1",
+     "time": "pre",
+     "count": "9/14",
+     "p_note": "p is for pre vs post in this group"
+    },
+    {
+     "measure": "atypical oral sensory performance",
+     "value": "42.9%",
+     "ci": "not stated",
+     "p": "0.38",
+     "group": "g1",
+     "time": "post (12 weeks)",
+     "count": "6/14",
+     "p_note": "p is for pre vs post in this group"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c9"
+  },
+  {
+   "id": "c11",
+   "kind": "interpretation",
+   "statement": "The authors conclude that their randomized trial suggests the sensory-based feeding intervention is effective for improving mealtime behavior in toddlers with food refusal (compared with nutrition education only).",
+   "quote": "the results from this randomized clinical trial suggest that sensory-based feeding intervention is effective for improving mealtime behavior in toddlers with food refusal.",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "nutrition education only",
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c8"
+  },
+  {
+   "id": "c12",
+   "kind": "interpretation",
+   "statement": "The authors say the lack of a significant effect on sensory processing may be attributable to the short treatment period or to severe abnormality of the children's sensory processing.",
+   "quote": "The reason why the SOS Approach did not have a significant effect on the sensory processing function may be attributable to the short treatment period or the severe abnormality of the child’s sensory processing function.",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c9"
+  },
+  {
+   "id": "c13",
+   "kind": "interpretation",
+   "statement": "The authors say mealtime behavior improved without a change in sensory processing because the Sequential Oral Sensory (SOS) approach addresses sensory processing as well as other factors that affect eating.",
+   "quote": "the reason for the improved mealtime behavior in BPFAS is that the SOS Approach addresses sensory processing as well as other factors that affect eating.",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c9"
+  },
+  {
+   "id": "c14",
+   "kind": "interpretation",
+   "statement": "The authors say that, based on their results, the SOS approach reduced refusal by giving the child an opportunity to learn about the food.",
+   "quote": "based on the results of this study, the SOS Approach reduced refusal by giving the child an opportunity to learn about the food",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c12"
+  },
+  {
+   "id": "c15",
+   "kind": "interpretation",
+   "statement": "The authors expected body weight to increase in the intervention group, but this could not be confirmed. They say this is likely because better eating raises the amount eaten only in the long term, and that it is difficult to tell whether short follow-up or other factors explain it.",
+   "quote": "This is likely because the improvement in eating disorders will increase the amount of eating in the long term. Because there are only a few controlled studies of toddlers with food refusal, it is difficult to compare or extrapolate whether the insignificant effect of sensory feeding intervention on anthropometric data was due to the short-term follow-up or other factors.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c10"
+  },
+  {
+   "id": "c16",
+   "kind": "interpretation",
+   "statement": "The authors say the effect of the SOS approach in short-term interventions is likely to be relatively small, because it does not directly prevent food escape as behavioral approaches do.",
+   "quote": "The effectiveness of the SOS Approach seen in short-term interventions is likely to be relatively small, as it does not directly prevent food escape compared to behavioral approaches.",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c14"
+  },
+  {
+   "id": "c17",
+   "kind": "interpretation",
+   "statement": "The authors describe the SOS approach as harmless and as improving eating behavior without raising the child's stress levels.",
+   "quote": "this is a harmless approach that improves eating behavior without raising the child’s stress levels",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c14"
+  },
+  {
+   "id": "c18",
+   "kind": "recommendation",
+   "statement": "The authors suggest that a sensory-based feeding intervention could be considered as an intervention approach for toddlers with food refusal.",
+   "quote": "Therefore, a sensory-based feeding intervention could be considered as an intervention approach for toddlers with food refusal.",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c8"
+  },
+  {
+   "id": "c19",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future studies use long-term follow-up to find out whether the positive changes continue.",
+   "quote": "Long-term tracking will also be necessary to determine whether the positive changes that were demonstrated immediately after the intervention continue over the long term.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c11"
+  },
+  {
+   "id": "c20",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future studies evaluate the effect of sensory-based feeding interventions on sensory processing, anthropometric parameters and developmental status as well as mealtime behavior, in larger samples.",
+   "quote": "Future research studies need to evaluate the effect of sensory-based feeding interventions not only on mealtime behavior but also on sensory processing abilities, anthropometric parameters, and developmental status.",
+   "block": 27,
+   "more_blocks": [
+    30
+   ],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c11"
+  },
+  {
+   "id": "c21",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future research include socioeconomic status, parent-child interaction and milestones of food intake.",
+   "quote": "future research should include information such as socioeconomic status, parent-child interaction, and milestones of food intake to elucidate the effect of sensory-based feeding interventions",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c22",
+   "kind": "limitation",
+   "statement": "The authors state that the sample size was relatively small because recruitment was difficult.",
+   "quote": "The sample size in the present study was relatively small due to difficulty in recruiting candidates.",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c12"
+  },
+  {
+   "id": "c23",
+   "kind": "limitation",
+   "statement": "The authors state that there were too few subjects for subgroup analysis by failure to thrive, tube feeding, intensive care unit care or motor function impairment.",
+   "quote": "Because of the insufficient number of subjects, subgroup analysis was not possible to evaluate the presence or absence of failure to thrive, tube feeding, intensive care unit (ICU) care, and motor function impairment.",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c12"
+  },
+  {
+   "id": "c24",
+   "kind": "limitation",
+   "statement": "The authors state that they included a broad spectrum of toddlers with food refusal, such as those with premature birth or delayed growth, and that medical history may affect symptom severity and treatment outcomes.",
+   "quote": "Because of the difficulty in recruiting participants, we included a broad spectrum of toddlers with food refusal.",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c13"
+  },
+  {
+   "id": "c25",
+   "kind": "limitation",
+   "statement": "The authors state that information on the toddlers' relationship with parents, socioeconomic status, feeding milestones and possible trigger factors for feeding challenges was lacking.",
+   "quote": "Another limitation for this study was the lack of information about the toddlers’ relationship with their parent or the socioeconomic status that may affect food refusal behaviors.",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c14"
+  },
+  {
+   "id": "c26",
+   "kind": "limitation",
+   "statement": "The authors say follow-up was short-term and that long-term tracking is needed to know whether the changes seen right after the intervention continue.",
+   "quote": "it is difficult to compare or extrapolate whether the insignificant effect of sensory feeding intervention on anthropometric data was due to the short-term follow-up or other factors [...] Long-term tracking will also be necessary to determine whether the positive changes",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c15"
+  },
+  {
+   "id": "c27",
+   "kind": "cited",
+   "statement": "A cited study reported that 56% of infants with a feeding disorder under 1 year of age demonstrated food refusal.",
+   "quote": "Dahl and Sundelin [4] reported that 56% of infants with a feeding disorder under 1 year of age demonstrated food refusal",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c16",
+   "cites": "Dahl M, Sundelin C (1986). Early feeding problems in an affluent society. I. Categories and clinical signs. Acta Paediatr Scand 75:370-379"
+  },
+  {
+   "id": "c28",
+   "kind": "cited",
+   "statement": "Cited studies report that about 70% of children with early rejection towards eating continued to show problematic eating behavior, at home and at school.",
+   "quote": "about 70% of children with early rejection towards eating continued to show problematic eating behavior, not only at home but also at school [5,6]",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c17",
+   "cites": "5. Dahl M, Sundelin C (1992). Feeding problems in an affluent society: follow-up at four years of age in children with early refusal to eat. Acta Paediatr 81:575-579; 6. Dahl M, Rydell AM, Sundelin C (1994). Children with early refusal to eat: follow-up during primary school. Acta Paediatr 83:54-58"
+  },
+  {
+   "id": "c29",
+   "kind": "cited",
+   "statement": "Davis et al. reported that children over 3 years of age with feeding difficulties had sensory processing problems.",
+   "quote": "Davis et al. [7] reported that children over 3 years of age with feeding difficulties had sensory processing problems.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c18",
+   "cites": "Davis AM, Bruce AS, Khasawneh R, Schulz T, Fox C, Dunn W (2013). Sensory processing issues in young children presenting to an outpatient feeding clinic. J Pediatr Gastroenterol Nutr 56:156-160"
+  },
+  {
+   "id": "c30",
+   "kind": "cited",
+   "statement": "The authors' previous study reported that feeding problems in toddlers are related to sensory processing difficulties.",
+   "quote": "our previous study [8] also reported that feeding problems in toddlers are related to sensory processing difficulties",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "8. Yi SH, Joung YS, Choe YH, Kim EH, Kwon JY (2015). Sensory processing difficulties in toddlers with nonorganic failure-to-thrive and feeding problems. J Pediatr Gastroenterol Nutr 60:819-824"
+  },
+  {
+   "id": "c31",
+   "kind": "cited",
+   "statement": "A comparison in only two children found behavioral therapy more effective than sensory integration for increased acceptance and intake amount and reduced inappropriate behavior.",
+   "quote": "Addison et al. [19] compared the effects of sensory integration therapy as a treatment for the feeding problems of only two children. They reported that behavioral therapy was more effective than sensory integration in terms of increased acceptance and intake amount, which reduced inappropriate behavior.",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c19",
+   "cites": "Addison LR, Piazza CC, Patel MR, Bachmeyer MH, Rivas KM, Milnes SM (2012) A comparison of sensory integrative and behavioral therapies as treatment for pediatric feeding disorders. J Appl Behav Anal 45:455-471"
+  }
+ ]
+}

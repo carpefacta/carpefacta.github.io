@@ -1,0 +1,1344 @@
+{
+ "paper": {
+  "pmcid": "PMC11891632",
+  "pmid": "39760303",
+  "doi": "10.1002/eat.24369",
+  "title": "The Co-Occurrence of Autism and Avoidant/Restrictive Food Intake Disorder (ARFID): A Prevalence-Based Meta-Analysis",
+  "year": "2025",
+  "journal": "Int J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [
+   "PROSPERO CRD42024517036 (protocol)"
+  ],
+  "study_type": "meta-analysis",
+  "subjects": "human",
+  "funding": "UK Research and Innovation (MR/X03058X/1, MR/W002418/1), National Institute for Health and Care Research, Medical Research Foundation, Maudsley NHS Foundation Trust, King's College London",
+  "conflicts": "The authors declare no conflicts of interest.",
+  "terms_used": "avoidant/restrictive food intake disorder (ARFID), DSM-5 (and DSM-5 text revision for the three drivers/profiles); autism / Autistic individuals (identity-first language); studies counted diagnosis by clinician or by questionnaire cut-off",
+  "topics": [
+   "arfid",
+   "autism"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "Abstract and text give the pooled ARFID prevalence in Autistic groups as 11.41% (95% CI 2.89%-35.76%); Table 3 gives the random-effects proportion as 0.1141 with CI [0.0143, 0.3639].",
+    "blocks": [
+     6,
+     48,
+     85
+    ]
+   },
+   {
+    "note": "Text says the jackknife prevalence of ARFID in Autistic groups ranged from 8.07% to 21.06%; Table 5 lists 0.0807, 0.0707 and 0.2106, so the lowest value there is 7.07%.",
+    "blocks": [
+     93,
+     117,
+     118,
+     119
+    ]
+   },
+   {
+    "note": "Results say 16 of the 21 studies recruited from clinical ED services and 5 from the general population; the Limitations say k = 17/21 were clinical ED settings.",
+    "blocks": [
+     46,
+     127
+    ]
+   },
+   {
+    "note": "Jackknife text refers to 12/17 analyses, while 18 ARFID papers were analysed (Table 4 has 18 rows).",
+    "blocks": [
+     93,
+     94
+    ]
+   },
+   {
+    "note": "Table 1 gives Sanchez-Cerezo 2024 co-occurrence as 137/319 (42.95%) while Table 2 gives 0.4389 (about 140/319); Taylor and Taylor 2022 has nTotal 31 but nARFID 32 and 28/32 (88.0%) in Table 1 against 0.8750 in Table 2; Farag 2022 is written 144/26 in Table 1.",
+    "blocks": [
+     24,
+     28,
+     30,
+     53,
+     57
+    ]
+   },
+   {
+    "note": "Discussion gives rates of ARFID in Autistic groups as 2.10% to 28.00% (as in Table 1); Table 3 proportions are 0.0207 to 0.2826.",
+    "blocks": [
+     123,
+     81,
+     82,
+     83
+    ]
+   },
+   {
+    "note": "The recruitment paragraph lists 5 studies from the general population, two of them ARFID studies (Kambanis 2020 and Dinkler 2022); the co-occurrence results say only 1 publication within ARFID groups was conducted in a population-based sample (Dinkler 2022).",
+    "blocks": [
+     46,
+     92
+    ]
+   },
+   {
+    "note": "Table 1 gives Canas 2021 co-occurrence as 6/42 and 9.1%; Table 2 gives 0.1429 for the same study.",
+    "blocks": [
+     33,
+     62
+    ]
+   },
+   {
+    "note": "Quality appraisal says 66.6% of papers met the item that failed papers with no report on participant ethnicity; the Limitations say 11 of 21 papers did not specify the ethnic or racial distribution.",
+    "blocks": [
+     47,
+     128
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Studies of people with ARFID, pooled for autism prevalence (18 papers)",
+   "n": "1708",
+   "age": "mean 11.44 (SD 5.23) years; one paper had adults",
+   "sex": "mean 50.10% male",
+   "country": "not stated separately (all 21 papers: US 7, UK 4, Sweden 2, Japan 2, Germany/France 2, Australia, Canada, Singapore and Spain 1 each)",
+   "setting": "mostly clinical eating disorder services (population-based sample in one ARFID paper)",
+   "how_identified": "clinical diagnosis or interview (16 papers) or validated questionnaire (2 papers); autism by formal diagnosis or questionnaire cut-off"
+  },
+  {
+   "id": "g2",
+   "label": "Studies of Autistic groups, pooled for ARFID prevalence (3 papers)",
+   "n": "5734",
+   "age": "mean 16.11 (SD 5.83) years; one paper had adults",
+   "sex": "mean 58.12% male",
+   "country": "US, UK, Sweden (one each)",
+   "setting": "population-based samples",
+   "how_identified": "autism by clinical diagnosis or medical history; ARFID by questionnaire (NIAS), clinical diagnosis or previous diagnosis plus questionnaire"
+  },
+  {
+   "id": "g3",
+   "label": "All 21 included studies (18 with ARFID samples, 3 with Autistic groups)",
+   "n": "7442",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "US 7, UK 4, Sweden 2, Japan 2, Germany/France 2, Australia 1, Canada 1, Singapore 1, Spain 1",
+   "setting": "16 clinical ED services and 5 general population per Results (17/21 clinical per Limitations)",
+   "how_identified": "formal diagnosis or clinical cut-off score on a validated questionnaire"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "The meta-analysis included 21 studies (18 with ARFID samples and 3 with Autistic groups) with 7442 participants: 1708 with ARFID and 5734 Autistic.",
+   "quote": "This meta‐analysis identified 21 studies (kARFID = 18 papers; kAutism = 3 papers) comprising of n = 7442 participants (nARFID = 1708; nAutism = 5734).",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "studies included",
+     "value": "21",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "participants with ARFID",
+     "value": "1708",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Autistic participants",
+     "value": "5734",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c1 A:c11"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Participants with ARFID averaged 11.44 years of age (SD 5.23) and 50.10% were male; Autistic participants averaged 16.11 years (SD 5.83) and 58.12% were male. One ARFID paper and one Autistic-group paper studied adults.",
+   "quote": "The average age of ARFID participants was 11.44 ± 5.23 years, with one out of 18 papers containing an adult sample [...] The average age of Autistic participants was 16.11 ± 5.83 years, with one out of three papers investigating adults",
+   "block": 20,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "average age, years",
+     "value": "11.44 ± 5.23",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "average age, years",
+     "value": "16.11 ± 5.83",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "male",
+     "value": "50.10%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "male",
+     "value": "58.12%",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c18 A:c12"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Mean BMI was 17.69 (SD 2.83) in the ARFID studies that reported BMI, and the mean BMI-for-age z score was -1.14 (SD 0.43) in those that reported z scores; studies with Autistic groups did not report BMI.",
+   "quote": "The mean BMI for studies containing individuals with ARFID was 17.69 ± 2.83 in studies reporting via BMI values, and −1.14 ± 0.43 in studies reporting BMI‐for‐age z scores. Studies with Autistic groups did not report on BMI.",
+   "block": 20,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean BMI",
+     "value": "17.69 ± 2.83",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "mean BMI-for-age z score",
+     "value": "−1.14 ± 0.43",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c15"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Of the 21 included studies, 16 recruited from clinical eating disorder services and 5 from the general population; all 3 studies with Autistic groups were population-based.",
+   "quote": "Across all included studies, 16 recruited samples from clinical ED services",
+   "block": 46,
+   "more_blocks": [
+    92
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "recruited from clinical eating disorder services",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "count": "16/21"
+    },
+    {
+     "measure": "recruited from the general population",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "count": "5/21"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c19 A:c13"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Among the 18 ARFID papers, 16 identified ARFID by clinical diagnosis or clinical interview and 2 used previously published and validated questionnaires to identify likely ARFID.",
+   "quote": "Within ARFID samples, 16 detected ARFID via clinical diagnosis or clinical interview",
+   "block": 46,
+   "more_blocks": [
+    18
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "clinical diagnosis or interview",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "count": "16/18"
+    },
+    {
+     "measure": "validated questionnaire",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "count": "2/18"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c19"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "All included studies scored 5 to 9 out of 9 on the Joanna Briggs Institute checklist; the item least often met was appropriateness of the sample frame (23.8%), because samples from eating disorder clinics were not considered an appropriate frame, and 61.9% met the item on adequacy of sample size.",
+   "quote": "All included studies scored 5–9 out of 9 based on the JBI critical appraisal checklist",
+   "block": 47,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "appropriate sample frame",
+     "value": "23.8%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "adequate sample size",
+     "value": "61.9%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c20"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "In 18 papers on people with ARFID, the pooled random-effects prevalence of autism (diagnosis or questionnaire cut-off) was 16.27% (95% CI 8.64% to 28.53%), with individual papers ranging from 1.96% to 88.00%.",
+   "quote": "Within the 18 papers evaluating the prevalence of autism diagnoses in those with ARFID, the random‐effects meta‐analysis identified an average rate of 16.27% (95% confidence interval of 8.64% to 28.53%) co‐occurrence, ranging from 1.96% to 88.00%",
+   "block": 48,
+   "more_blocks": [
+    71
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pooled autism prevalence in ARFID, random effects",
+     "value": "16.27%",
+     "ci": "8.64% to 28.53%",
+     "p": null
+    },
+    {
+     "measure": "range across papers",
+     "value": "1.96% to 88.00%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c2"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "In the same 18 ARFID papers, the fixed-effect pooled proportion with autism was 0.2845 (95% CI 0.2636 to 0.3064); the authors used the random-effects model as their reported result.",
+   "quote": "Average (fixed‐effect) | 0.2845 | [0.2636, 0.3064]",
+   "block": 70,
+   "more_blocks": [
+    50,
+    51,
+    77
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pooled proportion, fixed effect",
+     "value": "0.2845",
+     "ci": "0.2636, 0.3064",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c3"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Heterogeneity across the 18 ARFID papers was high: I2 93.9% (95% CI 91.7% to 97.2%), Tau2 2.145.",
+   "quote": "High heterogeneity was observed across publications, as seen by Tau2 (2.145) [...] and I 2 (93.9% [91.7%, 97.2%]) values",
+   "block": 48,
+   "more_blocks": [
+    75
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "I2",
+     "value": "93.9%",
+     "ci": "91.7%, 97.2%",
+     "p": null
+    },
+    {
+     "measure": "Tau2",
+     "value": "2.145",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "likelihood ratio test Q (17 degrees of freedom)",
+     "value": "417.26",
+     "ci": null,
+     "p": "< 0.0001"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c4 A:c3"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Egger's test for the 18 ARFID papers was significant (p = 0.0133), which the authors read as presence of publication bias.",
+   "quote": "in addition to the presence of publication bias as seen by the Egger's test significance value (p = 0.0133; Figure S1)",
+   "block": 48,
+   "more_blocks": [
+    76
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Egger's test",
+     "value": "−3.62",
+     "ci": null,
+     "p": "p = 0.0133"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c5 A:c4"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "In 3 papers on Autistic groups, the pooled random-effects prevalence of ARFID (diagnosis or elevated symptoms) was 11.41% (95% CI 2.89% to 35.76%).",
+   "quote": "While only three publications were available to investigate the prevalence of ARFID in Autistic groups, meta‐analysis identified an average rate of 11.41% (95% confidence interval of 2.89%–35.76%)",
+   "block": 48,
+   "more_blocks": [
+    85,
+    123
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pooled ARFID prevalence in Autistic groups, random effects, text",
+     "value": "11.41%",
+     "ci": "2.89%–35.76%",
+     "p": null
+    },
+    {
+     "measure": "pooled proportion, random effects, Table 3",
+     "value": "0.1141",
+     "ci": "0.0143, 0.3639",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c6 A:c2"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "In the 3 Autistic-group papers, the fixed-effect pooled proportion with ARFID was 0.1931 (95% CI 0.1738 to 0.1942); the authors used the random-effects model as their reported result.",
+   "quote": "Average (fixed‐effect) | 0.1931 | [0.1738, 0.1942]",
+   "block": 84,
+   "more_blocks": [
+    79,
+    80,
+    91
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pooled proportion, fixed effect",
+     "value": "0.1931",
+     "ci": "0.1738, 0.1942",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c7"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The 3 papers on Autistic groups reported ARFID in proportions of 0.2100 (Koomar and colleagues), 0.2826 (Nygren and colleagues) and 0.0207 (Sedgewick and colleagues).",
+   "quote": "0.0207 | [0.0104, 0.0368]",
+   "block": 83,
+   "more_blocks": [
+    42,
+    43,
+    44,
+    79,
+    80,
+    81,
+    82
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "proportion with ARFID, Koomar 2021",
+     "value": "0.2100",
+     "ci": "0.1990, 0.2214",
+     "p": null
+    },
+    {
+     "measure": "proportion with ARFID, Nygren 2021",
+     "value": "0.2826",
+     "ci": "0.1599, 0.4346",
+     "p": null
+    },
+    {
+     "measure": "proportion with ARFID, Sedgewick 2020",
+     "value": "0.0207",
+     "ci": "0.0104, 0.0368",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Heterogeneity across the 3 Autistic-group papers was higher than across the ARFID papers: I2 97.1% (95% CI 94.3% to 98.6%), Tau2 1.268.",
+   "quote": "Higher heterogeneity was observed across these three publications relative to the included ARFID publications (Tau2 = 1.268; [...] I 2 = 97.1% [94.3%, 98.6%]).",
+   "block": 48,
+   "more_blocks": [
+    89
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "heterogeneity in the ARFID papers",
+   "result": [
+    {
+     "measure": "I2",
+     "value": "97.1%",
+     "ci": "94.3%, 98.6%",
+     "p": null
+    },
+    {
+     "measure": "Tau2",
+     "value": "1.268",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "likelihood ratio test Q (2 degrees of freedom)",
+     "value": "163.66",
+     "ci": null,
+     "p": "< 0.0001"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c8 A:c3"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "There was insufficient literature to evaluate the prevalence of autism or ARFID in neurotypical or control groups as comparator values.",
+   "quote": "There was insufficient literature to evaluate the prevalence of autism and/or ARFID in neurotypical or control groups as comparator values.",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c9 A:c9"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "There was insufficient data for subgroup analyses by study setting or by ARFID profile (lack of interest in food, sensory sensitivity, fear of aversive consequences).",
+   "quote": "There was also insufficient data to conduct subgroup analyses based on the presentation of LOF, SS, and FOC ARFID profiles.",
+   "block": 92,
+   "more_blocks": [
+    9
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c10 A:c9"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "In individual papers, autism diagnoses or elevated Autistic traits were reported in 48.94% and 21.42% of people with a sensory sensitivity ARFID profile (two papers), 26.25%, 6.25% and 12.85% with a lack of interest profile (three papers) and 13.04% with a fear of aversive consequences profile (one paper); these were not pooled.",
+   "quote": "Two publications reported on the presence of autism diagnoses or elevated Autistic traits in those with an SS profile, at 48.94%",
+   "block": 92,
+   "more_blocks": [
+    9
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "sensory sensitivity profile, Sanchez-Cerezo 2024",
+     "value": "48.94%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "sensory sensitivity profile, Katzman 2022",
+     "value": "21.42%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "lack of interest profile, Sanchez-Cerezo 2024",
+     "value": "26.25%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "lack of interest profile, Chatoor 2023",
+     "value": "6.25%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "lack of interest profile, Katzman 2022",
+     "value": "12.85%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "fear of aversive consequences profile, Sanchez-Cerezo 2024",
+     "value": "13.04%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c11"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Leave-one-out (jackknife) analysis put the pooled prevalence of autism in ARFID between 13.91% and 18.06%; it fell below 15.00% when Farag 2022, Taylor and Taylor 2022 or Volkert 2021 was removed.",
+   "quote": "Jackknife sensitivity analyses identified mean prevalence of autism diagnoses or presence of elevated Autistic traits in ARFID to range between 13.91% and 18.06%, depending one‐by‐one omission of publications.",
+   "block": 93,
+   "more_blocks": [
+    101,
+    103,
+    107
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "jackknife range, autism in ARFID",
+     "value": "13.91% to 18.06%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c12 A:c5"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Leave-one-out (jackknife) analysis of the three Autistic-group papers gave a widely ranging pooled ARFID prevalence, from 8.07% to 21.06% depending on which paper was left out.",
+   "quote": "publications with Autistic groups were highly heterogeneous and prevalence of ARFID in Autistic groups ranged widely from 8.07% to 21.06% depending on omission of publications",
+   "block": 93,
+   "more_blocks": [
+    117,
+    118,
+    119
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "jackknife range in text",
+     "value": "8.07% to 21.06%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Table 5, Koomar 2021 left out",
+     "value": "0.0807",
+     "ci": "0.0113, 0.4031",
+     "p": null
+    },
+    {
+     "measure": "Table 5, Nygren 2021 left out",
+     "value": "0.0707",
+     "ci": "0.0126, 0.3112",
+     "p": null
+    },
+    {
+     "measure": "Table 5, Sedgewick 2020 left out",
+     "value": "0.2106",
+     "ci": "0.1998, 0.2219",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c13 A:c5"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "In univariate meta-regression of the ARFID papers, gender presentation (p = 0.0008) and ethnicity (p = 0.0001) were significant sources of heterogeneity; papers with a higher proportion of males, and with Australian relative to non-western participants, reported higher co-occurrence with autism.",
+   "quote": "Univariate meta‐regression models identified that gender presentation (residual Tau2 = 1.09; p = 0.0008***) and ethnicity (residual Tau2 = 0.7421; p = 0.0001***) served as significant sources of heterogeneity across included studies (Table S2).",
+   "block": 121,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "gender presentation, residual Tau2",
+     "value": "1.09",
+     "ci": null,
+     "p": "p = 0.0008"
+    },
+    {
+     "measure": "ethnicity, residual Tau2",
+     "value": "0.7421",
+     "ci": null,
+     "p": "p = 0.0001"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c14 A:c6"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "In multivariate meta-regression of the ARFID papers, sample size, gender and ethnicity were significant sources of heterogeneity: larger samples and European relative to non-western participants went with lower co-occurrence with autism, and male-predominant papers and UK relative to non-western participants with higher co-occurrence.",
+   "quote": "Multivariate assessment of predictors identified that ARFID sample size, gender, and ethnicity were variables serving as significant sources of heterogeneity.",
+   "block": 121,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c15"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "In exploratory meta-regression, the method of ARFID diagnosis was not identified as a significant source of heterogeneity in autism co-occurrence rates in ARFID.",
+   "quote": "While the exploratory meta‐regression analysis did not identify method of ARFID diagnosis as a significant source of heterogeneity when determining autism co‐occurrence rates in ARFID",
+   "block": 124,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c16 A:c8"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "The method of autism diagnosis (clinical diagnosis versus questionnaire-based screening) was not considered a significant source of heterogeneity in co-occurrence rates of autism and ARFID.",
+   "quote": "While method of autism diagnosis, such as clinical diagnosis versus questionnaire‐based screening, was not considered a significant source of heterogeneity associated with determining rates of co‐occurrence",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c17 A:c8"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors say the 16.27% autism prevalence in ARFID appears significantly elevated, more than 15 times higher than general-population estimates, though they could not compare directly with the general population in this meta-analysis.",
+   "quote": "Whilst we were unable to directly compare these prevalence values to the general population in this meta‐analysis, these values appear to be significantly elevated, that is, they are more than 15 times higher than prevalence estimates of autism within the general population",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "general-population autism prevalence estimates from another study",
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c21"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The authors say the meta-analytic findings suggest co-occurrence of autism and ARFID is significantly elevated compared with population-based autism rates and most population-based ARFID estimates.",
+   "quote": "The co‐occurrence between ARFID and autism is significantly elevated relative to general population‐based rates of autism diagnoses, as well as the majority of estimates relating to population‐based rates of ARFID.",
+   "block": 130,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "general-population rates from other studies",
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c19"
+  },
+  {
+   "id": "c26",
+   "kind": "interpretation",
+   "statement": "The authors say their ARFID rate in Autistic groups is significantly elevated compared with lower population-based estimates of ARFID (for example 0.3%) and very similar to higher estimates (for example 15.5%).",
+   "quote": "our identified rate of co‐occurrence is significantly elevated in comparison to lower estimates of ARFID prevalence",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "population-based ARFID prevalence estimates from other studies",
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "The authors say the 11.41% rate of ARFID diagnoses or traits in Autistic groups should be interpreted with caution because of the limited literature and the high heterogeneity of findings.",
+   "quote": "it is important to interpret this with caution, due to the limited literature available evaluating rates of ARFID in autism research as well as the high level of heterogeneity in reported findings",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c36"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say that because all included Autistic-group studies were population-based, this may explain the lower co-occurrence there compared with ARFID groups.",
+   "quote": "all included autism studies were conducted in population‐based study settings, which may explain the lower rate of co‐occurrence seen in Autistic groups relative to groups with ARFID",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "ARFID groups",
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c24 A:c17"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors say the significance of Egger's test and funnel plot asymmetry point toward publication bias influencing the prevalence of co-occurrence.",
+   "quote": "the significance of Egger's test values and corresponding funnel plot asymmetry point toward the presence of publication bias influencing the prevalence of co‐occurrence",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c22 A:c18"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors say the heterogeneity in methods across ARFID research is likely due to the novelty of the ARFID diagnostic criteria relative to other feeding and eating disorders.",
+   "quote": "Heterogeneity in methodological approach is present in the vast majority of epidemiological ARFID research [...] which is likely due to the novelty of the ARFID diagnostic criteria relative to other FEDs and EDs.",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c23"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors say clinicians may risk either wrongly diagnosing Autistic individuals with ARFID or overlooking ARFID, because selective eating and limited dietary diversity are often seen in autism.",
+   "quote": "clinicians may risk either incorrectly diagnosing Autistic individuals with ARFID, or overlooking the ARFID diagnosis entirely",
+   "block": 125,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c25"
+  },
+  {
+   "id": "c32",
+   "kind": "recommendation",
+   "statement": "The authors suggest that in clinical settings it may be beneficial to consider screening Autistic individuals for ARFID and vice versa.",
+   "quote": "suggesting that in clinical settings, it may be beneficial to consider screening Autistic individuals for ARFID and vice‐versa.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c26"
+  },
+  {
+   "id": "c33",
+   "kind": "recommendation",
+   "statement": "The authors recommend screening for ARFID when an individual in Autistic populations shows signs of poor mental and/or physical health as reflected in the DSM-5 criteria, and using ARFID screening measures in Autistic individuals who need support for pathological disordered eating.",
+   "quote": "we recommend screening for ARFID when an individual shows signs of poor mental and/or physical health as reflected within the existing DSM‐5 criteria.",
+   "block": 125,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c27"
+  },
+  {
+   "id": "c34",
+   "kind": "recommendation",
+   "statement": "The authors suggest that clear guidelines are needed to standardize or operationalize the DSM-5 ARFID diagnostic criteria and screening measures.",
+   "quote": "The high imprecision in the prevalence estimates associated with ARFID highlights the necessity toward implementing clear guidelines to standardize or operationalize ARFID DSM‐5 diagnostic criteria and screening measurements.",
+   "block": 124,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c28 A:c22"
+  },
+  {
+   "id": "c35",
+   "kind": "recommendation",
+   "statement": "The authors suggest more research on ARFID across ethnic backgrounds and geographical locations, and more screening for ARFID in studies with Autistic cohorts.",
+   "quote": "Findings from this work firstly suggest an increased proportion of research geared towards ARFID across ethnic backgrounds and geographical location, as well as increased research screening for ARFID in studies with Autistic cohorts.",
+   "block": 130,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c29 A:c22"
+  },
+  {
+   "id": "c36",
+   "kind": "recommendation",
+   "statement": "The authors suggest that their estimates warrant directing resources and funding toward standardizing ARFID diagnosis and screening, means to screen for autism in clinical eating disorder settings, and tailored, individualized treatment for Autistic individuals with ARFID.",
+   "quote": "estimates provided by this meta‐analysis warrant a diversion of resources and funding toward 1. Standardization of ARFID diagnosis and screening procedures",
+   "block": 130,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c29"
+  },
+  {
+   "id": "c37",
+   "kind": "recommendation",
+   "statement": "The authors suggest future research should look at autism co-occurrence by ARFID profile, including combined profiles, citing preliminary evidence of elevated autism prevalence in the sensory sensitivity profile.",
+   "quote": "Future research evaluating specific ARFID profiles is highly warranted, with preliminary evidence seen in this study noting an elevated autism prevalence in those with the SS ARFID profile",
+   "block": 129,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c30"
+  },
+  {
+   "id": "c38",
+   "kind": "limitation",
+   "statement": "The authors state that heterogeneity across studies was significant and may result from the newness of ARFID criteria and measures, and from differences in participant age, method, study objectives, location and sample population.",
+   "quote": "meta‐analysis of included publications identified significant rates of heterogeneity across studies. This may result from the relative recent nature of the ARFID diagnostic criteria relative to other FEDs",
+   "block": 126,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c31"
+  },
+  {
+   "id": "c39",
+   "kind": "limitation",
+   "statement": "The authors state that studies with small samples (for example n = 14 and n = 12) were not excluded and may have increased the likelihood of publication bias, potentially inflating the pooled co-occurrence proportions.",
+   "quote": "these small‐sample studies may have contributed toward an increased likelihood of publication bias impacting prevalence of co‐occurrence between ARFID and autism, potentially inflating existing proportions seen in this meta‐analysis",
+   "block": 126,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c31 A:c23"
+  },
+  {
+   "id": "c40",
+   "kind": "limitation",
+   "statement": "The authors state that most studies were of children and adolescents, so findings are not generalizable across the age range.",
+   "quote": "A large majority of included studies focused on child and adolescent populations, and findings relating to co‐occurrence between ARFID and autism are not generalizable across the age range.",
+   "block": 127,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c32 A:c24"
+  },
+  {
+   "id": "c41",
+   "kind": "limitation",
+   "statement": "The authors state that most samples came from clinical eating disorder settings (17 of 21), which are not representative of the ARFID or Autistic populations, and that Berkson's bias may mean clinic samples overestimate co-occurrence.",
+   "quote": "studies incorporating clinical ED samples may subsequently overestimate co‐occurrence between both conditions",
+   "block": 127,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c33 A:c24"
+  },
+  {
+   "id": "c42",
+   "kind": "limitation",
+   "statement": "The authors state that many studies (11 of 21) did not report ethnicity and that those that did were mostly white samples (61.64%), limiting generalizability to non-western populations.",
+   "quote": "Many included publications (k = 11/21) did not specify the ethnic or racial distribution of participants, and publications that did include ethnic distribution focused on predominantly Caucasian/white participant samples (61.64% Caucasian/white)",
+   "block": 128,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c34"
+  },
+  {
+   "id": "c43",
+   "kind": "limitation",
+   "statement": "The authors state that the meta-analysis could not statistically evaluate comparator values as odds ratios, or co-occurrence of autism and ARFID by distinct ARFID profile.",
+   "quote": "this meta‐analysis was unable to statistically evaluate comparator values in the form of odds ratios or the rates of co‐occurrence between autism and ARFID according to distinct ARFID profiles.",
+   "block": 129,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c35"
+  },
+  {
+   "id": "c44",
+   "kind": "limitation",
+   "statement": "With only 3 studies of Autistic groups, there were too few to run meta-regression or to assess publication bias reliably for those studies.",
+   "quote": "models could not be conducted for publications with Autistic cohorts due to the limited available data (k = 3).",
+   "block": 121,
+   "more_blocks": [
+    48
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c36"
+  },
+  {
+   "id": "c45",
+   "kind": "cited",
+   "statement": "In one study of an autism cohort, 17% of parents of Autistic children were at heightened risk for presenting with or developing ARFID.",
+   "quote": "Research also highlights increased familial susceptibility to ARFID, with 17% of parents of Autistic children at heightened risk for presenting with or developing ARFID",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c39",
+   "cites": "Koomar T, Thomas TR, Pottschmidt NR, Lutter M, Michaelson JJ. 2021. Estimating the Prevalence and Genetic Risk Mechanisms of ARFID in a Large Autism Cohort. Frontiers in Psychiatry 12: 668297"
+  },
+  {
+   "id": "c46",
+   "kind": "cited",
+   "statement": "Global autism prevalence in three other meta-analyses was 1.00%, 0.72% and 0.6%.",
+   "quote": "Current global rates are relatively similar across meta‐analyses, calculated at 1.00%",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c37 A:c28",
+   "cites": "Zeidan J et al. 2022 Global Prevalence of Autism: A Systematic Review Update. Autism Research; Talantseva OI et al. 2023 The Global Prevalence of Autism Spectrum Disorder: A Three-Level Meta-Analysis. Front Psychiatry; Salari N et al. 2022 The Global Prevalence of Autism Spectrum Disorder. Ital J Pediatr"
+  },
+  {
+   "id": "c47",
+   "kind": "cited",
+   "statement": "ARFID prevalence values identified in the literature range from 0.3% to 84.0%.",
+   "quote": "the wide range of ARFID prevalence values identified in literature, ranging from 0.3% to 84.0%",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c38",
+   "cites": "Sanchez-Cerezo J, Nagularaj L, Gledhill J, Nicholls D. 2023. What do we know about the epidemiology of avoidant/restrictive food intake disorder in children and adolescents? A systematic review of the literature. Eur Eat Disord Rev 31(2): 226-246"
+  }
+ ]
+}

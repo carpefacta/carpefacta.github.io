@@ -1,0 +1,1889 @@
+{
+ "paper": {
+  "pmcid": "PMC3474809",
+  "pmid": "23082143",
+  "doi": "10.1371/journal.pone.0047129",
+  "title": "Pica and Amylophagy Are Common among Malagasy Men, Women and Children",
+  "year": 2012,
+  "journal": "PLoS One",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "Margot Marsh Biodiversity Fund, National Geographic Society Conservation Trust, and National Science Foundation Doctoral Dissertation Improvement Grant; the funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.",
+  "conflicts": "not stated",
+  "terms_used": [
+   "pica: the craving and purposive consumption of substances not culturally defined as food",
+   "geophagy (consumption of earth)",
+   "amylophagy (consumption of raw starches)",
+   "other non-foods (non-geophagic pica)",
+   "criteria not stated"
+  ],
+  "topics": [
+   "pica",
+   "pregnancy",
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The Abstract, Table 1 and Discussion give the prevalence of other pica substances as 19.0%; the Results text gives 17.0%.",
+    "blocks": [
+     4,
+     33,
+     45,
+     81
+    ]
+   },
+   {
+    "note": "The Abstract gives adults as 35.1% of the sample and defines them as ≥17 years; the Results give 32.1% and ≥16 years, list 3.0% pregnant or lactating adult females beside them, and define adolescents as 12–16 years.",
+    "blocks": [
+     4,
+     20
+    ]
+   },
+   {
+    "note": "The Results find no significant difference in geophagy between the sexes among adolescents; the Discussion says adolescent females (56%) seemed to practice geophagy more frequently than adolescent males (25%), with a caution about small numbers.",
+    "blocks": [
+     46,
+     82
+    ]
+   },
+   {
+    "note": "The Results find no significant difference by pregnancy or lactation (all pica p = 0.307, geophagy p = 0.225, amylophagy p = 0.727); the Discussion says prevalence was significantly lower among pregnant women than among non-pregnant non-lactating women (p = 0.048) and lactating women (p<0.0001).",
+    "blocks": [
+     48,
+     83
+    ]
+   },
+   {
+    "note": "The Figure 2 caption says adults practiced all pica behaviors significantly more than children or adolescents; the Results text says other non-foods did not differ between adults and adolescents (p = 0.931).",
+    "blocks": [
+     47,
+     48
+    ]
+   },
+   {
+    "note": "The Figure 2 caption says there were no significant differences by sex within age categories; the Results text says other non-foods were significantly more common among male than female adolescents (p = 0.041).",
+    "blocks": [
+     46,
+     47
+    ]
+   },
+   {
+    "note": "The Results say smell motivated 4.5% of geophagic and 3.7% of other non-food consumption; the Discussion says only 7.7% mentioned smell.",
+    "blocks": [
+     69,
+     86
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Individuals older than 5 years from 167 randomly sampled households",
+   "n": "760",
+   "age": "older than 5 years",
+   "sex": "males and females",
+   "country": "Madagascar",
+   "setting": "16 villages in the Makira Protected Area, northeastern Madagascar",
+   "how_identified": "home interview survey of consumption in the past year, self-reported; households chosen by systematic random sampling"
+  },
+  {
+   "id": "g2",
+   "label": "Children",
+   "n": "not stated (62.5% of 760)",
+   "age": "5–11 years",
+   "sex": "males and females",
+   "country": "Madagascar",
+   "setting": "16 villages in the Makira Protected Area, northeastern Madagascar",
+   "how_identified": "home interview survey of consumption in the past year, self-reported; households chosen by systematic random sampling"
+  },
+  {
+   "id": "g3",
+   "label": "Adolescents",
+   "n": "not stated (5.4% of 760)",
+   "age": "12–16 years",
+   "sex": "males and females",
+   "country": "Madagascar",
+   "setting": "16 villages in the Makira Protected Area, northeastern Madagascar",
+   "how_identified": "home interview survey of consumption in the past year, self-reported; households chosen by systematic random sampling"
+  },
+  {
+   "id": "g4",
+   "label": "Adults",
+   "n": "not stated (32.1% of 760 in the Results, 35.1% in the Abstract)",
+   "age": "≥16 years (Results) or ≥17 years (Abstract)",
+   "sex": "males and females",
+   "country": "Madagascar",
+   "setting": "16 villages in the Makira Protected Area, northeastern Madagascar",
+   "how_identified": "home interview survey of consumption in the past year, self-reported; households chosen by systematic random sampling"
+  },
+  {
+   "id": "g5",
+   "label": "Betsimisaraka ethnolinguistic group",
+   "n": "not stated (48.6% of 760)",
+   "age": "older than 5 years",
+   "sex": "males and females",
+   "country": "Madagascar",
+   "setting": "16 villages in the Makira Protected Area, northeastern Madagascar",
+   "how_identified": "home interview survey of consumption in the past year, self-reported; households chosen by systematic random sampling"
+  },
+  {
+   "id": "g6",
+   "label": "Tsimihety ethnolinguistic group",
+   "n": "not stated (51.5% of 760)",
+   "age": "older than 5 years",
+   "sex": "males and females",
+   "country": "Madagascar",
+   "setting": "16 villages in the Makira Protected Area, northeastern Madagascar",
+   "how_identified": "home interview survey of consumption in the past year, self-reported; households chosen by systematic random sampling"
+  },
+  {
+   "id": "g7",
+   "label": "Pregnant or lactating women",
+   "n": "not stated (3.0% of 760)",
+   "age": "adult",
+   "sex": "female",
+   "country": "Madagascar",
+   "setting": "16 villages in the Makira Protected Area, northeastern Madagascar",
+   "how_identified": "home interview survey; pregnancy status verbally ascertained"
+  },
+  {
+   "id": "g8",
+   "label": "Non-pregnant women",
+   "n": "not stated",
+   "age": "not stated",
+   "sex": "female",
+   "country": "Madagascar",
+   "setting": "16 villages in the Makira Protected Area, northeastern Madagascar",
+   "how_identified": "home interview survey; pregnancy status verbally ascertained"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Among 760 randomly sampled people older than 5 years in rural northeastern Madagascar, the prevalence of geophagy (eating earth) in the prior year was 53.4%.",
+   "quote": "Across the entire population in the prior year, the prevalence of geophagy was 53.4%",
+   "block": 4,
+   "more_blocks": [
+    24,
+    45
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence of geophagy",
+     "value": "53.4%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Among 760 randomly sampled people older than 5 years in rural northeastern Madagascar, the prevalence of amylophagy (eating raw starch) in the prior year was 85.2%.",
+   "quote": "The prevalence of geophagy across the entire population in the prior year was 53.4%, amylophagy was 85.2%",
+   "block": 45,
+   "more_blocks": [
+    4,
+    28
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence of amylophagy",
+     "value": "85.2%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Among 760 randomly sampled people older than 5 years in rural northeastern Madagascar, the prevalence of eating other pica substances (such as charcoal or chalk) in the prior year was 19.0% according to the Abstract and Table 1.",
+   "quote": "of other pica substances (e.g. charcoal, chalk) was 19.0%",
+   "block": 4,
+   "more_blocks": [
+    33
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence of other pica",
+     "value": "19.0%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c1"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "The Results text gives the prevalence of other pica, not including geophagy or amylophagy, as 17.0% of the population in the prior year.",
+   "quote": "other pica (not including geophagy or amylophagy) was 17.0%",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence of other pica",
+     "value": "17.0%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c2"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Three geophagic substances were reported in the prior year: tany manara, a white sub-soil (49.5%), sand (4.7%), and vato malemy, a red river sediment (3.7%).",
+   "quote": "The geophagic substances were tany manara, sand, and vato malemy.",
+   "block": 21,
+   "more_blocks": [
+    25,
+    26,
+    27
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence, tany manara",
+     "value": "49.5%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    },
+    {
+     "measure": "prevalence, sand",
+     "value": "4.7%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    },
+    {
+     "measure": "prevalence, vato malemy",
+     "value": "3.7%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c2"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "The raw starches reported in the prior year were raw cassava (84.1%), raw sweet potato (43.3%), uncooked rice (20.8%), and ambaradedin-ambazaha, a wild root (9.6%).",
+   "quote": "The amylophagic substances consumed were raw cassava, raw sweet potato, uncooked rice and ambaradedin-ambazaha",
+   "block": 40,
+   "more_blocks": [
+    29,
+    30,
+    31,
+    32
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence, raw cassava",
+     "value": "84.1%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    },
+    {
+     "measure": "prevalence, raw sweet potato",
+     "value": "43.3%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    },
+    {
+     "measure": "prevalence, uncooked rice",
+     "value": "20.8%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    },
+    {
+     "measure": "prevalence, ambaradedin-ambazaha",
+     "value": "9.6%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "The other non-food substances reported in the prior year were rock salt (8.0%), used coffee grounds (7.5%), charcoal (6.1%), rice chaff (5.9%), chalk (4.7%), and ash (2.0%).",
+   "quote": "There were also a number of non-food substances consumed that were not soils or sediments: rock salt, used coffee grounds, charcoal, pulverized rice chaff (i.e. the husk or scaly casing), chalk and ash",
+   "block": 41,
+   "more_blocks": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence, rock salt",
+     "value": "8.0%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    },
+    {
+     "measure": "prevalence, coffee grounds",
+     "value": "7.5%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    },
+    {
+     "measure": "prevalence, charcoal",
+     "value": "6.1%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    },
+    {
+     "measure": "prevalence, rice chaff",
+     "value": "5.9%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    },
+    {
+     "measure": "prevalence, chalk",
+     "value": "4.7%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    },
+    {
+     "measure": "prevalence, ash",
+     "value": "2.0%",
+     "ci": null,
+     "p": null,
+     "time": "prior year",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "The prevalence of geophagy was significantly higher in Betsimisaraka people (63.1%) than in Tsimihety people (44.2%) in rural Madagascar (p<0.0001).",
+   "quote": "the prevalence of geophagy (63.1% vs. 44.2%), amylophagy (90.0% vs. 80.8%) and other non-foods (25.2% vs. 12.8%) was significantly higher in Betsimisaraka people (χ2 p<0.0001 for all comparisons)",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g5",
+    "g6"
+   ],
+   "comparison": "Betsimisaraka vs Tsimihety",
+   "result": [
+    {
+     "measure": "prevalence of geophagy",
+     "value": "63.1%",
+     "ci": null,
+     "p": "<0.0001",
+     "group": "g5",
+     "time": "prior year"
+    },
+    {
+     "measure": "prevalence of geophagy",
+     "value": "44.2%",
+     "ci": null,
+     "p": "<0.0001",
+     "group": "g6",
+     "time": "prior year"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "The prevalence of amylophagy was significantly higher in Betsimisaraka people (90.0%) than in Tsimihety people (80.8%) in rural Madagascar (p<0.0001).",
+   "quote": "the prevalence of geophagy (63.1% vs. 44.2%), amylophagy (90.0% vs. 80.8%) and other non-foods (25.2% vs. 12.8%) was significantly higher in Betsimisaraka people (χ2 p<0.0001 for all comparisons)",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g5",
+    "g6"
+   ],
+   "comparison": "Betsimisaraka vs Tsimihety",
+   "result": [
+    {
+     "measure": "prevalence of amylophagy",
+     "value": "90.0%",
+     "ci": null,
+     "p": "<0.0001",
+     "group": "g5",
+     "time": "prior year"
+    },
+    {
+     "measure": "prevalence of amylophagy",
+     "value": "80.8%",
+     "ci": null,
+     "p": "<0.0001",
+     "group": "g6",
+     "time": "prior year"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c5"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "The prevalence of eating other non-foods was significantly higher in Betsimisaraka people (25.2%) than in Tsimihety people (12.8%) in rural Madagascar (p<0.0001).",
+   "quote": "the prevalence of geophagy (63.1% vs. 44.2%), amylophagy (90.0% vs. 80.8%) and other non-foods (25.2% vs. 12.8%) was significantly higher in Betsimisaraka people (χ2 p<0.0001 for all comparisons)",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g5",
+    "g6"
+   ],
+   "comparison": "Betsimisaraka vs Tsimihety",
+   "result": [
+    {
+     "measure": "prevalence of eating other non-foods",
+     "value": "25.2%",
+     "ci": null,
+     "p": "<0.0001",
+     "group": "g5",
+     "time": "prior year"
+    },
+    {
+     "measure": "prevalence of eating other non-foods",
+     "value": "12.8%",
+     "ci": null,
+     "p": "<0.0001",
+     "group": "g6",
+     "time": "prior year"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c5"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Neither geophagy nor amylophagy differed significantly in prevalence between the sexes among children, adolescents, or adults (only non-lactating adolescent and adult women were included).",
+   "quote": "Neither the prevalence of geophagy nor of amylophagy was significantly different between sexes among children, adolescents or adults (only non-lactating adolescent and adult women included for this analysis, Fig. 2).",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4"
+   ],
+   "comparison": "males vs females within age groups",
+   "result": [
+    {
+     "measure": "geophagy by sex",
+     "value": "figure only",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "amylophagy by sex",
+     "value": "figure only",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c6"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Eating other non-foods was significantly more common among male than female adolescents (p = 0.041), but did not differ by sex among children or adults.",
+   "quote": "The consumption of other non-foods (non-geophagic pica) was, however, significantly higher among male adolescents than among female adolescents (χ2 p = 0.041) but not different by sex among children or adults.",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4"
+   ],
+   "comparison": "males vs females within age groups",
+   "result": [
+    {
+     "measure": "other non-foods, male vs female adolescents",
+     "value": "figure only",
+     "ci": null,
+     "p": "0.041",
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c6"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "Adults practiced geophagy (p<0.0001), amylophagy (p<0.0001), and eating of other non-foods (p = 0.009) significantly more than children.",
+   "quote": "Adults practiced all forms of pica and amylophagy significantly more than children (Fig. 2; χ2: geophagy (p<0.0001), amylophagy (p<0.0001) and other non-foods (p = 0.009))",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g4"
+   ],
+   "comparison": "adults vs children",
+   "result": [
+    {
+     "measure": "geophagy",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.0001"
+    },
+    {
+     "measure": "amylophagy",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.0001"
+    },
+    {
+     "measure": "other non-foods",
+     "value": "figure only",
+     "ci": null,
+     "p": "0.009"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c7"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Adults practiced geophagy (p = 0.015) and amylophagy (p = 0.006) significantly more than adolescents, but not eating of other non-foods (p = 0.931).",
+   "quote": "and adolescents (Fig. 2; χ2: geophagy (p = 0.015), amylophagy (p = 0.006) but not other non-foods (p = 0.931))",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "adults vs adolescents",
+   "result": [
+    {
+     "measure": "geophagy",
+     "value": "figure only",
+     "ci": null,
+     "p": "0.015"
+    },
+    {
+     "measure": "amylophagy",
+     "value": "figure only",
+     "ci": null,
+     "p": "0.006"
+    },
+    {
+     "measure": "other non-foods",
+     "value": "figure only",
+     "ci": null,
+     "p": "0.931"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c7"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Amylophagy prevalence was 81.5% in children, 80.5% in adolescents, and 93.4% in adults, with the highest rate in adult men (93.6%).",
+   "quote": "The prevalence was 81.5%, 80.5% and 93.4% for children, adolescents, and adults, respectively with highest rates in adult men (93.6%).",
+   "block": 84,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4"
+   ],
+   "comparison": "children vs adolescents vs adults",
+   "result": [
+    {
+     "measure": "prevalence of amylophagy",
+     "value": "81.5%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "prior year"
+    },
+    {
+     "measure": "prevalence of amylophagy",
+     "value": "80.5%",
+     "ci": null,
+     "p": null,
+     "group": "g3",
+     "time": "prior year"
+    },
+    {
+     "measure": "prevalence of amylophagy",
+     "value": "93.4%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "time": "prior year"
+    },
+    {
+     "measure": "prevalence of amylophagy, adult men",
+     "value": "93.6%",
+     "ci": null,
+     "p": null,
+     "time": "prior year"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c16"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "The authors report that the behavior was widespread among males: 44.2% of male children, 25.0% of male adolescents, and 63.0% of adult men. The sentence does not name the type of consumption.",
+   "quote": "Our results show that the behavior was widespread (male children (44.2%), adolescents (25.0%) and adults (63.0%)).",
+   "block": 82,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence, male children",
+     "value": "44.2%",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, male adolescents",
+     "value": "25.0%",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "prevalence, adult men",
+     "value": "63.0%",
+     "ci": null,
+     "p": null,
+     "group": "g4"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c16"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Adolescent females (56%) seemed to practice geophagy more frequently than adolescent males (25%), although the authors say the small sample size precludes robust conclusions.",
+   "quote": "adolescent females (56%) seemed to practice geophagy more frequently than adolescent males (25%), although the small sample size precludes any robust conclusions to be drawn",
+   "block": 82,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "female vs male adolescents",
+   "result": [
+    {
+     "measure": "geophagy, adolescent females",
+     "value": "56%",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "geophagy, adolescent males",
+     "value": "25%",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c28"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "The prevalence of these behaviors did not increase during pregnancy or lactation (all pica categories p = 0.307, geophagy p = 0.225, amylophagy p = 0.727).",
+   "quote": "the prevalence of these consumption behaviors did not increase during pregnancy or lactation (Fig. 2; χ2: pica all categories (p = 0.307), geophagy (p = 0.225), amylophagy (p = 0.727))",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g7"
+   ],
+   "comparison": "by pregnancy and lactation status",
+   "result": [
+    {
+     "measure": "pica, all categories",
+     "value": "figure only",
+     "ci": null,
+     "p": "0.307"
+    },
+    {
+     "measure": "geophagy",
+     "value": "figure only",
+     "ci": null,
+     "p": "0.225"
+    },
+    {
+     "measure": "amylophagy",
+     "value": "figure only",
+     "ci": null,
+     "p": "0.727"
+    }
+   ],
+   "topics": [
+    "pica",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c8"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "The Discussion reports that the prevalence was significantly lower among pregnant women than among non-pregnant, non-lactating adult women (p = 0.048) and among lactating women (p<0.0001).",
+   "quote": "the prevalence was significantly lower among pregnant women than among non-pregnant non-lactating female adults (p = 0.048) as well as among lactating women (p<0.0001)",
+   "block": 83,
+   "more_blocks": [],
+   "groups": [
+    "g7",
+    "g8"
+   ],
+   "comparison": "pregnant vs non-pregnant non-lactating women; pregnant vs lactating women",
+   "result": [
+    {
+     "measure": "prevalence, pregnant vs non-pregnant non-lactating women",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.048"
+    },
+    {
+     "measure": "prevalence, pregnant vs lactating women",
+     "value": "not stated",
+     "ci": null,
+     "p": "<0.0001"
+    }
+   ],
+   "topics": [
+    "pica",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c10"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "When non-pregnant women were asked about their behavior during pregnancy, less than 1% reported eating pica substances during pregnancy that they did not eat after delivery.",
+   "quote": "When asking non-pregnant women about their pica behaviors during pregnancy, less than 1% of women reported consuming pica substances during pregnancy that they did not eat after delivery.",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g8"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ate pica substances only during pregnancy",
+     "value": "less than 1%",
+     "ci": null,
+     "p": null,
+     "group": "g8"
+    }
+   ],
+   "topics": [
+    "pica",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c9"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "Leaving out amylophagy and medicinally motivated geophagy, the prevalence of pica among non-pregnant women was 25.7%, which the authors call similar to prevalences among pregnant women in sub-Saharan Africa.",
+   "quote": "the prevalence among non-pregnant women of pica that does not include amylophagy or medicinally-motivated geophagy (25.7%) was similar to prevalences observed among pregnant women in sub-Saharan Africa",
+   "block": 83,
+   "more_blocks": [],
+   "groups": [
+    "g8"
+   ],
+   "comparison": "pregnant women in sub-Saharan Africa in other studies",
+   "result": [
+    {
+     "measure": "prevalence of pica without amylophagy or medicinally motivated geophagy",
+     "value": "25.7%",
+     "ci": null,
+     "p": null,
+     "group": "g8"
+    }
+   ],
+   "topics": [
+    "pica",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "from": "A:c24"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "Leaving out amylophagy and medicinally motivated pica, the prevalence of non-food consumption in children was 18.8%, which the authors call similar to other population-based studies among children in sub-Saharan Africa.",
+   "quote": "The prevalence of non-food consumption in children not including amylophagy and medicinally-motivated pica (18.8%) was similar to other population-based studies among children in sub-Saharan Africa",
+   "block": 87,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "children in other studies in sub-Saharan Africa",
+   "result": [
+    {
+     "measure": "prevalence of non-food consumption without amylophagy or medicinally motivated pica",
+     "value": "18.8%",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c25"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "The amount eaten within 24 hours ranged from a fraction of a teaspoon (15 mL) to more than 1 liter; amylophagic substances were generally eaten in the largest quantities and geophagic substances in the smallest.",
+   "quote": "The quantity of substance consumed within a 24 hour period ranged from a fraction of a teaspoon (15 mL) to more than 1 liter (Table 2). Generally, the amylophagic substances were consumed in the largest quantities, whereas the geophagic substances were consumed in the smallest quantities",
+   "block": 49,
+   "more_blocks": [
+    55,
+    58
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "quantity in 24 h, mode (range), raw cassava",
+     "value": "300 (150–1000) mL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "quantity in 24 h, mode (range), tany manara",
+     "value": "15 (15–50) mL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": true,
+   "from": "A:c17 B:c14"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "Among those who ate them, substances were eaten from once per month to as often as twice per week; sand (mean 2.12 times per week) and charcoal (2.04) were eaten most often, and raw sweet potato (0.50) and a wild root (0.23) least often.",
+   "quote": "Raw sweet potato and a local tuber (ambaradedin-ambazaha) were consumed with the least frequency, while sand and charcoal were consumed with the most frequency (Table 2), by those who ate them.",
+   "block": 49,
+   "more_blocks": [
+    53,
+    59,
+    60,
+    62
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean frequency per week, sand",
+     "value": "2.12 (SE 1.65)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "mean frequency per week, charcoal",
+     "value": "2.04 (SE 1.22)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "mean frequency per week, raw sweet potato",
+     "value": "0.50 (SE 0.21)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "mean frequency per week, ambaradedin-ambazaha",
+     "value": "0.23 (SE 0.13)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c14"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "From open-ended answers, not measured specifically, people typically ate charcoal only when ill and sand only during very short periods of the year, while eating of the other substances was often lasting.",
+   "quote": "Individuals would typically consume charcoal only when ill and those individuals consuming sand would only do so during very short periods during the year, unlike the other substances consumed frequently which often were lasting behaviors.",
+   "block": 68,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c19"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "Geophagic substances were largely eaten because of their texture (86.9%).",
+   "quote": "Geophagic substances were largely consumed because of their texture (86.9%)",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "geophagic substances eaten for texture",
+     "value": "86.9%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c11"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "Amylophagic substances were almost exclusively eaten for their taste (99.6%).",
+   "quote": "amylophagic substances were almost exclusively consumed for their taste (99.6%, Fig. 3)",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "amylophagic substances eaten for taste",
+     "value": "99.6%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c11"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "Other non-foods were eaten for both their taste (48.0%) and their texture (46.5%).",
+   "quote": "Other non-foods were consumed for both their taste (48.0%) and their texture (46.5%, Fig. 3).",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "other non-foods eaten for taste",
+     "value": "48.0%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "other non-foods eaten for texture",
+     "value": "46.5%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c11"
+  },
+  {
+   "id": "c29",
+   "kind": "finding",
+   "statement": "Smell played a small role, motivating the eating of 4.5% of geophagic substances and 3.7% of other non-foods.",
+   "quote": "Smell played a small role in the hedonic appeal of consumption, motivating the consumption of 4.5% of geophagic substances and 3.7% of other non-foods",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "geophagic substances eaten for smell",
+     "value": "4.5%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "other non-foods eaten for smell",
+     "value": "3.7%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c11"
+  },
+  {
+   "id": "c30",
+   "kind": "finding",
+   "statement": "Most geophagy (87.3%) was attributed to medicinal use, compared with 0.3% of amylophagy and 21.4% of other non-food consumption.",
+   "quote": "The majority of geophagy (87.3%) was attributed to medicinal use; in contrast only 0.3% of amylophagy and 21.4% of other non-foods consumption was attributed to medicinal use.",
+   "block": 71,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "geophagy vs amylophagy vs other non-foods",
+   "result": [
+    {
+     "measure": "geophagy attributed to medicinal use",
+     "value": "87.3%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "amylophagy attributed to medicinal use",
+     "value": "0.3%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "other non-foods attributed to medicinal use",
+     "value": "21.4%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c12"
+  },
+  {
+   "id": "c31",
+   "kind": "finding",
+   "statement": "Of total pica behavior (excluding amylophagy), 10.3% was attributed to the desire to obtain good luck and to protect oneself from evil.",
+   "quote": "10.3% of total pica behavior overall is attributed to the desire to obtain good luck and to protect oneself from evil",
+   "block": 71,
+   "more_blocks": [
+    74,
+    80
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "total pica behavior attributed to good luck and protection",
+     "value": "10.3%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c12"
+  },
+  {
+   "id": "c32",
+   "kind": "finding",
+   "statement": "Among substances eaten as medicine, the most common uses were spiritual medicine for good luck (51.4%) and gastro-intestinal illness (40.4%); cough (2.5%), deworming (1.7%), and dehydration and fatigue (1.4%) were less common.",
+   "quote": "Spiritual medicine that brings good luck | 51.4% | 10.3%",
+   "block": 74,
+   "more_blocks": [
+    75,
+    77,
+    78,
+    79
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "within medicinal uses: spiritual medicine for good luck",
+     "value": "51.4%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "within medicinal uses: gastro-intestinal illness",
+     "value": "40.4%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "within medicinal uses: cough medicine",
+     "value": "2.5%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "within medicinal uses: deworming medicine",
+     "value": "1.7%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "within medicinal uses: dehydration and fatigue",
+     "value": "1.4%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c13"
+  },
+  {
+   "id": "c33",
+   "kind": "finding",
+   "statement": "None of the three geophagic substances was high in clay: 2.8% in tany manara, 4.1% in vato malemy, and 20.5% in the item described as sand.",
+   "quote": "no geophagic substances were high in clay content (2.8%, 4.1% and 20.5% respectively). Of note, the item described as sand actually had the highest clay content.",
+   "block": 21,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "clay content, tany manara",
+     "value": "2.8%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "clay content, vato malemy",
+     "value": "4.1%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "clay content, sand",
+     "value": "20.5%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c15"
+  },
+  {
+   "id": "c34",
+   "kind": "finding",
+   "statement": "All substances were common locally and found close to the villages except tany manara, which was often found in the forest far from villages and required a knowledgeable healer to procure.",
+   "quote": "Tany manara was often found in the forest far from villages and required a knowledgeable healer to procure.",
+   "block": 43,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c35",
+   "kind": "finding",
+   "statement": "Only three pica substances were ever purchased: chalk (either bought or stolen), rock salt, and tany manara, which was bought from healers.",
+   "quote": "Only three pica substances were ever purchased",
+   "block": 44,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c36",
+   "kind": "interpretation",
+   "statement": "The authors state that two categories of substances raise their estimates but fall outside the strict definition of pica as a craving: substances eaten for self-medication, and substances viewed as food, such as all the raw starches in this case.",
+   "quote": "there are two categories of substances that elevate our estimates but fall outside the strict definition of pica as a craving: 1) substances consumed for self-medication and 2) substances viewed as food, such as all amylophagic substances in this case.",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c17"
+  },
+  {
+   "id": "c37",
+   "kind": "interpretation",
+   "statement": "The authors state that local Malagasy recognize raw starches as food, so that while eating them is clearly amylophagy, it seems not to be pica.",
+   "quote": "while this is clearly amylophagy, it seems to not be pica",
+   "block": 85,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c18"
+  },
+  {
+   "id": "c38",
+   "kind": "interpretation",
+   "statement": "The authors state that conflating craved non-food items with those eaten for nutritional, curative, or protective purposes would lead to an overestimation of the population prevalence of pica.",
+   "quote": "conflating craved non-food items with those ingested for nutritional, curative, or protective purposes would lead to an overestimation of population prevalence of pica",
+   "block": 85,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c18"
+  },
+  {
+   "id": "c39",
+   "kind": "interpretation",
+   "statement": "The authors state that the prevalences they found are much higher than those reported in other population-based studies of pica and amylophagy.",
+   "quote": "These prevalences are much higher than has been reported in other population-based studies of pica and amylophagy",
+   "block": 81,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c33 B:c19"
+  },
+  {
+   "id": "c40",
+   "kind": "interpretation",
+   "statement": "The authors suggest the higher prevalences may be explained by more accurate reporting, given their long-standing relationship with the communities and the lack of stigma around pica in this culture, but say it is also possible that behaviors are actually different.",
+   "quote": "These may explain the higher prevalences than other settings, but it is also possible that behaviors are actually different.",
+   "block": 81,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c33 B:c19"
+  },
+  {
+   "id": "c41",
+   "kind": "interpretation",
+   "statement": "The authors suggest that the absence of a peak in pica during pregnancy may be because pregnancy is highly underreported by women in this region, where local taboos prohibit discussing pregnancy before the birth of a child.",
+   "quote": "This may be because pregnancy is highly underreported by women in this region; local taboos prohibit the discussion of pregnancy before the birth of a child.",
+   "block": 83,
+   "more_blocks": [],
+   "groups": [
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c21"
+  },
+  {
+   "id": "c42",
+   "kind": "interpretation",
+   "statement": "The authors suggest that the low clay content of the samples, unusual for geophagy, may be explained by perceived medicinal properties rather than a craving.",
+   "quote": "This low clay content, unusual for geophagy, may be explained by the perceived medicinal properties, arising from perceived medical efficacy rather than a craving.",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c20"
+  },
+  {
+   "id": "c43",
+   "kind": "interpretation",
+   "statement": "The authors state that the high prevalence of eating raw cassava is of concern because of potential toxic effects due to above-threshold concentrations of hydrogen cyanide.",
+   "quote": "The high prevalence of raw cassava consumption is of concern because of the potential toxic effects due to above-threshold concentrations of hydrogen cyanide",
+   "block": 84,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c34 B:c22"
+  },
+  {
+   "id": "c44",
+   "kind": "interpretation",
+   "statement": "The authors state that although the prevalence of geophagy may be similar to that in some studies elsewhere, the frequency and amount eaten were lower in Madagascar than on Pemba Island, Tanzania.",
+   "quote": "Although the prevalence of geophagic behaviors may be similar, the frequency and amount consumed is lower in Madagascar than on Pemba Island, Tanzania",
+   "block": 87,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "Pemba Island, Tanzania, in another study",
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c45",
+   "kind": "recommendation",
+   "statement": "The authors suggest that population-based studies of pica should include males of all ages.",
+   "quote": "Our results suggest that population-based studies of pica should include males of all ages.",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c39 B:c26"
+  },
+  {
+   "id": "c46",
+   "kind": "recommendation",
+   "statement": "The authors recommend that future studies distinguish non-food consumption from pica by ascertaining the role of cravings and local definitions of food and medicinal use.",
+   "quote": "Future studies should be careful to distinguish non-food consumption from pica by ascertaining the role of cravings and local definitions of “food” and medicinal use.",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c40 B:c26"
+  },
+  {
+   "id": "c47",
+   "kind": "recommendation",
+   "statement": "The authors recommend further investigation of the etiology and health consequences of eating earth, raw starch, and other non-foods.",
+   "quote": "a strong case has been made for further investigation of both the etiology and health consequences of earth, raw starch, and other non-food consumption",
+   "block": 89,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c41 B:c27"
+  },
+  {
+   "id": "c48",
+   "kind": "recommendation",
+   "statement": "The authors suggest that further studies among adolescents and adult men in other settings are necessary to know whether the prevalence of these behaviors actually differs between settings.",
+   "quote": "further studies among adolescents and adult men in other settings are necessary to know if there are actual differences or if the prevalences observed here are in fact similar",
+   "block": 82,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c49",
+   "kind": "limitation",
+   "statement": "The authors state that survey data, even when combined with ethnographic research, can only deliver a limited understanding of the true motivations of behavior.",
+   "quote": "Survey data, even when combined with ethnographic research, can only deliver a limited understanding of the true motivations of behavior.",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c35 B:c23"
+  },
+  {
+   "id": "c50",
+   "kind": "limitation",
+   "statement": "The authors state that they are uncertain of the motivations underlying the differences across types of substance and between the Betsimisaraka and Tsimihety.",
+   "quote": "We are uncertain of the motivations underlying these differences, however.",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [
+    "g5",
+    "g6"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c35 B:c23"
+  },
+  {
+   "id": "c51",
+   "kind": "limitation",
+   "statement": "The authors state that they found it difficult to disentangle craved consumption (pica) from other types of ingestion, such as medicine or food.",
+   "quote": "we found it difficult to disentangle craved consumption (i.e. pica) from other types of ingestion (e.g. medicine, food).",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c36 B:c24"
+  },
+  {
+   "id": "c52",
+   "kind": "limitation",
+   "statement": "The authors state that pregnant women and adolescents were undersampled, in part because teenagers migrate for schooling or employment and women hesitate to discuss pregnancy until after birth.",
+   "quote": "pregnant women and adolescents as a whole were undersampled in the population. This is in part due to the migration of teenagers from these interior areas for schooling or employment opportunities and the hesitancy of women to discuss pregnancy until after birth.",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [
+    "g3",
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "from": "A:c37 B:c25"
+  },
+  {
+   "id": "c53",
+   "kind": "limitation",
+   "statement": "The authors state that they cannot determine a reliable prevalence of this behavior during pregnancy because of underreporting.",
+   "quote": "we cannot determine a reliable prevalence of this behavior during pregnancy because of underreporting",
+   "block": 83,
+   "more_blocks": [],
+   "groups": [
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c10"
+  },
+  {
+   "id": "c54",
+   "kind": "limitation",
+   "statement": "The authors state that only one sample of each pica substance was collected for laboratory analysis.",
+   "quote": "only one sample was collected of each pica substance submitted for laboratory analysis",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c38 B:c25"
+  },
+  {
+   "id": "c55",
+   "kind": "cited",
+   "statement": "Pica may have benefits, such as protecting against pathogens and toxins, quelling nausea, vomiting and diarrhea, or contributing nutrients, and may be harmful by reducing the bioavailability of nutrients, introducing toxic substances, or carrying geohelminth infection.",
+   "quote": "it may protect against harmful pathogens and toxins; quell nausea, vomiting and diarrhea; or contribute beneficial nutrients. Pica may also be harmful, by reducing the bioavailability of beneficial nutrients, introducing toxic substances, or by acting as a vector for geohelminth infection.",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "References 5-7 as listed: 5. Young S, et al. (2011) Why on earth do people eat dirt? Q Rev Biol 86: 97-120; 6. Young SL, et al. (2010) Am J Trop Med Hyg 83: 144-151; 7. Young SL, et al. (2008) PLoS One 3",
+   "from": "new"
+  },
+  {
+   "id": "c56",
+   "kind": "cited",
+   "statement": "Pica is defined as the craving and purposive consumption of substances not culturally defined as food.",
+   "quote": "Pica is the craving and purposive consumption of substances not culturally defined as food",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "1. Young SL (2010) Pica in pregnancy: new ideas about an old condition. Annu Rev Nutr 30: 403-422",
+   "from": "A:c42 B:c28"
+  },
+  {
+   "id": "c57",
+   "kind": "cited",
+   "statement": "Pica is described as highly prevalent among the most biologically vulnerable populations: pregnant women and children.",
+   "quote": "it is highly prevalent among the most biologically vulnerable populations: pregnant women and children",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "cites": "1. Young SL (2010) Pica in pregnancy: new ideas about an old condition. Annu Rev Nutr 30: 403-422",
+   "from": "A:c43 B:c28"
+  },
+  {
+   "id": "c58",
+   "kind": "cited",
+   "statement": "Geophagy (eating earth) and amylophagy (eating raw starches) are described as among the most common types of pica.",
+   "quote": "geophagy, the consumption of earth, and amylophagy, the consumption of raw starches, are among the most common types of pica",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "cites": "2. Keith L, et al. (1969) Amylophagia during pregnancy: a second look. Chic Med Sch Q 28: 109-114; 3. Danford DE (1982) Pica and nutrition. Annu Rev Nutr 2: 303-322; 4. Nyaruhucha CN (2009) Food cravings, aversions and pica among pregnant women in Dar es Salaam, Tanzania. Tanzan J Health Res 11: 29-34",
+   "from": "B:c28"
+  },
+  {
+   "id": "c59",
+   "kind": "cited",
+   "statement": "Three other studies that reported pica in men found no reports in California or North Carolina and a prevalence of 11% among black South African men.",
+   "quote": "no reports of pica in men from California [...] or North Carolina [...], and a prevalence of only 11% of black South African men",
+   "block": 82,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence of pica, black South African men",
+     "value": "11%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "32. Bruhn CM, Pangborn RM (1971) Reported incidence of pica among migrant families. J Am Diet Assoc 58: 417-420; 33. Furuseth O (1973) Geophagy in Eastern North Carolina: East Carolina University; 34. Sayers G, et al. (1974) Relationship between pica and iron nutrition in Johannesburg Black adults. S Afr Med J 48: 1655-1660",
+   "from": "new"
+  },
+  {
+   "id": "c60",
+   "kind": "cited",
+   "statement": "Reported amylophagy prevalence among pregnant women ranges from none observed to 34.6% in Illinois, USA, and 36.3% in Tanzania.",
+   "quote": "ranging from no observable amylophagic behavior to 34.6% (Illinois, USA [...]) and 36.3% (Tanzania, [...]) among pregnant women",
+   "block": 84,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence of amylophagy, pregnant women, Illinois",
+     "value": "34.6%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "prevalence of amylophagy, pregnant women, Tanzania",
+     "value": "36.3%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "pregnancy",
+    "other"
+   ],
+   "sensitive": false,
+   "cites": "35. Crosby WH (1971) Food pica and iron deficiency. Arch Intern Med 127: 960-961; 22. Anell B, Lagercrantz S (1958) Geophagical customs. Studia Ethnographica Upsaliensia 17: 1-84 (as numbered in the paper)",
+   "from": "new"
+  }
+ ]
+}

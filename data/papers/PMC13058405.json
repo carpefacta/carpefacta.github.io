@@ -1,0 +1,1713 @@
+{
+ "paper": {
+  "pmcid": "PMC13058405",
+  "pmid": "41545292",
+  "doi": "10.1002/eat.70030",
+  "title": "Intensive Multidisciplinary Intervention for Young Children With ARFID: Clinical Outcomes and Parental Experiences From a Prospective Cohort Study",
+  "year": "2026",
+  "journal": "Int J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "Swedish Brain Foundation (Hjarnfonden) with support from Susanne Hobohms Stiftelse; the funding bodies were not involved in the design of the study, data collection, analysis, interpretation or writing.",
+  "conflicts": "The authors declare no conflicts of interest.",
+  "terms_used": "Avoidant Restrictive Food Intake Disorder (ARFID) by DSM-5 criteria (criteria A1 to A4) assessed with the parent/carer-report Pica, ARFID, and Rumination Disorder Interview (PARDI); items on weight and shape concerns were not included because of the children's age; 'sensory', 'low-interest' (interest) and 'concern' profiles",
+  "topics": [
+   "arfid",
+   "autism"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The text and abstract say 27 of 28 children still met ARFID criteria at follow-up, which is 96.4%; Table 3 prints 27 (92.9%).",
+    "blocks": [
+     6,
+     68,
+     88
+    ]
+   },
+   {
+    "note": "Table 2 prints neurological problems as 4 (21.4%) of 28 children; 4 of 28 is 14.3%, and 21.4% is also the figure printed for 6 children with cardiac problems.",
+    "blocks": [
+     56,
+     57,
+     64
+    ]
+   },
+   {
+    "note": "The abstract reports improvements in nutritional status and the discussion calls the fall in the nutritional deficiency criterion (18% to 7%) a meaningful clinical improvement; Table 3 gives that change as not significant (p = 0.375).",
+    "blocks": [
+     6,
+     70,
+     128
+    ]
+   },
+   {
+    "note": "The results text says the number of children with items rated 4 or higher declined; Table 3 and the methods describe the mean number of items rated 4 or higher.",
+    "blocks": [
+     36,
+     77,
+     78,
+     88
+    ]
+   },
+   {
+    "note": "The procedure section says all families who completed the assessment remained interested in the intervention; the participants section says one family declined to proceed with it.",
+    "blocks": [
+     15,
+     19
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Young children with ARFID given an 8-day intensive multidisciplinary intervention, followed up at 7-15 months",
+   "n": "28",
+   "age": "24-96 months at baseline (mean 54 months, SD 19); 45-112 months at follow-up (mean 70, SD 18)",
+   "sex": "15 boys, 13 girls",
+   "country": "Sweden",
+   "setting": "Folke Bernadotte Regional Habilitation Centre, Uppsala, national specialist unit; intervention January 2022 to February 2023",
+   "how_identified": "parent/carer-report PARDI interview (DSM-5 ARFID criteria); referred after assessment by pediatrician, dietitian and speech and language therapist in the home region"
+  },
+  {
+   "id": "g2",
+   "label": "Parents/caregivers of the children",
+   "n": "28 completed the ESQ; 25 completed the EIEQ",
+   "age": "not stated",
+   "sex": "not stated (both parents present in all but two of the 28 cases)",
+   "country": "Sweden",
+   "setting": "same centre",
+   "how_identified": "parents of children in the cohort; questionnaires completed on the final day of the intervention"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Thirty-three families were invited and 32 consented. The final cohort was 28 children and their families: one family declined because feeding had sufficiently improved, one treatment was postponed for medical procedures, and two children could not be scheduled before the unit closed.",
+   "quote": "A total of 33 families were invited to participate in the study [...] Of these, 32 provided consent. [...] The final study cohort thus comprised 28 children (aged 24–96 months) and their families, all of whom completed the follow‐up assessment",
+   "block": 19,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Twenty-eight children (15 boys, 13 girls) aged 24-96 months were enrolled and all completed follow-up. At baseline all met ARFID diagnostic criteria on the parent-report PARDI.",
+   "quote": "Twenty‐eight children (15 boys, 13 girls) aged 24–96 months (M = 54, SD = 19) were enrolled.",
+   "block": 38,
+   "more_blocks": [
+    65,
+    19
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ARFID diagnosis met",
+     "value": "100%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "28/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "age, months, mean",
+     "value": "54 (SD 19)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "At baseline, 64% of children were within the normal BMI range, 25% were classified as underweight and 11% as overweight or with severe obesity.",
+   "quote": "Most children were within the normal BMI range at baseline (64%), while 25% were classified as underweight and 11% as overweight or with severe obesity",
+   "block": 38,
+   "more_blocks": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    47
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "normal BMI range",
+     "value": "64%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "18/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "underweight",
+     "value": "25%",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "overweight or severe obesity",
+     "value": "11%",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c2 B:c1"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Parent-reported medical and developmental concerns were common: 24 children (86%) had at least one, including gastroenterological problems (68%), food allergies (36%) and autism spectrum disorder (2 children, 7.1%).",
+   "quote": "Parent‐reported medical and developmental concerns were common, with 24 children (86%) presenting with at least one (see Table 2). Although some of these could plausibly have affected eating—including gastroenterological problems (68%) and food allergies (36%)",
+   "block": 38,
+   "more_blocks": [
+    51,
+    54,
+    62,
+    64
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "at least one parent-reported medical or developmental concern",
+     "value": "86%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "24/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "gastroenterological problems",
+     "value": "67.9%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "19/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "food allergies",
+     "value": "35.7%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "10/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "autism spectrum disorder",
+     "value": "7.1%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "2/28",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c1"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "At baseline, criterion A1 (weight loss/faltering growth) was met by 39% of children, A2 (nutritional deficiency) by 18%, A3 (dependence on supplements or tube feeding) by 82% (11 on oral supplements, 11 tube-fed, one on a vitamin supplement) and A4 (psychosocial impairment) by 100%.",
+   "quote": "Criterion A1 (weight loss/faltering growth) was met by 39% of children, and Criterion A2 (nutritional deficiency) by 18%. Criterion A3 (dependence on supplements/tube feeding) was common (82%), with 11 children receiving oral supplements (nutritional drinks or pudding), 11 tube feeding, and one child receiving a vitamin supplement",
+   "block": 65,
+   "more_blocks": [
+    69,
+    70,
+    71,
+    72
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "criterion A1 met",
+     "value": "39.3%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "11/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "criterion A2 met",
+     "value": "17.9%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "5/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "criterion A3 met",
+     "value": "82.1%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "23/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "criterion A4 met",
+     "value": "100%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "28/28",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c2"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "At baseline the mean ARFID severity score was 3.55 (SD 0.88), with higher scores in the sensory (2.77) and interest (3.48) profiles than the concern profile (0.07); all children showed elevations in both the sensory and interest profiles, indicating a combined presentation.",
+   "quote": "The mean ARFID severity score was 3.55 (SD = 0.88), with higher scores in the sensory (M = 2.77, SD = 1.01) and interest profiles (M = 3.48, SD = 1.04) compared to the concern profile (M = 0.07, SD = 0.17). All children showed elevations in both the sensory and interest profiles",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "PARDI severity score, mean",
+     "value": "3.55 (SD 0.88)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "PARDI sensory profile score, mean",
+     "value": "2.77 (SD 1.01)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "PARDI interest profile score, mean",
+     "value": "3.48 (SD 1.04)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "PARDI concern profile score, mean",
+     "value": "0.07 (SD 0.17)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c3"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "At follow-up (7-15 months after the intervention), 27 of 28 children continued to meet ARFID diagnostic criteria.",
+   "quote": "At follow‐up, 27 of 28 children continued to meet ARFID diagnostic criteria.",
+   "block": 88,
+   "more_blocks": [
+    68,
+    81
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline (no comparison group)",
+   "result": [
+    {
+     "measure": "ARFID diagnosis met",
+     "value": "100%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "28/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "ARFID diagnosis met",
+     "value": "92.9% as printed in Table 3",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "count": "27/28",
+     "ci": "not stated",
+     "p": "1.000"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Overall ARFID symptom severity on the parent-report PARDI decreased from 3.55 at baseline to 2.57 at follow-up (d = 0.80, p < 0.001); there was no comparison group.",
+   "quote": "ARFID severity score | 3.55 ± 0.88 | 2.57 ± 0.94 | t(27) = 4.24 | < 0.001 | 0.80",
+   "block": 73,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline, paired t test (no comparison group)",
+   "result": [
+    {
+     "measure": "PARDI severity score, mean",
+     "value": "3.55 (SD 0.88)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "PARDI severity score, mean",
+     "value": "2.57 (SD 0.94)",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "< 0.001"
+    },
+    {
+     "measure": "effect size, PARDI severity score, mean",
+     "value": "d = 0.80",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "< 0.001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "The PARDI sensory profile score decreased from 2.77 at baseline to 2.21 at follow-up (d = 0.63, p = 0.002).",
+   "quote": "Sensory profile score | 2.77 ± 1.01 | 2.21 ± 1.01 | t(27) = 3.35 | 0.002 | 0.63",
+   "block": 74,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline, paired t test",
+   "result": [
+    {
+     "measure": "PARDI sensory profile score, mean",
+     "value": "2.77 (SD 1.01)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "PARDI sensory profile score, mean",
+     "value": "2.21 (SD 1.01)",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "0.002"
+    },
+    {
+     "measure": "effect size, PARDI sensory profile score, mean",
+     "value": "d = 0.63",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "0.002"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c6"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "The PARDI interest (low interest in eating) profile score decreased from 3.48 at baseline to 2.50 at follow-up (d = 0.93, p < 0.001).",
+   "quote": "Interest profile score | 3.48 ± 1.04 | 2.50 ± 0.94 | t(27) = 4.91 | < 0.001 | 0.93",
+   "block": 75,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline, paired t test",
+   "result": [
+    {
+     "measure": "PARDI interest profile score, mean",
+     "value": "3.48 (SD 1.04)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "PARDI interest profile score, mean",
+     "value": "2.50 (SD 0.94)",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "< 0.001"
+    },
+    {
+     "measure": "effect size, PARDI interest profile score, mean",
+     "value": "d = 0.93",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "< 0.001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c6"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "The PARDI concern (fear of aversive consequences) profile score remained negligible and did not change significantly between baseline and follow-up (0.07 to 0.10, p = 0.682).",
+   "quote": "Concern profile score | 0.07 ± 0.17 | 0.10 ± 0.38 | t(27) = −0.41 | 0.682 | −0.08",
+   "block": 76,
+   "more_blocks": [
+    79,
+    88
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline, paired t test",
+   "result": [
+    {
+     "measure": "PARDI concern profile score, mean",
+     "value": "0.07 (SD 0.17)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "PARDI concern profile score, mean",
+     "value": "0.10 (SD 0.38)",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "0.682"
+    },
+    {
+     "measure": "effect size, PARDI concern profile score, mean",
+     "value": "d = -0.08",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "0.682"
+    },
+    {
+     "measure": "concern items rated 4 or higher, mean number",
+     "value": "0 (SD 0)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "concern items rated 4 or higher, mean number",
+     "value": "0.15 (SD 0.77)",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "0.327"
+    },
+    {
+     "measure": "effect size, concern items rated 4 or higher, mean number",
+     "value": "d = -0.19",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "0.327"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c7 B:c8"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "The mean number of PARDI items rated 4 or higher fell from 4.86 to 2.89 in the sensory profile (d = 0.81) and from 6.75 to 3.54 in the interest profile (d = 0.93), both p < 0.001.",
+   "quote": "Items rated ≥ 4 (sensory) | 4.86 ± 2.45 | 2.89 ± 2.59 | t(27) = 4.28 | < 0.001 | 0.81",
+   "block": 77,
+   "more_blocks": [
+    78
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline, paired t test",
+   "result": [
+    {
+     "measure": "sensory items rated 4 or higher, mean number",
+     "value": "4.86 (SD 2.45)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "sensory items rated 4 or higher, mean number",
+     "value": "2.89 (SD 2.59)",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "< 0.001"
+    },
+    {
+     "measure": "effect size, sensory items rated 4 or higher, mean number",
+     "value": "d = 0.81",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "< 0.001"
+    },
+    {
+     "measure": "interest items rated 4 or higher, mean number",
+     "value": "6.75 (SD 2.78)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "interest items rated 4 or higher, mean number",
+     "value": "3.54 (SD 3.01)",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "< 0.001"
+    },
+    {
+     "measure": "effect size, interest items rated 4 or higher, mean number",
+     "value": "d = 0.93",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "< 0.001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c8"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The proportion of children meeting criterion A1 (weight loss or faltering growth) fell from 39.3% (11 children) to 14.3% (4 children), p = 0.039.",
+   "quote": "Criterion A1 met | 11 (39.3%) | 4 (14.3%) | χ 2 (1) = 4.20 | 0.039",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline, McNemar's test",
+   "result": [
+    {
+     "measure": "criterion A1 met",
+     "value": "39.3%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "11/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "criterion A1 met",
+     "value": "14.3%",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "count": "4/28",
+     "ci": "not stated",
+     "p": "0.039"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c9"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "The proportion meeting criterion A2 (nutritional deficiency) fell from 17.9% to 7.1%, which was not statistically significant (p = 0.375).",
+   "quote": "Criterion A2 met | 5 (17.9%) | 2 (7.1%) | χ 2(1) = 0.80 | 0.375",
+   "block": 70,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline, McNemar's test",
+   "result": [
+    {
+     "measure": "criterion A2 met",
+     "value": "17.9%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "5/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "criterion A2 met",
+     "value": "7.1%",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "count": "2/28",
+     "ci": "not stated",
+     "p": "0.375"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c9"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Criterion A3 (dependence on supplements or tube feeding) was met by 82.1% of children both at baseline and at follow-up (p = 0.500).",
+   "quote": "Criterion A3 met | 23 (82.1%) | 23 (82.1%) | χ 2(1) = 0.50 | 0.500",
+   "block": 71,
+   "more_blocks": [
+    88
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline",
+   "result": [
+    {
+     "measure": "criterion A3 met",
+     "value": "82.1%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "23/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "criterion A3 met",
+     "value": "82.1%",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "count": "23/28",
+     "ci": "not stated",
+     "p": "0.500"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c9"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Mean scores on the items for the proportion of daily energy from supplements or tube feeds decreased from 3.46 to 2.96 for oral supplements and from 2.21 to 1.96 for tube feeding (d = 0.45 and 0.47; both p < 0.05).",
+   "quote": "On the corresponding items (proportion of daily energy from supplements/tube feeds), mean scores decreased from 3.46 to 2.96 for oral supplements and from 2.21 to 1.96 for tube feeding (d = 0.45 and 0.47, respectively; both p < 0.05).",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline",
+   "result": [
+    {
+     "measure": "item score, daily energy from oral supplements, mean",
+     "value": "3.46",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "item score, daily energy from oral supplements, mean",
+     "value": "2.96",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "effect size, item score, daily energy from oral supplements, mean",
+     "value": "d = 0.45",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "item score, daily energy from tube feeds, mean",
+     "value": "2.21",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "item score, daily energy from tube feeds, mean",
+     "value": "1.96",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "effect size, item score, daily energy from tube feeds, mean",
+     "value": "d = 0.47",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c14 B:c10"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Criterion A4 (psychosocial impairment) was met by 100% of children at baseline and by 92.9% (26 children) at follow-up, a change that was not statistically significant (p = 0.500).",
+   "quote": "Criterion A4 met | 28 (100%) | 26 (92.9%) | χ 2(1) = 0.50 | 0.500",
+   "block": 72,
+   "more_blocks": [
+    88
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline, McNemar's test",
+   "result": [
+    {
+     "measure": "criterion A4 met",
+     "value": "100%",
+     "group": "g1",
+     "time": "baseline",
+     "count": "28/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "criterion A4 met",
+     "value": "92.9%",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "count": "26/28",
+     "ci": "not stated",
+     "p": "0.500"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c9"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "At follow-up, the number of children in the normal BMI range increased to 22 (82%), the underweight proportion fell to 4 (15%) and one child (4%) was overweight; no children remained in the severe thinness or severe obesity categories.",
+   "quote": "The number of children within the normal BMI range increased to 22 (82%). The proportion classified as underweight decreased to 4 (15%), and only one (4%) child was overweight. No children remained in the severe thinness or severe obesity categories.",
+   "block": 81,
+   "more_blocks": [
+    40
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline",
+   "result": [
+    {
+     "measure": "normal BMI range",
+     "value": "82%",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "count": "22/27",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "underweight",
+     "value": "15%",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "count": "4/27",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "overweight",
+     "value": "4%",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "count": "1/27",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c16 B:c12"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "There were no significant changes in continuous anthropometric measures between baseline and follow-up: height, weight and BMI standard deviation scores did not change significantly.",
+   "quote": "Despite these shifts in BMI category distribution, no significant changes were observed in continuous anthropometric measures between baseline and follow‐up",
+   "block": 81,
+   "more_blocks": [
+    84,
+    85,
+    86
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline, paired t test",
+   "result": [
+    {
+     "measure": "height, SDS, mean",
+     "value": "-1.02 (SD 1.75)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "height, SDS, mean",
+     "value": "-0.94 (SD 1.78)",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "0.693"
+    },
+    {
+     "measure": "effect size, height, SDS, mean",
+     "value": "d = -0.08",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "0.693"
+    },
+    {
+     "measure": "weight, SDS, mean",
+     "value": "-0.82 (SD 1.35)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "weight, SDS, mean",
+     "value": "-0.80 (SD 1.19)",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "0.885"
+    },
+    {
+     "measure": "effect size, weight, SDS, mean",
+     "value": "d = -0.03",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "0.885"
+    },
+    {
+     "measure": "BMI, SDS, mean",
+     "value": "-0.29 (SD 1.37)",
+     "group": "g1",
+     "time": "baseline",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "BMI, SDS, mean",
+     "value": "-0.47 (SD 1.08)",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "ci": "not stated",
+     "p": "0.412"
+    },
+    {
+     "measure": "effect size, BMI, SDS, mean",
+     "value": "d = 0.16",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "0.412"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c17 B:c12"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "In exploratory analyses, neither changes in severity scores nor in sensory and interest profile scores were significantly associated with age or sex.",
+   "quote": "In exploratory analyses, neither changes in severity scores nor in sensory and interest profile scores were significantly associated with age or sex.",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "association of change scores with age and sex",
+     "value": "not stated",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "not significant"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c13"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "One of the 11 tube-fed children (9%) in the study was weaned from tube feeding at follow-up.",
+   "quote": "72% of tube‐fed participants were weaned from tube feeding 12 months post‐intervention, compared with only 1 of 11 tube‐fed children (1/11; 9%) in our sample at follow‐up",
+   "block": 132,
+   "more_blocks": [
+    65
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "weaned from tube feeding",
+     "value": "9%",
+     "group": "g1",
+     "time": "follow-up, 7-15 months after the intervention",
+     "count": "1/11",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c11"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "All parents (100%) answered \"Certainly True\" on the Experience of Service Questionnaire (ESQ) to feeling treated well, having their views taken seriously and perceiving collaboration among professionals.",
+   "quote": "100% responded “Certainly True” to feeling treated well, having their views taken seriously, and perceiving collaboration among professionals.",
+   "block": 90,
+   "more_blocks": [
+    95,
+    96,
+    99
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "treated well, certainly true",
+     "value": "100%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "count": "28/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "views and worries taken seriously, certainly true",
+     "value": "100%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "count": "28/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "professionals working together, certainly true",
+     "value": "100%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "count": "28/28",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c14"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "Ratings for practical aspects were more varied: 71% of parents gave the highest rating for the comfort of the facilities and 57% for appointment timing in relation to other commitments.",
+   "quote": "Ratings for practical aspects were more varied, with 71% selecting the highest rating for the comfort of the facilities, and 57% for the timing of treatment in relation to other commitments",
+   "block": 90,
+   "more_blocks": [
+    100,
+    101
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "comfortable facilities, certainly true",
+     "value": "71.4%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "count": "20/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "convenient appointment times, certainly true",
+     "value": "57.1%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "count": "16/28",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c14"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "On the ESQ, 27 parents (96.4%) answered 'Certainly true' that the help received was good overall, and 27 (96.4%) that they would recommend it to a friend who needed similar help.",
+   "quote": "Overall, the help I have received here is good | 27 (96.4%) | 1 (3.6%) | 0 (0.0%) | 0 (0.0%)",
+   "block": 104,
+   "more_blocks": [
+    103
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "help received is good overall, certainly true",
+     "value": "96.4%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "count": "27/28",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "would recommend to a friend, certainly true",
+     "value": "96.4%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "count": "27/28",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "On the study-specific Eating Intervention Experience Questionnaire (EIEQ), nearly all parents rated as certainly true or partly true the therapeutic approach and communication style (96%), continuity of care (100%) and involvement of a multidisciplinary team (100%).",
+   "quote": "These included the therapeutic approach and communication style (96%), continuity of care (100%), and involvement of a multidisciplinary team (100%).",
+   "block": 106,
+   "more_blocks": [
+    110,
+    112,
+    113,
+    121
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "approach and communication style, certainly or partly true",
+     "value": "96%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "continuity of care, certainly or partly true",
+     "value": "100%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "multidisciplinary team, certainly or partly true",
+     "value": "100%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c15"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "Parents varied more in their ratings of increased interest in eating in their child: 75% gave upper-range ratings and 21% rated it in the lower range.",
+   "quote": "75% of parents provided upper‐range ratings for increased interest in eating, while 21% rated this item in the lower range",
+   "block": 107,
+   "more_blocks": [
+    119,
+    121
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "increased interest in eating, upper-range rating",
+     "value": "75%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "increased interest in eating, lower-range rating",
+     "value": "20.8%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "count": "5/24",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c16"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "Improvements in the child's eating were rated positively by 71% of parents; the remaining responses were neutral, not true or not applicable.",
+   "quote": "while 71% of parents gave positive ratings for observed improvements in eating, the remaining responses fell into the “Neutral,” “Not true,” or “Not applicable” categories",
+   "block": 107,
+   "more_blocks": [
+    120,
+    121
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "improvements in eating, positive rating",
+     "value": "71%",
+     "group": "g2",
+     "time": "end of the intervention",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c16"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "In thematic analysis of open-ended ESQ responses, parents described skilled and individualized care, feeling understood, often for the first time in their child's care journey.",
+   "quote": "Parents consistently emphasized the value of care that was both personalized to their child's unique needs and delivered by knowledgeable, supportive staff. They described feeling genuinely understood, often for the first time in their child's care journey.",
+   "block": 123,
+   "more_blocks": [
+    122
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c17"
+  },
+  {
+   "id": "c29",
+   "kind": "finding",
+   "statement": "In thematic analysis, parents valued trying concrete strategies during the intervention and taking away tools to continue using at home, including hands-on coaching and personalized feedback.",
+   "quote": "Families valued the opportunity to try concrete strategies during the intervention and to take away tools they could continue using at home.",
+   "block": 124,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c17"
+  },
+  {
+   "id": "c30",
+   "kind": "finding",
+   "statement": "In thematic analysis, many parents expressed worries about what would happen once the intervention ended, fearing loss of specialized expertise and support, and some were anxious about maintaining progress.",
+   "quote": "many expressed worries about what would happen once the intervention ended. They feared losing access to specialized expertise and support, and some were anxious about maintaining progress over time.",
+   "block": 125,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c17"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors say the significant reductions in symptom severity, particularly in the sensory and low-interest profiles, suggested meaningful clinical progress, and that a brief, intensive approach may help initiate meaningful change even though most children still met diagnostic criteria at follow-up.",
+   "quote": "significant reductions in symptom severity (d = 0.80)—particularly within the sensory (d = 0.63) and low‐interest profiles (d = 0.93)—suggested meaningful clinical progress in this high‐need population",
+   "block": 126,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c18"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say it is plausible that the high rate of criterion A3 (supplement or tube dependence) helped mitigate the risk of A1 and A2, contributing to the relatively low prevalence of weight or growth and nutritional concerns across timepoints.",
+   "quote": "It is plausible that the high rates of A3 in our sample helped mitigate the risk of A1 and A2, contributing to the relatively low prevalence of weight/growth and nutritional concerns across timepoints.",
+   "block": 128,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c20"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors say that for many children in the sample nutritional dependence contributed directly to psychosocial impairment, including feelings of shame about taking supplements in front of peers or needing adult help at meals, and that these difficulties may intensify with age.",
+   "quote": "For many children in our sample, nutritional dependence contributed directly to psychosocial impairment, including feelings of shame about consuming supplements in front of peers or requiring adult assistance during meals. These difficulties may intensify with age",
+   "block": 129,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c20"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors say the clinical outcomes, with the parental data, suggest that nondirective models may represent a viable alternative for severe ARFID in young children, particularly those with combined sensory sensitivity and low interest in eating profiles.",
+   "quote": "the clinical outcomes, complemented by quantitative and qualitative parental data, suggest that nondirective models may represent a viable alternative for severe ARFID in young children, particularly those with combined sensory sensitivity and low interest in eating profiles.",
+   "block": 133,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c19"
+  },
+  {
+   "id": "c35",
+   "kind": "interpretation",
+   "statement": "The authors say spontaneous remission appears unlikely, given the long-standing nature of the children's eating difficulties and previous unsuccessful treatment attempts.",
+   "quote": "given the long‐standing nature of the children's eating difficulties and previous unsuccessful treatment attempts, spontaneous remission appears unlikely",
+   "block": 135,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c32"
+  },
+  {
+   "id": "c36",
+   "kind": "interpretation",
+   "statement": "The authors say causal inferences cannot be drawn, but that clinical improvements over time together with parent-reported gains suggest the intervention may have contributed to the changes observed.",
+   "quote": "While causal inferences cannot be drawn, clinical improvements over time, together with parent‐reported gains in understanding and strategies, suggest that the intervention may have contributed to the changes observed.",
+   "block": 135,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c21"
+  },
+  {
+   "id": "c37",
+   "kind": "interpretation",
+   "statement": "The authors suggest that, because the intervention was delivered without psychologists or behavior analysts, it may hold relevance for settings with limited access to specialized behavioral expertise.",
+   "quote": "As such, it may also hold relevance for settings with limited access to specialized behavioral expertise.",
+   "block": 134,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c22"
+  },
+  {
+   "id": "c38",
+   "kind": "interpretation",
+   "statement": "The authors conclude the study provides preliminary evidence for the potential value of structured, team-based interventions grounded in nondirective, responsive strategies and active caregiver involvement, while the vast majority of children still met ARFID criteria at follow-up, indicating a continued need for support.",
+   "quote": "provides preliminary evidence for the potential value of structured, team‐based interventions grounded in nondirective, responsive strategies and active caregiver involvement",
+   "block": 140,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c33"
+  },
+  {
+   "id": "c39",
+   "kind": "recommendation",
+   "statement": "The authors suggest that the persistence of criteria A3 and A4 indicates a need for ongoing, coordinated care, including stepwise reduction of nutritional support, dietetic follow-up and targeted interventions to promote oral intake and functional independence.",
+   "quote": "the persistence of A3 and A4 indicates a need for ongoing, coordinated care, including stepwise reduction of nutritional support, dietetic follow‐up, and targeted interventions to promote oral intake and functional independence",
+   "block": 130,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c34 B:c23"
+  },
+  {
+   "id": "c40",
+   "kind": "recommendation",
+   "statement": "The authors recommend further research with larger samples, comparison groups and long-term follow-up to strengthen the evidence base and inform sustainable, accessible models of care.",
+   "quote": "Further research with larger samples, comparison groups, and long‐term follow‐up is needed to strengthen the evidence base and inform development of sustainable, accessible models of care for this vulnerable population.",
+   "block": 140,
+   "more_blocks": [
+    7
+   ],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c35 B:c24"
+  },
+  {
+   "id": "c41",
+   "kind": "limitation",
+   "statement": "This was an open trial without a comparison group, which limits attributing changes specifically to the intervention; other influences such as the natural passage of time cannot be ruled out.",
+   "quote": "This was an open trial without a comparison group, limiting the ability to attribute observed changes specifically to the intervention; other influences, such as the natural passage of time, cannot be ruled out.",
+   "block": 135,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c36 B:c25"
+  },
+  {
+   "id": "c42",
+   "kind": "limitation",
+   "statement": "Follow-up questionnaires were not administered to parents, so the durability of their perceived competence and continued use of the strategies at home cannot be assessed.",
+   "quote": "follow‐up questionnaires were not administered to parents, we cannot assess the durability of their perceived competence or the extent to which they continued to apply the strategies at home",
+   "block": 135,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c37 B:c26"
+  },
+  {
+   "id": "c43",
+   "kind": "limitation",
+   "statement": "The relatively small sample size (28 children) may limit generalisability.",
+   "quote": "The relatively small sample size (n = 28) may also limit generalisability.",
+   "block": 136,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c38 B:c27"
+  },
+  {
+   "id": "c44",
+   "kind": "limitation",
+   "statement": "The need for substantial parental involvement may have influenced the sample, favoring families more likely to engage with and benefit from the intervention, potentially limiting applicability to families with fewer resources or lower readiness for change.",
+   "quote": "The need for substantial parental involvement may also have influenced the sample, favoring families more likely to engage with and benefit from the intervention—potentially limiting applicability to those with fewer resources or lower readiness for change.",
+   "block": 137,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c39 B:c31"
+  },
+  {
+   "id": "c45",
+   "kind": "limitation",
+   "statement": "One clinician involved in delivering the intervention also conducted the outcome assessments, which may have introduced bias; the lack of independent raters could have influenced the interpretation of symptom change.",
+   "quote": "one clinician involved in delivering the intervention also conducted outcome assessments, which may have introduced bias. Although structured tools were used, the lack of independent raters could have influenced the interpretation of symptom change.",
+   "block": 138,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c40 B:c28"
+  },
+  {
+   "id": "c46",
+   "kind": "limitation",
+   "statement": "Follow-up assessments were conducted at variable intervals (7-15 months post-intervention) because organizational restructuring reduced scheduling capacity; the authors consider this a minor methodological constraint.",
+   "quote": "follow‐up assessments were conducted at variable intervals (7–15 months post‐intervention) due to organizational restructuring, which temporarily reduced scheduling capacity.",
+   "block": 138,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c41 B:c29"
+  },
+  {
+   "id": "c47",
+   "kind": "cited",
+   "statement": "Children with ARFID frequently present with co-occurring physical and neurodevelopmental concerns.",
+   "quote": "children with ARFID frequently present with co‐occurring physical and neurodevelopmental concerns, which may further complicate diagnosis and treatment",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c42",
+   "cites": "Sanchez-Cerezo J et al. 2023. Eur Eat Disord Rev 31(2): 226-246; Wronski ML et al. 2025. Mental and Somatic Conditions in Children With the Broad Avoidant Restrictive Food Intake Disorder Phenotype. JAMA Pediatrics 179(4): 428-437"
+  },
+  {
+   "id": "c48",
+   "kind": "cited",
+   "statement": "In an earlier electronic health record review of intensive multidisciplinary intervention (Sharp et al. 2020), 72% of tube-fed participants were weaned from tube feeding 12 months after the intervention.",
+   "quote": "Sharp et al. (2020) found that 72% of tube‐fed participants were weaned from tube feeding 12 months post‐intervention",
+   "block": 132,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c43 B:c30",
+   "cites": "Sharp WG, Volkert VM, Stubbs KH, et al. 2020. Intensive Multidisciplinary Intervention for Young Children With Feeding Tube Dependence and Chronic Food Refusal: An Electronic Health Record Review. Journal of Pediatrics 223: 73-80.e2"
+  }
+ ]
+}

@@ -1,0 +1,987 @@
+{
+ "paper": {
+  "pmcid": "PMC7538004",
+  "pmid": "33061309",
+  "doi": "10.2147/DDDT.S270185",
+  "title": "[6]-Gingerol Ameliorates Cisplatin-Induced Pica by Regulating the TPH/MAO-A/SERT/5-HT/5-HT3 Receptor System in Rats",
+  "year": 2020,
+  "journal": "Drug Des Devel Ther",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "animal",
+  "subjects": "animal",
+  "funding": "National Natural Science Foundation of China (grant 81673779)",
+  "conflicts": "The authors declare that they have no conflicts of interest for this work.",
+  "terms_used": [
+   "pica (kaolin consumption in rats, used as an index of nausea and vomiting)",
+   "cisplatin-induced pica",
+   "chemotherapy-induced nausea and vomiting (CINV)",
+   "criteria not stated"
+  ],
+  "topics": [
+   "animal-pica-model"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The Results say the fall in 5-HT with treatment was statistically significant only in medulla oblongata (ondansetron and both [6]-gingerol doses) and in ileum (high-dose [6]-gingerol), which leaves out serum. The Abstract says [6]-gingerol significantly reduced the increase in 5-HT without naming tissues, and the Discussion says the increase in serum, medulla oblongata and ileum was reversed by [6]-gingerol or ondansetron.",
+    "blocks": [
+     6,
+     36,
+     50
+    ]
+   },
+   {
+    "note": "The Results report a significant rise in MAO-A with [6]-gingerol for mRNA in ileum and, at high dose, for protein in medulla oblongata. The Abstract says the cisplatin-induced alterations in protein/mRNA levels were restored, and the Discussion says the MAO-A reduction in ileum and medulla oblongata was reversed.",
+    "blocks": [
+     6,
+     39,
+     42,
+     52
+    ]
+   },
+   {
+    "note": "The Results say treatment did not reverse the decreases in body weight and food consumption but print P <0.05 vs the cisplatin model group beside that statement, and then say there was no significant effect on body weight.",
+    "blocks": [
+     34
+    ]
+   },
+   {
+    "note": "The Results give P<0.001 for the rise in kaolin intake; the Figure 3 note defines its strongest mark (***) as P < 0.01, the same as **.",
+    "blocks": [
+     34,
+     35
+    ]
+   },
+   {
+    "note": "The Figure 7 title names TPH-2 in medulla oblongata, while its panel list calls panel B TPH-1; the Results text describes TPH-2 in medulla oblongata.",
+    "blocks": [
+     39,
+     41
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Adult male Sprague-Dawley rats: control (vehicle + saline)",
+   "n": "8 (6 for 5-HT, 5-HIAA, mRNA and protein measurements)",
+   "age": "adult (200–230 g)",
+   "sex": "male",
+   "country": "China",
+   "setting": "laboratory, individual cages",
+   "how_identified": "randomly assigned after 3 days of access to kaolin; rats still eating kaolin were excluded"
+  },
+  {
+   "id": "g2",
+   "label": "Adult male Sprague-Dawley rats: [6]-gingerol 50 mg/kg + saline",
+   "n": "8 (6 for 5-HT, 5-HIAA, mRNA and protein measurements)",
+   "age": "adult (200–230 g)",
+   "sex": "male",
+   "country": "China",
+   "setting": "laboratory, individual cages",
+   "how_identified": "randomly assigned after 3 days of access to kaolin; rats still eating kaolin were excluded"
+  },
+  {
+   "id": "g3",
+   "label": "Adult male Sprague-Dawley rats: ondansetron 2.6 mg/kg + saline",
+   "n": "8 (6 for 5-HT, 5-HIAA, mRNA and protein measurements)",
+   "age": "adult (200–230 g)",
+   "sex": "male",
+   "country": "China",
+   "setting": "laboratory, individual cages",
+   "how_identified": "randomly assigned after 3 days of access to kaolin; rats still eating kaolin were excluded"
+  },
+  {
+   "id": "g4",
+   "label": "Adult male Sprague-Dawley rats: cisplatin model (vehicle + cisplatin 6 mg/kg)",
+   "n": "8 (6 for 5-HT, 5-HIAA, mRNA and protein measurements)",
+   "age": "adult (200–230 g)",
+   "sex": "male",
+   "country": "China",
+   "setting": "laboratory, individual cages",
+   "how_identified": "randomly assigned after 3 days of access to kaolin; rats still eating kaolin were excluded"
+  },
+  {
+   "id": "g5",
+   "label": "Adult male Sprague-Dawley rats: ondansetron 2.6 mg/kg + cisplatin 6 mg/kg",
+   "n": "8 (6 for 5-HT, 5-HIAA, mRNA and protein measurements)",
+   "age": "adult (200–230 g)",
+   "sex": "male",
+   "country": "China",
+   "setting": "laboratory, individual cages",
+   "how_identified": "randomly assigned after 3 days of access to kaolin; rats still eating kaolin were excluded"
+  },
+  {
+   "id": "g6",
+   "label": "Adult male Sprague-Dawley rats: high-dose [6]-gingerol 100 mg/kg + cisplatin 6 mg/kg",
+   "n": "8 (6 for 5-HT, 5-HIAA, mRNA and protein measurements)",
+   "age": "adult (200–230 g)",
+   "sex": "male",
+   "country": "China",
+   "setting": "laboratory, individual cages",
+   "how_identified": "randomly assigned after 3 days of access to kaolin; rats still eating kaolin were excluded"
+  },
+  {
+   "id": "g7",
+   "label": "Adult male Sprague-Dawley rats: low-dose [6]-gingerol 50 mg/kg + cisplatin 6 mg/kg",
+   "n": "8 (6 for 5-HT, 5-HIAA, mRNA and protein measurements)",
+   "age": "adult (200–230 g)",
+   "sex": "male",
+   "country": "China",
+   "setting": "laboratory, individual cages",
+   "how_identified": "randomly assigned after 3 days of access to kaolin; rats still eating kaolin were excluded"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "In rats, kaolin intake after injection of cisplatin was significantly increased compared with the control group (P<0.001).",
+   "quote": "The kaolin intake of rats injected i.p. with cisplatin was significantly increased compared with the control group (P<0.001).",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4"
+   ],
+   "comparison": "cisplatin model group vs control group",
+   "result": [
+    {
+     "measure": "kaolin intake",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.001",
+     "group": "g4"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "In cisplatin-treated rats, kaolin consumption in the ondansetron and [6]-gingerol treatment groups decreased to differing extents 24 h after treatment (P<0.05).",
+   "quote": "Kaolin consumption in the ondansetron- and [6]-gingerol-treatment groups decreased to differing extents 24 h after treatment (P<0.05)",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "treated groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "kaolin consumption, ondansetron and [6]-gingerol groups",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "time": "24 h after treatment",
+     "p_note": "threshold only"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "In rats, food consumption and body weight in the cisplatin model group decreased after injection of cisplatin compared with the control group (P<0.05).",
+   "quote": "The food consumption and body weight of rats in the cisplatin model group decreased after i.p. injection of cisplatin (P <0.05 vs the control group, Figure 3A).",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4"
+   ],
+   "comparison": "cisplatin model group vs control group",
+   "result": [
+    {
+     "measure": "food consumption",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "body weight",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "In cisplatin-treated rats, [6]-gingerol or ondansetron treatment did not reverse the decreases in body weight and food consumption; the authors report no significant effect of either on body weight.",
+   "quote": "[6]-gingerol or ondansetron treatment did not reverse decreases in body weight and food consumption (P <0.05 vs the cisplatin model group, Figure 3B). Together, these data indicated that ondansetron and [6]-gingerol had no significant effect on the body weight of cisplatin-treated rats",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "treated groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "food consumption",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "p_note": "printed beside the statement that treatment did not reverse the decreases"
+    },
+    {
+     "measure": "body weight",
+     "value": "figure only",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c21"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "In rats, 5-HT levels in serum, medulla oblongata, and ileum were significantly increased after cisplatin compared with the control group (P<0.05).",
+   "quote": "The levels of 5-HT in serum, medulla oblongata, and ileum of rats treated with cisplatin were significantly increased in comparison to the control group (P<0.05, Figure 4A–C).",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4"
+   ],
+   "comparison": "cisplatin model group vs control group",
+   "result": [
+    {
+     "measure": "5-HT in serum",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "5-HT in medulla oblongata",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "5-HT in ileum",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c4"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Compared with the cisplatin model group, rats treated with ondansetron and [6]-gingerol had lower 5-HT levels, but this was statistically significant only for ondansetron and both [6]-gingerol doses in medulla oblongata (P<0.01) and for high-dose [6]-gingerol in ileum (P<0.05).",
+   "quote": "the rats treated with ondansetron and [6]-gingerol had a reduction in 5-HT levels, although statistical significance was only observed for treatment with ondansetron and two dosages of [6]-gingerol in medulla oblongata (P<0.01) and of high dosage of [6]-gingerol in ileum (P<0.05).",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "treated groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "5-HT in medulla oblongata",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.01",
+     "group": "g5"
+    },
+    {
+     "measure": "5-HT in medulla oblongata",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.01",
+     "group": "g6"
+    },
+    {
+     "measure": "5-HT in medulla oblongata",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.01",
+     "group": "g7"
+    },
+    {
+     "measure": "5-HT in ileum",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g6"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c5"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "In rats, levels of the 5-HT metabolite 5-HIAA in serum, medulla oblongata, and ileum showed an increasing trend after cisplatin that did not reach statistical significance.",
+   "quote": "The levels of 5-HIAA in serum, medulla oblongata, and ileum of rats treated with cisplatin had an increasing trend, but did not reach statistical significance (Figure 5A–C).",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4"
+   ],
+   "comparison": "cisplatin model group vs control group",
+   "result": [
+    {
+     "measure": "5-HIAA in serum, medulla oblongata and ileum",
+     "value": "figure only",
+     "ci": null,
+     "p": "not significant",
+     "group": "g4"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c6"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Compared with the cisplatin model group, lower 5-HIAA levels in rats given [6]-gingerol or ondansetron did not reach statistical significance.",
+   "quote": "Compared to the cisplatin model group, [6]-gingerol and ondansetron inhibited the increased 5-HIAA levels, but also did not reach statistical significance",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "treated groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "5-HIAA levels",
+     "value": "figure only",
+     "ci": null,
+     "p": "not significant"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c6"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "In rats, cisplatin significantly increased TPH-1 mRNA in ileum and TPH-2 mRNA in medulla oblongata compared with control (P<0.05), and [6]-gingerol after cisplatin significantly lowered both compared with cisplatin alone (P<0.05).",
+   "quote": "TPH-1 and TPH-2 expression increased significantly in ileum and medulla oblongata, respectively, compared to the control group (P<0.05, Figures 6B and 7B). [6]-gingerol significantly downregulated TPH-1 and TPH-2 expression after cisplatin treatment as compared to the cisplatin control (P<0.05).",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4",
+    "g6",
+    "g7"
+   ],
+   "comparison": "cisplatin model group vs control group; [6]-gingerol groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "TPH-1 mRNA in ileum, cisplatin vs control",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "TPH-2 mRNA in medulla oblongata, cisplatin vs control",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "TPH-1 and TPH-2 mRNA, [6]-gingerol + cisplatin vs cisplatin",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c7"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "In rats, 5-HT3 receptor mRNA was increased in medulla oblongata and ileum with cisplatin (P<0.05), and combined treatment with [6]-gingerol reduced it in both tissues (P<0.05).",
+   "quote": "5-HT3 receptor mRNA expression was increased in medulla oblongata and ileum (P<0.05). Combined treatment with [6]-gingerol reduced 5-HT3 receptor expression in medulla oblongata and ileum (P<0.05, Figures 6A and 7A).",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4",
+    "g6",
+    "g7"
+   ],
+   "comparison": "cisplatin model group vs control group; [6]-gingerol groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "5-HT3 receptor mRNA, cisplatin vs control",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "5-HT3 receptor mRNA, [6]-gingerol + cisplatin vs cisplatin",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c8"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "In rats, cisplatin significantly reduced MAO-A mRNA in ileum and medulla oblongata compared with control (P<0.05); adding [6]-gingerol significantly increased MAO-A mRNA in ileum compared with the cisplatin model group (P<0.05).",
+   "quote": "cisplatin administration significantly reduced MAO-A mRNA content in ileum and medulla oblongata compared to the control group (Figures 6C and 7C, P<0.05), while the addition of [6]-gingerol significantly increased MAO-A mRNA in ileum when compared to the cisplatin model group (P<0.05).",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4",
+    "g6",
+    "g7"
+   ],
+   "comparison": "cisplatin model group vs control group; [6]-gingerol groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "MAO-A mRNA in ileum and medulla oblongata, cisplatin vs control",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "MAO-A mRNA in ileum, [6]-gingerol + cisplatin vs cisplatin",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c9"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "In rats, SERT mRNA in ileum was significantly reduced by cisplatin (P<0.05), and combined treatment with [6]-gingerol increased it (P<0.05).",
+   "quote": "SERT expression in ileum was significantly reduced by cisplatin treatment (P<0.05). Combined treatment with [6]-gingerol increased ileum SERT expression (P<0.05, Figures 6D and 7D).",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4",
+    "g6",
+    "g7"
+   ],
+   "comparison": "cisplatin model group vs control group; [6]-gingerol groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "SERT mRNA in ileum, cisplatin vs control",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "SERT mRNA in ileum, [6]-gingerol + cisplatin vs cisplatin",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c10"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "In rats, cisplatin significantly increased TPH-1 protein in ileum and TPH-2 protein in medulla oblongata compared with the blank group (P<0.05), and adding [6]-gingerol significantly reduced these increases (P<0.01, P<0.05).",
+   "quote": "TPH-1 levels in ileum and TPH-2 levels in medulla oblongata were significantly increased compared to the blank group (P<0.05, Figures 8C and 9C), while the addition of [6]-gingerol significantly reduced the noted increases in TPH-1 and TPH-2 levels (P<0.01, P<0.05).",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4",
+    "g6",
+    "g7"
+   ],
+   "comparison": "cisplatin model group vs control group; [6]-gingerol groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "TPH-1 protein in ileum, cisplatin vs blank",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "TPH-2 protein in medulla oblongata, cisplatin vs blank",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "TPH-1 and TPH-2 protein, [6]-gingerol + cisplatin vs cisplatin",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.01, <0.05",
+     "p_note": "printed as a pair; not said which belongs to which"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c11"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "In rats, MAO-A protein was significantly reduced by cisplatin in ileum (P<0.01) and medulla oblongata (P<0.05); ondansetron and high-dose [6]-gingerol significantly increased MAO-A protein in medulla oblongata (P<0.05).",
+   "quote": "Ileum and medulla oblongata MAO-A were significantly reduced in the cisplatin group compared to the blank group (P<0.01, Figure 8D and P<0.05, Figure 9D), whereas ondansetron and high dosage of [6]-gingerol significantly increased the expression levels of MAO-A in medulla oblongata (P<0.05, Figure 9D).",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4",
+    "g5",
+    "g6"
+   ],
+   "comparison": "cisplatin model group vs control group; treated groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "MAO-A protein in ileum, cisplatin vs blank",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.01",
+     "group": "g4"
+    },
+    {
+     "measure": "MAO-A protein in medulla oblongata, cisplatin vs blank",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "MAO-A protein in medulla oblongata, vs cisplatin",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g5"
+    },
+    {
+     "measure": "MAO-A protein in medulla oblongata, vs cisplatin",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g6"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c12"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "In rats, 5-HT3 receptor protein in medulla oblongata and ileum increased significantly with cisplatin (P<0.05), and this effect was reduced in the groups treated with ondansetron and high-dose [6]-gingerol (P<0.05).",
+   "quote": "The protein expression of 5-HT3 receptor in medulla oblongata and ileum increased significantly with cisplatin administration (P<0.05), and this effect was reduced in groups treated with ondansetron and high dosage of [6]-gingerol (P<0.05, Figure 8B and P<0.05, Figure 9B).",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4",
+    "g5",
+    "g6"
+   ],
+   "comparison": "cisplatin model group vs control group; treated groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "5-HT3 receptor protein, cisplatin vs control",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g4"
+    },
+    {
+     "measure": "5-HT3 receptor protein, vs cisplatin",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g5"
+    },
+    {
+     "measure": "5-HT3 receptor protein, vs cisplatin",
+     "value": "figure only",
+     "ci": null,
+     "p": "<0.05",
+     "group": "g6"
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c13"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "By immunostaining in rats, cisplatin had significant impacts on 5-HT3 receptor, TPH, and MAO-A protein levels in medulla oblongata and ileum, which the authors report were reversed by combined treatment with [6]-gingerol.",
+   "quote": "cisplatin had significant impacts on 5-HT3 receptor, TPH, and MAO-A protein levels in both medulla oblongata and ileum, which was reversed by combined treatment with [6]-gingerol (Figures 10 and 11).",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4",
+    "g6",
+    "g7"
+   ],
+   "comparison": "cisplatin model group vs control group; [6]-gingerol groups vs cisplatin model group",
+   "result": [
+    {
+     "measure": "immunostaining of 5-HT3 receptor, TPH and MAO-A",
+     "value": "figure only",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c14"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "The authors report that the effect of [6]-gingerol on 5-HT3 receptor, TPH, and MAO-A protein levels in rats was dose-dependent.",
+   "quote": "Importantly, the observed effect of [6]-gingerol on 5-HT3 receptor, TPH, and MAO-A protein levels was in a dose-dependent manner.",
+   "block": 45,
+   "more_blocks": [
+    16
+   ],
+   "groups": [
+    "g6",
+    "g7"
+   ],
+   "comparison": "100 mg/kg vs 50 mg/kg [6]-gingerol",
+   "result": [
+    {
+     "measure": "dose dependence of protein levels by immunostaining",
+     "value": "figure only",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c14"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The authors take the lower kaolin consumption to indicate that both ondansetron and [6]-gingerol can ameliorate cisplatin-induced pica in rats.",
+   "quote": "indicating that both ondansetron and [6]-gingerol can ameliorate pica that is induced by cisplatin in rats",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c2"
+  },
+  {
+   "id": "c19",
+   "kind": "interpretation",
+   "statement": "From the significantly lower kaolin intake in rats given cisplatin, the authors conclude that [6]-gingerol was effective in the prevention of chemotherapy-induced nausea and vomiting (CINV) in this rat model.",
+   "quote": "the intake of kaolin of rats injected intraperitoneally with cisplatin was significantly reduced compared with the model group, indicating that [6]-gingerol was effective in the prevention of CINV.",
+   "block": 53,
+   "more_blocks": [
+    11
+   ],
+   "groups": [
+    "g4",
+    "g6",
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c15"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors suggest that the antiemetic effect of [6]-gingerol against cisplatin-induced emesis in the rat model may be due to a reduction of 5-HT via modulating the TPH/MAO-A/SERT/5-HT/5-HT3 receptor system, which they call a putative mechanism.",
+   "quote": "This suggests that the antiemetic effect of [6]-gingerol against cisplatin-induced emesis may be due to 5-HT attenuation via modulating the TPH/MAO-A/SERT/5-HT/5-HT3 receptor system.",
+   "block": 7,
+   "more_blocks": [
+    53
+   ],
+   "groups": [
+    "g6",
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c15 B:c16"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors say the cisplatin-induced increase in 5-HT was reversed in rats treated with [6]-gingerol or ondansetron, and take this to suggest that the antiemetic effect of these compounds is due to a decrease in 5-HT levels.",
+   "quote": "This effect was reversed when rats were treated with [6]-gingerol or ondansetron, suggesting that the antiemetic effect of these compounds is due to a decrease in 5-HT levels.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c22"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors note that in rats ondansetron significantly inhibited the 5-HT increase in medulla oblongata but not in ileum, while [6]-gingerol did so in both, probably because [6]-gingerol inhibits 5-HT synthesis or accelerates 5-HT metabolism.",
+   "quote": "Ondansetron significantly inhibited the increase of 5-HT levels from medulla oblongata but not from ileum. [6]-gingerol significantly inhibited the increase of 5-HT levels in medulla oblongata and ileum, probably because [6]-gingerol inhibit 5-HT synthesis or accelerate 5-HT metabolism.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "ondansetron vs [6]-gingerol",
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "From the increased TPH levels in rats, the authors suggest that cisplatin could accelerate 5-HT synthesis by upregulating TPH expression.",
+   "quote": "the TPH-1 and TPH-2 content increased in ileum and medulla oblongata, respectively, suggesting that cisplatin could accelerate 5-HT synthesis by upregulating TPH expression.",
+   "block": 51,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c17"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors suggest that the lowering of TPH-1 and TPH-2 by [6]-gingerol in rats may be a mechanism by which it attenuates cisplatin-induced 5-HT levels.",
+   "quote": "[6]-gingerol significantly reduced TPH-1 and TPH-2 levels, which may be a mechanism by which the compound attenuates cisplatin-induced 5-HT levels.",
+   "block": 51,
+   "more_blocks": [],
+   "groups": [
+    "g6",
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c17"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The authors say that cisplatin reduced MAO-A in ileum and medulla oblongata of rats and that [6]-gingerol reversed this, and regard it as further evidence that [6]-gingerol reduces 5-HT during chemotherapy.",
+   "quote": "Cisplatin administration reduced MAO-A content in ileum and medulla oblongata, but this was reversed by [6]-gingerol, providing further evidence that this compound reduces 5-HT level during chemotherapy.",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g6",
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c26",
+   "kind": "limitation",
+   "statement": "The authors suggest that 5-HIAA may not have differed significantly among the rat groups because whole intestinal tissue, instead of the intestinal mucosa, was analyzed, and that the effect of [6]-gingerol in ileum might reach significance if the mucosa were analyzed separately.",
+   "quote": "The reason for no significant difference in 5-HIAA level among the different groups might be the whole intestinal tissue, instead of the intestinal mucosa (the main source of 5-HT), was homogenized and analyzed in our experiment.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c18"
+  },
+  {
+   "id": "c27",
+   "kind": "cited",
+   "statement": "Rats do not vomit, but they show pica behavior (consumption of non-nutritive substances, such as kaolin) in response to various emetic stimuli, which can be used as an index of nausea and vomiting in rat models.",
+   "quote": "Although rats do not vomit,[...]they show pica behavior (the consumption of non-nutritive substances, such as kaolin) in response to the various emetic stimuli, which can be used as an index of nausea and vomiting in rat models.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "cites": "19. Horn CC, Kimball BA, Hong W, et al. Why Can't Rodents Vomit? A Comparative Behavioral, Anatomical, and Physiological Study. PLoS One 2013;8(4):1-16; 20. Takeda N, Hasegawa S, Morita M, Matsunaga T. Pica in rats is analogous to emesis: an animal model in emesis research. Pharmacol Biochem Behav 1993;45(4):817-821",
+   "from": "A:c23 B:c19"
+  },
+  {
+   "id": "c28",
+   "kind": "cited",
+   "statement": "A previous study is cited as showing that [6]-gingerol improved feeding behavior in rats with cisplatin-induced pica.",
+   "quote": "[6]-gingerol has been shown to improve feeding behavior in rats with cisplatin-induced pica",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "cites": "18. Feng X, Cheng Q, Meng Q, Yang Y, Nie K. Effects of ondansetron and [6]-gingerol on pica and gut microbiota in rats treated with cisplatin. Drug Des Devel Ther 2019;13:2633-2641",
+   "from": "A:c24 B:c20"
+  },
+  {
+   "id": "c29",
+   "kind": "cited",
+   "statement": "Earlier studies reported that gingerol has activity against cisplatin-induced emesis in mink and cisplatin-induced pica in rats by downregulating 5-HT, dopamine, and substance P expression; the authors note those reports did not give the purity and composition of the gingerol.",
+   "quote": "reported that gingerol has an activity against cisplatin-induced emesis in mink and cisplatin-induced pica in rats by downregulating 5-HT, dopamine (DA) and substance P (SP) expression and regulating the central and peripheral 5‑HT, SP, and DA systems.",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "animal-pica-model"
+   ],
+   "sensitive": false,
+   "cites": "13. Qian QH, et al. Arch Pharm Res 2009;32(4):565-573; 24. Qian QH, et al. Chin Med J 2010;123(4):478-484; 25. Qian W, et al. Yonago Acta Medica 2016;59(2):100-110; 26. Tian L, et al. J Nat Med 2020;74(2):353-370",
+   "from": "new"
+  }
+ ]
+}

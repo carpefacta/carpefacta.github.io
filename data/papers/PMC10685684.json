@@ -1,0 +1,1422 @@
+{
+ "paper": {
+  "pmcid": "PMC10685684",
+  "pmid": "38017504",
+  "doi": "10.1186/s40337-023-00936-3",
+  "title": "Risk of avoidant/restrictive food intake disorder in patients with inflammatory bowel disease: predictive value of disease phenotype, disease activity and food literacy",
+  "year": "2023",
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "National Natural Science Foundation of China (72204124); Ministry of Education Humanities and Social Sciences Youth Project of China (19YJCZH147); Nanjing University of Chinese Medicine National Natural Youth Fund Matching Project (XPT72204124); Research Fund of Jiangsu Province Postgraduate Practice Innovation Program (SJCX22_0814)",
+  "conflicts": "The authors declare no conflict of interest.",
+  "terms_used": "ARFID (Avoidant/Restrictive Food Intake Disorder), described as a newly described eating disorder; \"ARFID risk\" = positive screen on the Nine Item ARFID Screen (NIAS); criteria for a diagnosis not stated",
+  "topics": [
+   "arfid",
+   "ibd-not-separated",
+   "crohns",
+   "ulcerative-colitis"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "Number of patients with a positive ARFID screen: abstract and text give 123 of 372 (32.5%); the Results text also says \"Of the 148 patients with positive ARFID scores on the NIAS\" (148 is the number with active disease in Table 3).",
+    "blocks": [
+     7,
+     65,
+     69,
+     70
+    ]
+   },
+   {
+    "note": "Picky eating subscale mean: text gives 8.56 ± 3.23, Table 2 gives 8.56 ± 3.32.",
+    "blocks": [
+     65,
+     56
+    ]
+   },
+   {
+    "note": "Ulcerative colitis group: Table 1 gives 212 (60.0%), but 212 of 372 is 57.0%; text says 60.0% had UC and 160 (40.0%) had CD (160 of 372 is 43.0%).",
+    "blocks": [
+     21,
+     31,
+     32
+    ]
+   },
+   {
+    "note": "Final regression betas: the text gives disease activity (stationary phase) -0.279 and food planning and management -0.275; Tables 4 and 5 give food planning and management -0.279 and remission -0.275.",
+    "blocks": [
+     75,
+     80,
+     82,
+     89,
+     90
+    ]
+   },
+   {
+    "note": "Disease activity and positive screen: the Discussion says a higher proportion had a positive ARFID risk when symptoms were active; Table 3 shows 38.84% positive in remission and 24.32% positive in active disease (higher mean NIAS score in active disease is a separate result in Table 1).",
+    "blocks": [
+     93,
+     69,
+     70
+    ]
+   },
+   {
+    "note": "Employee/student NIAS mean: text gives 27.81, Table 1 gives 28.71 for employee/student (27.81 is the freelancer row).",
+    "blocks": [
+     73,
+     39,
+     40
+    ]
+   },
+   {
+    "note": "The abstract gives beta -0.299 for food literacy as a whole; the text and Table 4 give -0.299 for the food planning and management domain in model 2.",
+    "blocks": [
+     7,
+     75,
+     80
+    ]
+   },
+   {
+    "note": "Positive ARFID risk screens are given as 123 of 372 (32.5%, or 32.53% in the Discussion); 123 of 372 works out to 33.1%.",
+    "blocks": [
+     7,
+     65,
+     93
+    ]
+   },
+   {
+    "note": "NIAS scale: the Methods give subscales of 0 to 15 and a total of 0 to 45; Table 2 gives 3 to 15 and 9 to 45.",
+    "blocks": [
+     18,
+     55,
+     56,
+     57,
+     58
+    ]
+   },
+   {
+    "note": "The Results say only the choice (selection) dimension's link was with decreased appetite, not with picky eating or fear of negative consequences; the Discussion says decreased appetite and restrictive eating due to fear were both associated with reduced food literacy. The two may refer to different food literacy scores.",
+    "blocks": [
+     73,
+     94
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Adults with inflammatory bowel disease (Crohn's disease or ulcerative colitis) completing the NIAS and FLEQ-Ch",
+   "n": "372",
+   "age": "mean 38.82 years (SD 14.7); aged 18 or above",
+   "sex": "245 male, 127 female",
+   "country": "China",
+   "setting": "IBD centres at four tertiary hospitals in Nanjing",
+   "how_identified": "IBD diagnosis confirmed by endoscopic, radiological, biochemical and histological investigations; ARFID risk by NIAS questionnaire cut-offs"
+  },
+  {
+   "id": "g2",
+   "label": "Patients with Crohn's disease",
+   "n": "160",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "China",
+   "setting": "four tertiary hospitals in Nanjing",
+   "how_identified": "clinician diagnosis of IBD, subtype CD"
+  },
+  {
+   "id": "g3",
+   "label": "Patients with ulcerative colitis",
+   "n": "212",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "China",
+   "setting": "four tertiary hospitals in Nanjing",
+   "how_identified": "clinician diagnosis of IBD, subtype UC"
+  },
+  {
+   "id": "g4",
+   "label": "Patients with active IBD (HBI > 4 for CD or Mayo >= 2 for UC)",
+   "n": "148",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "China",
+   "setting": "four tertiary hospitals in Nanjing",
+   "how_identified": "HBI or Mayo score after clinical assessment by an IBD clinician"
+  },
+  {
+   "id": "g5",
+   "label": "Patients with IBD in remission",
+   "n": "224",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "China",
+   "setting": "four tertiary hospitals in Nanjing",
+   "how_identified": "HBI or Mayo score after clinical assessment by an IBD clinician"
+  },
+  {
+   "id": "g6",
+   "label": "Patients with IBD in the pilot before the main study",
+   "n": "116",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "China",
+   "setting": "not stated",
+   "how_identified": "IBD diagnosis; ARFID risk by Chinese NIAS cut-offs"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "In 372 adults with IBD in China, 123 (32.5% as printed) screened positive for ARFID risk, meaning they reached the cut-off on any subscale of the self-reported NIAS questionnaire.",
+   "quote": "The overall mean NIAS score for the IBD cohort was 28.16 ± 8.03, and 123 out of 372 (32.5%) participants had a positive ARFID risk score.",
+   "block": 65,
+   "more_blocks": [
+    18,
+    15
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "positive ARFID risk screen",
+     "value": "32.5%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "123/372"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The mean total NIAS score in the 372 patients with IBD was 28.16 (SD 8.03; 95% CI for the mean 27.35 to 28.98).",
+   "quote": "NIAS(Score range: 9–45) | 28.16 ± 8.03 | 27.35 | 28.98",
+   "block": 55,
+   "more_blocks": [
+    21
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean NIAS total score ± SD",
+     "value": "28.16 ± 8.03",
+     "ci": "27.35 to 28.98",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "In patients with IBD, mean NIAS subscale scores were 8.56 for picky eating (95% CI 8.22 to 8.90), 9.08 for poor appetite (8.76 to 9.40) and 10.53 for fear of negative consequences (10.19 to 10.87).",
+   "quote": "Fear of negative consequences domain(Score range:3–15) | 10.53 ± 3.34 | 10.19 | 10.87",
+   "block": 58,
+   "more_blocks": [
+    56,
+    57,
+    65
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "picky eating, mean ± SD (Table 2)",
+     "value": "8.56 ± 3.32",
+     "ci": "8.22 to 8.90",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "poor appetite, mean ± SD",
+     "value": "9.08 ± 3.15",
+     "ci": "8.76 to 9.40",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "fear of negative consequences, mean ± SD",
+     "value": "10.53 ± 3.34",
+     "ci": "10.19 to 10.87",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "The authors report that mean NIAS scores in these patients with IBD were higher than the reported NIAS reference scores, particularly for fear of eating; the reference values are not given.",
+   "quote": "The mean scores were higher than the reported NIAS reference scores, particularly due to fear of eating.",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "reported NIAS reference scores (not given in the paper)",
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c2"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "The mean FLEQ-Ch food literacy score in the 372 patients with IBD was 31.69 (95% CI 30.69 to 32.69; scale 15 to 60), with domain means of 13.85 for planning and management, 6.25 for selection and 11.59 for attitude.",
+   "quote": "The overall mean food literacy score for the IBD cohort was 31.69 ± 9.84 (p < 0.01).",
+   "block": 72,
+   "more_blocks": [
+    21,
+    59,
+    60,
+    61,
+    62
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "FLEQ-Ch total, mean ± SD",
+     "value": "31.69 ± 9.84",
+     "ci": "30.69 to 32.69",
+     "p": "< 0.01",
+     "group": "g1"
+    },
+    {
+     "measure": "planning and management, mean ± SD",
+     "value": "13.85 ± 5.11",
+     "ci": "13.33 to 14.37",
+     "p": "< 0.01",
+     "group": "g1"
+    },
+    {
+     "measure": "selection, mean ± SD",
+     "value": "6.25 ± 2.42",
+     "ci": "6.00 to 6.49",
+     "p": "< 0.01",
+     "group": "g1"
+    },
+    {
+     "measure": "attitude, mean ± SD",
+     "value": "11.59 ± 3.57",
+     "ci": "11.19 to 12.00",
+     "p": "< 0.01",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "The mean NIAS score was higher in patients with Crohn's disease (31.81; 95% CI 30.74 to 32.88) than in patients with ulcerative colitis (25.42; 24.36 to 26.47) (p < 0.01).",
+   "quote": "Crohn’s disease | 160(40.0) | 31.81 ± 6.85 | 30.74 | 32.88 |  |",
+   "block": 32,
+   "more_blocks": [
+    30,
+    31
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "ulcerative colitis versus Crohn's disease",
+   "result": [
+    {
+     "measure": "mean NIAS ± SD",
+     "value": "31.81 ± 6.85",
+     "ci": "30.74 to 32.88",
+     "p": "< 0.01",
+     "group": "g2"
+    },
+    {
+     "measure": "mean NIAS ± SD",
+     "value": "25.42 ± 7.77",
+     "ci": "24.36 to 26.47",
+     "p": "< 0.01",
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated",
+    "crohns",
+    "ulcerative-colitis"
+   ],
+   "sensitive": false,
+   "from": "B:c4 A:c5"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Patients with Crohn's disease scored significantly higher than patients with ulcerative colitis in every NIAS domain; the domain scores by disease are not printed.",
+   "quote": "CD and UC differed significantly within each domain, with higher scores found in all CD domains compared with those in UC domains.",
+   "block": 73,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "Crohn's disease vs ulcerative colitis",
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated",
+    "crohns",
+    "ulcerative-colitis"
+   ],
+   "sensitive": false,
+   "from": "A:c5"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "The mean NIAS score was higher in patients with active IBD (31.66; 95% CI 30.41 to 32.90) than in patients in remission (25.86; 24.88 to 26.84) (p < 0.01).",
+   "quote": "Active disease | 148(39.8) | 31.66 ± 7.44 | 30.41 | 32.90",
+   "block": 48,
+   "more_blocks": [
+    46,
+    47
+   ],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": "remission",
+   "result": [
+    {
+     "measure": "mean NIAS ± SD",
+     "value": "31.66 ± 7.44",
+     "ci": "30.41 to 32.90",
+     "p": "< 0.01",
+     "group": "g4"
+    },
+    {
+     "measure": "mean NIAS ± SD",
+     "value": "25.86 ± 7.64",
+     "ci": "24.88 to 26.84",
+     "p": "< 0.01",
+     "group": "g5"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "In the disease-activity table, 36 of 148 patients with active IBD (24.32%) and 87 of 224 in remission (38.84%) screened positive for ARFID risk (p < 0.01).",
+   "quote": "Active disease (n = 148) | 23 (15.5%) | 36 (24.3%) | 36 (24.32%) | 36 (24.32%) | 112 (75.7%)",
+   "block": 70,
+   "more_blocks": [
+    68,
+    69
+   ],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": "remission",
+   "result": [
+    {
+     "measure": "positive ARFID risk screen",
+     "value": "24.32%",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g4",
+     "count": "36/148"
+    },
+    {
+     "measure": "positive ARFID risk screen",
+     "value": "38.84%",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g5",
+     "count": "87/224"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c6"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "In the disease-activity table, the counts listed for each NIAS domain were: picky eating 38 (17.0%) in remission and 23 (15.5%) in active disease; poor appetite 70 (31.3%) and 36 (24.3%); fear of negative consequences 87 (38.9%) and 36 (24.32%).",
+   "quote": "Remission (n = 224) | 38 (17.0%) | 70 (31.3%) | 87 (38.9%) | 87 (38.84%) | 137 (61.2%)",
+   "block": 69,
+   "more_blocks": [
+    66,
+    67,
+    68,
+    70
+   ],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": "remission",
+   "result": [
+    {
+     "measure": "picky eating domain",
+     "value": "17.0%",
+     "ci": null,
+     "p": null,
+     "group": "g5",
+     "count": "38/224"
+    },
+    {
+     "measure": "picky eating domain",
+     "value": "15.5%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "23/148"
+    },
+    {
+     "measure": "poor appetite domain",
+     "value": "31.3%",
+     "ci": null,
+     "p": null,
+     "group": "g5",
+     "count": "70/224"
+    },
+    {
+     "measure": "poor appetite domain",
+     "value": "24.3%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "36/148"
+    },
+    {
+     "measure": "fear of negative consequences domain",
+     "value": "38.9%",
+     "ci": null,
+     "p": null,
+     "group": "g5",
+     "count": "87/224"
+    },
+    {
+     "measure": "fear of negative consequences domain",
+     "value": "24.32%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "36/148"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "In patients with IBD, no statistically significant difference in NIAS score was found by gender (p = 0.753), educational level (p = 0.959), occupation (p = 0.051) or place of residence (p = 0.274).",
+   "quote": "Univariate analysis revealed the limited correlations of NIAS score with gender, educational level, occupational status, residence and education level; in this case, statistically significant difference was not reached (p > 0.05) (Table 1).",
+   "block": 73,
+   "more_blocks": [
+    27,
+    33,
+    38,
+    42
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "NIAS by gender",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.753",
+     "group": "g1"
+    },
+    {
+     "measure": "NIAS by educational level",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.959",
+     "group": "g1"
+    },
+    {
+     "measure": "NIAS by occupation",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.051",
+     "group": "g1"
+    },
+    {
+     "measure": "NIAS by living place",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.274",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c7"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "In patients with IBD, NIAS scores were inversely associated with food literacy scores; the abstract gives β = -0.299 (p < 0.01).",
+   "quote": "The NIAS scores were inversely associated with food literacy levels (β = − 0.299; p < 0.01).",
+   "block": 7,
+   "more_blocks": [
+    73
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "association of NIAS with food literacy (β, abstract)",
+     "value": "− 0.299",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c8"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "Patients with IBD and lower food literacy scores had a significantly increased likelihood of screening positive for ARFID risk.",
+   "quote": "the patients with IBD with reduced food literacy scores had a significantly increased likelihood of positive risk screening for ARFID (Fig. 2).",
+   "block": 73,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "food literacy vs positive ARFID risk screen",
+     "value": "figure only",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "The choice (selection) dimension of food literacy was associated with decreased appetite but not with picky eating or fear of negative consequences.",
+   "quote": "The choice dimension of food literacy was associated with decreased appetite but not with the two other restrictive eating behaviours, namely, picky eating behaviours and fear of negative consequences.",
+   "block": 73,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "selection dimension vs NIAS subscales",
+     "value": "figure only",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c9"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "In the final stepwise regression model for NIAS score, ulcerative colitis (vs Crohn's disease; standardized β -0.298), better food planning and management scores (-0.279) and remission (vs active disease; -0.275) each predicted lower NIAS scores (all p < 0.01).",
+   "quote": "Ulcerative colitis (Ref: Crohn’s disease) | − 4.836 | − 0.298 | − 6.728 | < 0.01",
+   "block": 88,
+   "more_blocks": [
+    89,
+    90,
+    80,
+    82
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "Crohn's disease; active disease",
+   "result": [
+    {
+     "measure": "ulcerative colitis, standardized β",
+     "value": "− 0.298",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g1"
+    },
+    {
+     "measure": "ulcerative colitis, unstandardized β",
+     "value": "− 4.836",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g1"
+    },
+    {
+     "measure": "food planning and management, standardized β",
+     "value": "− 0.279",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g1"
+    },
+    {
+     "measure": "food planning and management, unstandardized β",
+     "value": "− 0.439",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g1"
+    },
+    {
+     "measure": "remission, standardized β",
+     "value": "− 0.275",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g1"
+    },
+    {
+     "measure": "remission, unstandardized β",
+     "value": "− 4.500",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated",
+    "crohns",
+    "ulcerative-colitis"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c10"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Disease phenotype alone explained R2 0.156 of the variance in NIAS score (model 1); adding food planning and management gave 0.242 (model 2), and adding disease activity gave 0.315 (model 3; adjusted R2 0.310).",
+   "quote": "R2 (adjusted R2) | 0.156 (0.153) |  | 0.242 (0.238) |  | 0.315 (0.310) |",
+   "block": 84,
+   "more_blocks": [
+    75,
+    77,
+    83
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "model 1 R2",
+     "value": "0.156",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "model 1 adjusted R2",
+     "value": "0.153",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "model 2 R2",
+     "value": "0.242",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "model 2 adjusted R2",
+     "value": "0.238",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "model 3 R2",
+     "value": "0.315",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g1"
+    },
+    {
+     "measure": "model 3 adjusted R2",
+     "value": "0.310",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated",
+    "crohns",
+    "ulcerative-colitis"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c10"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "In these patients with IBD, Cronbach alphas for the NIAS subscales were 0.77 (picky eating), 0.79 (poor appetite) and 0.81 (fear of negative consequences).",
+   "quote": "Cronbach alphas in the current sample were 0.77, 0.79, and 0.81 for the picky eating, poor appetite, and fear of negative consequences subscales, respectively.",
+   "block": 18,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Cronbach alpha, picky eating",
+     "value": "0.77",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Cronbach alpha, poor appetite",
+     "value": "0.79",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Cronbach alpha, fear of negative consequences",
+     "value": "0.81",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c12"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "In these patients with IBD, the FLEQ-Ch food literacy questionnaire had a Cronbach alpha of 0.915.",
+   "quote": "In this study, Cronbach's alpha = 0.915, indicating that the assessment of food literacy had high internal consistency.",
+   "block": 19,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Cronbach alpha, FLEQ-Ch",
+     "value": "0.915",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c12"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "In a pilot before the main study, 23 of 116 patients with IBD (20%) screened positive on the Chinese version of the NIAS.",
+   "quote": "The results showed that 20% (23/116) of the patients tested positive for ARFID.",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g6"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pilot positive NIAS screen",
+     "value": "20%",
+     "ci": null,
+     "p": null,
+     "group": "g6",
+     "count": "23/116"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c13"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors conclude that the risk of ARFID in this cohort of patients with IBD is associated with inadequate food literacy.",
+   "quote": "This study shows that the risk of ARFID in the cohort of patients with IBD is associated with their inadequate food literacy levels.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c11"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors say disease phenotype, disease activity and food literacy gave valuable predictive insights about ARFID risk in patients with IBD.",
+   "quote": "Disease phenotype, disease activity, and food literacy in patients with IBD provided valuable predictive insights for avoiding positive outcomes in ARFID.",
+   "block": 7,
+   "more_blocks": [
+    9,
+    97
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated",
+    "crohns",
+    "ulcerative-colitis"
+   ],
+   "sensitive": false,
+   "from": "A:c14"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors hypothesise that many individuals with ARFID symptoms in their IBD sample developed them by trying to manage gastrointestinal symptoms by avoiding or restricting food.",
+   "quote": "We hypothesise that many individuals with ARFID symptoms in our sample developed ARFID symptoms by attempting to manage their gastrointestinal symptoms by avoiding/restricting food.",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c12"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors say the NIAS threshold they used (a positive score on any subscale) may have exaggerated the prevalence of ARFID in the IBD population.",
+   "quote": "a positive score on any NIAS subscale (≥ 10 NIAS-picky eating, ≥ 9 NIAS-poor appetite, and ≥ 10 NIAS-fear of negative consequences)threshold chosen for the present work may be exaggerated the prevalence of ARFID in the IBD population.",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c15"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors say ARFID may represent a distinct subgroup of patients with IBD symptoms who avoid or restrict food, resulting in medical consequences and/or psychosocial impairment.",
+   "quote": "ARFID may represent a distinct subgroup of patients with symptoms of IBD who avoid/restrict food, resulting in medical consequences and/or psychosocial impairment [35].",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c16"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The authors say that overlap between symptoms of ARFID and of IBD, particularly fear of intestinal symptoms after eating, may make ARFID particularly difficult to diagnose.",
+   "quote": "The apparent overlap between the symptoms of ARFID and those of IBD, particularly the fear of eating-induced intestinal symptoms, may make it particularly difficult to diagnose in patients with ARFID.",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c26",
+   "kind": "interpretation",
+   "statement": "In the Discussion the authors say that a higher proportion of patients screened positive for ARFID risk when gastrointestinal symptoms were active than when they were not.",
+   "quote": "We found a higher proportion of participants with a positive ARFID risk when GI symptoms were active compared with that in participants without symptoms.",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": "participants without symptoms",
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "The authors say that patients with Crohn's disease having more digestive symptoms than those with ulcerative colitis, as seen in a past study, could explain their higher NIAS scores.",
+   "quote": "As observed in a past study, patients with CD experience more digestive symptoms than those with UC, which could explain why the former has higher NIAS score than the latter [12].",
+   "block": 95,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "CD versus UC",
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated",
+    "crohns",
+    "ulcerative-colitis"
+   ],
+   "sensitive": false,
+   "from": "B:c13"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors conclude that, among the factors they identified, food literacy had a greater role in promoting healthy eating behaviours and a greater negative impact on ARFID eating behaviours.",
+   "quote": "Among these influencing factors, food literacy had a greater role in promoting healthy eating behaviours and a greater negative impact on ARFID eating behaviours.",
+   "block": 97,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c17"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors say a bidirectional relationship may exist among food literacy, disease activity and eating behaviours, with restrictive eating perpetuating and contributing to the development of ARFID.",
+   "quote": "A bidirectional relationship may exist among food literacy, disease activity and eating behaviours, with restrictive eating behaviours perpetuating and contributing to the development of ARFID disease.",
+   "block": 97,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "B:c14 A:c17"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors conclude that disease phenotype, disease activity and food literacy can be used as a reliable and convenient construct to predict the risk of ARFID in patients with IBD.",
+   "quote": "These three components can be used as a reliable and convenient construct to predict the risk of ARFID and promote healthy dietary behaviours in patients with IBD.",
+   "block": 97,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c31",
+   "kind": "recommendation",
+   "statement": "The authors recommend assessing food literacy in patients with IBD regardless of whether they are currently diagnosed with ARFID.",
+   "quote": "this study supports the notion that patients with IBD should be assessed for food literacy regardless of whether they are currently diagnosed with ARFID.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c16"
+  },
+  {
+   "id": "c32",
+   "kind": "recommendation",
+   "statement": "The authors recommend routinely considering disease phenotype, disease activity and food literacy in clinical practice, for early identification of patients with IBD at risk for ARFID.",
+   "quote": "Specifically, for early identification of those at risk for ARFID in IBD, disease phenotype, disease activity, and food literacy should be routinely considered in clinical practice.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c16"
+  },
+  {
+   "id": "c33",
+   "kind": "recommendation",
+   "statement": "The authors suggest that any one of three indicators (active symptoms, Crohn's disease, or planned and managed food scores) should alert clinicians to consider ARFID screening in patients with IBD.",
+   "quote": "The presence of any one indicator should alert clinicians to consider ARFID screening.",
+   "block": 95,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated",
+    "crohns",
+    "ulcerative-colitis"
+   ],
+   "sensitive": false,
+   "from": "A:c19"
+  },
+  {
+   "id": "c34",
+   "kind": "recommendation",
+   "statement": "The authors suggest that clinicians should be cautious in diagnosing ARFID in patients with a clinical diagnosis of IBD.",
+   "quote": "Therefore, clinicians should be cautious in diagnosing ARFID in patients with a clinical diagnosis of IBD.",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c17"
+  },
+  {
+   "id": "c35",
+   "kind": "recommendation",
+   "statement": "The authors suggest that more research is needed on the etiological and mechanistic relationships between IBD symptoms and ARFID symptoms.",
+   "quote": "More research is certainly needed to examine the etiological and mechanistic relationships between IBD symptoms and ARFID symptoms [36].",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c20"
+  },
+  {
+   "id": "c36",
+   "kind": "recommendation",
+   "statement": "The authors suggest that improving food knowledge and skills may be a valuable counselling strategy for preventing ARFID in patients with IBD.",
+   "quote": "This finding suggested that improving food knowledge and skills may be a valuable counselling strategy for preventing ARFID in patients with IBD.",
+   "block": 95,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "B:c18"
+  },
+  {
+   "id": "c37",
+   "kind": "recommendation",
+   "statement": "The authors suggest that using the NIAS and food literacy tools in clinical practice may help identify restrictive dietary thoughts or behaviours in patients with IBD, especially those with active symptoms and inflammation.",
+   "quote": "The use of NIAS and food literacy tools in clinical practice may help identify restrictive dietary thoughts or behaviours, especially in patients who exhibit active symptoms and inflammation",
+   "block": 95,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c38",
+   "kind": "limitation",
+   "statement": "The NIAS and FLEQ-Ch scores were self-reported and not corroborated with clinician assessment.",
+   "quote": "NIAS and FLEQ-Ch scores were assessed using a self-report measure and were not corroborated with clinician assessment.",
+   "block": 96,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c19"
+  },
+  {
+   "id": "c39",
+   "kind": "limitation",
+   "statement": "The NIAS was developed and validated in healthy people and was not validated in patients with IBD.",
+   "quote": "NIAS was developed and validated in healthy patients but was not validated in patients with IBD.",
+   "block": 96,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c19"
+  },
+  {
+   "id": "c40",
+   "kind": "limitation",
+   "statement": "Some NIAS items relate to dyspepsia symptoms that overlap with gastrointestinal disorders and may give false positives, so disordered eating in these patients with IBD might have been overinflated.",
+   "quote": "their use in patients with gastrointestinal disorders may result in false positives, which need to be further evaluated in the future. As a consequence, the disordered eating behaviour of patients with IBD might have been overinflated in this study.",
+   "block": 96,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "B:c20 A:c22"
+  },
+  {
+   "id": "c41",
+   "kind": "limitation",
+   "statement": "Because the sample was predominantly Chinese, the findings may not apply to other demographic groups.",
+   "quote": "Lastly, because our sample was predominantly Chinese, the findings may not be applicable to other demographic groups.",
+   "block": 96,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c20"
+  },
+  {
+   "id": "c42",
+   "kind": "cited",
+   "statement": "Werlang et al. reported an overall ARFID prevalence of 10.2% in patients with IBD (n = 98), higher in Crohn's disease than in ulcerative colitis.",
+   "quote": "Werlang et al. [17] found that the overall prevalence of ARFID was 10.2% in patients with IBD (n = 98), and the prevalence of ARFID was higher in CD than in UC.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated",
+    "crohns",
+    "ulcerative-colitis"
+   ],
+   "sensitive": false,
+   "cites": "Werlang ME, Sim LA, Lebow JR, Lacy BE. Assessing for eating disorders: a primer for gastroenterologists. Am J Gastroenterol 2021;116:66-74",
+   "from": "A:c24 B:c21"
+  },
+  {
+   "id": "c43",
+   "kind": "cited",
+   "statement": "Harer et al. reported that 4 of 28 patients with ARFID (14%) were diagnosed with IBD.",
+   "quote": "Harer et al. [18] also found an increased prevalence of IBD in patients with ARFID, with 4 out of 28 patients (14%) being diagnosed with IBD.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "cites": "Harer KN, Jagielski CH, Riehl ME. 272 - Avoidant/restrictive food intake disorder among adult gastroenterology behavioral health patients: demographic and clinical characteristics. Gastroenterology 2021;156:S53",
+   "from": "A:c25 B:c22"
+  },
+  {
+   "id": "c44",
+   "kind": "cited",
+   "statement": "Another pilot study at a different centre is cited as finding a prevalence of 17% with the 24-point NIAS cut-off.",
+   "quote": "Another pilot study performed at a different centre found a prevalence of 17% while using the 24-point cut-off [35].",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "cites": "Yelencich E, Truong E, Widaman AM, et al. Avoidant restrictive food intake disorder prevalent among patients with inflammatory bowel disease. Clin Gastroenterol Hepatol 2022;20(6):1282-1289",
+   "from": "A:c26 B:c15"
+  }
+ ]
+}

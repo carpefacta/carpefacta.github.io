@@ -1,0 +1,1580 @@
+{
+ "paper": {
+  "pmcid": "PMC11969026",
+  "pmid": "39775778",
+  "doi": "10.1002/eat.24355",
+  "title": "Clinical Outcomes in a Large Sample of Youth and Adult Patients Receiving Virtual Evidence-Based Treatment for ARFID: A Naturalistic Study",
+  "year": 2025,
+  "journal": "Int J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "topics": [
+   "arfid"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The discussion says both youth and adults had reductions of approximately 20%-30% in anxiety or depression symptoms. The mean scores in Tables 3 and 4 give, from week 0 to week 35, about 31% (GAD-7) and 40% (PHQ-8) in youth and about 17% (GAD-7) and 16% (PHQ-8) in adults (percentages worked out from the printed means).",
+    "blocks": [
+     101,
+     75,
+     78,
+     95,
+     98
+    ]
+   },
+   {
+    "note": "The methods say measures for patients under thirteen are typically completed by caregivers. The measure descriptions say only the patient version was used, with caregivers told to help patients who could not complete it themselves.",
+    "blocks": [
+     18,
+     20,
+     50
+    ]
+   }
+  ],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "Equip Health, Inc.",
+  "conflicts": "All authors hold equity in Equip Health.",
+  "terms_used": "avoidant/restrictive food intake disorder (ARFID); DSM-5 named in the introduction as the manual that introduced it; diagnosis made by the treating therapist at intake, criteria used not stated",
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Youth patients (under 18) with ARFID receiving virtual FBT-ARFID or CBT-AR with a multidisciplinary team",
+   "n": "532",
+   "age": "mean 11.8 years (SD 3.5), range 3-17",
+   "sex": "252 (47%) cisgender girls, 255 (48%) cisgender boys, 2 transgender women, 7 transgender men, 16 nonbinary",
+   "country": "not stated",
+   "setting": "Equip Health, a single-site provider of nationwide virtual eating disorder treatment; treated August 14, 2023 to July 31, 2024",
+   "how_identified": "clinician diagnosis: ARFID determined by the treatment-team therapist at a comprehensive intake appointment"
+  },
+  {
+   "id": "g2",
+   "label": "Adult patients (18 and over) with ARFID receiving virtual treatment, primarily CBT-AR, with a multidisciplinary team",
+   "n": "251",
+   "age": "mean 24.9 years (SD 7.7), range 18-60",
+   "sex": "161 (64%) cisgender women, 55 (22%) cisgender men, 3 transgender women, 10 transgender men, 22 nonbinary",
+   "country": "not stated",
+   "setting": "Equip Health, a single-site provider of nationwide virtual eating disorder treatment; treated August 14, 2023 to July 31, 2024",
+   "how_identified": "clinician diagnosis: ARFID determined by the treatment-team therapist at a comprehensive intake appointment"
+  },
+  {
+   "id": "g3",
+   "label": "Youth patients on weight restoration",
+   "n": "295",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "Equip Health, a single-site provider of nationwide virtual eating disorder treatment; treated August 14, 2023 to July 31, 2024",
+   "how_identified": "g1 patients judged to need weight restoration; minimum target weight set by the dietitian"
+  },
+  {
+   "id": "g4",
+   "label": "Adult patients on weight restoration",
+   "n": "118",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "Equip Health, a single-site provider of nationwide virtual eating disorder treatment; treated August 14, 2023 to July 31, 2024",
+   "how_identified": "g2 patients judged to need weight restoration; minimum target weight set by the dietitian"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "The sample of 783 patients with ARFID was predominantly White (73%) and under the age of 18 (68%). About half of the youth were cisgender girls (47%) and half cisgender boys (48%); among adults 64% were cisgender women.",
+   "quote": "Patients were predominantly White (73%) and under the age of 18 (68%).",
+   "block": 57,
+   "more_blocks": [
+    13,
+    29,
+    30
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c11"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Roughly half (53%) of all patients required weight restoration at the start of treatment: 295 youth (56%) and 118 adults (47%).",
+   "quote": "Roughly half (53%) of all patients required weight restoration at the start of treatment.",
+   "block": 57,
+   "more_blocks": [
+    26,
+    42
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Required weight restoration",
+     "value": "56%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "admission",
+     "count": "295/532"
+    },
+    {
+     "measure": "Required weight restoration",
+     "value": "47%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "admission",
+     "count": "118/251"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c9"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "At admission, sixty-five percent of youth patients were under the 50th percentile for age-adjusted BMI, and 43% were at the 25th percentile or lower.",
+   "quote": "Sixty-five percent of youth patients were under the 50th percentile for age-adjusted BMI",
+   "block": 57,
+   "more_blocks": [
+    46,
+    47
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "25th BMI percentile or lower",
+     "value": "43%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "admission",
+     "count": "204"
+    },
+    {
+     "measure": "25th-50th BMI percentile",
+     "value": "22%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "admission",
+     "count": "104"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c2 B:c10"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "At admission, the median BMI of adult patients was 19.1 kg/m2 (25th to 75th percentile 17.5 to 23.9).",
+   "quote": "the median BMI across adults was 19.1 kg/m2.",
+   "block": 57,
+   "more_blocks": [
+    44
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Median BMI [25%, 75%]",
+     "value": "19.1 [17.5, 23.9]",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "admission"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c2 B:c10"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "The median time in treatment was 35 weeks for both youth and adults. The authors used this point as the treatment endpoint and also reported week 16.",
+   "quote": "The median time in treatment was 35 weeks for both age groups.",
+   "block": 57,
+   "more_blocks": [
+    53
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Median time in treatment",
+     "value": "35 weeks",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Median time in treatment",
+     "value": "35 weeks",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c9"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Youth and adult patients on weight restoration gained weight throughout treatment (b = 0.03, Bayesian range 0.02 to 0.03).",
+   "quote": "Both youth and adult patients on weight restoration gained weight throughout treatment (b = 0.03 [0.02, 0.03]).",
+   "block": 58,
+   "more_blocks": [
+    54
+   ],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "change over treatment time in the same cohort, no control group",
+   "result": [
+    {
+     "measure": "Weight, change over time (b)",
+     "value": "0.03",
+     "ci": "[0.02, 0.03]",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Youth patients on weight restoration started treatment at around 85% (84% to 86%) of their target weight and increased to 94% (93% to 96%) by week 35.",
+   "quote": "Youth patients on weight restoration started treatment around 85% [84%, 86%] of their target weight, and increased to 94% [93%, 96%] by week 35.",
+   "block": 58,
+   "more_blocks": [
+    63
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "week 0 versus week 35, no control group",
+   "result": [
+    {
+     "measure": "Percent of target weight",
+     "value": "85%",
+     "ci": "[84%, 86%]",
+     "p": null,
+     "group": "g3",
+     "time": "week 0"
+    },
+    {
+     "measure": "Percent of target weight",
+     "value": "92%",
+     "ci": "[91%, 93%]",
+     "p": null,
+     "group": "g3",
+     "time": "week 16"
+    },
+    {
+     "measure": "Percent of target weight",
+     "value": "94%",
+     "ci": "[93%, 96%]",
+     "p": null,
+     "group": "g3",
+     "time": "week 35"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c4 B:c1"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Adult patients on weight restoration started treatment at 85% (84% to 87%) of their target weight and reached 92% (90% to 94%) by week 35.",
+   "quote": "Adult patients on weight restoration started at 85% [84%, 87%] and reached 92% [90%, 94%] by week 35.",
+   "block": 58,
+   "more_blocks": [
+    83
+   ],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "week 0 versus week 35, no control group",
+   "result": [
+    {
+     "measure": "Percent of target weight",
+     "value": "85%",
+     "ci": "[84%, 87%]",
+     "p": null,
+     "group": "g4",
+     "time": "week 0"
+    },
+    {
+     "measure": "Percent of target weight",
+     "value": "91%",
+     "ci": "[89%, 92%]",
+     "p": null,
+     "group": "g4",
+     "time": "week 16"
+    },
+    {
+     "measure": "Percent of target weight",
+     "value": "92%",
+     "ci": "[90%, 94%]",
+     "p": null,
+     "group": "g4",
+     "time": "week 35"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c5 B:c2"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Youth and adult scores improved over time on all three PARDI-AR-Q subscales: sensory sensitivity (b = -0.25 [-0.33, -0.16]), lack of interest (b = -0.08 [-0.16, -0.00]) and fear of aversive consequences (b = -0.12 [-0.19, -0.04]).",
+   "quote": "Youth and adult patient scores improved on all PARDI-AR-Q subscales over time: (sensory sensitivity: b = -0.25 [-0.33, -0.16]; lack of interest: b = -0.08 [-0.16, -0.00]; fear of aversive consequences: b = -0.12 [-0.19, -0.04]).",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "change over treatment time in the same cohort, no control group",
+   "result": [
+    {
+     "measure": "PARDI-AR-Q sensory sensitivity, change over time (b)",
+     "value": "-0.25",
+     "ci": "[-0.33, -0.16]",
+     "p": null
+    },
+    {
+     "measure": "PARDI-AR-Q lack of interest, change over time (b)",
+     "value": "-0.08",
+     "ci": "[-0.16, -0.00]",
+     "p": null
+    },
+    {
+     "measure": "PARDI-AR-Q fear of aversive consequences, change over time (b)",
+     "value": "-0.12",
+     "ci": "[-0.19, -0.04]",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c4"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Estimated mean PARDI-AR-Q sensory-based avoidance score went from 3.59 [3.37, 3.80] at admission to 2.70 [2.44, 2.98] at week 35 in youth, and from 3.64 [3.38, 3.89] to 2.64 [2.31, 2.96] in adults.",
+   "quote": "All youth patients | 3.59 [3.37, 3.80] | 2.89 [2.66, 3.12] | 2.70 [2.44, 2.98]",
+   "block": 65,
+   "more_blocks": [
+    85,
+    62,
+    82
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "week 0 versus week 35, no control group",
+   "result": [
+    {
+     "measure": "PARDI-AR-Q sensory-based avoidance subscale, mean",
+     "value": "3.59",
+     "ci": "[3.37, 3.80]",
+     "p": null,
+     "group": "g1",
+     "time": "week 0"
+    },
+    {
+     "measure": "PARDI-AR-Q sensory-based avoidance subscale, mean",
+     "value": "2.89",
+     "ci": "[2.66, 3.12]",
+     "p": null,
+     "group": "g1",
+     "time": "week 16"
+    },
+    {
+     "measure": "PARDI-AR-Q sensory-based avoidance subscale, mean",
+     "value": "2.70",
+     "ci": "[2.44, 2.98]",
+     "p": null,
+     "group": "g1",
+     "time": "week 35"
+    },
+    {
+     "measure": "PARDI-AR-Q sensory-based avoidance subscale, mean",
+     "value": "3.64",
+     "ci": "[3.38, 3.89]",
+     "p": null,
+     "group": "g2",
+     "time": "week 0"
+    },
+    {
+     "measure": "PARDI-AR-Q sensory-based avoidance subscale, mean",
+     "value": "2.85",
+     "ci": "[2.56, 3.11]",
+     "p": null,
+     "group": "g2",
+     "time": "week 16"
+    },
+    {
+     "measure": "PARDI-AR-Q sensory-based avoidance subscale, mean",
+     "value": "2.64",
+     "ci": "[2.31, 2.96]",
+     "p": null,
+     "group": "g2",
+     "time": "week 35"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 A:c8"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Estimated mean PARDI-AR-Q lack of interest score went from 2.92 [2.74, 3.11] at admission to 2.63 [2.38, 2.88] at week 35 in youth, and from 3.67 [3.45, 3.87] to 2.86 [2.56, 3.16] in adults.",
+   "quote": "All youth patients | 2.92 [2.74, 3.11] | 2.69 [2.48, 2.90] | 2.63 [2.38, 2.88]",
+   "block": 68,
+   "more_blocks": [
+    88,
+    62,
+    82
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "week 0 versus week 35, no control group",
+   "result": [
+    {
+     "measure": "PARDI-AR-Q lack of interest subscale, mean",
+     "value": "2.92",
+     "ci": "[2.74, 3.11]",
+     "p": null,
+     "group": "g1",
+     "time": "week 0"
+    },
+    {
+     "measure": "PARDI-AR-Q lack of interest subscale, mean",
+     "value": "2.69",
+     "ci": "[2.48, 2.90]",
+     "p": null,
+     "group": "g1",
+     "time": "week 16"
+    },
+    {
+     "measure": "PARDI-AR-Q lack of interest subscale, mean",
+     "value": "2.63",
+     "ci": "[2.38, 2.88]",
+     "p": null,
+     "group": "g1",
+     "time": "week 35"
+    },
+    {
+     "measure": "PARDI-AR-Q lack of interest subscale, mean",
+     "value": "3.67",
+     "ci": "[3.45, 3.87]",
+     "p": null,
+     "group": "g2",
+     "time": "week 0"
+    },
+    {
+     "measure": "PARDI-AR-Q lack of interest subscale, mean",
+     "value": "3.03",
+     "ci": "[2.78, 3.28]",
+     "p": null,
+     "group": "g2",
+     "time": "week 16"
+    },
+    {
+     "measure": "PARDI-AR-Q lack of interest subscale, mean",
+     "value": "2.86",
+     "ci": "[2.56, 3.16]",
+     "p": null,
+     "group": "g2",
+     "time": "week 35"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 A:c8"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Estimated mean PARDI-AR-Q fear of aversive consequences score went from 1.76 [1.56, 1.98] at admission to 1.34 [1.09, 1.59] at week 35 in youth, and from 2.26 [2.02, 2.51] to 1.66 [1.37, 1.96] in adults.",
+   "quote": "All youth patients | 1.76 [1.56, 1.98] | 1.43 [1.22, 1.64] | 1.34 [1.09, 1.59]",
+   "block": 71,
+   "more_blocks": [
+    91,
+    62,
+    82
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "week 0 versus week 35, no control group",
+   "result": [
+    {
+     "measure": "PARDI-AR-Q fear of aversive consequences subscale, mean",
+     "value": "1.76",
+     "ci": "[1.56, 1.98]",
+     "p": null,
+     "group": "g1",
+     "time": "week 0"
+    },
+    {
+     "measure": "PARDI-AR-Q fear of aversive consequences subscale, mean",
+     "value": "1.43",
+     "ci": "[1.22, 1.64]",
+     "p": null,
+     "group": "g1",
+     "time": "week 16"
+    },
+    {
+     "measure": "PARDI-AR-Q fear of aversive consequences subscale, mean",
+     "value": "1.34",
+     "ci": "[1.09, 1.59]",
+     "p": null,
+     "group": "g1",
+     "time": "week 35"
+    },
+    {
+     "measure": "PARDI-AR-Q fear of aversive consequences subscale, mean",
+     "value": "2.26",
+     "ci": "[2.02, 2.51]",
+     "p": null,
+     "group": "g2",
+     "time": "week 0"
+    },
+    {
+     "measure": "PARDI-AR-Q fear of aversive consequences subscale, mean",
+     "value": "1.79",
+     "ci": "[1.53, 2.04]",
+     "p": null,
+     "group": "g2",
+     "time": "week 16"
+    },
+    {
+     "measure": "PARDI-AR-Q fear of aversive consequences subscale, mean",
+     "value": "1.66",
+     "ci": "[1.37, 1.96]",
+     "p": null,
+     "group": "g2",
+     "time": "week 35"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 A:c8"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "Similar trends on the PARDI-AR-Q subscales were seen when the analysis was restricted to patients who scored above 0 on that subscale at baseline.",
+   "quote": "Similar trends are seen when restricted to only those patients with scores > 0 at baseline at each of the subscales.",
+   "block": 59,
+   "more_blocks": [
+    66,
+    69,
+    72,
+    86,
+    89,
+    92
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "patients scoring above 0 on the subscale at baseline, change over time",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c5"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Scores on the abbreviated Food Neophobia Scale improved over time in both youth and adults (b = -0.64 [-0.89, -0.37]).",
+   "quote": "Scores on the abbreviated FNS also improved reliably over time in both youth and adults (b = -0.64 [-0.89, -0.37]).",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "change over treatment time in the same cohort, no control group",
+   "result": [
+    {
+     "measure": "Abbreviated FNS, change over time (b)",
+     "value": "-0.64",
+     "ci": "[-0.89, -0.37]",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c6"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Estimated mean modified Food Neophobia Scale score went from 35.6 [34.8, 36.5] at admission to 33.4 [32.3, 34.4] at week 35 in youth, and from 35.1 [34.1, 36.0] to 31.9 [30.6, 33.1] in adults.",
+   "quote": "Modified Food Neophobia Scale (FNS) | 35.6 [34.8, 36.5] | 33.8 [32.9, 34.8] | 33.4 [32.3, 34.4]",
+   "block": 73,
+   "more_blocks": [
+    93,
+    62,
+    82
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "week 0 versus week 35, no control group",
+   "result": [
+    {
+     "measure": "Modified FNS, mean",
+     "value": "35.6",
+     "ci": "[34.8, 36.5]",
+     "p": null,
+     "group": "g1",
+     "time": "week 0"
+    },
+    {
+     "measure": "Modified FNS, mean",
+     "value": "33.8",
+     "ci": "[32.9, 34.8]",
+     "p": null,
+     "group": "g1",
+     "time": "week 16"
+    },
+    {
+     "measure": "Modified FNS, mean",
+     "value": "33.4",
+     "ci": "[32.3, 34.4]",
+     "p": null,
+     "group": "g1",
+     "time": "week 35"
+    },
+    {
+     "measure": "Modified FNS, mean",
+     "value": "35.1",
+     "ci": "[34.1, 36.0]",
+     "p": null,
+     "group": "g2",
+     "time": "week 0"
+    },
+    {
+     "measure": "Modified FNS, mean",
+     "value": "32.5",
+     "ci": "[31.4, 33.6]",
+     "p": null,
+     "group": "g2",
+     "time": "week 16"
+    },
+    {
+     "measure": "Modified FNS, mean",
+     "value": "31.9",
+     "ci": "[30.6, 33.1]",
+     "p": null,
+     "group": "g2",
+     "time": "week 35"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "The improvement in food neophobia scores was more modest than in the earlier CBT-AR studies by Thomas and colleagues, particularly among youth: 6% in youth and 9% in adults here, against 17% (youth) and 12% (adults) there.",
+   "quote": "While Thomas and colleagues noted reductions of 17% (youth) and 12% (adults), here, a 6% improvement in youth and 9% improvement was observed in adults.",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "CBT-AR feasibility studies by Thomas and colleagues (2020, 2021)",
+   "result": [
+    {
+     "measure": "Food neophobia score improvement",
+     "value": "6%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Food neophobia score improvement",
+     "value": "9%",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c15"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Anxiety scores (GAD-7) improved over time in both youth and adults (b = -0.71 [-0.95, -0.48]).",
+   "quote": "Both GAD-7 scores (b = -0.71 [-0.95, -0.48]) and PHQ-8 scores (b = -0.86 [-1.07, -0.64]) improved reliably over time in both youth and adults.",
+   "block": 100,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "change over treatment time in the same cohort, no control group",
+   "result": [
+    {
+     "measure": "GAD-7, change over time (b)",
+     "value": "-0.71",
+     "ci": "[-0.95, -0.48]",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c7"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Depression scores (PHQ-8) improved over time in both youth and adults (b = -0.86 [-1.07, -0.64]).",
+   "quote": "Both GAD-7 scores (b = -0.71 [-0.95, -0.48]) and PHQ-8 scores (b = -0.86 [-1.07, -0.64]) improved reliably over time in both youth and adults.",
+   "block": 100,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "change over treatment time in the same cohort, no control group",
+   "result": [
+    {
+     "measure": "PHQ-8, change over time (b)",
+     "value": "-0.86",
+     "ci": "[-1.07, -0.64]",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c7"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Estimated mean GAD-7 anxiety score went from 8.36 [7.70, 8.98] at admission to 5.79 [5.03, 6.55] at week 35 in youth, and from 10.2 [9.47, 10.9] to 8.49 [7.55, 9.41] in adults.",
+   "quote": "All youth patients | 8.36 [7.70, 8.98] | 6.33 [5.68, 6.98] | 5.79 [5.03, 6.55]",
+   "block": 75,
+   "more_blocks": [
+    95,
+    62,
+    82,
+    74,
+    94
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "week 0 versus week 35, no control group",
+   "result": [
+    {
+     "measure": "GAD-7, mean, all patients",
+     "value": "8.36",
+     "ci": "[7.70, 8.98]",
+     "p": null,
+     "group": "g1",
+     "time": "week 0"
+    },
+    {
+     "measure": "GAD-7, mean, all patients",
+     "value": "6.33",
+     "ci": "[5.68, 6.98]",
+     "p": null,
+     "group": "g1",
+     "time": "week 16"
+    },
+    {
+     "measure": "GAD-7, mean, all patients",
+     "value": "5.79",
+     "ci": "[5.03, 6.55]",
+     "p": null,
+     "group": "g1",
+     "time": "week 35"
+    },
+    {
+     "measure": "GAD-7, mean, all patients",
+     "value": "10.2",
+     "ci": "[9.47, 10.9]",
+     "p": null,
+     "group": "g2",
+     "time": "week 0"
+    },
+    {
+     "measure": "GAD-7, mean, all patients",
+     "value": "8.85",
+     "ci": "[8.05, 9.63]",
+     "p": null,
+     "group": "g2",
+     "time": "week 16"
+    },
+    {
+     "measure": "GAD-7, mean, all patients",
+     "value": "8.49",
+     "ci": "[7.55, 9.41]",
+     "p": null,
+     "group": "g2",
+     "time": "week 35"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "Estimated mean PHQ-8 depression score went from 7.61 [6.97, 8.25] at admission to 4.55 [3.80, 5.30] at week 35 in youth, and from 10.5 [9.75, 11.3] to 8.84 [7.92, 9.73] in adults.",
+   "quote": "All youth patients | 7.61 [6.97, 8.25] | 5.20 [4.53, 5.85] | 4.55 [3.80, 5.30]",
+   "block": 78,
+   "more_blocks": [
+    98,
+    62,
+    82,
+    77,
+    97
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "week 0 versus week 35, no control group",
+   "result": [
+    {
+     "measure": "PHQ-8, mean, all patients",
+     "value": "7.61",
+     "ci": "[6.97, 8.25]",
+     "p": null,
+     "group": "g1",
+     "time": "week 0"
+    },
+    {
+     "measure": "PHQ-8, mean, all patients",
+     "value": "5.20",
+     "ci": "[4.53, 5.85]",
+     "p": null,
+     "group": "g1",
+     "time": "week 16"
+    },
+    {
+     "measure": "PHQ-8, mean, all patients",
+     "value": "4.55",
+     "ci": "[3.80, 5.30]",
+     "p": null,
+     "group": "g1",
+     "time": "week 35"
+    },
+    {
+     "measure": "PHQ-8, mean, all patients",
+     "value": "10.5",
+     "ci": "[9.75, 11.3]",
+     "p": null,
+     "group": "g2",
+     "time": "week 0"
+    },
+    {
+     "measure": "PHQ-8, mean, all patients",
+     "value": "9.19",
+     "ci": "[8.40, 9.98]",
+     "p": null,
+     "group": "g2",
+     "time": "week 16"
+    },
+    {
+     "measure": "PHQ-8, mean, all patients",
+     "value": "8.84",
+     "ci": "[7.92, 9.73]",
+     "p": null,
+     "group": "g2",
+     "time": "week 35"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "Among patients who started treatment with anxiety scores in the clinically significant range (10 or more), the improvement in GAD-7 over time was larger (b = -1.78 [-2.29, -1.25]).",
+   "quote": "When restricted to only those patients who started treatment with scores ≥ 10 (scores indicating the presence of clinically significant symptoms), larger improvements are found in GAD-7 (b = -1.78 [-2.29, -1.25]) and PHQ-8 (b = -2.15 [-2.67, -1.64]) scores over time.",
+   "block": 100,
+   "more_blocks": [
+    76,
+    96
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "all patients (larger change among those scoring 10 or more at admission), no control group",
+   "result": [
+    {
+     "measure": "GAD-7, change over time (b), patients scoring 10 or more at admission",
+     "value": "-1.78",
+     "ci": "[-2.29, -1.25]",
+     "p": null
+    },
+    {
+     "measure": "GAD-7, mean, patients scoring 10 or more at admission",
+     "value": "14.9",
+     "ci": "[14.1, 15.6]",
+     "p": null,
+     "group": "g1",
+     "time": "week 0"
+    },
+    {
+     "measure": "GAD-7, mean, patients scoring 10 or more at admission",
+     "value": "9.94",
+     "ci": "[8.58, 11.31]",
+     "p": null,
+     "group": "g1",
+     "time": "week 16"
+    },
+    {
+     "measure": "GAD-7, mean, patients scoring 10 or more at admission",
+     "value": "8.54",
+     "ci": "[6.83, 10.3]",
+     "p": null,
+     "group": "g1",
+     "time": "week 35"
+    },
+    {
+     "measure": "GAD-7, mean, patients scoring 10 or more at admission",
+     "value": "15.6",
+     "ci": "[14.9, 16.3]",
+     "p": null,
+     "group": "g2",
+     "time": "week 0"
+    },
+    {
+     "measure": "GAD-7, mean, patients scoring 10 or more at admission",
+     "value": "12.5",
+     "ci": "[11.2, 13.9]",
+     "p": null,
+     "group": "g2",
+     "time": "week 16"
+    },
+    {
+     "measure": "GAD-7, mean, patients scoring 10 or more at admission",
+     "value": "11.7",
+     "ci": "[9.96, 13.4]",
+     "p": null,
+     "group": "g2",
+     "time": "week 35"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c8"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "Among patients who started treatment with depression scores in the clinically significant range (10 or more), the improvement in PHQ-8 over time was larger (b = -2.15 [-2.67, -1.64]).",
+   "quote": "When restricted to only those patients who started treatment with scores ≥ 10 (scores indicating the presence of clinically significant symptoms), larger improvements are found in GAD-7 (b = -1.78 [-2.29, -1.25]) and PHQ-8 (b = -2.15 [-2.67, -1.64]) scores over time.",
+   "block": 100,
+   "more_blocks": [
+    79,
+    99
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "all patients (larger change among those scoring 10 or more at admission), no control group",
+   "result": [
+    {
+     "measure": "PHQ-8, change over time (b), patients scoring 10 or more at admission",
+     "value": "-2.15",
+     "ci": "[-2.67, -1.64]",
+     "p": null
+    },
+    {
+     "measure": "PHQ-8, mean, patients scoring 10 or more at admission",
+     "value": "14.9",
+     "ci": "[14.0, 15.8]",
+     "p": null,
+     "group": "g1",
+     "time": "week 0"
+    },
+    {
+     "measure": "PHQ-8, mean, patients scoring 10 or more at admission",
+     "value": "8.79",
+     "ci": "[7.30, 10.4]",
+     "p": null,
+     "group": "g1",
+     "time": "week 16"
+    },
+    {
+     "measure": "PHQ-8, mean, patients scoring 10 or more at admission",
+     "value": "7.35",
+     "ci": "[5.60, 9.20]",
+     "p": null,
+     "group": "g1",
+     "time": "week 35"
+    },
+    {
+     "measure": "PHQ-8, mean, patients scoring 10 or more at admission",
+     "value": "15.7",
+     "ci": "[14.9, 16.4]",
+     "p": null,
+     "group": "g2",
+     "time": "week 0"
+    },
+    {
+     "measure": "PHQ-8, mean, patients scoring 10 or more at admission",
+     "value": "13.3",
+     "ci": "[12.0, 14.6]",
+     "p": null,
+     "group": "g2",
+     "time": "week 16"
+    },
+    {
+     "measure": "PHQ-8, mean, patients scoring 10 or more at admission",
+     "value": "12.8",
+     "ci": "[11.2, 14.3]",
+     "p": null,
+     "group": "g2",
+     "time": "week 35"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c8"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "In the discussion the authors put the reduction in anxiety or depression symptoms at approximately 20%-30% in both youth and adults, similar to earlier ARFID treatment studies.",
+   "quote": "both youth and adults saw reductions of approximately 20%-30% in anxiety or depression symptoms.",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "earlier ARFID treatment studies (Thomas et al. 2020, 2021)",
+   "result": [
+    {
+     "measure": "Reduction in anxiety or depression symptoms",
+     "value": "approximately 20%-30%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Reduction in anxiety or depression symptoms",
+     "value": "approximately 20%-30%",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c16"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "The analyses used complete cases; in a sensitivity analysis, two methods of imputation did not change the results or conclusions.",
+   "quote": "through sensitivity analysis, it was confirmed that two methods of imputation [...] do not change the results or conclusions.",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "complete-case analysis versus two imputation methods",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c24"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The authors state that, in the largest known sample of treatment-seeking youth and adults with ARFID, virtual evidence-based treatment led to meaningful reductions in ARFID symptoms and to improvements in anxiety and depression. The study was a pre-post single cohort without a comparison group.",
+   "quote": "findings indicate that virtual, evidence-based treatment led to meaningful reductions in ARFID symptoms, as well as improvements in anxiety and depression.",
+   "block": 101,
+   "more_blocks": [
+    13
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c12"
+  },
+  {
+   "id": "c26",
+   "kind": "interpretation",
+   "statement": "The authors describe their results as offering preliminary support for the effectiveness of FBT-ARFID and CBT-AR delivered virtually by a multidisciplinary care team.",
+   "quote": "offering preliminary support for the effectiveness of FBT-ARFID and CBT-AR delivered virtually by a multidisciplinary care team.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c13"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "Baseline PARDI-AR-Q subscale scores were higher, and score reductions greater, than in earlier CBT-AR feasibility studies. The authors say the effects on ARFID symptoms may be attributed to longer time in treatment and/or ongoing specialized multidisciplinary team support.",
+   "quote": "The effects on ARFID symptoms observed in this sample may be attributed to longer time in treatment and/or ongoing specialized multidisciplinary team support throughout their time in the program.",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "CBT-AR feasibility studies (Thomas et al. 2020, 2021)",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c14"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say the large difference in sample size from existing ARFID treatment outcome research likely also explains some of the differences in results.",
+   "quote": "The large difference in sample size relative to existing ARFID treatment outcome research likely also explains some of the differences.",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "existing ARFID treatment outcome research",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "Because about a third of youth were above the 50th percentile, the median adult BMI was in the \"normal\" range and only about half of patients required weight restoration, the authors suggest that weight status may not be the best way to reliably evaluate ARFID severity.",
+   "quote": "This suggests that weight status may not be the best to reliably evaluate ARFID severity as individuals with ARFID are less likely to demonstrate acute weight loss relative to other ED diagnoses",
+   "block": 104,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c17 B:c17",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors say many of the clinical outcomes appear relatively comparable to multidisciplinary treatment approaches in the literature, while noting that varying team set-ups make comparison across studies challenging.",
+   "quote": "many of the clinical outcomes found in the current study appear to be relatively comparable to multidisciplinary treatment approaches in the literature",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "multidisciplinary treatment approaches in the literature",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23"
+  },
+  {
+   "id": "c31",
+   "kind": "recommendation",
+   "statement": "The authors recommend that future research evaluate more rigorously how virtual treatment compares to in-person treatment.",
+   "quote": "To truly evaluate the effects of treatment delivered virtually, future research should evaluate more rigorously how virtual treatment compares to in-person treatment.",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c18"
+  },
+  {
+   "id": "c32",
+   "kind": "recommendation",
+   "statement": "The authors recommend using validated tools to capture change in ARFID symptoms, given that weight gain is not a target of treatment for many patients.",
+   "quote": "This underscores the importance of using validated tools to capture change in ARFID symptoms given that weight gain, for many, is not a target of treatment.",
+   "block": 104,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c33",
+   "kind": "limitation",
+   "statement": "The authors state that the design was non-randomized, though they say randomization would have been impractical because patients were assigned a modality based on age and clinical need.",
+   "quote": "First, this was a non-randomized design, though randomization of patients to different interventions would have been impractical as patients were assigned an appropriate modality based on age and clinical need.",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c19"
+  },
+  {
+   "id": "c34",
+   "kind": "limitation",
+   "statement": "The authors state that the study was not a comparison of CBT-AR and FBT-ARFID. Effectiveness was examined by age group and not by treatment type, because assignment was not random and patients occasionally switched.",
+   "quote": "Second, this was not a comparison of CBT-AR and FBT-ARFID, but a description of the patient's clinical presentation and treatment response.",
+   "block": 106,
+   "more_blocks": [
+    15
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c20"
+  },
+  {
+   "id": "c35",
+   "kind": "limitation",
+   "statement": "Patients' ARFID profiles were not categorized by which presentation was most prominent at the start of treatment, which the authors say may have diluted the effects on the PARDI-AR-Q subscale scores.",
+   "quote": "Third, patients' ARFID profiles were not categorized for analyses based on which ARFID presentations were most prominent at the start of treatment, which may have diluted the effects on the various PARDI-AR-Q subscale scores.",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c21"
+  },
+  {
+   "id": "c36",
+   "kind": "limitation",
+   "statement": "Patients were not required to end treatment with outside providers, and the authors say it is possible this affected some of the results for depression and anxiety.",
+   "quote": "Fourth, patients are not required to end treatment with outside providers therefore, it is possible this could impact some of the effects related to depression and anxiety.",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c22"
+  },
+  {
+   "id": "c37",
+   "kind": "limitation",
+   "statement": "The study did not evaluate the severity of the impact of ARFID with the PARDI-AR-Q severity subscale, because those data were not available at the time.",
+   "quote": "Finally, this study did not evaluate the severity of the impact of struggling with ARFID using the PARDI-AR-Q severity subscale.",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c23"
+  },
+  {
+   "id": "c38",
+   "kind": "limitation",
+   "statement": "The authors note that the PARDI-AR-Q has been validated in patients over age 13. This study used only the patient version, with caregivers told to help patients who could not complete it themselves.",
+   "quote": "In the current study, we only used the patient version but caregivers were instructed to help patients fill it out if they were unable to complete it themselves.",
+   "block": 20,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c24"
+  },
+  {
+   "id": "c39",
+   "kind": "cited",
+   "statement": "Studies of non-clinical samples report wide-ranging ARFID prevalence estimates, from 0.3% to 15.5% in youth and from 0.3% to 4.8% in adults.",
+   "quote": "Studies of non-clinical samples report wide-ranging prevalence estimates ranging from 0.3% to 15.5% in youth",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Sanchez-Cerezo et al. 2023, European Eating Disorders Review 31(2):226-246; Hay et al. 2017, Journal of Eating Disorders 5:21; D'Adamo et al. 2023, Research Square rs-3007049",
+   "from": "B:c25"
+  },
+  {
+   "id": "c40",
+   "kind": "cited",
+   "statement": "Small feasibility studies of CBT-AR in youth (N = 20) and adults (N = 15) with ARFID found significant improvement in ARFID symptoms, and in weight for underweight patients, over approximately 9 months.",
+   "quote": "Both ARFID symptoms and weight (for underweight patients) demonstrated significant improvement over the treatment period",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Thomas et al. 2020, International Journal of Eating Disorders 53(10):1636-1646; Thomas et al. 2021, Journal of Behavioral and Cognitive Therapy 31(1):47-55",
+   "from": "A:c18 B:c26"
+  },
+  {
+   "id": "c41",
+   "kind": "cited",
+   "statement": "In a case series of FBT-ARFID in three youth patients (ages 8, 9 and 11) with ARFID, all improved in weight and ARFID symptoms, though none achieved remission by the end of the study period.",
+   "quote": "all patients made improvements in weight and ARFID symptoms, though none of the three achieved remission by the end of the study period",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Lock et al. 2019a, International Journal of Eating Disorders 52(4):439-446",
+   "from": "new"
+  },
+  {
+   "id": "c42",
+   "kind": "cited",
+   "statement": "A small feasibility study (N = 28) comparing FBT-ARFID to usual care found it acceptable to families, with significant moderate to large improvements in weight and clinical symptoms for patients receiving FBT-ARFID.",
+   "quote": "demonstrated both acceptability for families and significant moderate to large improvements in weight and clinical symptoms for patients receiving FBT-ARFID",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Lock, Sadeh-Sharvit, and L'Insalata 2019b, International Journal of Eating Disorders 52(6):746-751",
+   "from": "new"
+  },
+  {
+   "id": "c43",
+   "kind": "cited",
+   "statement": "In a large community sample of adults (N = 47,705), 76% of those screening positive for ARFID were women.",
+   "quote": "In a large community sample of adults (N = 47,705), 76% of those screening positive for ARFID were women",
+   "block": 103,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "D'Adamo et al. 2023, Research Square rs-3007049",
+   "from": "A:c19"
+  },
+  {
+   "id": "c44",
+   "kind": "cited",
+   "statement": "In a clinical sample of adults with ARFID, 62% were women.",
+   "quote": "62% of a clinical sample of adults with ARFID were women",
+   "block": 103,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "MacDonald, Liebman, and Trottier 2024, Journal of Eating Disorders 12(1):15",
+   "from": "new"
+  },
+  {
+   "id": "c45",
+   "kind": "cited",
+   "statement": "In a community sample, only 11% of youth with ARFID were underweight.",
+   "quote": "showing only 11% of youth with ARFID in the community sample as underweight",
+   "block": 104,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Van Buuren et al. 2023, Journal of Eating Disorders 11(1):104",
+   "from": "new"
+  }
+ ]
+}

@@ -1,0 +1,1291 @@
+{
+ "paper": {
+  "pmcid": "PMC6593655",
+  "pmid": "30741442",
+  "doi": "10.1002/eat.23038",
+  "title": "Long-term follow-up study of low-weight avoidant restrictive food intake disorder compared with childhood-onset anorexia nervosa: Psychiatric and occupational outcome in 56 patients",
+  "year": "2019",
+  "journal": "Int J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "Lindhaga Foundation",
+  "conflicts": "not stated",
+  "terms_used": "low-weight avoidant/restrictive food intake disorder (ARFID), assigned retrospectively using DSM-5 criteria; childhood-onset anorexia nervosa (AN); EDNOS (eating disorder not otherwise specified); binge eating disorder",
+  "topics": [
+   "arfid",
+   "other-eating-disorder"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The methods give the mean age at start of treatment of the 56 participants as 11.0 years (range 6.8 to 12.9); the attrition paragraph gives their mean age as 11.6 years (range 6.8 to 12.9).",
+    "blocks": [
+     9,
+     39
+    ]
+   },
+   {
+    "note": "The share of AN-group eating disorder cases with a comorbid disorder is printed as \"Sixty-three (n = 5)\" with no percent sign; 5 of 8 is 62.5%.",
+    "blocks": [
+     33
+    ]
+   },
+   {
+    "note": "Dysthymia in the ARFID group is printed as 22% (n = 4), but 4 of 19 is 21%.",
+    "blocks": [
+     33
+    ]
+   },
+   {
+    "note": "The methods say descriptive statistics were used because of the small sample and subgroups, and the same paragraph says significance testing was done with t tests and chi-square tests.",
+    "blocks": [
+     13
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Childhood-onset anorexia nervosa (AN) group, followed up",
+   "n": "37",
+   "age": "at follow-up mean 28.4 years (range 18.9 to 42.2); treated before age 13",
+   "sex": "53 women and 3 men in the whole follow-up sample of 56",
+   "country": "Sweden",
+   "setting": "regional eating disorder service of Scania, southern Sweden; treated 1983 to 2007, followed up 2010 to 2013",
+   "how_identified": "clinical diagnosis of AN at treatment start (low-weight restrictive eating disorder)"
+  },
+  {
+   "id": "g2",
+   "label": "Low-weight ARFID group, followed up",
+   "n": "19",
+   "age": "at follow-up mean 25.5 years (range 19.4 to 40.7); treated before age 13",
+   "sex": "53 women and 3 men in the whole follow-up sample of 56",
+   "country": "Sweden",
+   "setting": "same service and period as g1",
+   "how_identified": "retrospective chart review using DSM-5 criteria; patients without weight- and shape-related psychopathology were reevaluated"
+  },
+  {
+   "id": "g3",
+   "label": "Reference sample of women from Scania matched for age (occupation data from national income register)",
+   "n": "41,000",
+   "age": "matched for age to participants",
+   "sex": "women",
+   "country": "Sweden",
+   "setting": "population register",
+   "how_identified": "national income register"
+  },
+  {
+   "id": "g4",
+   "label": "Originally treated patients who did not consent to follow-up",
+   "n": "46",
+   "age": "mean 11.3 years at treatment (range 5.6 to 12.9)",
+   "sex": "not stated",
+   "country": "Sweden",
+   "setting": "same service as g1",
+   "how_identified": "records"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Of 102 consecutive patients treated before age 13 for a restrictive low-weight eating disorder, 56 (53 women and 3 men) consented to follow-up; mean follow-up time was 15.9 years (range 7.2 to 29.3).",
+   "quote": "Fifty‐six patients, 53 women and 3 men, consented. The mean age at start of treatment was 11.0 years (range 6.8–12.9). Follow up took place during 2010–2013, with a mean follow up time of 15.9 years (range 7.2–29.3).",
+   "block": 9,
+   "more_blocks": [
+    5
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c1 A:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "At treatment start, 37 of the 56 patients were assigned a diagnosis of AN and 19 of ARFID; the ARFID diagnoses were assigned retrospectively.",
+   "quote": "At treatment start, 37 cases were assigned a diagnosis of AN and 19 of ARFID.",
+   "block": 15,
+   "more_blocks": [
+    5
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c2 A:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "At treatment start, mean percentage of expected body weight was 77.6% (SD 7.97) in the AN group and 78.2% (SD 5.17) in the low-weight ARFID group.",
+   "quote": "AN-group mean EBW% was 77.6% (range 64.8–91.1; SD 7.97), ARFID group mean EBW% was 78.2% (range 68.8–86.9; SD 5.17).",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [
+    {
+     "measure": "Percentage of expected body weight, mean (SD)",
+     "value": "77.6% (7.97)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "treatment start"
+    },
+    {
+     "measure": "Percentage of expected body weight, mean (SD)",
+     "value": "78.2% (5.17)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "treatment start"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "A:c13 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Mean follow-up time was 16.5 years (range 7.4 to 29.3) in the AN group and 14.6 years (range 7.2 to 28.5) in the ARFID group.",
+   "quote": "F-U time (years) | 16.5 | 6.46 | 7.4–29.3 | 14.6 | 5.5 | 7.2–28.5",
+   "block": 21,
+   "more_blocks": [
+    17,
+    18,
+    19
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [
+    {
+     "measure": "Follow-up time in years, mean (SD)",
+     "value": "16.5 (6.46)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Follow-up time in years, mean (SD)",
+     "value": "14.6 (5.5)",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "There were no deaths among the 56 patients at follow-up.",
+   "quote": "At follow‐up, there had been no deaths.",
+   "block": 16,
+   "more_blocks": [
+    5
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c3 A:c1"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "At follow-up in the AN group, 21.6% (n = 8) had a current eating disorder, 24.3% (n = 9) had another psychiatric diagnosis but no eating disorder, and 54.1% (n = 20) had no psychiatric diagnosis.",
+   "quote": "In the AN‐group, 21.6% (n = 8) had a current ED, 24.3% (n = 9) had another psychiatric diagnosis (but no ED), and 54.1% (n = 20) did not have any psychiatric diagnosis.",
+   "block": 24,
+   "more_blocks": [
+    26
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Current eating disorder",
+     "value": "21.6%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up",
+     "count": "8/37"
+    },
+    {
+     "measure": "Other psychiatric diagnosis, no eating disorder",
+     "value": "24.3%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up",
+     "count": "9/37"
+    },
+    {
+     "measure": "No psychiatric diagnosis",
+     "value": "54.1%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up",
+     "count": "20/37"
+    }
+   ],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c4 A:c2"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "At follow-up in the ARFID group, 26.3% (n = 5) had a current eating disorder, 26.3% (n = 5) had another psychiatric diagnosis, and 47.4% (n = 9) had no psychiatric diagnosis.",
+   "quote": "In the ARFID‐group, 26.3% (n = 5) had a current ED, 26.3% (n = 5) had another psychiatric diagnosis, and 47.4% (n = 9) had no psychiatric diagnosis (Table 2).",
+   "block": 24,
+   "more_blocks": [
+    26
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Current eating disorder",
+     "value": "26.3%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up",
+     "count": "5/19"
+    },
+    {
+     "measure": "Other psychiatric diagnosis",
+     "value": "26.3%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up",
+     "count": "5/19"
+    },
+    {
+     "measure": "No psychiatric diagnosis",
+     "value": "47.4%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up",
+     "count": "9/19"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c5 A:c3"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Of the 8 AN-group patients with a current eating disorder at follow-up, one had AN, six had EDNOS and one had binge eating disorder.",
+   "quote": "out of the current eating disorder (ED) cases (n = 8), one had AN, six patients had EDNOS (ED not otherwise specified), and one patient had binge ED.",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c6 A:c4"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "In the ARFID group, all five current eating disorder cases at follow-up met criteria for ARFID, with no cross-over to another eating disorder; only two of the five had retained low weight.",
+   "quote": "In the ARFID‐group there was no cross‐over to another ED, such that all five patients with a current ED were still suffering from ARFID, however only two had retained low weight.",
+   "block": 42,
+   "more_blocks": [
+    33
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c7 A:c4"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Among the 8 AN-group patients with a current eating disorder, 5 had a comorbid depression or dysthymia; among the 5 ARFID-group patients with a current eating disorder, 3 had a comorbid disorder (two dysthymia, one OCD).",
+   "quote": "(n = 5) had a co-morbid disorder—depression or dysthymia. [...] Sixty percent (n = 3) had a co-morbid disorder—two cases of dysthymia and one had OCD.",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c8"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Other psychiatric diagnoses at follow-up in the AN group were depression (8%, n = 3), dysthymia (24%, n = 9) and anxiety disorder (14%, n = 5).",
+   "quote": "Other psychiatric diagnoses were, in the AN‐group, depression (8%, n = 3), dysthymia (24%, n = 9), and anxiety disorder (14%, n = 5).",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c9 A:c5"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Other psychiatric diagnoses at follow-up in the ARFID group were depression (11%, n = 2), dysthymia (22%, n = 4), anxiety disorder (26%, n = 5) and obsessive compulsive disorder (5%, n = 1).",
+   "quote": "In the ARFID-group, other psychiatric diagnoses were depression (11%, n = 2), dysthymia (22%, n = 4), anxiety disorder (26%, n = 5), and obsessive compulsive disorder (5%, n = 1).",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c10 A:c5"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "One person in the ARFID group (5%) had an autism spectrum disorder at follow-up.",
+   "quote": "One person in the ARFID-group had an Autism Spectrum Disorder (5%, n = 1).",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c10 A:c5"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Mean BMI at follow-up was 21.5 kg/m2 (SD 2.61) in the AN group and 21.9 kg/m2 (SD 3.33) in the ARFID group.",
+   "quote": "Mean BMI for the AN‐group was 21.5 kg/m2 (range 17.4–28.0; SD 2.61) and for the ARFID‐group 21.9 kg/m2 (range 16.5–29.9; SD 3.33).",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [
+    {
+     "measure": "BMI, kg/m2, mean (SD)",
+     "value": "21.5 (2.61)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "BMI, kg/m2, mean (SD)",
+     "value": "21.9 (3.33)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "B:c11 A:c6"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Among patients with a current eating disorder at follow-up, mean BMI was 21.1 kg/m2 (SD 2.61) in the AN group (n = 8) and 22.7 kg/m2 (SD 5.12) in the ARFID group (n = 5).",
+   "quote": "Mean body mass index (BMI) for the eight ED-cases was 21.1 kg/m2 (range 17.4–26.2; SD 2.61). [...] In the ARFID-group, all current ED cases met criteria for ARFID (n = 5), with mean BMI 22.7 kg/m2 (range 16.5–29.9; SD 5.12).",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [
+    {
+     "measure": "BMI in current eating disorder cases, kg/m2, mean (SD)",
+     "value": "21.1 (2.61)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "BMI in current eating disorder cases, kg/m2, mean (SD)",
+     "value": "22.7 (5.12)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "B:c11"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "On the self-report Symptom Check-List 90, the mean index score at follow-up was 0.48 in the AN group and 0.45 in the ARFID group.",
+   "quote": "The Symptom Check‐List 90 average index mean score was 0.48 for the AN‐group (range 0.02–1.4; SD 0.42), and 0.45 for the ARFID‐group (range 0.02–1.4; SD 0.33).",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [
+    {
+     "measure": "SCL-90 average index, mean (SD)",
+     "value": "0.48 (0.42)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "SCL-90 average index, mean (SD)",
+     "value": "0.45 (0.33)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c12 A:c11"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "On the self-report Eating Disorder Examination-Questionnaire, the mean score at follow-up was 1.03 in the AN group and 1.5 in the ARFID group.",
+   "quote": "The Eating Disorder Examination‐Questionnaire mean score was 1.03 for the AN‐group (range 0.0–4.3; SD 1.17) and 1.5 for the ARFID‐group (range 0.0–3.2; SD 1.07).",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [
+    {
+     "measure": "EDE-Q, mean (SD)",
+     "value": "1.03 (1.17)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "EDE-Q, mean (SD)",
+     "value": "1.5 (1.07)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c13 A:c11"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "The mean Morgan-Russell total average score at follow-up (12.0 is best functioning) was 9.97 in the AN group and 10.1 in the ARFID group.",
+   "quote": "For the Morgan‐Russell (M‐R) total average score, the AN‐group had a mean score of 9.97 (range 2.3–12.0; SD 2.41) and the ARFID‐group 10.1 (range 4.9–12.0; SD 1.90), where 12.0 represents the best functioning.",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [
+    {
+     "measure": "Morgan-Russell total average score, mean (SD)",
+     "value": "9.97 (2.41)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Morgan-Russell total average score, mean (SD)",
+     "value": "10.1 (1.90)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c14 A:c7"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "On the Morgan-Russell social functioning items (E 1-4), the mean score at follow-up was 10.1 in the AN group and 8.98 in the ARFID group.",
+   "quote": "Looking specifically at item E 1–4, which measures aspects of social functioning, the AN-group had a mean score of 10.1 (range 0–12; SD 3.04) and the ARFID-group 8.98 (range 1–12; SD 3.26).",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [
+    {
+     "measure": "Morgan-Russell social functioning, items E 1-4, mean (SD)",
+     "value": "10.1 (3.04)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Morgan-Russell social functioning, items E 1-4, mean (SD)",
+     "value": "8.98 (3.26)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c14 A:c7"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "In the subgroup with no psychiatric diagnosis at follow-up the Morgan-Russell total score was 11.44 (AN) and 11.36 (ARFID); in the subgroup with a current eating disorder it was 6.72 (AN) and 8.74 (ARFID).",
+   "quote": "Looking at the subgroup with no psychiatric diagnosis, the AN‐group had a M‐R total average score of 11.44 (range 8.9–12.0; SD 0.77), and the ARFID‐group 11.36 (range 10.2–12.0; SD 0.67). In the subgroup with current ED, the AN‐group had an average M‐R score of 6.72 (range 2.3–9.7; SD 2.78) and the ARFID‐group 8.74 (range 4.9–12.0; SD 2.67).",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group, by follow-up diagnosis subgroup",
+   "result": [
+    {
+     "measure": "Morgan-Russell total, subgroup with no psychiatric diagnosis, mean (SD)",
+     "value": "11.44 (0.77)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Morgan-Russell total, subgroup with no psychiatric diagnosis, mean (SD)",
+     "value": "11.36 (0.67)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Morgan-Russell total, subgroup with a current eating disorder, mean (SD)",
+     "value": "6.72 (2.78)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Morgan-Russell total, subgroup with a current eating disorder, mean (SD)",
+     "value": "8.74 (2.67)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c15 A:c8"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "Morgan-Russell social functioning scores (items E 1-4) at follow-up were 11.75 (AN) and 10.44 (ARFID) in patients with no psychiatric diagnosis, and 6.13 (AN) and 8.2 (ARFID) in patients with a current eating disorder.",
+   "quote": "Social functioning, item E 1–4, for the subgroup with no psychiatric diagnosis was for the AN-group 11.75 (range 10–12; SD 0.54) and 10.44 (range 7–12; SD 2.01) for the ARFID-group.",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group, by follow-up diagnosis subgroup",
+   "result": [
+    {
+     "measure": "Social functioning E 1-4, no psychiatric diagnosis, mean (SD)",
+     "value": "11.75 (0.54)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Social functioning E 1-4, no psychiatric diagnosis, mean (SD)",
+     "value": "10.44 (2.01)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Social functioning E 1-4, current eating disorder, mean (SD)",
+     "value": "6.13 (3.37)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Social functioning E 1-4, current eating disorder, mean (SD)",
+     "value": "8.2 (4.75)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "The occupational level at follow-up (employment or developmentally appropriate activity) was 95% in the AN group and 84% in the ARFID group, compared with 91% in an age-matched reference sample of women from the same region.",
+   "quote": "In the reference sample, the occupational level was 91%. [...] In the AN‐group, the occupational level was 95%, and in the ARFID‐group 84%.",
+   "block": 37,
+   "more_blocks": [
+    12,
+    28
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g3"
+   ],
+   "comparison": "reference sample of women from Scania",
+   "result": [
+    {
+     "measure": "Occupational level",
+     "value": "95%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Occupational level",
+     "value": "84%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Occupational level",
+     "value": "91%",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c16 A:c9"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "Occupational level was 100% in both groups among those with no psychiatric diagnosis at follow-up; with a current eating disorder it was 87% (AN) and 80% (ARFID); with another psychiatric diagnosis but no eating disorder it was 89% (AN) and 60% (ARFID).",
+   "quote": "For the subgroup with no psychiatric diagnosis at follow‐up, both the AN‐group and ARFID‐group showed 100% occupational levels. For the subgroup with a current ED, the AN‐group had an occupational level of 87%, the ARFID‐group 80%.",
+   "block": 37,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group, by follow-up diagnosis subgroup",
+   "result": [
+    {
+     "measure": "Occupational level, no psychiatric diagnosis",
+     "value": "100%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Occupational level, no psychiatric diagnosis",
+     "value": "100%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Occupational level, current eating disorder",
+     "value": "87%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Occupational level, current eating disorder",
+     "value": "80%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Occupational level, other psychiatric diagnosis",
+     "value": "89%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "follow-up"
+    },
+    {
+     "measure": "Occupational level, other psychiatric diagnosis",
+     "value": "60%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "follow-up"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c17 A:c10"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "No statistically significant differences were found between the AN and ARFID groups in diagnosis, BMI, psychological self-rating scales, Morgan-Russell Outcome Assessment Schedule or occupational functioning.",
+   "quote": "No statistically significant differences could be found between the AN‐ and ARFID‐group regarding diagnosis, BMI, psychological self‐rating scales, Morgan‐Russell Outcome Assessment Schedule or occupational functioning.",
+   "block": 38,
+   "more_blocks": [
+    13
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [
+    {
+     "measure": "Group differences (t test, chi-square)",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "p_note": "reported as not statistically significant; exact p-values not given"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c18 A:c12"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "Forty-six of the 102 originally treated patients (45%) did not consent to follow-up. Mean percentage of expected body weight was 78% in participants and 80.0% in non-participants, and mean age was 11.6 and 11.3 years.",
+   "quote": "Forty‐six persons (45%) did not consent to the study. Participant mean EBW% was 78% (range 64.8–91.1; SD 7.1) and mean age was 11.6 years (range 6.8–12.9; SD 1.3). Nonparticipant mean EBW% was 80.0% (range 56.9–90.0; SD 7.95)",
+   "block": 39,
+   "more_blocks": [
+    9
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g4"
+   ],
+   "comparison": "participants versus non-participants",
+   "result": [
+    {
+     "measure": "Percentage of expected body weight, participants, mean (SD)",
+     "value": "78% (7.1)",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Percentage of expected body weight, non-participants, mean (SD)",
+     "value": "80.0% (7.95)",
+     "ci": null,
+     "p": null,
+     "group": "g4"
+    },
+    {
+     "measure": "Age in years, participants, mean (SD)",
+     "value": "11.6 (1.3)",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Age in years, non-participants, mean (SD)",
+     "value": "11.3 (1.71)",
+     "ci": null,
+     "p": null,
+     "group": "g4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "B:c19 A:c14"
+  },
+  {
+   "id": "c26",
+   "kind": "interpretation",
+   "statement": "The authors say the overall and consistent pattern for the ARFID group is similarity with the outcome of the AN group, and that those with no eating disorder or other psychiatric diagnosis at follow-up functioned well socially and occupationally.",
+   "quote": "For the ARFID‐group, the overall and consistent pattern in the results lies in the similarity with the outcome of the AN‐group. As in the AN‐group, those who at follow‐up had no ED or other psychiatric diagnosis, functioned well socially and occupationally.",
+   "block": 41,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c20"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "The authors say the results indicate that low-weight ARFID may have a similar long-term outcome to that of childhood-onset AN.",
+   "quote": "The results indicate that low‐weight ARFID may have a similar long‐term outcome to that of childhood‐onset AN.",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c24 A:c15"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say this study indicates the possibility of a higher symptomatic stability for ARFID than for AN, since all ARFID-group eating disorder cases at follow-up still had ARFID while the AN group showed heterogeneity.",
+   "quote": "This study indicates the possibility of a higher symptomatic stability for ARFID than for AN.",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "AN group versus ARFID group",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c21 A:c16"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors say that all eating disorder cases in the ARFID group having ARFID at follow-up possibly indicates symptomatic stability.",
+   "quote": "In the ARFID-group, all ED-cases at follow up had ARFID, possibly indicating symptomatic stability.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c21"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors say the low-weight ARFID group had a poorer overall outcome than in a recent ARFID outcome study (Nakai et al., 2017), perhaps because of the lower age at treatment start in this study.",
+   "quote": "Compared to a recent ARFID outcome study (Nakai et al., 2017), our low‐weight ARFID‐group had a poorer overall outcome, perhaps due to the lower age at treatment start in our study.",
+   "block": 41,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "Nakai et al. 2017 ARFID outcome study",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c22 A:c17"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors say the AN group had a relatively high rate of eating disorder at follow-up compared with an 18-year follow-up study of adolescent-onset AN, but lower rates than a recent early-onset AN outcome study, with very similar rates of psychiatric comorbidity.",
+   "quote": "This study shows a relatively high rate of ED at follow up compared to an 18‐year follow‐up study of adolescent‐onset AN (Wentz, Gillberg, Anckarsäter, Gillberg, & Råstam, 2009). Compared to a recent outcome study of early‐onset AN (Herpertz‐Dahlman et al., 2018), our study had lower rates of ED at follow up but very similar rates of psychiatric comorbidity.",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "other published AN follow-up studies",
+   "result": [],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c23"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say the more than half of the AN group who had no eating disorder or other psychiatric diagnosis at follow-up appear to function well both socially and occupationally.",
+   "quote": "those who appear to recover from their ED, presenting without ED or any other psychiatric diagnosis (more than half), appear to function well both socially and occupationally",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c33",
+   "kind": "recommendation",
+   "statement": "The authors recommend that low-weight ARFID be treated as seriously as childhood-onset AN.",
+   "quote": "Low‐weight ARFID should be treated as seriously as childhood onset AN.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c25 A:c18"
+  },
+  {
+   "id": "c34",
+   "kind": "recommendation",
+   "statement": "The authors suggest more research on the relationship between comorbidity and long-term outcome in ARFID and early-onset AN, and on predictors of illness maintenance and recovery.",
+   "quote": "More research should be directed toward examining the relationship between comorbidity and long‐term outcome in ARFID and early‐onset AN. Predictors of illness maintenance and recovery should also be explored.",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c26 A:c19"
+  },
+  {
+   "id": "c35",
+   "kind": "limitation",
+   "statement": "The authors state that the sample is a selected, low-weight group and that findings should be generalized with caution.",
+   "quote": "The study sample represents a selected, low‐weight group. One should be cautious to generalize these findings.",
+   "block": 43,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c27 A:c20"
+  },
+  {
+   "id": "c36",
+   "kind": "limitation",
+   "statement": "The authors state that all ARFID diagnoses were assigned retrospectively, with a higher risk of diagnostic uncertainty.",
+   "quote": "all ARFID‐diagnoses were assigned retrospectively, with higher risk of diagnostic uncertainty.",
+   "block": 43,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c28 A:c20"
+  },
+  {
+   "id": "c37",
+   "kind": "limitation",
+   "statement": "The authors state that only 55% of the 102 originally treated persons took part in follow-up, a considerable limitation of the representativeness of the study.",
+   "quote": "Only 55% of the total group of 102 persons originally in treatment participated in the follow up. This incurs a considerable limitation of the representativeness of the study.",
+   "block": 44,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c29 A:c21"
+  },
+  {
+   "id": "c38",
+   "kind": "limitation",
+   "statement": "The authors say they used descriptive statistics because of the small sample size and subgroups.",
+   "quote": "Descriptive statistics were used in this study, due to the small sample size and subgroups.",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c30"
+  },
+  {
+   "id": "c39",
+   "kind": "cited",
+   "statement": "In a study of an adult population, ARFID outcome over 7 years was reported as more favorable than anorexia nervosa outcome.",
+   "quote": "In a recent study of an adult population, ARFID outcome was compared to anorexia nervosa (AN) outcome over 7 years, which showed a more favorable outcome for ARFID (Nakai et al., 2017).",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "Nakai Y, Nin K, Noma S, Hamagaki S, Takagi R, Teramukai S, Wonderlich SA (2017). Clinical presentation and outcome of avoidant/restrictive food intake disorder in a Japanese sample. Eating Behaviors, 24, 49-53.",
+   "from": "B:c31 A:c22"
+  },
+  {
+   "id": "c40",
+   "kind": "cited",
+   "statement": "In a study of early-onset AN, good outcome was reported in only 41% of patients.",
+   "quote": "In a recent study of early‐onset AN, good outcome was seen in only 41% of the patients (Herpertz‐Dahlman et al., 2018).",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "Herpertz-Dahlmann B, Dempfle A, Egberts KM, Kappel V, Konrad K, Vloet JA, Bühren K (2018). Outcome of childhood anorexia nervosa - The results of a five- to ten-year follow-up study. International Journal of Eating Disorders, 51, 295-304.",
+   "from": "B:c32 A:c23"
+  },
+  {
+   "id": "c41",
+   "kind": "cited",
+   "statement": "In an earlier retrospective chart review of 102 consecutive patients with restrictive low-weight eating disorder treated before age 13, 43% presented with absence of weight- and shape-related psychopathology.",
+   "quote": "In a retrospective chart review based on 102 consecutive patients diagnosed with restrictive low-weight eating disorder (ED) and treated before the age of 13 at the regional ED service of Scania in southern Sweden from 1983 to 2007, 43% of the cases presented with absence of weight- and shape-related psychopathology (Wallin & Råstam, 2016).",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "Wallin U, Råstam M (2016). Childhood anorexia nervosa compared with low weight food intake disorder without weight and shape-related psychopathology: A retrospective study of 102 patients. European Eating Disorders Review, 24(4), 329-333.",
+   "from": "A:c24"
+  },
+  {
+   "id": "c42",
+   "kind": "cited",
+   "statement": "A review of six outcome studies concluded that early-onset anorexia nervosa does not differ much from adolescent-onset anorexia nervosa in intermediate-term outcome.",
+   "quote": "A review of six outcome studies, concluded that early-onset AN does not differ much from adolescent-onset AN in the intermediate term outcome (Hsu, 1996).",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "Hsu LKG (1996). Outcome of early onset anorexia nervosa: What do we know? Journal of Youth and Adolescence 25(4), 563-568.",
+   "from": "new"
+  }
+ ]
+}

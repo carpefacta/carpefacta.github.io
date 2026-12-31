@@ -1,0 +1,1782 @@
+{
+ "paper": {
+  "pmcid": "PMC11603679",
+  "pmid": "39609023",
+  "doi": "10.1136/bmjopen-2024-088129",
+  "title": "Incidence of avoidant/restrictive food intake disorder in children and adolescents across the UK and Ireland: a BPSU and CAPSS surveillance study",
+  "year": "2024",
+  "journal": "BMJ Open",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "Funded by the Former EMS (charity); fellowship support from Fundación Alicia Koplowitz and NIHR Applied Research Collaboration Northwest London / NIHR Imperial Biomedical Research Collaboration. The funding source had no role in study design, data collection, analysis, interpretation or writing.",
+  "conflicts": "not stated",
+  "terms_used": "avoidant/restrictive food intake disorder (ARFID), from a surveillance case definition based on modified DSM-5 criteria; also Feeding Disorder of Infancy and Early Childhood and Eating Disorder Not Otherwise Specified named as earlier diagnoses",
+  "topics": [
+   "arfid",
+   "autism",
+   "older-feeding-diagnosis"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "Methods give the three age groups as 5-9, 10-13 and 15-17 years; Results and Table 3 use 14-17 years.",
+    "blocks": [
+     21,
+     27,
+     63
+    ]
+   },
+   {
+    "note": "Results text gives the included cases as aged 5-18 years and the Table 3 title says 5-18, while the incidence calculation and Abstract use 5-17 years.",
+    "blocks": [
+     27,
+     59,
+     22
+    ]
+   },
+   {
+    "note": "Prepubertal cases are 44.1% in the Results text and 44.2% in Table 1.",
+    "blocks": [
+     27,
+     40
+    ]
+   },
+   {
+    "note": "Discharge to primary care at baseline is 18 cases (5.6%) in Results but 18 cases (5.4%) in the Discussion.",
+    "blocks": [
+     93,
+     103
+    ]
+   },
+   {
+    "note": "Input from another specialty is given as 94 cases (24.5%); 94 of 319 would be 29.5%.",
+    "blocks": [
+     93
+    ]
+   },
+   {
+    "note": "The follow-up plans listed at baseline (186 cases 58.3% etc.) are repeated word for word inside the follow-up management paragraph, followed by a different set of follow-up plans (95 cases 48.2% etc.).",
+    "blocks": [
+     93,
+     96
+    ]
+   },
+   {
+    "note": "The Discussion first says the lower incidence in the Republic of Ireland was probably due to a lower reporting pattern and might not be due to actual lower incidence; the limitations later say it may be due to an actual lower incidence or to a different reporting pattern.",
+    "blocks": [
+     100,
+     110
+    ]
+   },
+   {
+    "note": "LD is spelled out as learning disabilities in the Results text and as learning difficulties in the Table 4 note.",
+    "blocks": [
+     66,
+     92
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Children and adolescents with a newly diagnosed ARFID reported by consultant paediatricians or child and adolescent psychiatrists, 13-month surveillance",
+   "n": "319",
+   "age": "5-17 years (mean 11.2, SD 3.8)",
+   "sex": "145 female (45.5%), 174 male (54.5%), as reported by clinician",
+   "country": "UK and Republic of Ireland",
+   "setting": "secondary care (paediatric and child and adolescent mental health services)",
+   "how_identified": "clinician-reported; confirmed by the study team against an analytic case definition based on modified DSM-5 criteria"
+  },
+  {
+   "id": "g2",
+   "label": "Cases with 1-year follow-up data",
+   "n": "197",
+   "age": "not stated",
+   "sex": "109 male (55.3%), 88 female (44.7%)",
+   "country": "UK and Republic of Ireland",
+   "setting": "secondary care",
+   "how_identified": "clinician follow-up questionnaire 12 months after report"
+  },
+  {
+   "id": "g3",
+   "label": "Population of children aged 5-17 in the UK and Republic of Ireland (denominator for incidence)",
+   "n": "not stated",
+   "age": "5-17 years",
+   "sex": "not stated",
+   "country": "UK and Republic of Ireland",
+   "setting": "national population",
+   "how_identified": "Office of National Statistics and Central Statistics Office population data for 2021"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Of 917 potential ARFID cases reported over 13 months in the UK and Republic of Ireland (569 through the paediatric system and 348 through the child psychiatry system), 319 children and adolescents met the analytic case definition and were included.",
+   "quote": "A total of 917 potential cases of ARFID were reported (569 from BPSU and 348 from CAPSS) over 13 months. Of those, 319 CAs with ARFID aged 5–18 years",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "potential cases reported",
+     "value": "917",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "cases meeting the analytic case definition",
+     "value": "319",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c8"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The response rate to the monthly electronic reporting cards was 78.5% for the paediatric surveillance system (BPSU) and 47.5% for the child and adolescent psychiatry system (CAPSS).",
+   "quote": "The response rate to the monthly electronic reporting ecards was 78.5% for BPSU and 47.5% for CAPSS.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "response rate, BPSU",
+     "value": "78.5%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "response rate, CAPSS",
+     "value": "47.5%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c8"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "The 319 children and adolescents with newly diagnosed ARFID had a mean age of 11.2 years (SD 3.8); 45.5% were female and 71.2% were of white British ethnicity, as reported by clinicians.",
+   "quote": "(mean age=11.2 years; (SD=3.8; range 5.00–17.99); female=45.5%) living in the UK and ROI met the analytic case definition and were included. Only four duplicates between both surveillance units were identified. Most cases were of white British ethnicity (71.2%).",
+   "block": 27,
+   "more_blocks": [
+    33,
+    34,
+    36
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean age, years",
+     "value": "11.2 (SD=3.8)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "female",
+     "value": "45.5%",
+     "ci": null,
+     "p": null,
+     "count": "145/319",
+     "group": "g1"
+    },
+    {
+     "measure": "white British",
+     "value": "71.2%",
+     "ci": null,
+     "p": null,
+     "count": "227/319",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c9 A:c8"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Among included cases, 68.3% of the cohort reported by paediatricians and 75.4% of the cohort reported by psychiatrists were identified as white British.",
+   "quote": "the cohort reported by paediatricians consisted of a slightly wider range of ethnic minorities (68.3% of the paediatric cohort were individuals identified as white British against 75.4% of the psychiatric)",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "cases reported by paediatricians compared with cases reported by psychiatrists",
+   "result": [
+    {
+     "measure": "white British, paediatric-reported",
+     "value": "68.3%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "white British, psychiatry-reported",
+     "value": "75.4%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c10"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "The observed annual incidence of newly diagnosed ARFID presenting to secondary care in the UK, all ages 5-17 and both sexes, was 2.79 per 100 000 young people (95% CI 2.48 to 3.13).",
+   "quote": "The IR0 in the UK including all age groups was 2.79 per 100 000 young people (95% CI 2.48 to 3.13)",
+   "block": 58,
+   "more_blocks": [
+    4,
+    64
+   ],
+   "groups": [
+    "g1",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "observed incidence rate per 100 000, UK, all ages, both sexes",
+     "value": "2.79",
+     "ci": "2.48 to 3.13",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "The observed annual incidence of newly diagnosed ARFID for the UK and Republic of Ireland combined was 2.63 per 100 000 young people (95% CI 2.34 to 2.94).",
+   "quote": "The IR0 in the total population, including the UK and ROI, was 2.63 (95% CI 2.34 to 2.94).",
+   "block": 58,
+   "more_blocks": [
+    64
+   ],
+   "groups": [
+    "g1",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "observed incidence rate per 100 000, UK and Republic of Ireland",
+     "value": "2.63",
+     "ci": "2.34 to 2.94",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "In the UK the observed incidence of ARFID was higher in males (2.98 per 100 000, 95% CI 2.55 to 3.49) than in females (2.58 per 100 000, 95% CI 2.18 to 3.07) across all ages; the analyses were descriptive and no test of the difference is reported.",
+   "quote": "with a higher IR0 in males (2.98 per 100 000 young people (95% CI 2.55 to 3.49)) than in females (2.58 per 100 000 young people (95% CI 2.18 to 3.07))",
+   "block": 58,
+   "more_blocks": [
+    21
+   ],
+   "groups": [
+    "g1",
+    "g3"
+   ],
+   "comparison": "males compared with females",
+   "result": [
+    {
+     "measure": "observed incidence rate, males, UK, per 100 000",
+     "value": "2.98",
+     "ci": "2.55 to 3.49",
+     "p": null
+    },
+    {
+     "measure": "observed incidence rate, females, UK, per 100 000",
+     "value": "2.58",
+     "ci": "2.18 to 3.07",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c3 A:c3"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "In the UK the highest observed incidence of ARFID in males was in the 5-9 year group, 4.22 per 100 000 (95% CI 3.41 to 5.21); the rate in females of that age was 1.59 (95% CI 1.11 to 2.26).",
+   "quote": "The highest IR0 for males in the UK was in the group aged 5–9 years (4.22 per 100 000 young people (95% CI 3.41 to 5.21)).",
+   "block": 58,
+   "more_blocks": [
+    24,
+    61
+   ],
+   "groups": [
+    "g1",
+    "g3"
+   ],
+   "comparison": "males by age group; females aged 5-9",
+   "result": [
+    {
+     "measure": "observed incidence rate per 100 000, males 5-9, UK",
+     "value": "4.22",
+     "ci": "3.41 to 5.21",
+     "p": null
+    },
+    {
+     "measure": "observed incidence rate per 100 000, females 5-9, UK",
+     "value": "1.59",
+     "ci": "1.11–2.26",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "In the UK the observed incidence of ARFID was higher in females than in males in the 10-13 year group (3.02 per 100 000, 95% CI 2.28 to 4.01, against 2.33, 95% CI 1.70 to 3.19) and in the 14-17 year group (3.40, 95% CI 2.58 to 4.48, against 2.11, 95% CI 1.50 to 2.96).",
+   "quote": "The IR0 for females in the UK was higher than for males in the group aged 10–13 years (3.02 per 100 000 young people (95% CI 2.28 to 4.01)) and in the group aged 14–17 years (3.40 per 100 000 young people (95% CI 2.58 to 4.48)).",
+   "block": 58,
+   "more_blocks": [
+    62,
+    63
+   ],
+   "groups": [
+    "g1",
+    "g3"
+   ],
+   "comparison": "females compared with males in the same age group",
+   "result": [
+    {
+     "measure": "observed incidence rate per 100 000, females 10-13, UK",
+     "value": "3.02",
+     "ci": "2.28 to 4.01",
+     "p": null
+    },
+    {
+     "measure": "observed incidence rate per 100 000, males 10-13, UK",
+     "value": "2.33",
+     "ci": "1.70–3.19",
+     "p": null
+    },
+    {
+     "measure": "observed incidence rate per 100 000, females 14-17, UK",
+     "value": "3.40",
+     "ci": "2.58 to 4.48",
+     "p": null
+    },
+    {
+     "measure": "observed incidence rate per 100 000, males 14-17, UK",
+     "value": "2.11",
+     "ci": "1.50–2.96",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "In the UK the observed incidence of ARFID for both sexes together was 2.93 per 100 000 at ages 5-9 (95% CI 2.44 to 3.52), 2.67 at ages 10-13 (95% CI 2.16 to 3.29) and 2.74 at ages 14-17 (95% CI 2.21 to 3.39).",
+   "quote": "2.72 (2.27–3.27) | 1.59 (1.11–2.26)4.22 (3.41–5.21)2.93 (2.44–3.52)",
+   "block": 61,
+   "more_blocks": [
+    59,
+    60,
+    62,
+    63
+   ],
+   "groups": [
+    "g1",
+    "g3"
+   ],
+   "comparison": "between age groups",
+   "result": [
+    {
+     "measure": "observed incidence rate per 100 000, 5-9 years, UK",
+     "value": "2.93",
+     "ci": "2.44–3.52",
+     "p": null
+    },
+    {
+     "measure": "observed incidence rate per 100 000, 10-13 years, UK",
+     "value": "2.67",
+     "ci": "2.16–3.29",
+     "p": null
+    },
+    {
+     "measure": "observed incidence rate per 100 000, 14-17 years, UK",
+     "value": "2.74",
+     "ci": "2.21–3.39",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Observed annual incidence of ARFID per 100 000 young people was 2.81 in England (95% CI 2.48 to 3.19), 2.76 in Scotland (95% CI 1.80 to 4.22), 1.99 in Wales (95% CI 1.05 to 3.80, the lowest in the UK) and 3.44 in Northern Ireland (95% CI 1.91 to 6.20, the highest in the UK).",
+   "quote": "The lowest IR0 across the UK was reported in Wales (1.99 per 100 000 young people (95% CI 1.05 to 3.80)) while the highest was in Northern Ireland (3.44 per 100 000 young people (95% CI 1.91 to 6.20)).",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g3"
+   ],
+   "comparison": "between UK nations",
+   "result": [
+    {
+     "measure": "observed incidence rate, England",
+     "value": "2.81",
+     "ci": "2.48 to 3.19",
+     "p": null
+    },
+    {
+     "measure": "observed incidence rate, Scotland",
+     "value": "2.76",
+     "ci": "1.80 to 4.22",
+     "p": null
+    },
+    {
+     "measure": "observed incidence rate, Wales",
+     "value": "1.99",
+     "ci": "1.05 to 3.80",
+     "p": null
+    },
+    {
+     "measure": "observed incidence rate, Northern Ireland",
+     "value": "3.44",
+     "ci": "1.91 to 6.20",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c6 A:c6"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "The observed annual incidence of ARFID in the Republic of Ireland was 0.73 per 100 000 young people (95% CI 0.34 to 1.57).",
+   "quote": "The IR0 in the ROI including all age groups and both sexes was 0.73 per 100 000 young people (95% CI 0.34 to 1.57).",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "observed incidence rate, ROI, per 100 000",
+     "value": "0.73",
+     "ci": "0.34 to 1.57",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c7 A:c7"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The authors state that if assumptions used in earlier surveillance studies to account for unreturned cards and uncompleted questionnaires are applied, the ARFID incidence rates are considerably higher (figures given only in a supplementary file).",
+   "quote": "If those assumptions are used, the IRs are considerably higher",
+   "block": 100,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g3"
+   ],
+   "comparison": "observed rates without these assumptions",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "As reported by clinicians, anxiety was the most common comorbid mental illness in children and adolescents with ARFID, recorded in 40.8% in the past and 43.9% currently; current depression was recorded in 7.8% and current obsessive-compulsive disorder in 5.3%.",
+   "quote": "Regarding current comorbidities, anxiety was the most common (43.9%), followed by depression (7.8%) and OCD (5.3%).",
+   "block": 66,
+   "more_blocks": [
+    27,
+    71,
+    72,
+    73
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "current anxiety",
+     "value": "43.9%",
+     "ci": null,
+     "p": null,
+     "count": "140/319"
+    },
+    {
+     "measure": "past anxiety",
+     "value": "40.8%",
+     "ci": null,
+     "p": null,
+     "count": "130/319"
+    },
+    {
+     "measure": "current depression",
+     "value": "7.8%",
+     "ci": null,
+     "p": null,
+     "count": "25/319"
+    },
+    {
+     "measure": "current OCD",
+     "value": "5.3%",
+     "ci": null,
+     "p": null,
+     "count": "17/319"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c11 A:c9"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Neurodevelopmental comorbidity was common in children and adolescents with ARFID: autism spectrum disorder in 43.9% of cases, learning disabilities in 20.4% and ADHD in 7.2%.",
+   "quote": "Comorbidities with neurodevelopmental disorders were common, the highest being with autism spectrum disorder (ASD) (43.9%), followed by learning disabilities (LD) (20.4%) and attention-deficit/hyperactivity disorder (ADHD) (7.2%).",
+   "block": 66,
+   "more_blocks": [
+    27,
+    77,
+    78,
+    79
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "autism spectrum disorder",
+     "value": "43.9%",
+     "ci": null,
+     "p": null,
+     "count": "140/319"
+    },
+    {
+     "measure": "learning disabilities",
+     "value": "20.4%",
+     "ci": null,
+     "p": null,
+     "count": "65/319"
+    },
+    {
+     "measure": "ADHD",
+     "value": "7.2%",
+     "ci": null,
+     "p": null,
+     "count": "23/319"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "from": "B:c12 A:c10"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Of 319 children and adolescents with ARFID, 55 (17.2%) had both autism spectrum disorder and present anxiety.",
+   "quote": "55 cases (17.2%) had both ASD and present anxiety.",
+   "block": 66,
+   "more_blocks": [
+    27
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ASD and present anxiety",
+     "value": "17.2%",
+     "ci": null,
+     "p": null,
+     "count": "55/319"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c13 A:c10"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Family history reported for the children and adolescents with ARFID was most commonly depression (14.7% past, 8.5% current) and anxiety (13.5% past, 11.6% current); a family history of autism spectrum disorder was reported in 13.5% and of ADHD in 5.0%.",
+   "quote": "The most common past and current mental illnesses in the family history were depression (14.7 and 8.5%, respectively), anxiety (13.5 and 11.6%) and OCD (3.1 and 2.2%). Family history of ASD was reported in 13.5% of the sample and ADHD in 5.0%.",
+   "block": 66,
+   "more_blocks": [
+    81,
+    82,
+    90,
+    91
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "family history, depression, past",
+     "value": "14.7%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "family history, depression, current",
+     "value": "8.5%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "family history, anxiety, past",
+     "value": "13.5%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "family history, anxiety, current",
+     "value": "11.6%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "family history, ASD",
+     "value": "13.5%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "family history, ADHD",
+     "value": "5.0%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c14"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Outpatient management at baseline included dietetic advice in 77.1% of ARFID cases, medical outpatient monitoring in 66.1%, psychoeducation in 51.7%, nutritional supplements in 41.7%, individual psychological therapy in 26.7%, medication in 23.5%, family therapy in 18.2% and tube feeding in 6.6%.",
+   "quote": "medical outpatient monitoring was used in 211 new cases of ARFID (66.1%), dietetic advice in 246 cases (77.1%), psychoeducation (ie, provision of information about the disorder to the patient and their families) in 165 cases (51.7%), medication in 75 cases (23.5%), tube feeding in 21 cases (6.6%), nutritional supplements in 133 cases (41.7%)",
+   "block": 93,
+   "more_blocks": [
+    27
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "dietetic advice",
+     "value": "77.1%",
+     "ci": null,
+     "p": null,
+     "count": "246/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "medical outpatient monitoring",
+     "value": "66.1%",
+     "ci": null,
+     "p": null,
+     "count": "211/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "psychoeducation",
+     "value": "51.7%",
+     "ci": null,
+     "p": null,
+     "count": "165/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "nutritional supplements",
+     "value": "41.7%",
+     "ci": null,
+     "p": null,
+     "count": "133/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "individual psychological therapy",
+     "value": "26.7%",
+     "ci": null,
+     "p": null,
+     "count": "85/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "medication",
+     "value": "23.5%",
+     "ci": null,
+     "p": null,
+     "count": "75/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "family therapy",
+     "value": "18.2%",
+     "ci": null,
+     "p": null,
+     "count": "58/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "tube feeding",
+     "value": "6.6%",
+     "ci": null,
+     "p": null,
+     "count": "21/319",
+     "time": "baseline"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c15 A:c12"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "At baseline, 37 new ARFID cases (11.6%) were admitted to a paediatric inpatient unit or day care and 12 cases (3.8%) to a psychiatric inpatient unit or day care.",
+   "quote": "In total, 37 new cases of ARFID (11.6%) were admitted to a paediatric inpatient unit or day care and 12 cases (3.8%) were admitted to a psychiatric inpatient unit or day care.",
+   "block": 93,
+   "more_blocks": [
+    27
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "paediatric inpatient or day care admission",
+     "value": "11.6%",
+     "ci": null,
+     "p": null,
+     "count": "37/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "psychiatric inpatient or day care admission",
+     "value": "3.8%",
+     "ci": null,
+     "p": null,
+     "count": "12/319",
+     "time": "baseline"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c16"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "Psychiatric medications prescribed to children and adolescents with ARFID at baseline were antidepressants in 36 cases (11.3%), melatonin in 31 (9.7%), stimulants in 11 (3.5%) and antipsychotics in 8 (2.5%).",
+   "quote": "Regarding psychiatric medication, 36 cases (11.3%) were prescribed antidepressants, 8 cases (2.5%) were prescribed antipsychotics, 11 cases (3.5%) were prescribed stimulants, and 31 cases (9.7%) were prescribed melatonin.",
+   "block": 93,
+   "more_blocks": [
+    27
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "antidepressants",
+     "value": "11.3%",
+     "ci": null,
+     "p": null,
+     "count": "36/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "melatonin",
+     "value": "9.7%",
+     "ci": null,
+     "p": null,
+     "count": "31/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "stimulants",
+     "value": "3.5%",
+     "ci": null,
+     "p": null,
+     "count": "11/319",
+     "time": "baseline"
+    },
+    {
+     "measure": "antipsychotics",
+     "value": "2.5%",
+     "ci": null,
+     "p": null,
+     "count": "8/319",
+     "time": "baseline"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c17 A:c14"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "The authors report that 39.7% of patients with ARFID seen in paediatric care were referred to mental health or psychology services.",
+   "quote": "In our sample, 39.7% of patients seen in paediatric care were referred to mental health or psychology services.",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "paediatric patients referred to mental health or psychology",
+     "value": "39.7%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "At 1-year follow-up, available for 197 ARFID cases (61.8%), reporting clinicians' overall impression was that 45.2% improved with treatment, 9.6% improved without treatment, 23.4% persisted unchanged, 3% worsened and 2.5% changed in presentation; the outcome was unknown for 16.2%.",
+   "quote": "According to the reporting clinicians’ overall clinical impression, 19 cases (9.6%) improved without treatment, 89 cases (45.2%) improved with treatment, 5 cases (2.5%) changed in presentation, 46 cases (23.4%) persisted unchanged, 6 cases (3%) worsened and for 32 cases (16.2%) the reporting clinicians reported that outcome was unknown.",
+   "block": 94,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "improved with treatment",
+     "value": "45.2%",
+     "ci": null,
+     "p": null,
+     "count": "89/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "improved without treatment",
+     "value": "9.6%",
+     "ci": null,
+     "p": null,
+     "count": "19/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "persisted unchanged",
+     "value": "23.4%",
+     "ci": null,
+     "p": null,
+     "count": "46/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "worsened",
+     "value": "3%",
+     "ci": null,
+     "p": null,
+     "count": "6/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "changed in presentation",
+     "value": "2.5%",
+     "ci": null,
+     "p": null,
+     "count": "5/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "outcome unknown",
+     "value": "16.2%",
+     "ci": null,
+     "p": null,
+     "count": "32/197",
+     "time": "1-year follow-up"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c18 A:c15"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "At 1-year follow-up, 54.8% of ARFID cases with follow-up data had improved according to clinicians' clinical impression.",
+   "quote": "At follow-up, 54.8% of cases had improved according to clinicians’ clinical impression.",
+   "block": 9,
+   "more_blocks": [
+    94
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "cases improved",
+     "value": "54.8%",
+     "ci": null,
+     "p": null,
+     "time": "1-year follow-up"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c19"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "Clinicians reported these diagnoses emerging between baseline and 1-year follow-up in children and adolescents with ARFID: autism spectrum disorder in 8.6%, anxiety in 6.6%, depression in 2.5%, ADHD in 2.0%, anorexia nervosa in 1.0% (2 cases) and another eating disorder in 2.0% (4 cases).",
+   "quote": "5 cases (2.5%) were diagnosed with depression, 13 cases (6.6%) with anxiety, 2 cases (1.0%) with OCD, 4 cases (2.0%) with ADHD, 1 case with substance misuse (0.5%), 17 cases (8.6%) with ASD, 3 cases (1.5%) with LD, 1 cases (0.5%) with DSH, 2 cases (1.0%) with anorexia nervosa and 4 cases (2.0%) with other eating disorder.",
+   "block": 95,
+   "more_blocks": [
+    94
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "new ASD",
+     "value": "8.6%",
+     "ci": null,
+     "p": null,
+     "count": "17/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "new anxiety",
+     "value": "6.6%",
+     "ci": null,
+     "p": null,
+     "count": "13/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "new depression",
+     "value": "2.5%",
+     "ci": null,
+     "p": null,
+     "count": "5/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "new ADHD",
+     "value": "2.0%",
+     "ci": null,
+     "p": null,
+     "count": "4/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "new anorexia nervosa",
+     "value": "1.0%",
+     "ci": null,
+     "p": null,
+     "count": "2/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "new other eating disorder",
+     "value": "2.0%",
+     "ci": null,
+     "p": null,
+     "count": "4/197",
+     "time": "1-year follow-up"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c20 A:c16"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "In the 1-year follow-up questionnaire, management of ARFID cases included dietetic advice in 83.8%, medical outpatient monitoring in 69.5%, psychoeducation in 54.8%, nutritional supplements in 39.6%, individual psychological therapy in 26.4%, medication in 26.4%, family therapy in 18.3% and tube feeding in 10.7%.",
+   "quote": "medical outpatient monitoring was used in 137 cases of ARFID (69.5%), dietetic advice in 165 cases (83.8%), psychoeducation in 108 cases (54.8%), medication in 52 cases (26.4%), tube feeding 21 cases (10.7%), nutritional supplements in 78 cases (39.6%)",
+   "block": 96,
+   "more_blocks": [
+    94
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "dietetic advice",
+     "value": "83.8%",
+     "ci": null,
+     "p": null,
+     "count": "165/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "medical outpatient monitoring",
+     "value": "69.5%",
+     "ci": null,
+     "p": null,
+     "count": "137/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "psychoeducation",
+     "value": "54.8%",
+     "ci": null,
+     "p": null,
+     "count": "108/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "nutritional supplements",
+     "value": "39.6%",
+     "ci": null,
+     "p": null,
+     "count": "78/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "individual psychological therapy",
+     "value": "26.4%",
+     "ci": null,
+     "p": null,
+     "count": "52/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "medication",
+     "value": "26.4%",
+     "ci": null,
+     "p": null,
+     "count": "52/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "family therapy",
+     "value": "18.3%",
+     "ci": null,
+     "p": null,
+     "count": "36/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "tube feeding",
+     "value": "10.7%",
+     "ci": null,
+     "p": null,
+     "count": "21/197",
+     "time": "1-year follow-up"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "In the 1-year follow-up questionnaire, 22 ARFID cases (11.2%) were reported as admitted to a paediatric inpatient unit or day care and 3 cases (1.5%) to a psychiatric inpatient unit or day care.",
+   "quote": "In total, 22 cases of ARFID (11.2%) were admitted to a paediatric inpatient unit or day care and 3 cases (1.5%) were admitted to a psychiatric inpatient unit or day care.",
+   "block": 96,
+   "more_blocks": [
+    94
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "paediatric inpatient or day care admission",
+     "value": "11.2%",
+     "ci": null,
+     "p": null,
+     "count": "22/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "psychiatric inpatient or day care admission",
+     "value": "1.5%",
+     "ci": null,
+     "p": null,
+     "count": "3/197",
+     "time": "1-year follow-up"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "Discharge of ARFID cases to primary care was planned for 18 cases (5.6%) at baseline and 62 cases (31.5%) at 1-year follow-up, which the authors describe as an almost sixfold increase in the proportion.",
+   "quote": "Reported management and follow-up plans were similar in the baseline and follow-up questionnaire but the proportion of cases discharged to primary care increased almost sixfold at 1-year follow-up.",
+   "block": 105,
+   "more_blocks": [
+    27,
+    93,
+    94,
+    96
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "baseline compared with 1-year follow-up",
+   "result": [
+    {
+     "measure": "planned discharge to primary care",
+     "value": "5.6%",
+     "ci": null,
+     "p": null,
+     "count": "18/319",
+     "group": "g1",
+     "time": "baseline"
+    },
+    {
+     "measure": "planned discharge to primary care",
+     "value": "31.5%",
+     "ci": null,
+     "p": null,
+     "count": "62/197",
+     "group": "g2",
+     "time": "1-year follow-up"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c21 A:c17"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "At 1-year follow-up of ARFID cases, clinicians reported a safeguarding referral in 3.6%, other social care support in 6.1%, special educational assessment in 4.1% and special educational provision (including change of school) in 6.6%.",
+   "quote": "there was a safeguarding referral in 7 cases (3.6%), other social care support in 12 cases (6.1%), special educational assessment in 8 cases (4.1%), special educational provision (including change of school) in 13 cases (6.6%)",
+   "block": 97,
+   "more_blocks": [
+    94
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "safeguarding referral",
+     "value": "3.6%",
+     "ci": null,
+     "p": null,
+     "count": "7/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "other social care support",
+     "value": "6.1%",
+     "ci": null,
+     "p": null,
+     "count": "12/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "special educational assessment",
+     "value": "4.1%",
+     "ci": null,
+     "p": null,
+     "count": "8/197",
+     "time": "1-year follow-up"
+    },
+    {
+     "measure": "special educational provision",
+     "value": "6.6%",
+     "ci": null,
+     "p": null,
+     "count": "13/197",
+     "time": "1-year follow-up"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c22"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors conclude that, in this UK and Ireland sample presenting to secondary care, boys had a higher incidence of ARFID than girls during childhood, while the opposite was seen during adolescence.",
+   "quote": "Our results show that boys have a higher incidence than girls during childhood while the opposite happens during adolescence.",
+   "block": 111,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "boys compared with girls by age",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c23"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors say their findings suggest that ARFID is a disorder of relatively low incidence in children and adolescents.",
+   "quote": "Our findings suggest that ARFID is a disorder of relatively low incidence in CAs.",
+   "block": 111,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c24"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors speculate that the sex and age differences in incidence relate to different drivers of food avoidance: younger boys having more sensory sensitivities and ASD comorbidity, older girls more lack of interest in eating and fear of consequences of eating, with comorbid emotional disorders.",
+   "quote": "We speculate that the different IRs in our sample between sexes and age groups are related to different drivers of food avoidance or restriction with younger boys having more sensory sensitivities and comorbidity with ASD and older girls having more lack of interest in eating and fear of consequences of eating and comorbid emotional disorders.",
+   "block": 99,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c25"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say their slightly higher proportion of males (54.5%) than females (45.5%), contrary to early studies in specialised eating disorder services, supports the idea that ARFID is equally common in boys and girls or even more frequent in boys.",
+   "quote": "our study had a slightly higher proportion of males (54.5%) than females (45.5%) which is consistent with prior studies using general population samples and supports the idea that ARFID is equally common in boys and girls or even more frequent in boys.",
+   "block": 99,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c28"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors say the lower incidence in the Republic of Ireland was probably due to a lower reporting pattern and might not reflect actual lower incidence.",
+   "quote": "The IR in the ROI, 0.73 per 100 000 children and young people, was lower probably due to a lower reporting pattern and might not be due to actual lower IRs.",
+   "block": 100,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c26"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors say the differences between their ARFID incidence and earlier surveillance studies could be explained by increasing recognition of childhood onset eating disorders, and ARFID specifically, and/or by increasing incidence of eating disorders in childhood.",
+   "quote": "These differences could be explained by increasing recognition of childhood onset eating disorders, and ARFID specifically, and/or increasing incidence of eating disorders in childhood since these studies were performed.",
+   "block": 98,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c29"
+  },
+  {
+   "id": "c35",
+   "kind": "interpretation",
+   "statement": "The authors speculate that the psychiatric medications used in children and adolescents with ARFID were likely used to treat the comorbidities, and note that evidence for drug treatment of ARFID is still limited.",
+   "quote": "which we speculate were likely used to treat the comorbidities. As a new diagnosis, evidence for pharmacological interventions for ARFID is still limited.",
+   "block": 104,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c30"
+  },
+  {
+   "id": "c36",
+   "kind": "recommendation",
+   "statement": "The authors suggest that anxiety or another mental disorder in ARFID indicates potentially treatable factors may contribute to the presentation, and that assessment for psychological or pharmacological intervention is warranted.",
+   "quote": "the presence of anxiety or other mental disorder indicates that potentially treatable factors may contribute to the presentation, and that assessment for psychological or pharmacological intervention is warranted",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c27"
+  },
+  {
+   "id": "c37",
+   "kind": "recommendation",
+   "statement": "The authors recommend that efforts be made to reduce ethnic inequalities in accessing healthcare.",
+   "quote": "Efforts should be made to reduce any ethnic inequalities in accessing healthcare.",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c32"
+  },
+  {
+   "id": "c38",
+   "kind": "recommendation",
+   "statement": "The authors recommend further surveillance studies including children under 5 years, and research that includes cases seen in primary care and psychology or dietetic-led services, plus long-term prospective studies of the course and diagnostic stability of ARFID.",
+   "quote": "Further surveillance studies should be conducted including children under 5 years of age what will help to better understand early presentations of ARFID. Future research should also take into account cases seen in primary care and psychology or dietetic-led services to report more accurate IRs and include long-term prospective studies that explore the course and diagnostic stability of ARFID.",
+   "block": 111,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c31 A:c26"
+  },
+  {
+   "id": "c39",
+   "kind": "recommendation",
+   "statement": "The authors suggest that longitudinal research should explore the temporal stability of the ARFID diagnosis and identify factors that predispose to a diagnosis of anorexia nervosa.",
+   "quote": "Further research using a longitudinal design should explore the temporal stability of the ARFID diagnosis and identify factors that predispose to a diagnosis of anorexia nervosa.",
+   "block": 105,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c40",
+   "kind": "limitation",
+   "statement": "Surveillance only captures cases seen by teams with a consultant paediatrician or child psychiatrist, so cases treated in primary care or in psychology or dietetic-led services are missing and community prevalence cannot be given accurately.",
+   "quote": "Surveillance methodology is limited to cases seen in teams that have a consultant paediatrician or CA psychiatrist, so ARFID cases treated in primary care or in psychology or dietetic-led services will not be included and so does not provide accurate data on community prevalence.",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c33"
+  },
+  {
+   "id": "c41",
+   "kind": "limitation",
+   "statement": "Case ascertainment relied on clinicians' ability to make accurate diagnoses; the authors say it may be difficult to identify which children with autism spectrum disorder and feeding difficulties reach the diagnostic threshold for ARFID.",
+   "quote": "Case ascertainment in surveillance studies also relies on clinicians’ ability to make accurate diagnoses.",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c35 A:c28"
+  },
+  {
+   "id": "c42",
+   "kind": "limitation",
+   "statement": "Children under 5 years of age were not included in the study.",
+   "quote": "Another limitation is that we did not include children under 5 years of age.",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c36 A:c28"
+  },
+  {
+   "id": "c43",
+   "kind": "limitation",
+   "statement": "Data came from an author-developed questionnaire and diagnoses were inferred from operational criteria, not validated with a clinical instrument such as the PARDI or a screening tool.",
+   "quote": "data were collected using a questionnaire developed by the authors and diagnoses were inferred on the basis of operational criteria. [...] Diagnoses were not validated using a clinical instrument such as the Pica, ARFID and Rumination Disorder Interview (PARDI).",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c34"
+  },
+  {
+   "id": "c44",
+   "kind": "limitation",
+   "statement": "The authors note it has been suggested that the current DSM-5 criteria for ARFID may not have optimal diagnostic validity for epidemiological research, because ARFID is an umbrella term covering a number of presentations.",
+   "quote": "It has been suggested that the current ARFID DSM-5 diagnostic criteria may not ensure optimal diagnostic validity to be useful in epidemiological research, given it is an umbrella term encompassing a number of presentations.",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c45",
+   "kind": "limitation",
+   "statement": "The authors state that the response rate to the initial reporting card from CAPSS was lower than in previous studies (47.5%) and the BPSU rate was also slightly lower than typical, possibly in part because of COVID-19 pandemic pressures.",
+   "quote": "The response rate to the initial ecard from CAPSS was lower than in previous studies (47.5%) and the BPSU response rate was also slightly lower than is typical. This may in part be a result of the clinical pressures services experienced during the COVID-19 pandemic.",
+   "block": 109,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c37 A:c30"
+  },
+  {
+   "id": "c46",
+   "kind": "limitation",
+   "statement": "The authors state that loss to long-term follow-up may introduce bias in longitudinal findings and that missing data could not be compensated for.",
+   "quote": "loss to long-term follow-up may introduce bias in data analysis for longitudinal findings. Due to the nature of the data, we were not able to compensate for missing data in the analyses.",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c38 A:c30"
+  },
+  {
+   "id": "c47",
+   "kind": "limitation",
+   "statement": "The authors state that sex was limited to male or female as reported by the clinician, which did not allow intersex individuals to be reported.",
+   "quote": "Sex was reported in the questionnaire by the responsible clinician and it was limited to male or female, which did not allow to report intersex individuals.",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c39"
+  },
+  {
+   "id": "c48",
+   "kind": "cited",
+   "statement": "A Canadian surveillance study reported an ARFID incidence of 2.02 per 100 000 children and adolescents aged 5-18 presenting to paediatricians.",
+   "quote": "This was a surveillance study from Canada which found that the incidence of ARFID was 2.02 per 100 000 CAs aged 5–18 years presenting to paediatricians.",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c40",
+   "cites": "10 Katzman DK, Spettigue W, Agostino H et al. Incidence and Age- and Sex-Specific Differences in the Clinical Presentation of Children and Adolescents With Avoidant Restrictive Food Intake Disorder. JAMA Pediatr 2021;175:e213861"
+  },
+  {
+   "id": "c49",
+   "kind": "cited",
+   "statement": "A systematic review found ARFID prevalence estimates in children and adolescents ranging from 0.3% to 64%, depending on study setting, methodology and sample characteristics.",
+   "quote": "A recent systematic review found that epidemiological studies on ARFID in children and adolescents (CAs) vary widely, with prevalence estimates ranging from 0.3% to 64%, depending on study setting, methodology and sample characteristics.",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c41",
+   "cites": "8 Sanchez-Cerezo J, Nagularaj L, Gledhill J et al. What do we know about the epidemiology of avoidant/restrictive food intake disorder in children and adolescents? A systematic review of the literature. Eur Eat Disord Rev 2023;31:226-46"
+  },
+  {
+   "id": "c50",
+   "kind": "cited",
+   "statement": "In the Canadian surveillance study the incidence of ARFID was higher in females (2.54 per 100 000) than in males (1.52 per 100 000).",
+   "quote": "the Canadian study found a higher incidence in females (2.54 per 100 000) than among males (1.52 per 100 000).",
+   "block": 99,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c42",
+   "cites": "10 Katzman DK, Spettigue W, Agostino H et al. Incidence and Age- and Sex-Specific Differences in the Clinical Presentation of Children and Adolescents With Avoidant Restrictive Food Intake Disorder. JAMA Pediatr 2021"
+  },
+  {
+   "id": "c51",
+   "kind": "cited",
+   "statement": "In the Canadian surveillance study of ARFID, the rate of autism spectrum disorder was much lower than in this sample, around 8%.",
+   "quote": "However, in the Canadian surveillance study of ARFID, the rate of ASD was much lower, around 8% of the sample.",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c43",
+   "cites": "10 Katzman DK, Spettigue W, Agostino H et al. Incidence and Age- and Sex-Specific Differences in the Clinical Presentation of Children and Adolescents With Avoidant Restrictive Food Intake Disorder. JAMA Pediatr 2021"
+  },
+  {
+   "id": "c52",
+   "kind": "cited",
+   "statement": "In a UK study of children and adolescents with ARFID, 28% had comorbid autism spectrum disorder and a further 23% had suspected autism spectrum disorder.",
+   "quote": "in the study by Watts et al. 28% of their sample of CAs with ARFID had comorbid ASD and a further 23% had suspected ASD",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "33 Watts R, Archibald T, Hembry P et al. The clinical presentation of avoidant restrictive food intake disorder in children and adolescents is largely independent of sex, autism spectrum disorder and anxiety traits. E Clin Med 2023;63:102190"
+  },
+  {
+   "id": "c53",
+   "kind": "cited",
+   "statement": "In a study of a tertiary care paediatric feeding clinic, almost 55% of patients with ARFID had a comorbid diagnosis of autism spectrum disorder.",
+   "quote": "almost 55% of patients with ARFID referred to a tertiary care paediatric feeding clinic had a comorbid diagnosis of ASD",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "34 Farag F, Sims A, Strudwick K et al. Avoidant/restrictive food intake disorder and autism spectrum disorder: clinical implications for assessment and management. Dev Med Child Neurol 2022;64:176-82"
+  }
+ ]
+}

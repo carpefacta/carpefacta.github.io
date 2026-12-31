@@ -1,0 +1,1427 @@
+{
+ "paper": {
+  "pmcid": "PMC10802005",
+  "pmid": "38254220",
+  "doi": "10.1186/s40337-023-00956-z",
+  "title": "Relationship of self-reported pica and avoidant restrictive food intake disorder symptomology with dimensions of impulsivity, perceived stress among Pakistani University students",
+  "year": "2024",
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "No funding is received to conduct this research.",
+  "conflicts": "The authors declare no competing interests.",
+  "terms_used": "pica and avoidant/restrictive food intake disorder (ARFID) \"symptomology\", as DSM-5 feeding and eating disorders; self-reported on a modified PARDI-AR-Q Self 14+, no clinical diagnosis",
+  "topics": [
+   "pica",
+   "arfid",
+   "other-eating-disorder",
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "Abstract gives the age range as 18-25 years; the Methods inclusion criterion is 18-24 years.",
+    "blocks": [
+     5,
+     18
+    ]
+   },
+   {
+    "note": "Methods say 662 responded (427 females, 221 males, 14 other) with two excluded for pregnancy, giving 660; Table 1 lists 12 other/prefer not to specify (1.7%).",
+    "blocks": [
+     18,
+     31
+    ]
+   },
+   {
+    "note": "Results say 28 participants (4.2%) reported most of the symptoms of pica; the Discussion says 4.2% met all the criteria for pica.",
+    "blocks": [
+     63,
+     120
+    ]
+   },
+   {
+    "note": "For lack of perseverance and ARFID the text says the indirect effect is positive and significant and that perceived stress mediates the relationship, then says perceived stress does not mediate it because it accounts for only 17.4% of variance; the abstract says stress mediated each dimension for both pica and ARFID; Table 6 gives indirect effect 0.100, p = 0.000.",
+    "blocks": [
+     6,
+     115,
+     118
+    ]
+   },
+   {
+    "note": "Results text reports perceived stress partially mediating the lack of premeditation and pica relationship (indirect effect 0.177, 9.7%); the Discussion says stress was established as mediator for four dimensions, listing negative urgency, positive urgency, lack of perseverance and sensation seeking but not lack of premeditation.",
+    "blocks": [
+     107,
+     122
+    ]
+   },
+   {
+    "note": "Indirect effect of positive urgency on ARFID is 0.182 in the text and 0.184 in Table 6; the same text paragraph refers to 'negative urgency' where positive urgency is meant.",
+    "blocks": [
+     108,
+     113
+    ]
+   },
+   {
+    "note": "For lack of perseverance and pica the indirect effect is 0.131 but the printed bootstrap confidence limits are 11.913 and 16.843, which do not contain 0.131.",
+    "blocks": [
+     104,
+     107
+    ]
+   },
+   {
+    "note": "In Table 5 the direct and indirect effects add up to the printed total for some dimensions but not for lack of premeditation (0.620 + 0.177 against 0.686) or sensation seeking (0.510 + 0.208 against 0.828).",
+    "blocks": [
+     103,
+     105
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Pakistani university students aged 18 to 24 (analysed sample)",
+   "n": "660",
+   "age": "mean 20.85 years (SD 3.53); inclusion 18 to 24 years (abstract says 18 to 25)",
+   "sex": "221 male, 427 female, 12 other/prefer not to specify",
+   "country": "Pakistan (37 cities, 15 ethnic groups)",
+   "setting": "online survey across universities, September to November 2021",
+   "how_identified": "convenience sampling through social media groups; self-report questionnaire (modified PARDI-AR-Q Self 14+, UPPS-P, Perceived Stress Scale)"
+  },
+  {
+   "id": "g2",
+   "label": "Students who reported pica symptomology on the questionnaire",
+   "n": "28 (4.2%)",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "Pakistan",
+   "setting": "online survey, 2021",
+   "how_identified": "self-report on modified PARDI-AR-Q (screening, not clinical diagnosis)"
+  },
+  {
+   "id": "g3",
+   "label": "Students who reported ARFID symptomology on the questionnaire",
+   "n": "19 (2.8%)",
+   "age": "not stated",
+   "sex": "13 females and 6 males",
+   "country": "Pakistan",
+   "setting": "online survey, 2021",
+   "how_identified": "self-report on modified PARDI-AR-Q (screening, not clinical diagnosis)"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "The sample was 660 university students in Pakistan with a mean age of 20.85 years (SD 3.53), 64.8% female and 33.5% male; 662 responded and two were excluded for pregnancy.",
+   "quote": "A total of 662 participants (427 females, 221 males, 14 other/prefer not to specify) responded to the survey, of which two were excluded for meeting the exclusion criteria (i.e., pregnancy).",
+   "block": 18,
+   "more_blocks": [
+    29,
+    30,
+    31
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean age",
+     "value": "20.85 (SD 3.53)",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "male",
+     "value": "33.5%",
+     "ci": null,
+     "p": null,
+     "count": "221"
+    },
+    {
+     "measure": "female",
+     "value": "64.8%",
+     "ci": null,
+     "p": null,
+     "count": "427"
+    },
+    {
+     "measure": "other or prefer not to specify",
+     "value": "1.7%",
+     "ci": null,
+     "p": null,
+     "count": "12"
+    }
+   ],
+   "topics": [
+    "pica",
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c28"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Mean body mass index of the sample was 21.19 (SD 2.2); by BMI category 72 (10.9%) were underweight, 498 (75.4%) normal, 67 (10.1%) overweight and 23 (3.45%) obese.",
+   "quote": "The results shows that Mean Body Mass Index (BMI) of the participants was 21.19 (SD = ± 2.2) (Table 1).",
+   "block": 25,
+   "more_blocks": [
+    46,
+    47,
+    48,
+    49
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean BMI",
+     "value": "21.19 (SD 2.2)",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "underweight",
+     "value": "10.9%",
+     "ci": null,
+     "p": null,
+     "count": "72"
+    },
+    {
+     "measure": "normal",
+     "value": "75.4%",
+     "ci": null,
+     "p": null,
+     "count": "498"
+    },
+    {
+     "measure": "overweight",
+     "value": "10.1%",
+     "ci": null,
+     "p": null,
+     "count": "67"
+    },
+    {
+     "measure": "obese",
+     "value": "3.45%",
+     "ci": null,
+     "p": null,
+     "count": "23"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": true,
+   "from": "A:c30 B:c29"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "In this sample the reliability coefficients were 0.875 for the modified PARDI-AR-Q (pica and ARFID symptoms), 0.834 for the Short UPPS-P (impulsivity) and 0.794 for the Perceived Stress Scale.",
+   "quote": "The Cronbach’s alpha of scale for current study is good (0.875).",
+   "block": 21,
+   "more_blocks": [
+    22,
+    23
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Cronbach's alpha, PARDI-AR-Q",
+     "value": "0.875",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "reliability, Short UPPS-P",
+     "value": "0.834",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "reliability, Perceived Stress Scale",
+     "value": "0.794",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c29"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Of 660 Pakistani university students, 28 (4.2%) reported most of the symptoms of pica on a self-report questionnaire, and eleven of them said they currently consume more than one non-food item.",
+   "quote": "twenty-eight (4.2%) participants reported most of the symptoms of pica and among them eleven pica on multiple items of scale.",
+   "block": 63,
+   "more_blocks": [
+    6,
+    26
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "self-reported pica symptomology",
+     "value": "4.2%",
+     "ci": null,
+     "p": null,
+     "count": "28/660"
+    },
+    {
+     "measure": "more than one non-food item, among those with pica symptoms",
+     "value": "11",
+     "ci": null,
+     "p": null,
+     "count": "11/28",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Non-food items reported by those with pica symptomology included paper (6), clay (3), raw rice (2), stone, tissue paper, aluminum foil wrap, chalk, charcoal for sketching and sand (1 each), and multiple items (11).",
+   "quote": "paper (6), clay (3), stone (1), tissue paper (1), aluminum foil wrap (1), chalk (1), raw rice (2), charcoal for sketching (1), sand (1), and multiple items (11)",
+   "block": 63,
+   "more_blocks": [
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Of the 28 people with pica symptomology, four said they wanted it treated, 17 said they did not want treatment and seven answered maybe.",
+   "quote": "out of 28 people affected with pica only four reported that they want it treated as opposed to 17 individuals who clearly stated that they didn’t want treatment and seven who responded with a ‘maybe’ response",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "want treatment",
+     "value": "4",
+     "ci": null,
+     "p": null,
+     "count": "4/28"
+    },
+    {
+     "measure": "do not want treatment",
+     "value": "17",
+     "ci": null,
+     "p": null,
+     "count": "17/28"
+    },
+    {
+     "measure": "maybe",
+     "value": "7",
+     "ci": null,
+     "p": null,
+     "count": "7/28"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Only one respondent reported all of the symptoms of pica and ARFID listed on the questionnaire.",
+   "quote": "Only one respondent reported all of the symptoms of pica and ARFID listed on the questionnaire.",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Nineteen respondents (2.8%), 13 females and six males, met the criteria for avoidant/restrictive food intake disorder (ARFID) on the self-report questionnaire; one further observation was excluded because of food scarcity in the area.",
+   "quote": "19 respondents (2.8%), comprising 13 females and six males fulfilled the criteria of avoidant/restrictive food intake disorder on the questionnaire. One observation was excluded because of scarcity of food in that area, as suggested by DSM-5.",
+   "block": 63,
+   "more_blocks": [
+    26
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "met ARFID criteria on the questionnaire",
+     "value": "2.8%",
+     "ci": null,
+     "p": null,
+     "count": "19/660"
+    },
+    {
+     "measure": "females, among those meeting criteria",
+     "value": "13",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "males, among those meeting criteria",
+     "value": "6",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Among the 19 with ARFID symptomology, 13 had a mixed presentation of all three symptom clusters (sensory-based food avoidance, lack of interest in food, fear of negative consequences), three combined sensory avoidance and lack of interest, two combined lack of interest and fear, and one had lack of interest only.",
+   "quote": "13 mixed presentations were reported with varying degrees of all three symptom categories namely sensory based food avoidance, lack of interest in food, and fear of negative consequences of eating.",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "all three symptom clusters",
+     "value": "13",
+     "ci": null,
+     "p": null,
+     "count": "13/19"
+    },
+    {
+     "measure": "sensory avoidance and lack of interest",
+     "value": "3",
+     "ci": null,
+     "p": null,
+     "count": "3/19"
+    },
+    {
+     "measure": "lack of interest and fear of consequences",
+     "value": "2",
+     "ci": null,
+     "p": null,
+     "count": "2/19"
+    },
+    {
+     "measure": "lack of interest only",
+     "value": "1",
+     "ci": null,
+     "p": null,
+     "count": "1/19"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c6"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "17 of the 19 respondents with ARFID symptomology reported being prescribed some form of supplement to support nutrition and gain weight; none reported tube feeding.",
+   "quote": "17 out of 19 respondents reported that they were prescribed with some form of supplement to support nutrition and gain weight. None of the participants reported tube feeding.",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prescribed a supplement",
+     "value": "17",
+     "ci": null,
+     "p": null,
+     "count": "17/19"
+    },
+    {
+     "measure": "tube feeding",
+     "value": "none",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": true,
+   "from": "A:c6 B:c7"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Presence of pica symptoms was positively correlated with each of five impulsivity dimensions: negative urgency (r = 0.445), sensation seeking (0.400), lack of premeditation (0.389), positive urgency (0.377) and lack of perseverance (0.291).",
+   "quote": "The results affirm the significant positive relationship between presence of pica and each of the dimensions of impulsivity namely negative urgency, positive urgency, lack of premeditation, lack of perseverance, and sensation seeking at the significance level between 0.01 and 0.001.",
+   "block": 77,
+   "more_blocks": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    87
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "r, pica and negative urgency",
+     "value": "0.445",
+     "ci": null,
+     "p": "0.01 level",
+     "p_note": "table: significant at 0.01 level, one-tailed"
+    },
+    {
+     "measure": "r, pica and positive urgency",
+     "value": "0.377",
+     "ci": null,
+     "p": "0.01 level",
+     "p_note": "table: significant at 0.01 level, one-tailed"
+    },
+    {
+     "measure": "r, pica and lack of premeditation",
+     "value": "0.389",
+     "ci": null,
+     "p": "0.01 level",
+     "p_note": "table: significant at 0.01 level, one-tailed"
+    },
+    {
+     "measure": "r, pica and lack of perseverance",
+     "value": "0.291",
+     "ci": null,
+     "p": "0.01 level",
+     "p_note": "table: significant at 0.01 level, one-tailed"
+    },
+    {
+     "measure": "r, pica and sensation seeking",
+     "value": "0.400",
+     "ci": null,
+     "p": "0.01 level",
+     "p_note": "table: significant at 0.01 level, one-tailed"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c8"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Presence of pica symptoms was positively correlated with perceived stress (r = 0.349, p = 0.01).",
+   "quote": "presence of pica seems to be significantly positively associated with perceived stress i.e., r = 0.349 (p = 0.01).",
+   "block": 77,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "r, pica and perceived stress",
+     "value": "0.349",
+     "ci": null,
+     "p": "0.01"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c8"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The authors report that the relationship between pica and negative urgency was the strongest of the impulsivity dimensions.",
+   "quote": "The relationship between each of the dimensions of impulsivity and pica was found to be true, the relationship between pica and negative urgency was strongest.",
+   "block": 122,
+   "more_blocks": [
+    81
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c17"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Presence of ARFID symptoms was positively correlated with each of five impulsivity dimensions: negative urgency (r = 0.298), lack of premeditation (0.296), lack of perseverance (0.278), positive urgency (0.272) and sensation seeking (0.263).",
+   "quote": "The bivariate correlations between the presence of avoidant/restrictive food intake disorder and each of the dimensions of impulsivity (see Table 3, 4) also revealed substantial positive associations at the significance level between 0.01 and 0.001.",
+   "block": 77,
+   "more_blocks": [
+    87,
+    91,
+    92,
+    93,
+    94,
+    95
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "r, ARFID and negative urgency",
+     "value": "0.298",
+     "ci": null,
+     "p": "0.01 level",
+     "p_note": "threshold only"
+    },
+    {
+     "measure": "r, ARFID and positive urgency",
+     "value": "0.272",
+     "ci": null,
+     "p": "0.01 level",
+     "p_note": "threshold only"
+    },
+    {
+     "measure": "r, ARFID and lack of premeditation",
+     "value": "0.296",
+     "ci": null,
+     "p": "0.01 level",
+     "p_note": "threshold only"
+    },
+    {
+     "measure": "r, ARFID and lack of perseverance",
+     "value": "0.278",
+     "ci": null,
+     "p": "0.01 level",
+     "p_note": "threshold only"
+    },
+    {
+     "measure": "r, ARFID and sensation seeking",
+     "value": "0.263",
+     "ci": null,
+     "p": "0.01 level",
+     "p_note": "threshold only"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c9"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Presence of ARFID symptoms was positively correlated with perceived stress (r = 0.278, p = 0.01).",
+   "quote": "The relationship between avoidant/restrictive food intake disorder and perceived stress also had significant positive correlation i.e., r = 0.278 (p = 0.01).",
+   "block": 77,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "r, ARFID and perceived stress",
+     "value": "0.278",
+     "ci": null,
+     "p": "0.01"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c9"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "In a cross-sectional mediation model, perceived stress partially mediated the relationship between negative urgency and pica symptoms (indirect effect 0.187, bootstrap interval 0.048 to 0.421); the paper says stress accounts for 20.1% of the variance in that relationship.",
+   "quote": "The indirect effect (value = 0.187) is also positive and significant and lies within the upper and lower bounds of the confidence interval thus affirming that perceived stress mediates the relationship between presence of pica and negative urgency (BootLLCI = 0.048, BootULCI = 0.421).",
+   "block": 97,
+   "more_blocks": [
+    101
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "indirect effect, negative urgency to pica through stress",
+     "value": "0.187",
+     "ci": "0.048 to 0.421",
+     "p": "0.000"
+    },
+    {
+     "measure": "direct effect, negative urgency to pica",
+     "value": "0.755",
+     "ci": null,
+     "p": "0.001"
+    },
+    {
+     "measure": "total effect, negative urgency to pica",
+     "value": "0.944",
+     "ci": null,
+     "p": "0.000"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c10"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "In a cross-sectional mediation model, perceived stress partially mediated the relationship between positive urgency and pica symptoms (indirect effect 0.214, bootstrap interval 0.108 to 0.380); the paper says stress accounts for 29.9% of the variance in that relationship.",
+   "quote": "The indirect effect (value = 0.214) is also positive and significant and lies within the upper and lower bounds of the confidence interval thus shows that perceived stress partially mediates the relationship between presence of pica and positive urgency (BootLLCI = 0.108, BootULCI = 0.380).",
+   "block": 97,
+   "more_blocks": [
+    102
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "indirect effect, positive urgency to pica through stress",
+     "value": "0.214",
+     "ci": "0.108 to 0.380",
+     "p": "0.000"
+    },
+    {
+     "measure": "direct effect, positive urgency to pica",
+     "value": "0.500",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "total effect, positive urgency to pica",
+     "value": "0.713",
+     "ci": null,
+     "p": "0.000"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c10"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "In a cross-sectional mediation model, perceived stress partially mediated the relationship between lack of premeditation and pica symptoms (indirect effect 0.177, bootstrap interval 0.078 to 0.322); the paper says stress accounts for 9.7% of the variance in that relationship.",
+   "quote": "The indirect effect (value = 0.177) is also positive and significant and lies within the upper and lower bounds of the confidence interval, thus affirming that perceived stress partially mediates the relationship between presence of pica and lack of premeditation (BootLLCI = 0.078, BootULCI = 0.322).",
+   "block": 107,
+   "more_blocks": [
+    103
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "indirect effect, lack of premeditation to pica through stress",
+     "value": "0.177",
+     "ci": "0.078 to 0.322",
+     "p": "0.000"
+    },
+    {
+     "measure": "direct effect, lack of premeditation to pica",
+     "value": "0.620",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "total effect, lack of premeditation to pica",
+     "value": "0.686",
+     "ci": null,
+     "p": "0.000"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c11"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "In a cross-sectional mediation model, perceived stress was reported to partially mediate the relationship between lack of perseverance and pica symptoms (indirect effect 0.131), accounting for 22% of the variance; the printed bootstrap interval (11.913 to 16.843) does not contain that effect.",
+   "quote": "The indirect effect (value = 0.131) is also positive and significant and lies within the upper and lower bounds of the confidence interval thus affirming that perceived stress mediates the relationship between presence of pica and lack of perseverance (BootLLCI = 11.913, BootULCI = 16.843).",
+   "block": 107,
+   "more_blocks": [
+    104
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "indirect effect, lack of perseverance to pica through stress",
+     "value": "0.131",
+     "ci": "11.913 to 16.843 (as printed)",
+     "p": "0.000"
+    },
+    {
+     "measure": "direct effect, lack of perseverance to pica",
+     "value": "0.430",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "total effect, lack of perseverance to pica",
+     "value": "0.551",
+     "ci": null,
+     "p": "0.000"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c12"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "In a cross-sectional mediation model, perceived stress partially mediated the relationship between sensation seeking and pica symptoms (indirect effect 0.208, bootstrap interval 0.105 to 0.375); the paper says stress accounts for 38.5% of the variance in that relationship.",
+   "quote": "The indirect effect (value = 0.208) is also positive and significant and lies within the upper and lower bounds of the confidence interval thus affirming that perceived stress mediates the relationship between presence of pica and sensation seeking (BootLLCI = 0.105, BootULCI = 0.375).",
+   "block": 107,
+   "more_blocks": [
+    105
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "indirect effect, sensation seeking to pica through stress",
+     "value": "0.208",
+     "ci": "0.105 to 0.375",
+     "p": "0.000"
+    },
+    {
+     "measure": "direct effect, sensation seeking to pica",
+     "value": "0.510",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "total effect, sensation seeking to pica",
+     "value": "0.828",
+     "ci": null,
+     "p": "0.000"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c11"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "In a cross-sectional mediation model, perceived stress partially mediated the relationship between negative urgency and ARFID symptoms (indirect effect 0.188, bootstrap interval 0.027 to 0.359); the paper says stress accounts for 32.7% of the variance in that relationship.",
+   "quote": "The indirect effect (value = 0.188) is also positive and significant and lies within the upper and lower bounds of the confidence interval thus affirming that perceived stress partially mediates the relationship between presence of avoidant/restrictive food intake disorder and negative urgency (BootLLCI = 0.027, BootULCI = 0.359).",
+   "block": 108,
+   "more_blocks": [
+    112
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "indirect effect, negative urgency to ARFID through stress",
+     "value": "0.188",
+     "ci": "0.027 to 0.359",
+     "p": "0.000"
+    },
+    {
+     "measure": "direct effect, negative urgency to ARFID",
+     "value": "0.385",
+     "ci": null,
+     "p": "0.001"
+    },
+    {
+     "measure": "total effect, negative urgency to ARFID",
+     "value": "0.573",
+     "ci": null,
+     "p": "0.000"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c13"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "In a cross-sectional mediation model, perceived stress partially mediated the relationship between positive urgency and ARFID symptoms (indirect effect 0.182 in the text and 0.184 in Table 6, bootstrap interval 0.066 to 0.331); the paper says stress accounts for 35.6% of the variance in that relationship.",
+   "quote": "The indirect effect (value = 0.182) is also positive and significant and lies within the upper and lower bounds of the confidence interval thus affirming that perceived stress partially mediates the relationship between presence of avoidant/restrictive food intake disorder and positive urgency (BootLLCI = 0.066, BootULCI = 0.331).",
+   "block": 108,
+   "more_blocks": [
+    113
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "indirect effect, positive urgency to ARFID through stress",
+     "value": "0.182",
+     "ci": "0.066 to 0.331",
+     "p": "0.000"
+    },
+    {
+     "measure": "indirect effect, positive urgency to ARFID through stress (Table 6)",
+     "value": "0.184",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "direct effect, positive urgency to ARFID",
+     "value": "0.333",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "total effect, positive urgency to ARFID",
+     "value": "0.517",
+     "ci": null,
+     "p": "0.000"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c13"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "In a cross-sectional mediation model, perceived stress partially mediated the relationship between lack of premeditation and ARFID symptoms (indirect effect 0.147, bootstrap interval 0.048 to 0.278); the paper says stress accounts for 28% of the variance in that relationship.",
+   "quote": "The indirect effect (value = 0.147) is also positive and significant and lies within the upper and lower bounds of the confidence interval thus affirming that perceived stress partially mediates the relationship between presence of avoidant/restrictive food intake disorder and lack of premeditation (BootLLCI = 0.048, BootULCI = 0.278).",
+   "block": 118,
+   "more_blocks": [
+    114
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "indirect effect, lack of premeditation to ARFID through stress",
+     "value": "0.147",
+     "ci": "0.048 to 0.278",
+     "p": "0.000"
+    },
+    {
+     "measure": "direct effect, lack of premeditation to ARFID",
+     "value": "0.378",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "total effect, lack of premeditation to ARFID",
+     "value": "0.525",
+     "ci": null,
+     "p": "0.000"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c14"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "For lack of perseverance and ARFID symptoms, the indirect effect through perceived stress was 0.100 (bootstrap interval 0.029 to 0.197). The text calls this mediation, then says stress does not mediate the relationship because it accounts for only 17.4% of the variance.",
+   "quote": "Perceived stress doesn’t not mediate the relationship between lack of perseverance and presence of avoidant/restrictive food intake disorder since it only accounts for 17.4% variance.",
+   "block": 118,
+   "more_blocks": [
+    115
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "indirect effect, lack of perseverance to ARFID through stress",
+     "value": "0.100",
+     "ci": "0.029 to 0.197",
+     "p": "0.000"
+    },
+    {
+     "measure": "direct effect, lack of perseverance to ARFID",
+     "value": "0.478",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "total effect, lack of perseverance to ARFID",
+     "value": "0.578",
+     "ci": null,
+     "p": "0.000"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c15"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "In a cross-sectional mediation model, perceived stress partially mediated the relationship between sensation seeking and ARFID symptoms (indirect effect 0.173, bootstrap interval 0.058 to 0.314); the paper says stress accounts for 33.9% of the variance in that relationship.",
+   "quote": "The indirect effect (value = 0.173) is also positive and significant and lies within the upper and lower bounds of the confidence interval thus affirming that perceived stress partially mediates the relationship between presence of avoidant/restrictive food intake disorder and sensation seeking (BootLLCI = 0.058, BootULCI = 0.314).",
+   "block": 119,
+   "more_blocks": [
+    116
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "indirect effect, sensation seeking to ARFID through stress",
+     "value": "0.173",
+     "ci": "0.058 to 0.314",
+     "p": "0.000"
+    },
+    {
+     "measure": "direct effect, sensation seeking to ARFID",
+     "value": "0.338",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "total effect, sensation seeking to ARFID",
+     "value": "0.511",
+     "ci": null,
+     "p": "0.000"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c14"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "Pica was not found to be associated with any cultural, religious or social practice in this sample of Pakistani university students.",
+   "quote": "Pica was not found to be associated with any cultural, religious, or social practice for this sample.",
+   "block": 120,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c16"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "In the Discussion, 60% of the participants are said to have reported consuming inedible items for five years or less, which the authors take to mean that pica began in their teen years.",
+   "quote": "60% of the participants reported that they have been consuming inedible items from five years or less",
+   "block": 120,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "consuming inedible items for five years or less",
+     "value": "60%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c16"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say the shares with pica (4.2%) and ARFID (2.8%) seem comparable to global statistics, so similar prevalence rates are likely to be found in a wider national investigation.",
+   "quote": "the percentage of people affected by both pica and avoidant/restrictive food intake disorder seems to be comparable to the global statistics, there’s an increased likelihood of finding similar prevalence rates if a wider epidemiological investigation is carried out at national level",
+   "block": 120,
+   "more_blocks": [
+    121
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "global prevalence rates the authors cite",
+   "result": [],
+   "topics": [
+    "pica",
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c18"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors say that 2.8% with ARFID symptomology is comparable to the frequency reported in the literature across the world.",
+   "quote": "2.8% of the participants in this study met full criteria for avoidant/restrictive food intake disorder, a frequency which is comparable to that reported in the literature across the world",
+   "block": 121,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c19"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors say the mixed presentation was predominant and that ARFID is a heterogeneous disorder whose symptom clusters can overlap, so assuming only three subtypes and a mixed type can be too simplistic.",
+   "quote": "It affirmed that avoidant/restrictive food intake disorder is a heterogeneous disorder and often individuals report symptoms of more than one subtype [...] . Thus, assuming that there are only three subtypes, and a mixed presentation type can be too simplistic.",
+   "block": 121,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c20"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors say that partial rather than complete mediation by perceived stress means other factors also play a role in pica and ARFID, which need to be explored.",
+   "quote": "However, partial mediation was established instead of a complete one, which highlighted that there are some other factors as well which play a role, which need to be explored in future research.",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c21"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say the study shows that pica and ARFID are present among Pakistani young adults and that these disorders may go unnoticed or be underreported but are not non-existent.",
+   "quote": "The current research has established that there is presence of pica and avoidant/restrictive food intake disorder among Pakistani young adults, these disorders may go unnoticed or are underreported but are not non-existent.",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c22"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors say their results are consistent with literature reporting that eating problems are more common among females than males.",
+   "quote": "the results are consistent with the literature that eating problems are more common among females as compared to males",
+   "block": 121,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "males",
+   "result": [],
+   "topics": [
+    "pica",
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors suggest that acting on an immediate impulse without adequately considering longer-term harm, which is linked to unhealthy eating behaviors, might apply to pica behavior as well.",
+   "quote": "acting on an instant impulse without adequate consideration of their behavior's potential negative implications in terms of one's long-term interests, aspirations, or health [...] and such might be applicable to pica behavior as well",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c35",
+   "kind": "recommendation",
+   "statement": "The authors recommend that clinicians assess restrictive eating behavior and its patterns carefully so they can manage each presentation of ARFID.",
+   "quote": "Clinicians should therefore assess the restrictive eating behavior and its patterns carefully so that they can effectively manage each of the unique presentation of avoidant/restrictive food intake disorder they come across with.",
+   "block": 121,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c23"
+  },
+  {
+   "id": "c36",
+   "kind": "recommendation",
+   "statement": "The authors suggest that impulsivity and stress be included when developing intervention and prevention programs for young people who may report symptoms of pica and ARFID.",
+   "quote": "the findings highlight the need to include impulsivity and stress while developing intervention and prevention program for the youngster who may report symptoms of pica and avoidant/restrictive food intake disorder.",
+   "block": 124,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c24"
+  },
+  {
+   "id": "c37",
+   "kind": "recommendation",
+   "statement": "The authors recommend that future research use more rigorous methods and larger epidemiological surveys to determine exact prevalence rates of pica and ARFID in Pakistan, and investigate other age groups.",
+   "quote": "future research can utilize more rigorous research methods and larger epidemiological surveys to determine exact prevalence rates and develop a detailed understanding of these eating disorders",
+   "block": 123,
+   "more_blocks": [
+    124
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c25"
+  },
+  {
+   "id": "c38",
+   "kind": "limitation",
+   "statement": "The authors state that generalizability is limited by non-probability sampling and by the restriction to young adults.",
+   "quote": "A major drawback of this study is that the generalizability of this study is limited due to the use of non-probability sampling technique.",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c26"
+  },
+  {
+   "id": "c39",
+   "kind": "limitation",
+   "statement": "The authors state that screening relied entirely on self-report with no multiple-respondent format, so there might be accuracy issues.",
+   "quote": "multiple respondent format was not used so the screening of the disorders was entirely dependent on the self-report so there might be some issues with accuracy.",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c27"
+  },
+  {
+   "id": "c40",
+   "kind": "cited",
+   "statement": "Global pica prevalence rates are reported to range from 0.3% to 4%.",
+   "quote": "which compliments the global prevalence rates which range from 0.3 to 4%",
+   "block": 120,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c30",
+   "cites": "Al-Nasser Y, Muco E, Alsaad AJ. Pica. StatPearls. 2020"
+  },
+  {
+   "id": "c41",
+   "kind": "cited",
+   "statement": "A study of women found that those with eating disorders (binge eating disorder and anorexia nervosa) had higher levels of both negative and positive urgency than women without eating disorders.",
+   "quote": "Steward et al. [...] reported that women with eating disorders [including binge eating disorder (BED and anorexia nervosa) had higher levels of both negative and positive urgency compared to women without any eating disorders",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c31",
+   "cites": "16. Steward T, Mestre-Bach G, Vintro-Alcaraz C, Aguera Z, Jimenez-Murcia S, Granero R, Fernandez-Aranda F. Delay discounting of reward and impulsivity in eating disorders: from anorexia nervosa to binge eating disorder. Eur Eat Disord Rev 2017;25:601-606."
+  },
+  {
+   "id": "c42",
+   "kind": "cited",
+   "statement": "Pica has been associated in earlier research with intellectual impairment, pregnancy and iron deficiency.",
+   "quote": "pica was associated with intellectual impairment, pregnancy, and iron deficiency",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "intellectual-disability",
+    "pregnancy",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "8. Carter SL, Wheeler JJ, Mayton MR. Pica: a review of recent assessment and treatment procedures. Educ Train Dev Disabil 2004;39(4):346-358"
+  }
+ ]
+}

@@ -1,0 +1,2723 @@
+{
+ "paper": {
+  "pmcid": "PMC12350820",
+  "pmid": "40074527",
+  "doi": "10.1111/jcpp.14134",
+  "title": "Neurodevelopmental and psychiatric conditions in 600 Swedish children with the avoidant/restrictive food intake disorder phenotype",
+  "year": "2025",
+  "journal": "J Child Psychol Psychiatry",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [
+   "Companion register-based study of the same sample: Wronski et al. 2025, Mental and somatic conditions in children with the broad ARFID phenotype, JAMA Pediatrics, 10.1001/jamapediatrics.2024.6065"
+  ],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "Lundbeck Foundation, National Institute of Mental Health, Swedish Research Council (Vetenskapsradet), Swedish Society for Medical Research, Swedish Mental Health Foundation, Fredrik och Ingrid Thurings Stiftelse, Stipendium till Jon Aurells minne; the Swedish Twin Registry receives funding through the Swedish Research Council.",
+  "conflicts": "HL has received grants from Shire/Takeda; personal fees from Medici, Evolan, and Shire/Takeda outside the submitted work; and is Editor-in-Chief of JCPP Advances. CMB receives royalties from Pearson outside the submitted work. LD has received personal fees from Baxter Medical AB and Fresenius Kabi AB outside the submitted work. The remaining authors have declared that they have no competing or potential conflicts of interest.",
+  "terms_used": "ARFID phenotype (composite of parent reports and national register data meeting DSM-5 ARFID criterion A and criterion C at age 6-12 years; criterion B data not available; criterion D not applied); outcomes are parent-reported symptom scores (A-TAC, SCARED, SMFQ) and above-threshold conditions by validated cutoffs, not clinical diagnoses",
+  "topics": [
+   "arfid",
+   "autism",
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The title says 600 children with the ARFID phenotype; the Methods/Results and Table 2 give 616 children with the ARFID phenotype (2.0% of 30,795).",
+    "blocks": [
+     1,
+     50,
+     53
+    ]
+   },
+   {
+    "note": "The abstract says no sex-specific differences in co-occurring conditions were found; the Results say the ARFID x sex interaction was non-significant for all but one outcome (restricted/repetitive behavior and interests symptom score, q = 0.016).",
+    "blocks": [
+     6,
+     110
+    ]
+   },
+   {
+    "note": "The Key points say children with ARFID had 3-14-fold odds of a broad variety of conditions, especially oppositional defiant disorder, ADHD, autism and separation anxiety. In Table 4 separation anxiety disorder has the second lowest odds ratio of the 15 conditions (3.79); it is one of the four significant predictors in the multivariable model.",
+    "blocks": [
+     163,
+     105,
+     111
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Children in CATSS, whole sample",
+   "n": "30795",
+   "age": "assessed at age 9 or 12 years (born 1992-2008)",
+   "sex": "49.2% female",
+   "country": "Sweden",
+   "setting": "nationwide twin study (CATSS) with parent reports and national registers; response rate about 69%",
+   "how_identified": "parent report plus register data"
+  },
+  {
+   "id": "g2",
+   "label": "Children with the ARFID phenotype",
+   "n": "616",
+   "age": "9 years (83.1%) or 12 years (16.9%) at assessment",
+   "sex": "39.1% female",
+   "country": "Sweden",
+   "setting": "CATSS twin cohort, general population",
+   "how_identified": "composite of parent reports and national patient and prescription register data meeting DSM-5 ARFID criteria A and C between age 6 and 12; not a clinical interview"
+  },
+  {
+   "id": "g3",
+   "label": "Children without the ARFID phenotype (comparison)",
+   "n": "30179",
+   "age": "9 years (78.9%) or 12 years (21.1%) at assessment",
+   "sex": "49.4% female",
+   "country": "Sweden",
+   "setting": "CATSS twin cohort, general population",
+   "how_identified": "did not meet the ARFID phenotype algorithm"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Among 30,795 Swedish twins, 616 (2.0%) met the ARFID phenotype; 39.1% of them were female, against 49.4% of the children without ARFID.",
+   "quote": "The current sample included 616 children with the ARFID phenotype (2.0%; 39.1% female; Table 2).",
+   "block": 50,
+   "more_blocks": [
+    15,
+    53,
+    56
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "ARFID phenotype",
+     "value": "2.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "616/30,795"
+    },
+    {
+     "measure": "female",
+     "value": "39.1%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "241/616"
+    },
+    {
+     "measure": "female",
+     "value": "49.4%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "14,922/30,179"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The most prevalent above-threshold conditions in children with ARFID were separation anxiety disorder (29.0%), oppositional defiant disorder (19.4%), ADHD (16.9%), panic disorder (15.3%) and tic disorders (14.8%).",
+   "quote": "In absolute terms, the most prevalent conditions among children with ARFID were separation anxiety disorder (29.0%), ODD (19.4%), ADHD (16.9%), panic disorder (15.3%), and tic disorders (14.8%; Table 4).",
+   "block": 108,
+   "more_blocks": [
+    105,
+    95,
+    93,
+    102,
+    101
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "above threshold, separation anxiety disorder",
+     "value": "29.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "113/390"
+    },
+    {
+     "measure": "above threshold, oppositional defiant disorder",
+     "value": "19.4%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "119/614"
+    },
+    {
+     "measure": "above threshold, ADHD",
+     "value": "16.9%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "103/608"
+    },
+    {
+     "measure": "above threshold, panic disorder",
+     "value": "15.3%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "60/393"
+    },
+    {
+     "measure": "above threshold, tic disorders",
+     "value": "14.8%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "91/614"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Among children with data for all conditions (373 with ARFID, 17,460 without), 57.4% of children with ARFID had at least one above-threshold condition, compared with 23.4% of children without ARFID.",
+   "quote": "57.4% of children with ARFID had at least one condition (comparison group: M = 0.50, SD = 1.23; 23.4%)",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "at least one above-threshold condition",
+     "value": "57.4%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "at least one above-threshold condition",
+     "value": "23.4%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Children with ARFID had on average 2.21 above-threshold conditions (SD 2.89), compared with 0.50 (SD 1.23) in children without ARFID.",
+   "quote": "Children with ARFID had on average M = 2.21 (SD = 2.89) conditions, and 57.4% of children with ARFID had at least one condition (comparison group: M = 0.50, SD = 1.23; 23.4%).",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "number of above-threshold conditions, mean (SD)",
+     "value": "2.21 (2.89)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "number of above-threshold conditions, mean (SD)",
+     "value": "0.50 (1.23)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "For all measured symptom scores, ARFID was associated with significantly higher scores than in children without ARFID (standardized beta 0.62 to 1.48).",
+   "quote": "ARFID was associated with significantly higher mean symptom scores (standardized beta range: 0.62–1.48) and higher odds of an above‐threshold condition (odds ratio [OR] range: 3.33–13.71) for all measured co‐occurring conditions.",
+   "block": 109,
+   "more_blocks": [
+    69,
+    87,
+    88
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "standardized beta range, 19 symptom scores",
+     "value": "0.62–1.48",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher autism symptom scores than children without ARFID, the largest standardized difference of all scores (standardized beta 1.48; unstandardized 2.43, 95% CI 2.13-2.74); the subdomains were restricted/repetitive behavior and interests (1.38) and social communication problems (1.33).",
+   "quote": "Autism: Total score | 30,092 | 0.79 | 1.54 | 611 | 3.28 | 3.67 | 1.48 | 2.43 | 2.13 | 2.74",
+   "block": 69,
+   "more_blocks": [
+    70,
+    71,
+    67,
+    68,
+    88
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "Autism: Total score symptom score, mean (SD)",
+     "value": "3.28 (3.67)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Autism: Total score symptom score, mean (SD)",
+     "value": "0.79 (1.54)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Autism: Total score, standardized beta",
+     "value": "1.48",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Autism: Total score, unstandardized beta",
+     "value": "2.43",
+     "ci": "2.13–2.74",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Autism: RRBI symptom score, mean (SD)",
+     "value": "1.18 (1.39)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Autism: RRBI symptom score, mean (SD)",
+     "value": "0.26 (0.61)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Autism: RRBI, standardized beta",
+     "value": "1.38",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Autism: RRBI, unstandardized beta",
+     "value": "0.90",
+     "ci": "0.78–1.01",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Autism: Social communication problems symptom score, mean (SD)",
+     "value": "2.11 (2.52)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Autism: Social communication problems symptom score, mean (SD)",
+     "value": "0.54 (1.08)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Autism: Social communication problems, standardized beta",
+     "value": "1.33",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Autism: Social communication problems, unstandardized beta",
+     "value": "1.54",
+     "ci": "1.33–1.74",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c6"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher ADHD symptom scores than children without ARFID (standardized beta 1.15; unstandardized 3.67, 95% CI 3.23-4.11), both for inattention (1.12) and for impulsivity/hyperactivity (0.96).",
+   "quote": "ADHD: Total score | 30,068 | 2.04 | 3.07 | 608 | 5.85 | 5.39 | 1.15 | 3.67 | 3.23 | 4.11",
+   "block": 73,
+   "more_blocks": [
+    74,
+    76,
+    67,
+    68,
+    88
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "ADHD: Total score symptom score, mean (SD)",
+     "value": "5.85 (5.39)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "ADHD: Total score symptom score, mean (SD)",
+     "value": "2.04 (3.07)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "ADHD: Total score, standardized beta",
+     "value": "1.15",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "ADHD: Total score, unstandardized beta",
+     "value": "3.67",
+     "ci": "3.23–4.11",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "ADHD: Inattention symptom score, mean (SD)",
+     "value": "3.14 (2.94)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "ADHD: Inattention symptom score, mean (SD)",
+     "value": "1.06 (1.74)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "ADHD: Inattention, standardized beta",
+     "value": "1.12",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "ADHD: Inattention, unstandardized beta",
+     "value": "2.01",
+     "ci": "1.77–2.25",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "ADHD: Impulsivity/hyperactivity symptom score, mean (SD)",
+     "value": "2.71 (2.87)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "ADHD: Impulsivity/hyperactivity symptom score, mean (SD)",
+     "value": "0.98 (1.67)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "ADHD: Impulsivity/hyperactivity, standardized beta",
+     "value": "0.96",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "ADHD: Impulsivity/hyperactivity, unstandardized beta",
+     "value": "1.66",
+     "ci": "1.42–1.89",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher sensory perception problem scores than children without ARFID (standardized beta 1.17; unstandardized 0.56, 95% CI 0.48-0.64).",
+   "quote": "Sensory perception problems | 30,179 | 0.17 | 0.46 | 616 | 0.74 | 0.98 | 1.17 | 0.56 | 0.48 | 0.64",
+   "block": 72,
+   "more_blocks": [
+    67,
+    68,
+    88
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "Sensory perception problems symptom score, mean (SD)",
+     "value": "0.74 (0.98)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Sensory perception problems symptom score, mean (SD)",
+     "value": "0.17 (0.46)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Sensory perception problems, standardized beta",
+     "value": "1.17",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Sensory perception problems, unstandardized beta",
+     "value": "0.56",
+     "ci": "0.48–0.64",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher symptom scores than children without ARFID for oppositional defiant disorder (standardized beta 1.00), learning disorders (0.82), conduct disorder (0.69) and tic disorders (0.68).",
+   "quote": "Oppositional defiant disorder | 30,099 | 0.45 | 0.84 | 614 | 1.35 | 1.43 | 1.00 | 0.87 | 0.75 | 0.99",
+   "block": 75,
+   "more_blocks": [
+    79,
+    82,
+    83,
+    67,
+    68,
+    88
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "Oppositional defiant disorder symptom score, mean (SD)",
+     "value": "1.35 (1.43)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Oppositional defiant disorder symptom score, mean (SD)",
+     "value": "0.45 (0.84)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Oppositional defiant disorder, standardized beta",
+     "value": "1.00",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Oppositional defiant disorder, unstandardized beta",
+     "value": "0.87",
+     "ci": "0.75–0.99",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Learning disorders symptom score, mean (SD)",
+     "value": "0.80 (1.03)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Learning disorders symptom score, mean (SD)",
+     "value": "0.28 (0.61)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Learning disorders, standardized beta",
+     "value": "0.82",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Learning disorders, unstandardized beta",
+     "value": "0.52",
+     "ci": "0.43–0.60",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Conduct disorder symptom score, mean (SD)",
+     "value": "0.36 (0.76)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Conduct disorder symptom score, mean (SD)",
+     "value": "0.10 (0.35)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Conduct disorder, standardized beta",
+     "value": "0.69",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Conduct disorder, unstandardized beta",
+     "value": "0.25",
+     "ci": "0.19–0.32",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Tic disorders symptom score, mean (SD)",
+     "value": "0.49 (0.84)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Tic disorders symptom score, mean (SD)",
+     "value": "0.16 (0.45)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Tic disorders, standardized beta",
+     "value": "0.68",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Tic disorders, unstandardized beta",
+     "value": "0.31",
+     "ci": "0.25–0.38",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher anxiety symptom scores than children without ARFID: total (any anxiety disorder) score standardized beta 0.93, separation anxiety 0.77, panic 0.72, generalized anxiety 0.68 and school phobia 0.65.",
+   "quote": "Any anxiety disorder | 17,884 | 5.45 | 6.70 | 401 | 11.92 | 11.87 | 0.93 | 6.46 | 5.24 | 7.68",
+   "block": 77,
+   "more_blocks": [
+    80,
+    81,
+    84,
+    86,
+    67,
+    68,
+    88
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "Any anxiety disorder symptom score, mean (SD)",
+     "value": "11.92 (11.87)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Any anxiety disorder symptom score, mean (SD)",
+     "value": "5.45 (6.70)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Any anxiety disorder, standardized beta",
+     "value": "0.93",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Any anxiety disorder, unstandardized beta",
+     "value": "6.46",
+     "ci": "5.24–7.68",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Separation anxiety disorder symptom score, mean (SD)",
+     "value": "3.33 (3.61)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Separation anxiety disorder symptom score, mean (SD)",
+     "value": "1.55 (2.27)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Separation anxiety disorder, standardized beta",
+     "value": "0.77",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Separation anxiety disorder, unstandardized beta",
+     "value": "1.79",
+     "ci": "1.40–2.17",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Panic disorder symptom score, mean (SD)",
+     "value": "1.70 (2.99)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Panic disorder symptom score, mean (SD)",
+     "value": "0.64 (1.40)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Panic disorder, standardized beta",
+     "value": "0.72",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Panic disorder, unstandardized beta",
+     "value": "1.05",
+     "ci": "0.74–1.36",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Generalized anxiety disorder symptom score, mean (SD)",
+     "value": "2.78 (3.63)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Generalized anxiety disorder symptom score, mean (SD)",
+     "value": "1.24 (2.20)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Generalized anxiety disorder, standardized beta",
+     "value": "0.68",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Generalized anxiety disorder, unstandardized beta",
+     "value": "1.53",
+     "ci": "1.16–1.90",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "School phobia symptom score, mean (SD)",
+     "value": "0.73 (1.38)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "School phobia symptom score, mean (SD)",
+     "value": "0.23 (0.74)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "School phobia, standardized beta",
+     "value": "0.65",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "School phobia, unstandardized beta",
+     "value": "0.50",
+     "ci": "0.36–0.63",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "The social phobia symptom score had the smallest standardized difference between children with and without ARFID (standardized beta 0.62; unstandardized 1.63, 95% CI 1.26-2.00).",
+   "quote": "Social phobia | 17,869 | 1.77 | 2.61 | 410 | 3.40 | 3.68 | 0.62 | 1.63 | 1.26 | 2.00",
+   "block": 87,
+   "more_blocks": [
+    67,
+    68,
+    88
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "Social phobia symptom score, mean (SD)",
+     "value": "3.40 (3.68)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Social phobia symptom score, mean (SD)",
+     "value": "1.77 (2.61)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Social phobia, standardized beta",
+     "value": "0.62",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Social phobia, unstandardized beta",
+     "value": "1.63",
+     "ci": "1.26–2.00",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c7"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher depression symptom scores than children without ARFID (standardized beta 0.87; unstandardized 2.10, 95% CI 1.65-2.54).",
+   "quote": "Depression | 17,891 | 0.94 | 2.31 | 407 | 3.06 | 4.50 | 0.87 | 2.10 | 1.65 | 2.54",
+   "block": 78,
+   "more_blocks": [
+    67,
+    68,
+    88
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "Depression symptom score, mean (SD)",
+     "value": "3.06 (4.50)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Depression symptom score, mean (SD)",
+     "value": "0.94 (2.31)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Depression, standardized beta",
+     "value": "0.87",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Depression, unstandardized beta",
+     "value": "2.10",
+     "ci": "1.65–2.54",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher sleep problem scores than children without ARFID (standardized beta 0.67; unstandardized 0.23, 95% CI 0.18-0.28).",
+   "quote": "Sleep problems | 30,179 | 0.11 | 0.34 | 616 | 0.35 | 0.60 | 0.67 | 0.23 | 0.18 | 0.28",
+   "block": 85,
+   "more_blocks": [
+    67,
+    68,
+    88
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "Sleep problems symptom score, mean (SD)",
+     "value": "0.35 (0.60)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "Sleep problems symptom score, mean (SD)",
+     "value": "0.11 (0.34)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "Sleep problems, standardized beta",
+     "value": "0.67",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "Sleep problems, unstandardized beta",
+     "value": "0.23",
+     "ci": "0.18–0.28",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Odds of an above-threshold condition were higher with ARFID for all measured above-threshold conditions (OR 3.33 to 13.71).",
+   "quote": "ARFID was associated with significantly higher mean symptom scores (standardized beta range: 0.62–1.48) and higher odds of an above‐threshold condition (odds ratio [OR] range: 3.33–13.71) for all measured co‐occurring conditions.",
+   "block": 109,
+   "more_blocks": [
+    92,
+    106,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "odds ratio range, 15 above-threshold conditions",
+     "value": "3.33–13.71",
+     "ci": "not stated",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for autism (OR 13.71, 95% CI 10.30-18.25; 12.1% against 0.9%).",
+   "quote": "Autism | 30,092 | 276 | 0.9 | 611 | 74 | 12.1 | 13.71 | 10.30 | 18.25",
+   "block": 92,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, autism",
+     "value": "13.71",
+     "ci": "10.30–18.25",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, autism",
+     "value": "12.1%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "74/611"
+    },
+    {
+     "measure": "above threshold, autism",
+     "value": "0.9%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "276/30,092"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c8"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for ADHD (OR 9.43, 95% CI 7.37-12.07; 16.9% against 1.9%).",
+   "quote": "ADHD | 30,068 | 582 | 1.9 | 608 | 103 | 16.9 | 9.43 | 7.37 | 12.07",
+   "block": 93,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, ADHD",
+     "value": "9.43",
+     "ci": "7.37–12.07",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, ADHD",
+     "value": "16.9%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "103/608"
+    },
+    {
+     "measure": "above threshold, ADHD",
+     "value": "1.9%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "582/30,068"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c9"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for learning disorders (OR 6.82, 95% CI 5.08-9.17; 9.4% against 1.5%).",
+   "quote": "Learning disorders | 30,128 | 449 | 1.5 | 616 | 58 | 9.4 | 6.82 | 5.08 | 9.17",
+   "block": 94,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, learning disorders",
+     "value": "6.82",
+     "ci": "5.08–9.17",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, learning disorders",
+     "value": "9.4%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "58/616"
+    },
+    {
+     "measure": "above threshold, learning disorders",
+     "value": "1.5%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "449/30,128"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c10"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for oppositional defiant disorder (OR 6.80, 95% CI 5.45-8.48; 19.4% against 3.2%).",
+   "quote": "Oppositional defiant disorder | 30,099 | 963 | 3.2 | 614 | 119 | 19.4 | 6.80 | 5.45 | 8.48",
+   "block": 95,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, oppositional defiant disorder",
+     "value": "6.80",
+     "ci": "5.45–8.48",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, oppositional defiant disorder",
+     "value": "19.4%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "119/614"
+    },
+    {
+     "measure": "above threshold, oppositional defiant disorder",
+     "value": "3.2%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "963/30,099"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c11"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for developmental coordination disorder (OR 6.66, 95% CI 5.02-8.83; 10.4% against 1.7%).",
+   "quote": "Developmental coordination disorder a | 30,128 | 505 | 1.7 | 616 | 64 | 10.4 | 6.66 | 5.02 | 8.83",
+   "block": 96,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, developmental coordination disorder",
+     "value": "6.66",
+     "ci": "5.02–8.83",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, developmental coordination disorder",
+     "value": "10.4%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "64/616"
+    },
+    {
+     "measure": "above threshold, developmental coordination disorder",
+     "value": "1.7%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "505/30,128"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c12"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for obsessive-compulsive disorder (OR 5.87, 95% CI 4.45-7.73; 11.0% against 2.0%).",
+   "quote": "Obsessive‐compulsive disorder a | 30,126 | 593 | 2.0 | 616 | 68 | 11.0 | 5.87 | 4.45 | 7.73",
+   "block": 97,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, obsessive-compulsive disorder",
+     "value": "5.87",
+     "ci": "4.45–7.73",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, obsessive-compulsive disorder",
+     "value": "11.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "68/616"
+    },
+    {
+     "measure": "above threshold, obsessive-compulsive disorder",
+     "value": "2.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "593/30,126"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c13"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for conduct disorder (OR 5.28, 95% CI 3.60-7.75; 5.9% against 1.1%).",
+   "quote": "Conduct disorder | 30,105 | 319 | 1.1 | 613 | 36 | 5.9 | 5.28 | 3.60 | 7.75",
+   "block": 98,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, conduct disorder",
+     "value": "5.28",
+     "ci": "3.60–7.75",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, conduct disorder",
+     "value": "5.9%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "36/613"
+    },
+    {
+     "measure": "above threshold, conduct disorder",
+     "value": "1.1%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "319/30,105"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c14"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for generalized anxiety disorder (OR 5.24, 95% CI 3.78-7.28; 12.7% against 2.7%).",
+   "quote": "Generalized anxiety disorder | 17,856 | 474 | 2.7 | 401 | 51 | 12.7 | 5.24 | 3.78 | 7.28",
+   "block": 99,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, generalized anxiety disorder",
+     "value": "5.24",
+     "ci": "3.78–7.28",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, generalized anxiety disorder",
+     "value": "12.7%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "51/401"
+    },
+    {
+     "measure": "above threshold, generalized anxiety disorder",
+     "value": "2.7%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "474/17,856"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c15"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for depression (OR 4.57, 95% CI 3.36-6.22; 13.0% against 3.0%).",
+   "quote": "Depression | 17,891 | 544 | 3.0 | 407 | 53 | 13.0 | 4.57 | 3.36 | 6.22",
+   "block": 100,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, depression",
+     "value": "4.57",
+     "ci": "3.36–6.22",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, depression",
+     "value": "13.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "53/407"
+    },
+    {
+     "measure": "above threshold, depression",
+     "value": "3.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "544/17,891"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c16"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for tic disorders (OR 4.56, 95% CI 3.58-5.82; 14.8% against 3.4%).",
+   "quote": "Tic disorders | 30,106 | 1,013 | 3.4 | 614 | 91 | 14.8 | 4.56 | 3.58 | 5.82",
+   "block": 101,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, tic disorders",
+     "value": "4.56",
+     "ci": "3.58–5.82",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, tic disorders",
+     "value": "14.8%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "91/614"
+    },
+    {
+     "measure": "above threshold, tic disorders",
+     "value": "3.4%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "1,013/30,106"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c17"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for panic disorder (OR 4.45, 95% CI 3.29-6.01; 15.3% against 3.8%).",
+   "quote": "Panic disorder | 17,794 | 678 | 3.8 | 393 | 60 | 15.3 | 4.45 | 3.29 | 6.01",
+   "block": 102,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, panic disorder",
+     "value": "4.45",
+     "ci": "3.29–6.01",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, panic disorder",
+     "value": "15.3%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "60/393"
+    },
+    {
+     "measure": "above threshold, panic disorder",
+     "value": "3.8%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "678/17,794"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c18"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for any anxiety disorder (OR 4.08, 95% CI 3.24-5.13; 30.7% against 9.8%).",
+   "quote": "Any anxiety disorder | 17,884 | 1,756 | 9.8 | 401 | 123 | 30.7 | 4.08 | 3.24 | 5.13",
+   "block": 103,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, any anxiety disorder",
+     "value": "4.08",
+     "ci": "3.24–5.13",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, any anxiety disorder",
+     "value": "30.7%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "123/401"
+    },
+    {
+     "measure": "above threshold, any anxiety disorder",
+     "value": "9.8%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "1,756/17,884"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c19"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for social phobia (OR 4.06, 95% CI 2.92-5.65; 11.2% against 3.0%).",
+   "quote": "Social phobia | 17,869 | 534 | 3.0 | 410 | 46 | 11.2 | 4.06 | 2.92 | 5.65",
+   "block": 104,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, social phobia",
+     "value": "4.06",
+     "ci": "2.92–5.65",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, social phobia",
+     "value": "11.2%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "46/410"
+    },
+    {
+     "measure": "above threshold, social phobia",
+     "value": "3.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "534/17,869"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c20"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of scoring above the parent-report threshold for separation anxiety disorder (OR 3.79, 95% CI 2.99-4.79; 29.0% against 9.8%).",
+   "quote": "Separation anxiety disorder | 17,622 | 1,733 | 9.8 | 390 | 113 | 29.0 | 3.79 | 2.99 | 4.79",
+   "block": 105,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, separation anxiety disorder",
+     "value": "3.79",
+     "ci": "2.99–4.79",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, separation anxiety disorder",
+     "value": "29.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "113/390"
+    },
+    {
+     "measure": "above threshold, separation anxiety disorder",
+     "value": "9.8%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "1,733/17,622"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c21"
+  },
+  {
+   "id": "c29",
+   "kind": "finding",
+   "statement": "Children with ARFID had higher odds than children without ARFID of parent-reported visual hallucinations (OR 3.33, 95% CI 2.40-4.63; 6.9% against 2.1%).",
+   "quote": "Visual hallucinations a | 29,466 | 611 | 2.1 | 605 | 42 | 6.9 | 3.33 | 2.40 | 4.63",
+   "block": 106,
+   "more_blocks": [
+    90,
+    91,
+    107
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "OR, visual hallucinations",
+     "value": "3.33",
+     "ci": "2.40–4.63",
+     "p": "<.0001",
+     "p_note": "q-value; adjusted for sex and birth year"
+    },
+    {
+     "measure": "above threshold, visual hallucinations",
+     "value": "6.9%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "42/605"
+    },
+    {
+     "measure": "above threshold, visual hallucinations",
+     "value": "2.1%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3",
+     "count": "611/29,466"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c22"
+  },
+  {
+   "id": "c30",
+   "kind": "finding",
+   "statement": "The ARFID x sex interaction term was non-significant for all outcomes but one (the autism restricted/repetitive behavior and interests symptom score; q = 0.016).",
+   "quote": "The ARFID × sex interaction term was non‐significant for all but one outcome (symptom score for autism subdomain restricted/repetitive behavior and interests; q = 0.016; Tables S1 and S2).",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "males against females",
+   "result": [
+    {
+     "measure": "ARFID x sex interaction, restricted/repetitive behavior symptom score",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.016",
+     "p_note": "q-value"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c23"
+  },
+  {
+   "id": "c31",
+   "kind": "finding",
+   "statement": "Sex had a highly significant main effect for most outcomes: boys had higher odds of neurodevelopmental conditions, depression and sleep problems, and girls higher odds of all anxiety disorders except panic disorder.",
+   "quote": "Sex had a highly significant main effect for most outcomes, with boys having higher odds of NDCs, depression, and sleep problems, and girls having higher odds of all anxiety disorders except panic disorder (Tables S1 and S2).",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "boys vs girls (whole sample)",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c24"
+  },
+  {
+   "id": "c32",
+   "kind": "finding",
+   "statement": "In a multivariable model of 16 symptom scores, only ADHD inattention (OR 1.16, 95% CI 1.08-1.24), autism restricted/repetitive behavior and interests (OR 1.27, 95% CI 1.09-1.49) and separation anxiety (OR 1.07, 95% CI 1.02-1.14) significantly predicted ARFID.",
+   "quote": "The first multivariable regression revealed that of 16 included symptoms scores, only the inattention subdomain of ADHD, the restricted/repetitive behavior and interests subdomain of autism, and separation anxiety significantly predicted ARFID (Table 5).",
+   "block": 111,
+   "more_blocks": [
+    113,
+    115,
+    116,
+    117,
+    146
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "OR, ADHD: Inattention",
+     "value": "1.16",
+     "ci": "1.08–1.24",
+     "p": ".000",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Autism: RRBI",
+     "value": "1.27",
+     "ci": "1.09–1.49",
+     "p": ".002",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Separation anxiety disorder",
+     "value": "1.07",
+     "ci": "1.02–1.14",
+     "p": ".012",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c25"
+  },
+  {
+   "id": "c33",
+   "kind": "finding",
+   "statement": "The other symptom scores, including social communication problems, impulsivity/hyperactivity, sensory perception problems, oppositional defiant disorder, depression and generalized anxiety, did not significantly predict ARFID in the multivariable model.",
+   "quote": "of 16 included symptoms scores, only the inattention subdomain of ADHD, the restricted/repetitive behavior and interests subdomain of autism, and separation anxiety significantly predicted ARFID (Table 5)",
+   "block": 111,
+   "more_blocks": [
+    113,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "OR, Sensory perception problems",
+     "value": "1.21",
+     "ci": "1.00–1.46",
+     "p": ".050",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Generalized anxiety disorder",
+     "value": "0.95",
+     "ci": "0.90–1.00",
+     "p": ".072",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Oppositional defiant disorder",
+     "value": "1.13",
+     "ci": "0.98–1.29",
+     "p": ".084",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, ADHD: Impulsivity/hyperactivity",
+     "value": "1.05",
+     "ci": "0.98–1.13",
+     "p": ".145",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Autism: Social communication problems",
+     "value": "1.06",
+     "ci": "0.97–1.17",
+     "p": ".207",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Tic disorders",
+     "value": "0.89",
+     "ci": "0.74–1.07",
+     "p": ".227",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Social phobia",
+     "value": "1.02",
+     "ci": "0.98–1.06",
+     "p": ".346",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Panic disorder",
+     "value": "1.03",
+     "ci": "0.97–1.09",
+     "p": ".359",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Depression",
+     "value": "1.01",
+     "ci": "0.98–1.05",
+     "p": ".459",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Sleep problems",
+     "value": "1.09",
+     "ci": "0.86–1.38",
+     "p": ".471",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Conduct disorder",
+     "value": "0.93",
+     "ci": "0.76–1.15",
+     "p": ".504",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, School phobia",
+     "value": "1.03",
+     "ci": "0.91–1.16",
+     "p": ".654",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Learning disorders",
+     "value": "1.01",
+     "ci": "0.85–1.21",
+     "p": ".881",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c34",
+   "kind": "finding",
+   "statement": "In the multivariable model of 14 above-threshold conditions, ADHD (OR 3.65, 95% CI 2.24-5.95), autism (OR 2.02, 95% CI 1.07-3.82), separation anxiety (OR 2.01, 95% CI 1.46-2.79) and ODD (OR 1.79, 95% CI 1.13-2.81) significantly predicted ARFID.",
+   "quote": "In the second multivariable regression, 4 of the 14 included conditions significantly predicted ARFID: ADHD, autism, separation anxiety, and ODD.",
+   "block": 111,
+   "more_blocks": [
+    113,
+    132,
+    133,
+    134,
+    135,
+    146
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "OR, ADHD",
+     "value": "3.65",
+     "ci": "2.24–5.95",
+     "p": ".000",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Autism",
+     "value": "2.02",
+     "ci": "1.07–3.82",
+     "p": ".030",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Separation anxiety disorder",
+     "value": "2.01",
+     "ci": "1.46–2.79",
+     "p": ".000",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Oppositional defiant disorder",
+     "value": "1.79",
+     "ci": "1.13–2.81",
+     "p": ".012",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c26"
+  },
+  {
+   "id": "c35",
+   "kind": "finding",
+   "statement": "In the multivariable model of above-threshold conditions, obsessive-compulsive disorder, visual hallucinations, developmental coordination disorder, panic disorder, tic disorders, learning disorders, social phobia, depression, generalized anxiety disorder and conduct disorder did not significantly predict ARFID.",
+   "quote": "4 of the 14 included conditions significantly predicted ARFID: ADHD, autism, separation anxiety, and ODD",
+   "block": 111,
+   "more_blocks": [
+    113,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "OR, Obsessive‐compulsive disorder",
+     "value": "1.59",
+     "ci": "0.96–2.66",
+     "p": ".074",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Visual hallucinations",
+     "value": "1.41",
+     "ci": "0.84–2.36",
+     "p": ".197",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Developmental coordination disorder",
+     "value": "1.47",
+     "ci": "0.81–2.68",
+     "p": ".203",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Panic disorder",
+     "value": "1.28",
+     "ci": "0.82–2.01",
+     "p": ".270",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Tic disorders",
+     "value": "1.26",
+     "ci": "0.83–1.91",
+     "p": ".276",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Learning disorders",
+     "value": "1.27",
+     "ci": "0.64–2.53",
+     "p": ".493",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Social phobia",
+     "value": "1.15",
+     "ci": "0.70–1.90",
+     "p": ".574",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Depression",
+     "value": "0.89",
+     "ci": "0.53–1.49",
+     "p": ".652",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Generalized anxiety disorder",
+     "value": "1.09",
+     "ci": "0.64–1.84",
+     "p": ".748",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    },
+    {
+     "measure": "OR, Conduct disorder",
+     "value": "0.98",
+     "ci": "0.52–1.85",
+     "p": ".954",
+     "p_note": "mutually adjusted, plus sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c36",
+   "kind": "finding",
+   "statement": "In an exploratory analysis of the five ODD items, children with ARFID scored significantly higher on all five (p < .0001).",
+   "quote": "Chi‐square tests showed that children with ARFID scored significantly higher on all five items (p < .0001).",
+   "block": 147,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "five ODD items, chi-square tests",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "<.0001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c27"
+  },
+  {
+   "id": "c37",
+   "kind": "interpretation",
+   "statement": "The authors conclude that the relative risks for neurodevelopmental conditions were generally higher than those for anxiety or depression.",
+   "quote": "The relative risks for NDCs were generally higher than for anxiety or depression.",
+   "block": 148,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c28"
+  },
+  {
+   "id": "c38",
+   "kind": "interpretation",
+   "statement": "The authors say the prevalence of autism (12.1%) and ADHD (16.9%) in the ARFID group falls in the lower to mid-range of prior estimates and likely reflects the inclusion of less severe cases in a general population sample.",
+   "quote": "The prevalence of autism (12.1%) and ADHD (16.9%) in the ARFID group aligns with the lower to mid‐range of prior estimates (autism: 3%–66%; ADHD: 3%–23%; [...] This likely reflects the inclusion of less severe cases in our general population sample.",
+   "block": 149,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c29"
+  },
+  {
+   "id": "c39",
+   "kind": "interpretation",
+   "statement": "The authors say that restricted and repetitive behaviors, but not social communication problems, remained a significant predictor of ARFID after accounting for other conditions, which they take to support prior findings linking cognitive and behavioral rigidity to selective eating.",
+   "quote": "Restricted and repetitive behaviors – but not social communication problems – remained a significant predictor of ARFID after accounting for other co‐occurring conditions. This supports prior findings linking cognitive and behavioral rigidity to selective eating",
+   "block": 149,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c30"
+  },
+  {
+   "id": "c40",
+   "kind": "interpretation",
+   "statement": "The authors say that inattention, but not hyperactivity or impulsivity, remained strongly associated with ARFID after accounting for other conditions, and that this is consistent with a Japanese child cohort in which early attention problems predicted later ARFID.",
+   "quote": "inattention – but not hyperactivity or impulsivity – remained strongly associated with ARFID after accounting for other conditions. This is consistent with findings from a Japanese child cohort showing that early attention problems, but not hyperactivity, predict later ARFID",
+   "block": 149,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c41",
+   "kind": "interpretation",
+   "statement": "The authors say that oppositional defiant disorder remaining a significant predictor after adjustment challenges the notion that its high prevalence in ARFID is solely due to frequent comorbidity with other neurodevelopmental conditions, particularly ADHD.",
+   "quote": "Multivariable regression confirmed that ODD remained a significant predictor after adjusting for other conditions, challenging the notion that its high prevalence in ARFID is solely due to frequent comorbidity with other NDCs, particularly ADHD",
+   "block": 151,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c42",
+   "kind": "interpretation",
+   "statement": "The authors suggest that food-related conflicts may underlie the observed increased risk of ODD in children with ARFID, and say further research is needed to confirm this.",
+   "quote": "Our findings suggest that food‐related conflicts may underlie the observed increased risk of ODD in ARFID, but further research is needed to confirm this association.",
+   "block": 151,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c31"
+  },
+  {
+   "id": "c43",
+   "kind": "interpretation",
+   "statement": "The authors say the anxiety prevalence in this sample (31%) is at the lower end of earlier estimates in ARFID patient groups (35%-72%), which may reflect the non-clinical nature of the sample.",
+   "quote": "This prevalence aligns with the lower end of previously reported estimates in ARFID patient groups (35%–72%; Aulinas et al., 2020; Canas et al., 2021; Fisher et al., 2014; Kambanis et al., 2020; Lieberman et al., 2019; Nicely et al., 2014), which may reflect the non‐clinical nature of our sample.",
+   "block": 152,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18"
+  },
+  {
+   "id": "c44",
+   "kind": "interpretation",
+   "statement": "The authors say the association between ARFID and anxiety disorders may have been underestimated, because the phenotype predominantly captured the sensory-based presentation while anxiety symptoms tend to be highest in the fear of aversive consequences presentation.",
+   "quote": "the association between ARFID and anxiety disorders may have been underestimated, as anxiety symptoms tend to be highest in ARFID patients with the fear of aversive consequences presentation (Sanchez‐Cerezo et al., 2024). Our ARFID phenotype predominantly captured the sensory‐based presentation",
+   "block": 152,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c33"
+  },
+  {
+   "id": "c45",
+   "kind": "interpretation",
+   "statement": "The authors say that separation anxiety, rather than generalized anxiety disorder as in earlier studies, being the most common anxiety disorder likely reflects the younger age of their sample.",
+   "quote": "This discrepancy likely reflects the younger age of our sample, as separation anxiety typically has an earlier onset than GAD",
+   "block": 153,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c32"
+  },
+  {
+   "id": "c46",
+   "kind": "interpretation",
+   "statement": "The authors offer as a hypothesis worth exploring that separation anxiety is increased in ARFID because children fear separation from caregivers due to possible unanticipated exposure to feared foods or feeding-related situations.",
+   "quote": "One hypothesis worth exploring is that separation anxiety is increased in ARFID because children fear separation from caregivers due to the potential for unanticipated exposure to feared foods or feeding‐related situations.",
+   "block": 153,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c32"
+  },
+  {
+   "id": "c47",
+   "kind": "interpretation",
+   "statement": "The authors say the increased symptoms of school phobia in children with ARFID may partly be attributed to anxiety about mealtimes at school, including limited access to preferred foods or fear of teasing by peers.",
+   "quote": "we also observed increased symptoms of school phobia in children with ARFID, which may partly be attributed to anxiety about mealtimes at school, including limited access to preferred foods or fear of teasing by peers",
+   "block": 153,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c48",
+   "kind": "interpretation",
+   "statement": "The authors say the lower prevalence of depression in ARFID than in other eating disorders may partly reflect the younger age of those affected, and note that ARFID is not primarily driven by body image concerns, a key factor in depression associated with other eating disorders.",
+   "quote": "The lower prevalence of depression in ARFID than in other eating disorders may partly reflect the younger age of affected individuals [...] Moreover, ARFID is not primarily driven by body image concerns, a key factor in depression associated with other eating disorders",
+   "block": 154,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "other eating disorders",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c34"
+  },
+  {
+   "id": "c49",
+   "kind": "interpretation",
+   "statement": "The authors say the increased OCD risk found here, in contrast to their earlier register-based study, may reflect the higher sensitivity of parent-reported symptoms compared with registered clinical diagnoses.",
+   "quote": "This discrepancy may reflect the higher sensitivity of parent‐reported symptoms in the current study compared with registered clinical diagnoses in the previous study.",
+   "block": 155,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c35"
+  },
+  {
+   "id": "c50",
+   "kind": "interpretation",
+   "statement": "The authors say it is possible that heightened sensory sensitivity and anxiety in children with ARFID contributed to false-positive reports of visual hallucinations, but that the extent to which this influenced parent reports remains unclear.",
+   "quote": "It is possible that heightened sensory sensitivity and anxiety in children with ARFID may have contributed to false‐positive reports of visual hallucinations",
+   "block": 156,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c36"
+  },
+  {
+   "id": "c51",
+   "kind": "interpretation",
+   "statement": "The authors conclude that the study provides evidence of frequent co-occurrence of neurodevelopmental and psychiatric conditions in children with ARFID, in one of the largest non-clinical samples to date.",
+   "quote": "This study provides evidence of the frequent co‐occurrence of neurodevelopmental and psychiatric conditions in children with ARFID, based on one of the largest non‐clinical samples of children with and without the ARFID phenotype to date.",
+   "block": 161,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c37"
+  },
+  {
+   "id": "c52",
+   "kind": "recommendation",
+   "statement": "The authors recommend incorporating routine screening for neurodevelopmental conditions, anxiety and depression into ARFID assessments.",
+   "quote": "Clinically, the findings emphasize the importance of incorporating routine screening for NDCs, anxiety, and depression into ARFID assessments.",
+   "block": 157,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c38"
+  },
+  {
+   "id": "c53",
+   "kind": "recommendation",
+   "statement": "The authors recommend systematic screening for potential comorbidities during ARFID assessments to ensure timely referrals, reduce untreated illness duration and improve outcomes.",
+   "quote": "Systematic screening for potential comorbidities during ARFID assessments is crucial to ensure timely referrals, reduce untreated illness duration, and improve outcomes.",
+   "block": 161,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23"
+  },
+  {
+   "id": "c54",
+   "kind": "recommendation",
+   "statement": "The authors suggest an urgent need to develop integrated treatment approaches that address both ARFID and its co-occurring conditions, potentially combining psychological and pharmacological strategies.",
+   "quote": "There remains an urgent need to develop integrated treatment approaches that address both ARFID and its co‐occurring conditions, potentially combining psychological and pharmacological strategies (Kambanis & Thomas, 2023).",
+   "block": 157,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c39"
+  },
+  {
+   "id": "c55",
+   "kind": "recommendation",
+   "statement": "The authors suggest longitudinal studies are needed to clarify the developmental trajectories of ARFID and its comorbidities.",
+   "quote": "From a research perspective, these results call for longitudinal studies to clarify the developmental trajectories of ARFID and its comorbidities.",
+   "block": 158,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c40"
+  },
+  {
+   "id": "c56",
+   "kind": "limitation",
+   "statement": "Parent-reported data collected at age 9 or 12 limit generalizability to adolescents or adults and introduce potential rater bias and correlated measurement error.",
+   "quote": "reliance on parent‐reported data collected when children were 9 or 12 years old limits the generalizability of findings to adolescents or adults and introduces potential rater bias and correlated measurement error.",
+   "block": 160,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c41"
+  },
+  {
+   "id": "c57",
+   "kind": "limitation",
+   "statement": "The 69% response rate raises concerns about selection bias, since responders in CATSS tend to be healthier than non-responders, potentially underestimating differences between children with and without ARFID.",
+   "quote": "the 69% response rate raises concerns about selection bias, as previous research indicates that responders in the CATSS study tend to be healthier than non‐responders (Anckarsater et al., 2011), potentially leading to an underestimation of the observed differences between children with and without ARFID.",
+   "block": 160,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c42"
+  },
+  {
+   "id": "c58",
+   "kind": "limitation",
+   "statement": "Most children identified with ARFID met criteria through low weight and psychosocial impairment, with relatively few through nutritional deficiencies or supplement dependence, which the authors say suggests the results are more representative of ARFID in the general population than in clinical cohorts.",
+   "quote": "most children identified with ARFID in our sample met diagnostic criteria based on low weight and psychosocial impairment, with relatively few cases meeting criteria via nutritional deficiencies or supplement dependence [...] This suggests that our results are more representative of ARFID in the general population than in clinical cohorts.",
+   "block": 160,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c43"
+  },
+  {
+   "id": "c59",
+   "kind": "limitation",
+   "statement": "The predominance of sensory-based avoidance in the ARFID phenotype definition may have contributed to higher co-occurrence with neurodevelopmental conditions and lower co-occurrence with anxiety disorders.",
+   "quote": "the predominance of the sensory‐based avoidance component – often linked to selective eating (Smith et al., 2020) – in our ARIFD phenotype definition may have contributed to higher observed co‐occurrence with NDCs and lower co‐occurrence with anxiety disorders.",
+   "block": 160,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c44"
+  },
+  {
+   "id": "c60",
+   "kind": "limitation",
+   "statement": "Above-threshold cutoffs prioritized specificity over sensitivity, which may have caused underdetection of some conditions and affected absolute prevalence estimates; the authors say relative risks are unlikely to be significantly biased.",
+   "quote": "for above‐threshold conditions, we prioritized specificity over sensitivity to approximate clinical thresholds, which may have resulted in underdetection of some conditions (false‐negatives). While this may have affected absolute prevalence estimates, relative risks are unlikely to be significantly biased.",
+   "block": 160,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c45"
+  },
+  {
+   "id": "c61",
+   "kind": "limitation",
+   "statement": "Data to assess DSM-5 ARFID criterion B (eating disturbance not explained by lack of available food or culturally sanctioned practices) were not available.",
+   "quote": "Data to assess DSM‐5 ARFID Criterion B (eating disturbance not explained by lack of available food or associated culturally sanctioned practices) were not available.",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c46"
+  },
+  {
+   "id": "c62",
+   "kind": "limitation",
+   "statement": "Children were not excluded under DSM-5 ARFID criterion D, because it is difficult to ascertain in an epidemiological context whether another somatic or mental condition could explain the eating disturbance.",
+   "quote": "we did not exclude individuals based on DSM‐5 ARFID criterion D, as it is difficult to ascertain in an epidemiological context whether the eating disturbance could be explained by another somatic or mental condition",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c46"
+  },
+  {
+   "id": "c63",
+   "kind": "cited",
+   "statement": "ARFID occurs in 1%-2% of all children and adults.",
+   "quote": "Occurring in 1%–2% of all children and adults (Dinkler et al., 2022a, 2023)",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Dinkler L et al. 2022a, Appetite 168:105735; Dinkler L et al. 2023, JAMA Psychiatry 80:260-269",
+   "from": "A:c31 B:c47"
+  },
+  {
+   "id": "c64",
+   "kind": "cited",
+   "statement": "Existing studies indicate that between 45% and 82% of youth with ARFID have a co-existing psychiatric condition.",
+   "quote": "Existing studies indicate that between 45% and 82% of youth with ARFID have a co‐existing psychiatric condition (Canas et al., 2021; Kambanis et al., 2020).",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Canas L et al. 2021, Eur Eat Disord Rev 29:245-256; Kambanis PE et al. 2020, Int J Eat Disord 53:256-265",
+   "from": "A:c32 B:c48"
+  },
+  {
+   "id": "c65",
+   "kind": "cited",
+   "statement": "Autism (8%-55%) and anxiety disorders (9%-72%) are most commonly reported among youth with ARFID.",
+   "quote": "Most commonly reported are autism (8%–55%) and anxiety disorders (9%–72%), especially generalized anxiety disorder (GAD; Sanchez‐Cerezo et al., 2023).",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "Sanchez-Cerezo J, Nagularaj L, Gledhill J, Nicholls D. 2023, Eur Eat Disord Rev 31:226-246",
+   "from": "A:c33 B:c49"
+  }
+ ]
+}

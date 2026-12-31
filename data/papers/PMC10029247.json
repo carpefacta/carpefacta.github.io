@@ -1,0 +1,748 @@
+{
+ "paper": {
+  "pmcid": "PMC10029247",
+  "pmid": "36941672",
+  "doi": "10.1186/s40337-023-00770-7",
+  "title": "Scurvy, abnormal MRI, and gelatinous bone marrow in an adolescent with avoidant restrictive food intake disorder",
+  "year": 2023,
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "topics": [
+   "arfid",
+   "iron-deficiency"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The text gives ESR as 43 mm/hr; the hospital timeline table gives 40 mm/h. CRP is 30 mg/dL in both.",
+    "blocks": [
+     10,
+     22
+    ]
+   },
+   {
+    "note": "The text lists folate among the additional deficiencies; the hospital timeline table says folate levels were normal.",
+    "blocks": [
+     10,
+     22
+    ]
+   },
+   {
+    "note": "The abstract and text give the anemia as due to iron deficiency, vitamin K deficiency and anemia of chronic disease; the hospital timeline table adds vitamin C deficiency.",
+    "blocks": [
+     4,
+     10,
+     22
+    ]
+   },
+   {
+    "note": "The background says a case series found over 50 pediatric cases of scurvy in the past 20 years; the discussion says the same report identified 50 separate cases.",
+    "blocks": [
+     6,
+     13
+    ]
+   }
+  ],
+  "study_type": "case-report",
+  "subjects": "human",
+  "funding": "None",
+  "conflicts": "The authors declare that they have no competing interests.",
+  "terms_used": "avoidant restrictive food intake disorder (ARFID), diagnosed by Adolescent Medicine with Psychiatry in agreement; criteria not stated",
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "One adolescent female with ARFID, scurvy and gelatinous transformation of the bone marrow",
+   "n": "1",
+   "age": "15 years",
+   "sex": "female",
+   "country": "not stated",
+   "setting": "emergency department, then inpatient general pediatrics ward",
+   "how_identified": "clinician diagnosis by Adolescent Medicine, Psychiatry agreed"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "case",
+   "statement": "A 15-year-old female with a history of mild depression presented to the emergency department with acutely worsening bilateral knee pain, rash, easy bruising and fatigue.",
+   "quote": "A 15-year-old female with history of mild depression presented to the emergency department with acutely worsening bilateral knee pain, rash, easy bruising, and fatigue.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "case",
+   "statement": "She had noticed the bilateral leg rash seven years earlier. In the preceding two months a rash formed on her wrists and her knees and ankles swelled painfully, and she had ten months of amenorrhea.",
+   "quote": "In the preceding two months, a rash formed on her wrists, and her knees and ankles swelled painfully. She also had ten months of amenorrhea.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "case",
+   "statement": "Her diet was restricted to bread, cereal, chips and butter. She was diagnosed with ARFID and admitted for severe malnutrition.",
+   "quote": "History revealed a restricted diet of bread, cereal, chips, and butter. We diagnosed her with avoidant restrictive food intake disorder (ARFID), and she was admitted for severe malnutrition.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c1 B:c3"
+  },
+  {
+   "id": "c4",
+   "kind": "case",
+   "statement": "She weighed 48.6 kg (34th percentile), with height 172.7 cm (95th percentile) and BMI 16.3 (5th percentile).",
+   "quote": "She weighed 48.6 kg (34th percentile) with height 172.7 cm (95th percentile) and BMI 16.3 (5th percentile).",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Weight",
+     "value": "48.6 kg",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "admission"
+    },
+    {
+     "measure": "BMI",
+     "value": "16.3 (5th percentile)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "admission"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c2 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "case",
+   "statement": "Examination showed a perifollicular petechial hemorrhagic rash with corkscrew hairs, multiple ecchymosis, bilateral knee and ankle edema without warmth or redness, limited ankle range of motion and an antalgic gait. She had tachycardia with abnormal orthostatic vital signs.",
+   "quote": "Exam showed perifollicular petechial hemorrhagic rash with corkscrew hairs that extended from her ankles superiorly and multiple ecchymosis",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c2"
+  },
+  {
+   "id": "c6",
+   "kind": "case",
+   "statement": "The rash was described as classic for scurvy, and dermatology confirmed this.",
+   "quote": "Her perifollicular petechial hemorrhagic rash with corkscrew hairs was classic for scurvy, which was confirmed by dermatology.",
+   "block": 10,
+   "more_blocks": [
+    26
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "case",
+   "statement": "Vitamin C supplementation was started before a baseline serum level was obtained.",
+   "quote": "Unfortunately, vitamin C supplementation was started prior to obtaining baseline serum level.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "case",
+   "statement": "She had recurrent symptomatic normocytic anemia, with hemoglobin dropping from 7.1 g/dL on admission to 5.1 g/dL, and required two blood transfusions.",
+   "quote": "she had recurrent symptomatic normocytic anemia (Hgb dropped from 7.1 g/dL on admission to 5.1 g/dL) requiring two blood transfusions",
+   "block": 10,
+   "more_blocks": [
+    22
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Hemoglobin",
+     "value": "7.1 g/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "admission"
+    },
+    {
+     "measure": "Hemoglobin",
+     "value": "5.1 g/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "day 2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "case",
+   "statement": "She had recurrent fevers of unknown origin, up to 39.7 °C.",
+   "quote": "as well as recurrent fevers of unknown origin (39.7 °C).",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c10",
+   "kind": "case",
+   "statement": "Hematology attributed her anemia to iron deficiency, vitamin K deficiency and anemia of chronic disease. Workup showed low iron (15 mcg/dL) and a prolonged PT (17.7 s) and INR (1.48).",
+   "quote": "Hematology work up revealed a low iron level of 15 mcg/dL, and prolonged PT of 17.7 s and INR of 1.48. They attributed her anemia to iron deficiency, vitamin K deficiency, and anemia of chronic disease.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Iron",
+     "value": "15 mcg/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "PT",
+     "value": "17.7 s",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "INR",
+     "value": "1.48",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c6"
+  },
+  {
+   "id": "c11",
+   "kind": "case",
+   "statement": "In the text, additional deficiencies were vitamin A, vitamin D and folate, while vitamin B1 and vitamin B12 were normal. The timeline table lists folate as normal.",
+   "quote": "Additional deficiencies included vitamin A, vitamin D, and folate, however vitamin B1 and vitamin B12 were normal.",
+   "block": 10,
+   "more_blocks": [
+    22
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c6"
+  },
+  {
+   "id": "c12",
+   "kind": "case",
+   "statement": "The inflammatory markers CRP (30 mg/dL) and ESR (43 mm/hr) were elevated.",
+   "quote": "Inflammatory markers CRP and ESR were elevated at 30 mg/dL and 43 mm/hr respectively.",
+   "block": 10,
+   "more_blocks": [
+    22
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "CRP",
+     "value": "30 mg/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "ESR",
+     "value": "43 mm/hr",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "p_note": "40 mm/h in the timeline table"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c7"
+  },
+  {
+   "id": "c13",
+   "kind": "case",
+   "statement": "Rheumatology serological workup was negative. An ANA was mildly positive (1:80) but was considered inconsistent with JIA.",
+   "quote": "Rheumatology consulted: + ANA mildly positive 1:80, but inconsistent with JIA. Negative serologic workup.",
+   "block": 25,
+   "more_blocks": [
+    10
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c7 B:c12"
+  },
+  {
+   "id": "c14",
+   "kind": "case",
+   "statement": "Blood and urine cultures, HIV, treponemal antibody and gonorrhea/chlamydia tests were negative. Child abuse pediatrics found no signs of abuse or neglect.",
+   "quote": "blood and urine cultures negative, HIV, treponemal antibody, Gonorrhea/chlamydia negative. [...] Child abuse pediatrics consulted: no signs of abuse or neglect.",
+   "block": 24,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c12"
+  },
+  {
+   "id": "c15",
+   "kind": "case",
+   "statement": "Knee x-ray showed questionable osteopenia but no fractures, and there were no growth plate abnormalities on x-ray.",
+   "quote": "Knee x-ray showed questionable osteopenia but no fractures. [...] Neither x-ray showed any abnormalities of the growth plates.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c7"
+  },
+  {
+   "id": "c16",
+   "kind": "case",
+   "statement": "Radiology read an ultrasound showing complex effusions as suggestive of septic arthritis, but this was disregarded because it was not clinically consistent. The effusions were not aspirated.",
+   "quote": "Ultrasound showing complex effusions was read by radiology as suggestive of septic arthritis, though this was disregarded as it was not clinically consistent. The effusions were not aspirated.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c8"
+  },
+  {
+   "id": "c17",
+   "kind": "case",
+   "statement": "Ankle and knee MRI showed patchy enhancement with dark T1 and bright T2 signals. Radiology reported this as consistent with leukemia/lymphoma, chronic multifocal osteomyelitis, or Langerhans cell histiocytosis.",
+   "quote": "Radiology reported the abnormalities on MRI as consistent with leukemia/lymphoma, chronic multifocal osteomyelitis, or Langerhans cell histiocytosis.",
+   "block": 12,
+   "more_blocks": [
+    10
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c9"
+  },
+  {
+   "id": "c18",
+   "kind": "case",
+   "statement": "Bilateral knee bone marrow biopsy showed gelatinous transformation of the bone marrow, which the authors say is often seen in patients with malnutrition, especially in the setting of eating disorders.",
+   "quote": "Bilateral knee bone marrow biopsy showed gelatinous transformation of the bone marrow (GBM), which is often seen in patients with malnutrition, especially in the setting of eating disorders",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c10"
+  },
+  {
+   "id": "c19",
+   "kind": "case",
+   "statement": "After two weeks of nutrition management including vitamin C supplementation, the patient's vitals normalized and she was discharged to an inpatient eating disorder program.",
+   "quote": "After two weeks of nutrition management including vitamin C supplementation, the patient's vitals normalized, and she was discharged to an inpatient eating disorder program.",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c11"
+  },
+  {
+   "id": "c20",
+   "kind": "case",
+   "statement": "Asked later about her care, the patient said that a lot of her care wasn't designed for someone with her eating disorder, and that a lot of it was around anorexia and body dysmorphia. Her comments were mainly about the inpatient eating disorder facility.",
+   "quote": "I felt like a lot my care wasn't designed for someone with my eating disorder. A lot of it was around anorexia and body dysmorphia.",
+   "block": 17,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors conclude that the patient's presentation was explained by malnutrition and vitamin C deficiency secondary to ARFID.",
+   "quote": "Ultimately, the patient's presentation was explained by malnutrition and vitamin C deficiency secondary to ARFID.",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c11"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors say that multiple scurvy cases report the same MRI abnormalities as in this patient, including multifocal dark T1 and bright T2 signals.",
+   "quote": "multiple scurvy cases report the same MRI abnormalities our patient had, including multifocal dark T1 and bright T2 signals",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c13"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors say they were unfamiliar with the MRI features of scurvy when they decided on bone marrow biopsy.",
+   "quote": "In our patient we were unfamiliar with the MRI features of scurvy when we decided upon bone marrow biopsy.",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c14"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors note that, although this patient had common manifestations of scurvy, she still underwent an extensive workup.",
+   "quote": "Although this patient had common manifestations of scurvy, including perifollicular petechial hemorrhagic rash, joint effusions, anemia, and recurrent fevers, she still underwent an extensive workup.",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c14"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The authors note that only a few classic symptoms of scurvy were not present in this patient: hemarthrosis (no joint aspirate was performed), gingival hemorrhages, dental losses and active bleeding.",
+   "quote": "Only a few classic symptoms were not present, including, hemarthrosis (no aspirate was performed), gingival hemorrhages, dental losses, and active bleeding.",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c18"
+  },
+  {
+   "id": "c26",
+   "kind": "interpretation",
+   "statement": "The authors note that, apart from questionable osteopenia, her x-rays did not have other traditional hallmarks of scurvy, such as scorbutic rosary or growth plate abnormalities.",
+   "quote": "they did not have any other traditional hallmarks of scurvy such as scorbutic rosary or growth plate abnormalities",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c13"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "The authors state that the prevalence of scurvy in pediatric patients with malnutrition and/or eating disorders is currently unknown.",
+   "quote": "Importantly, the prevalence of scurvy in pediatric patients with malnutrition and/or eating disorders is currently unknown.",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c17"
+  },
+  {
+   "id": "c28",
+   "kind": "recommendation",
+   "statement": "The authors recommend that clinicians keep scurvy on the differential for patients with malnutrition who present with multisystem findings, including anemia, fever, rash, joint swelling or abnormal radiology findings.",
+   "quote": "clinicians should keep scurvy on the differential of patients with malnutrition presenting with multisystem findings including anemia, fever, rash, joint swelling, or abnormal radiology findings.",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c15"
+  },
+  {
+   "id": "c29",
+   "kind": "recommendation",
+   "statement": "The authors suggest that clinicians who work with patients with eating disorders may need a heightened index of suspicion for scurvy.",
+   "quote": "clinicians who work with patients with eating disorders may need to have a heightened index of suspicion for scurvy.",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c15"
+  },
+  {
+   "id": "c30",
+   "kind": "recommendation",
+   "statement": "The authors suggest research measuring the prevalence of scurvy in pediatric patients with malnutrition, to determine whether routine assessment of vitamin C in patients with eating disorders and/or malnutrition is justified.",
+   "quote": "Areas for future research include measuring the prevalence of scurvy in pediatric patients with malnutrition to determine if routine assessment of vitamin C in patients with eating disorder and/or malnutrition is justified.",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c16"
+  },
+  {
+   "id": "c31",
+   "kind": "cited",
+   "statement": "A developmental pediatrics review identified 20 reports involving 24 children with autism and ARFID who developed scurvy.",
+   "quote": "One developmental pediatrics review identified 20 reports involving 24 children with autism and ARFID who developed scurvy",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "3. Sharp WG, Berry RC, Burrell L, Scahill L, McElhanon BO. Scurvy as a sequela of avoidant-restrictive food intake disorder in autism: a systematic review. J Dev Behav Pediatr 2020;41(5):397-405",
+   "from": "A:c15 B:c19"
+  },
+  {
+   "id": "c32",
+   "kind": "cited",
+   "statement": "A literature search by Alten and colleagues identified 50 separate cases of scurvy in the past 20 years; they wrote that it is no longer appropriate to view scurvy as a historical disease.",
+   "quote": "Alten et al. reported their literature search identified 50 separate cases in the past 20 years",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "cites": "1. Alten ED, Chaturvedi A, Cullimore M, et al. No longer a historical ailment: two cases of childhood scurvy with recommendations for bone health providers. Osteoporos Int 2020;31(5):1001-1005",
+   "from": "A:c16 B:c20"
+  },
+  {
+   "id": "c33",
+   "kind": "cited",
+   "statement": "In case reports of pediatric scurvy, patients usually had abnormal eating habits. Many had autism and ARFID, and several were otherwise developmentally normal yet still had ARFID or anorexia.",
+   "quote": "Although many patients had autism and ARFID, several patients were otherwise developmentally normal yet still had ARFID or anorexia",
+   "block": 14,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "6. Roy-Lavallee J, Bahrani B, Weinstein M, Katzman DK. Scurvy: an unexpected nutritional complication in an adolescent female with anorexia nervosa. J Adolesc Health 2020;67(4):618-620",
+   "from": "B:c21"
+  }
+ ]
+}

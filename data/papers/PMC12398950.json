@@ -1,0 +1,1351 @@
+{
+ "paper": {
+  "pmcid": "PMC12398950",
+  "pmid": "40574647",
+  "doi": "10.1002/eat.24491",
+  "title": "Pica in Childhood: Concurrent and Sequential Psychiatric Comorbidity",
+  "year": "2025",
+  "journal": "Int J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [
+   "Same cohort and pica question as Papini et al. 2024, Int J Eat Disord (PMC10922868), cited in the paper"
+  ],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "UK Medical Research Council and Wellcome and the University of Bristol (core support for ALSPAC), Medical Research Foundation (MRF-058-0015-F-CHAW), NIMH grants (R01MH136149, R01MH134039, R56MH129437, R01MH120170, R01MH124871, R01MH119084, R01MH118278), Wellcome Trust Career Development Award 304028/Z/23/Z; also a summer research fellowship from the Center for Excellence in Eating Disorders at the University of North Carolina at Chapel Hill.",
+  "conflicts": "One author receives royalties from Pearson Education Inc. and served as a consultant for Orbimed; the other authors declare no conflicts of interest.",
+  "terms_used": "pica = eating of nonfood substances; the authors say they use 'pica' for behaviors warranting a DSM-5 diagnosis, but a DSM-5 pica diagnosis could not be derived and pica was a maternal report of the child eating coal, dirt or other nonnutritious substances; psychiatric disorders = DAWBA-derived likelihood of ICD-10/DSM-IV diagnoses (parent questionnaire, not a clinical interview); eating disorders (binge eating disorder, bulimia nervosa, anorexia nervosa, purging disorder, subthreshold forms) derived by DSM-5-based algorithms from adolescent questionnaires",
+  "topics": [
+   "pica",
+   "other-eating-disorder",
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "Background says 'pica' refers to behaviors warranting a DSM-5 diagnosis, but the limitations say, as in Papini et al. 2024, a DSM-5 pica diagnosis could not be derived and pica was measured by a single self-report item.",
+    "blocks": [
+     9,
+     106
+    ]
+   },
+   {
+    "note": "Pica prevalence is given for the 36-month assessment in the Methods but as 38 months in Table 1 and the text; at 65 months the text gives 0.65% and Table 1 gives 0.64%.",
+    "blocks": [
+     16,
+     29,
+     32,
+     34
+    ]
+   },
+   {
+    "note": "Odds ratios in the Discussion are mismatched: it says pica increased odds of a behavioral problem (ORs = 5.65 and 7.30) or any psychiatric problem (ORs = 10.66 and 5.75) in early and mid-childhood; the Results and Table 3 give behavioral 5.65 (early) and 10.66 (mid) and any disorder 7.30 (early) and 5.75 (mid).",
+    "blocks": [
+     101,
+     41,
+     54,
+     57,
+     59,
+     60,
+     62
+    ]
+   },
+   {
+    "note": "Early childhood emotional disorder: the abstract says no evidence that pica increased odds of concurrent emotional disorders; the Results give OR 4.07 (95% CI 0.97 to 11.45, q = 0.039) and describe greater odds with a wide CI, to be interpreted cautiously. The Results also say 'a CI including zero' where an odds-ratio interval would include 1.",
+    "blocks": [
+     6,
+     41,
+     58
+    ]
+   },
+   {
+    "note": "Mid-childhood questionnaire differences: the text gives 1.19 for both conduct and emotional problems, but the coefficients in the same paragraph and Table 4 are 0.76 and 0.95. The Discussion gives the emotional difference as 1.23, which is the hyperactivity coefficient.",
+    "blocks": [
+     65,
+     70,
+     72,
+     74,
+     102
+    ]
+   },
+   {
+    "note": "The mid-childhood questionnaire is dated 128 months in the Methods and 120 months in the Results; the early one is placed at 7.50 years in most of the Methods and 6.75 years in one passage.",
+    "blocks": [
+     17,
+     21,
+     24,
+     40
+    ]
+   },
+   {
+    "note": "Table 4 total difficulties at 115 months gives R2 = 0.013 with 95% CI [0.03, 0.05], which does not contain 0.013.",
+    "blocks": [
+     81
+    ]
+   },
+   {
+    "note": "Table 1 counts 190 children with pica at any time point, fewer than the 230 with pica at 38 months alone. The paper does not explain this.",
+    "blocks": [
+     32,
+     38
+    ]
+   },
+   {
+    "note": "The text gives q < 0.01 for emotional problems in early childhood and prosocial behavior in mid-childhood; Table 4 marks both as q < 0.05.",
+    "blocks": [
+     64,
+     65,
+     72,
+     78,
+     82
+    ]
+   },
+   {
+    "note": "The Discussion refers to children with pica born in the early 21st century; the cohort was born in 1991 and 1992.",
+    "blocks": [
+     14,
+     106
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "ALSPAC children with maternal pica report and later psychiatric or eating disorder data (analysis n varies by outcome)",
+   "n": "15,447 pregnancies in the full cohort after age 7; analysis n varies (listwise deletion), for example about 7,000 with pica and DAWBA data at 77 months",
+   "age": "pica at 36 to 115 months; psychopathology at about 6.75 to 10.67 years; eating disorders at 14, 16 and 18 years",
+   "sex": "sex assigned at birth used as covariate; split not stated",
+   "country": "United Kingdom (Avon)",
+   "setting": "population-based birth cohort, born April 1991 to December 1992",
+   "how_identified": "pica by maternal single-item report; psychiatric disorders by parent-completed DAWBA algorithm and SDQ; eating disorders by adolescent self-report questionnaires with DSM-5-based algorithms"
+  },
+  {
+   "id": "g2",
+   "label": "Children with maternally reported pica at 77 months (early childhood)",
+   "n": "47 at 77 months (Table 1)",
+   "age": "about 6.4 years at report; outcomes at about 6.75 to 7.50 years",
+   "sex": "not stated",
+   "country": "United Kingdom (Avon)",
+   "setting": "ALSPAC",
+   "how_identified": "maternal single-item report (not a DSM-5 diagnosis)"
+  },
+  {
+   "id": "g3",
+   "label": "Children with maternally reported pica at 115 months (mid-childhood)",
+   "n": "25 at 115 months (Table 1)",
+   "age": "about 9.6 years at report; outcomes at about 9.78 to 10.67 years",
+   "sex": "not stated",
+   "country": "United Kingdom (Avon)",
+   "setting": "ALSPAC",
+   "how_identified": "maternal single-item report (not a DSM-5 diagnosis)"
+  },
+  {
+   "id": "g4",
+   "label": "Children with pica reported at any of five childhood time points (any pica)",
+   "n": "190 (3.10%)",
+   "age": "36 to 115 months",
+   "sex": "not stated",
+   "country": "United Kingdom (Avon)",
+   "setting": "ALSPAC",
+   "how_identified": "maternal single-item report at any of five assessments"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Mother-reported pica prevalence was 2.33% at 38 months, 0.79% at 54, 0.65% at 65, 0.56% at 77 and 0.33% at 115 months; 3.10% of children had pica at any time point and 0.65% had persistent pica (two or more time points).",
+   "quote": "The prevalence of pica was 2.33% at 38 months, 0.79% at 54 months, 0.65% at 65 months, 0.56% at 77 months, and 0.33% at 115 months. 3.10% of participants experienced pica any, and 0.65% had pica pers (Table 1).",
+   "block": 29,
+   "more_blocks": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "groups": [
+    "g1",
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pica prevalence",
+     "value": "2.33%",
+     "ci": null,
+     "p": null,
+     "time": "38 months",
+     "count": "230"
+    },
+    {
+     "measure": "pica prevalence",
+     "value": "0.79%",
+     "ci": null,
+     "p": null,
+     "time": "54 months",
+     "count": "75"
+    },
+    {
+     "measure": "pica prevalence",
+     "value": "0.65%",
+     "ci": null,
+     "p": null,
+     "time": "65 months",
+     "count": "56"
+    },
+    {
+     "measure": "pica prevalence",
+     "value": "0.56%",
+     "ci": null,
+     "p": null,
+     "time": "77 months",
+     "count": "47"
+    },
+    {
+     "measure": "pica prevalence",
+     "value": "0.33%",
+     "ci": null,
+     "p": null,
+     "time": "115 months",
+     "count": "25"
+    },
+    {
+     "measure": "pica at any time point",
+     "value": "3.10%",
+     "ci": null,
+     "p": null,
+     "count": "190"
+    },
+    {
+     "measure": "persistent pica (two or more time points)",
+     "value": "0.65%",
+     "ci": null,
+     "p": null,
+     "count": "39"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "In early childhood, children with mother-reported pica had greater odds of any behavioral disorder on a parent questionnaire (DAWBA) than children without pica (OR 5.65, 95% CI 2.23-12.43, q < 0.001).",
+   "quote": "In early childhood, individuals with pica had greater odds of having any behavioral disorder (OR = 5.65, 95% CI = 2.23–12.43, q < 0.001)",
+   "block": 41,
+   "more_blocks": [
+    57
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "children without pica; adjusted for sex",
+   "result": [
+    {
+     "measure": "OR, any behavioral disorder",
+     "value": "5.65",
+     "ci": "2.23-12.43",
+     "p": "q < 0.001",
+     "time": "pica at 77 months, DAWBA at 7.50 years",
+     "p_note": "false discovery rate corrected"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "In early childhood, children with mother-reported pica had greater odds of any psychiatric disorder on a parent questionnaire (DAWBA) than children without pica (OR 7.30, 95% CI 3.53-14.22, q < 0.001).",
+   "quote": "greater odds of having any psychiatric disorder (OR = 7.30, 95% CI = 3.53–14.22, q < 0.001) than individuals without pica",
+   "block": 41,
+   "more_blocks": [
+    59
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "children without pica; adjusted for sex",
+   "result": [
+    {
+     "measure": "OR, any psychiatric disorder",
+     "value": "7.30",
+     "ci": "3.53-14.22",
+     "p": "q < 0.001",
+     "time": "pica at 77 months, DAWBA at 7.50 years",
+     "p_note": "false discovery rate corrected"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "In early childhood, the odds ratio for any emotional disorder with pica was 4.07 (95% CI 0.97-11.45, q = 0.039). Fewer than 5 children had both, and the authors say the result should be interpreted cautiously.",
+   "quote": "In early childhood, individuals with pica also had greater odds of having any emotional disorder, although the CI was wide (OR = 4.07, 95% CI = 0.97–11.45, q = 0.039).",
+   "block": 41,
+   "more_blocks": [
+    46,
+    58
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "children without pica; adjusted for sex",
+   "result": [
+    {
+     "measure": "OR, any emotional disorder",
+     "value": "4.07",
+     "ci": "0.97-11.45",
+     "p": "q = 0.039",
+     "time": "pica at 77 months, DAWBA at 7.50 years",
+     "p_note": "false discovery rate corrected"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "In mid-childhood, children with mother-reported pica had greater odds of any behavioral disorder on a parent questionnaire (DAWBA) than children without pica (OR 10.66, 95% CI 3.73-26.86, q < 0.001).",
+   "quote": "In mid‐childhood, individuals with pica had greater odds of having any behavioral disorder [OR = 10.66, 95% CI = 3.73, 26.86, q < 0.001]",
+   "block": 54,
+   "more_blocks": [
+    60
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "children without pica; adjusted for sex",
+   "result": [
+    {
+     "measure": "OR, any behavioral disorder",
+     "value": "10.66",
+     "ci": "3.73, 26.86",
+     "p": "q < 0.001",
+     "time": "pica at 115 months, DAWBA at 10.67 years",
+     "p_note": "false discovery rate corrected"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c4"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "In mid-childhood, children with mother-reported pica had greater odds of any psychiatric disorder on a parent questionnaire (DAWBA) than children without pica (OR 5.75, 95% CI 2.05-14.15, q < 0.001).",
+   "quote": "greater odds of having any psychiatric disorder [OR = 5.75, 95% CI = 2.05, 14.15, q < 0.001] than individuals without pica",
+   "block": 54,
+   "more_blocks": [
+    62
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "children without pica; adjusted for sex",
+   "result": [
+    {
+     "measure": "OR, any psychiatric disorder",
+     "value": "5.75",
+     "ci": "2.05, 14.15",
+     "p": "q < 0.001",
+     "time": "pica at 115 months, DAWBA at 10.67 years",
+     "p_note": "false discovery rate corrected"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "In mid-childhood, no statistically significant difference in the odds of any emotional disorder was found between children with and without pica (OR 1.71, 95% CI 0.10-8.27, q = 0.75).",
+   "quote": "In mid‐childhood, individuals with pica also had greater odds of having any emotional disorder, although this difference was not statistically significant (OR = 1.71 95% CI = 0.10–8.27, q = 0.75)",
+   "block": 54,
+   "more_blocks": [
+    61
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "children without pica; adjusted for sex",
+   "result": [
+    {
+     "measure": "OR, any emotional disorder",
+     "value": "1.71",
+     "ci": "0.10-8.27",
+     "p": "q = 0.75",
+     "time": "pica at 115 months, DAWBA at 10.67 years",
+     "p_note": "false discovery rate corrected"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c5"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Of children with pica at 77 months, 12 had any DAWBA disorder and 29 did not (375 and 6756 without pica); at 115 months, 6 did and 16 did not (317 and 6217 without pica).",
+   "quote": "Present | 34 | 7 | 38 | < 5 b | 29 | 12",
+   "block": 46,
+   "more_blocks": [
+    43,
+    44,
+    45,
+    47,
+    48
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without pica",
+   "result": [
+    {
+     "measure": "any DAWBA disorder, pica",
+     "value": "12",
+     "ci": null,
+     "p": null,
+     "time": "77 months",
+     "group": "g2"
+    },
+    {
+     "measure": "no DAWBA disorder, pica",
+     "value": "29",
+     "ci": null,
+     "p": null,
+     "time": "77 months",
+     "group": "g2"
+    },
+    {
+     "measure": "any DAWBA disorder, no pica",
+     "value": "375",
+     "ci": null,
+     "p": null,
+     "time": "77 months"
+    },
+    {
+     "measure": "no DAWBA disorder, no pica",
+     "value": "6756",
+     "ci": null,
+     "p": null,
+     "time": "77 months"
+    },
+    {
+     "measure": "any DAWBA disorder, pica",
+     "value": "6",
+     "ci": null,
+     "p": null,
+     "time": "115 months",
+     "group": "g3"
+    },
+    {
+     "measure": "no DAWBA disorder, pica",
+     "value": "16",
+     "ci": null,
+     "p": null,
+     "time": "115 months",
+     "group": "g3"
+    },
+    {
+     "measure": "any DAWBA disorder, no pica",
+     "value": "317",
+     "ci": null,
+     "p": null,
+     "time": "115 months"
+    },
+    {
+     "measure": "no DAWBA disorder, no pica",
+     "value": "6217",
+     "ci": null,
+     "p": null,
+     "time": "115 months"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "In early childhood, pica at 77 months was associated with higher parent-reported Strengths and Difficulties Questionnaire z scores for conduct problems (b = 0.88), hyperactivity (0.83), peer problems (0.74), emotional problems (0.39) and total difficulties (1.03), and lower prosocial scores (-0.80), all q < 0.01.",
+   "quote": "In early childhood, pica was significantly associated with all SDQ subscales and total SDQ score (Table 3).",
+   "block": 64,
+   "more_blocks": [
+    25
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "children without pica; adjusted for sex; scores transformed and standardized",
+   "result": [
+    {
+     "measure": "b, conduct problems",
+     "value": "0.88",
+     "ci": null,
+     "p": "q < 0.01"
+    },
+    {
+     "measure": "b, hyperactivity",
+     "value": "0.83",
+     "ci": null,
+     "p": "q < 0.01"
+    },
+    {
+     "measure": "b, peer problems",
+     "value": "0.74",
+     "ci": null,
+     "p": "q < 0.01"
+    },
+    {
+     "measure": "b, emotional problems",
+     "value": "0.389",
+     "ci": null,
+     "p": "q < 0.01"
+    },
+    {
+     "measure": "b, prosocial",
+     "value": "-0.80",
+     "ci": null,
+     "p": "q < 0.01"
+    },
+    {
+     "measure": "b, total difficulties",
+     "value": "1.03",
+     "ci": null,
+     "p": "q < 0.01"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c6"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "In mid-childhood, pica at 115 months was associated with higher parent-reported Strengths and Difficulties Questionnaire z scores for hyperactivity (b = 1.23), emotional problems (0.95), peer problems (0.94), conduct problems (0.76) and total difficulties (1.45), and lower prosocial scores (-0.44), all q < 0.01.",
+   "quote": "In mid‐childhood, pica was significantly associated with each SDQ subscale examined and total SDQ score.",
+   "block": 65,
+   "more_blocks": [
+    25
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "children without pica; adjusted for sex; scores transformed and standardized",
+   "result": [
+    {
+     "measure": "b, hyperactivity",
+     "value": "1.23",
+     "ci": null,
+     "p": "q < 0.01"
+    },
+    {
+     "measure": "b, emotional problems",
+     "value": "0.95",
+     "ci": null,
+     "p": "q < 0.01"
+    },
+    {
+     "measure": "b, peer problems",
+     "value": "0.94",
+     "ci": null,
+     "p": "q < 0.01"
+    },
+    {
+     "measure": "b, conduct problems",
+     "value": "0.76",
+     "ci": null,
+     "p": "q < 0.01"
+    },
+    {
+     "measure": "b, prosocial",
+     "value": "-0.44",
+     "ci": null,
+     "p": "q < 0.01"
+    },
+    {
+     "measure": "b, total difficulties",
+     "value": "1.45",
+     "ci": null,
+     "p": "q < 0.01"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c7"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Although z-score differences between children with and without pica were moderate to large, pica itself explained a negligible to small amount of the variance in Strengths and Difficulties Questionnaire scores (0.00 to 0.01).",
+   "quote": "indicating that pica explains a negligible to small amount of the variance in SDQ scores within the ALSPAC population (0.00 to 0.01; Table 4 and Supporting Information Table 6)",
+   "block": 66,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "variance in SDQ scores explained by pica",
+     "value": "0.00 to 0.01",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c8"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "After adding developmental delay as a covariate, pica remained a significant predictor of Strengths and Difficulties Questionnaire scores; the models explained 1.2% to 5.4% of the variance.",
+   "quote": "Pica remained a significant predictor in the model after taking developmental delay into account.",
+   "block": 100,
+   "more_blocks": [
+    27
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "adjusted for developmental delay",
+   "result": [
+    {
+     "measure": "variance explained by the models with developmental delay added",
+     "value": "1.2% to 5.4%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c11"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "Having any mother-reported pica in childhood did not significantly increase the odds of a threshold, subthreshold or any eating disorder diagnosis at 14, 16 or 18 years.",
+   "quote": "Logistic regression analysis revealed that the presence of pica did not significantly increase odds of having a threshold, subthreshold, or any ED diagnosis at 14‐, 16‐, and 18‐years of age",
+   "block": 83,
+   "more_blocks": [
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97
+   ],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "children with no reported pica; adjusted for sex",
+   "result": [
+    {
+     "measure": "OR, threshold ED",
+     "value": "0.66",
+     "ci": "0.16, 1.79",
+     "p": "q = 0.64",
+     "time": "age 14"
+    },
+    {
+     "measure": "OR, threshold ED",
+     "value": "0.70",
+     "ci": "0.21, 1.71",
+     "p": "q = 0.64",
+     "time": "age 16"
+    },
+    {
+     "measure": "OR, threshold ED",
+     "value": "0.22",
+     "ci": "0.01, 1.03",
+     "p": "q = 0.22",
+     "time": "age 18"
+    },
+    {
+     "measure": "OR, threshold or subthreshold ED",
+     "value": "0.68",
+     "ci": "0.21, 1.65",
+     "p": "q = 0.64",
+     "time": "age 14"
+    },
+    {
+     "measure": "OR, threshold or subthreshold ED",
+     "value": "0.98",
+     "ci": "0.45, 1.88",
+     "p": "q = 0.96",
+     "time": "age 16"
+    },
+    {
+     "measure": "OR, threshold or subthreshold ED",
+     "value": "0.83",
+     "ci": "0.34, 1.72",
+     "p": "q = 0.78",
+     "time": "age 18"
+    },
+    {
+     "measure": "OR, any ED diagnosis",
+     "value": "1.43",
+     "ci": "0.89, 2.21",
+     "p": "q = 0.20",
+     "time": "age 14"
+    },
+    {
+     "measure": "OR, any ED diagnosis",
+     "value": "0.96",
+     "ci": "0.62, 1.46",
+     "p": "q = 0.93",
+     "time": "age 16"
+    },
+    {
+     "measure": "OR, any ED diagnosis",
+     "value": "1.04",
+     "ci": "0.50, 1.97",
+     "p": "q = 0.96",
+     "time": "age 18"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c9"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Across ages 14, 16 and 18 together, odds ratios for eating disorders with any childhood pica were 0.61 (95% CI 0.27-1.23) for threshold disorders, 0.98 (0.56-1.66) for threshold or subthreshold, and 0.91 (0.59-1.43) for any diagnosis; none was significant.",
+   "quote": "Any age | −0.09 | 0.22 | 0.80 | 0.91 [0.59, 1.43]",
+   "block": 97,
+   "more_blocks": [
+    85,
+    89,
+    93,
+    94,
+    95,
+    96
+   ],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "children with no reported pica; adjusted for sex",
+   "result": [
+    {
+     "measure": "OR, threshold ED",
+     "value": "0.61",
+     "ci": "0.27, 1.23",
+     "p": "q = 0.30",
+     "time": "any age"
+    },
+    {
+     "measure": "OR, threshold or subthreshold ED",
+     "value": "0.98",
+     "ci": "0.56, 1.66",
+     "p": "q = 0.96",
+     "time": "any age"
+    },
+    {
+     "measure": "OR, any ED diagnosis",
+     "value": "0.91",
+     "ci": "0.59, 1.43",
+     "p": "q = 0.80",
+     "time": "any age"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c10"
+  },
+  {
+   "id": "c15",
+   "kind": "interpretation",
+   "statement": "The authors say the association between pica and psychiatric and behavioral disorders indicates a likely shared etiology.",
+   "quote": "The association between pica and psychiatric and behavioral disorders indicates a likely shared etiology.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c12"
+  },
+  {
+   "id": "c16",
+   "kind": "interpretation",
+   "statement": "The authors say pica may be associated with the risk of behavioral disorders rather than emotional disorders, indicating there might be common etiological mechanisms between pica and behavioral disorders.",
+   "quote": "Findings from the current study suggest pica may be associated with the risk of behavioral disorders rather than emotional disorders, indicating there might be common etiological mechanisms between pica and behavioral disorders.",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c13"
+  },
+  {
+   "id": "c17",
+   "kind": "interpretation",
+   "statement": "The authors say pica may be associated with emotional psychopathology at a trait level, but the effect size is not large enough for an individual to meet diagnostic criteria for an emotional disorder.",
+   "quote": "pica may be associated with emotional psychopathology at a trait level, but the effect size is not large enough for an individual to meet diagnostic criteria for an emotional disorder",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c14"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The authors say few children had both pica and an emotional disorder, which may have prevented the study from detecting a significant relationship.",
+   "quote": "we observed low overlap between pica and emotional disorders in the current study, potentially precluding the ability to detect a significant relationship",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c14"
+  },
+  {
+   "id": "c19",
+   "kind": "interpretation",
+   "statement": "The authors say the study shows stronger support for a relationship between hyperactivity and pica than between compulsivity and pica, and provides preliminary evidence that pica may be related to behavioral disorders.",
+   "quote": "The current study shows stronger support for a relationship between hyperactivity and pica rather than compulsivity and pica",
+   "block": 103,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c15"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors say the findings support the theory that pica may be associated with greater ADHD and impulsivity, because children with pica had higher hyperactivity scores. Specific disorders such as ADHD were not analysed.",
+   "quote": "These findings support the theory that pica may be associated with greater ADHD and impulsivity, as children with pica in the current study reported greater hyperactivity",
+   "block": 103,
+   "more_blocks": [
+    21
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c16"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors say that screening for behavioral problems among individuals with pica is more likely to be an effective strategy than screening for pica among children with behavioral problems.",
+   "quote": "This indicates that screening for behavioral problems among individuals with pica is more likely to be an effective screening strategy than screening for pica among children with behavioral problems.",
+   "block": 104,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c16"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors say their results suggest that individuals with pica are not at increased odds of developing binge-eating disorder, bulimia nervosa, purging disorder or anorexia nervosa in mid to late adolescence, and that this needs replicating in other cohorts.",
+   "quote": "The current results also suggest individuals with pica are not at increased odds of developing BED, BN, PD, or AN in mid to late adolescence.",
+   "block": 105,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c17"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors say their findings suggest children with pica may require complex behavioral support beyond their eating difficulties.",
+   "quote": "Our findings suggest children with pica may require complex behavioral support beyond their eating difficulties.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c18"
+  },
+  {
+   "id": "c24",
+   "kind": "recommendation",
+   "statement": "The authors suggest that psychiatric screening is needed when pica presents clinically.",
+   "quote": "indicates the need for psychiatric screening when pica presents clinically",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c18"
+  },
+  {
+   "id": "c25",
+   "kind": "recommendation",
+   "statement": "The authors recommend creating a questionnaire designed to assess the DSM-5 diagnostic criteria for pica, and using scales of frequency and severity.",
+   "quote": "future work would benefit from the creation of a questionnaire designed specifically to assess the diagnostic criteria of pica as described in the DSM‐5",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c19"
+  },
+  {
+   "id": "c26",
+   "kind": "recommendation",
+   "statement": "The authors recommend that future work look at the longitudinal relationship between avoidant/restrictive food intake disorder (ARFID), pica and other eating disorders.",
+   "quote": "future work should look at the longitudinal relationship between ARFID and pica and other eating disorders (e.g., BED and BN) across development",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c19"
+  },
+  {
+   "id": "c27",
+   "kind": "recommendation",
+   "statement": "The authors recommend replicating the work in different populations and cultures beyond the United Kingdom.",
+   "quote": "future work should replicate investigations in different populations and cultures to assess the generalizability of results beyond the United Kingdom",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c19"
+  },
+  {
+   "id": "c28",
+   "kind": "limitation",
+   "statement": "The authors state that a DSM-5 pica diagnosis could not be derived and that the self-report items limited the precision with which frequency and severity of pica could be assessed.",
+   "quote": "we could not derive a DSM‐5 pica diagnosis. Further, the self‐report items assessing pica limited the precision with which we could assess the frequency and severity of pica behaviors.",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c20"
+  },
+  {
+   "id": "c29",
+   "kind": "limitation",
+   "statement": "The authors state that small numbers of children with both pica and psychiatric symptoms limited the statistical options, the power and the detail with which comorbidities could be examined.",
+   "quote": "we experienced small cell counts of symptom presentation and overlap, which limited statistical analysis options and statistical power.",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c21"
+  },
+  {
+   "id": "c30",
+   "kind": "limitation",
+   "statement": "The authors state that categories had to be collapsed, so specific mental health disorders could not be investigated.",
+   "quote": "we had to collapse categories, meaning we were unable to investigate specific mental health disorders",
+   "block": 103,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c21"
+  },
+  {
+   "id": "c31",
+   "kind": "limitation",
+   "statement": "The authors state that because of low cell counts they did not run logistic regressions for persistent pica and eating disorders, only for any pica.",
+   "quote": "We also observed low cell counts between picapers and ED outcomes. Consequently, we did not conduct logistic regressions using picapers as the predictor and only examined the prospective relationship between picaany and EDs.",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c22"
+  },
+  {
+   "id": "c32",
+   "kind": "limitation",
+   "statement": "The authors state that pica and psychopathology were measured a few months apart, so true concurrent existence could not be assessed.",
+   "quote": "We also could not assess the true concurrent existence of pica and psychopathology as the constructs were measured a few months apart in ALSPAC.",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c23"
+  },
+  {
+   "id": "c33",
+   "kind": "limitation",
+   "statement": "The authors state that ALSPAC is less diverse in socioeconomic status, race and ethnicity than the general UK population, potentially limiting generalizability.",
+   "quote": "the ALSPAC cohort differs from the general population in the United Kingdom in that it is less diverse across socioeconomic status, race, and ethnicity than the general UK, potentially limiting the generalizability of the sample.",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c24"
+  },
+  {
+   "id": "c34",
+   "kind": "limitation",
+   "statement": "The authors state that the prevalence and characteristics of pica may have shifted since the ALSPAC study began.",
+   "quote": "It is also possible the prevalence and characteristics of pica have shifted since the start of the ALSPAC study",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c24"
+  },
+  {
+   "id": "c35",
+   "kind": "limitation",
+   "statement": "The authors state that the ALSPAC dataset did not contain avoidant/restrictive food intake disorder (ARFID) and rumination disorder diagnoses, so the association of pica with later ARFID and rumination could not be assessed.",
+   "quote": "Unfortunately, the ALSPAC dataset did not contain information on avoidant/restrictive food intake disorder (ARFID) and rumination disorder diagnoses.",
+   "block": 105,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c25"
+  },
+  {
+   "id": "c36",
+   "kind": "cited",
+   "statement": "Studies report pica prevalence estimates from 1.7% to 5.0% in typically developing child populations.",
+   "quote": "report a range of prevalence estimates from 1.7% to 5.0% in typically developing child populations",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c26",
+   "cites": "Hartmann AS et al. 2018, Eur Child Adolesc Psychiatry 27(11):1499-1508; Marchi M, Cohen P. 1990, J Am Acad Child Adolesc Psychiatry 29(1):112-117; Murray HB et al. 2018, Int J Eat Disord 51(8):994-998"
+  },
+  {
+   "id": "c37",
+   "kind": "cited",
+   "statement": "One study found pica behaviors in 23% of autistic children and 3.5% of population-based controls.",
+   "quote": "one study found pica behaviors were present in 23% of autistic children but 3.5% in population‐based controls",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c27",
+   "cites": "Fields VL et al. 2021. Pica, Autism, and Other Disabilities. Pediatrics 147(2): e20200462"
+  },
+  {
+   "id": "c38",
+   "kind": "cited",
+   "statement": "Another study found pica present in 10% to 13.6% of children with autism and 0.25% to 2.22% of children without autism.",
+   "quote": "another found pica present in 10%–13.6% of children with autism but 0.25%–2.22% of children without autism",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c28",
+   "cites": "Papini NM, Bulik CM, Chawner SJRA, Micali N. 2024. Prevalence and Recurrence of Pica Behaviors in Early Childhood Within the ALSPAC Birth Cohort. Int J Eat Disord 57(2): 400-409"
+  },
+  {
+   "id": "c39",
+   "kind": "cited",
+   "statement": "Earlier studies found pica was not significantly correlated with ADHD in autistic children or with hyperactivity in neurotypical children.",
+   "quote": "in both autistic children [...] and neurotypical children [...] pica was not significantly correlated to ADHD or hyperactivity, respectively",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Neumeyer AM et al. 2019, Academic Pediatrics 19(3):300-306; Hartmann AS et al. 2018, Eur Child Adolesc Psychiatry 27(11):1499-1508"
+  },
+  {
+   "id": "c40",
+   "kind": "cited",
+   "statement": "Other studies found pica was associated with greater fear of weight gain, dietary restriction, dissatisfaction with shape and weight, purging and binge eating in children and adults.",
+   "quote": "other studies found pica was associated with greater fears of weight gain, dietary restriction, dissatisfaction with shape and weight, purging, and binge eating in children [...] and adults",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Murray HB et al. 2018, Int J Eat Disord 51(8):994-998; Hartmann AS et al. 2022, Epidemiol Psychiatr Sci 31:e40"
+  },
+  {
+   "id": "c41",
+   "kind": "cited",
+   "statement": "One study reported that pica was not associated with dietary restraint or weight and shape concerns in children.",
+   "quote": "one study reported pica was not associated with dietary restraint and weight and shape concerns in children",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Hartmann AS et al. 2018, Eur Child Adolesc Psychiatry 27(11):1499-1508"
+  },
+  {
+   "id": "c42",
+   "kind": "cited",
+   "statement": "ARFID and rumination have previously shown the greatest overlap with pica.",
+   "quote": "adolescent ARFID and rumination, which have previously shown the greatest overlap with pica",
+   "block": 105,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Hartmann AS et al. 2018, Eur Child Adolesc Psychiatry 27(11):1499-1508; Murray HB et al. 2018, Int J Eat Disord 51(8):994-998"
+  }
+ ]
+}

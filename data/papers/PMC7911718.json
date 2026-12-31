@@ -1,0 +1,1819 @@
+{
+ "paper": {
+  "pmcid": "PMC7911718",
+  "pmid": "33513954",
+  "doi": "10.3390/nu13020400",
+  "title": "Macro- and Micronutrient Intake in Children with Avoidant/Restrictive Food Intake Disorder",
+  "year": "2021",
+  "journal": "Nutrients",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "German Federal Ministry of Research and Education, grant number 01EO1501; the funders had no role in design, analysis, interpretation or the decision to publish.",
+  "conflicts": "The authors declare no conflict of interest.",
+  "terms_used": "avoidant/restrictive food intake disorder (ARFID), DSM-5; diagnosed with the ARFID module of the Eating Disorder Examination (EDE); subtypes: limited amount, limited variety, or both",
+  "topics": [
+   "arfid"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "Subtype counts: the text gives n = 11 (65%) with limited variety and n = 9 (45%) with limited amount of intake in a group of 20. 11 of 20 is 55%, and 65% plus 45% is more than 100%.",
+    "blocks": [
+     10,
+     11
+    ]
+   },
+   {
+    "note": "Sweets and snacks: the abstract and discussion say the ARFID group accepted significantly fewer foods than controls in all food groups except carbohydrates and bakery products. The results text reports no test for sweets and snacks, and another discussion passage says the number of accepted foods in carbohydrate-rich groups, including sweets and snacks, did not differ from controls.",
+    "blocks": [
+     3,
+     23,
+     24,
+     26
+    ]
+   },
+   {
+    "note": "Food-list data are said to come from 17 matched pairs, but the tests are printed with F(1, 14).",
+    "blocks": [
+     17,
+     23
+    ]
+   },
+   {
+    "note": "Energy from protein: the results call the lower share in ARFID not significant at the adjusted threshold and the discussion calls it a trend, and says the macronutrient breakdown did not differ; the conclusions say the ARFID group was characterized by a lower energy intake from protein than controls.",
+    "blocks": [
+     20,
+     24,
+     25,
+     29
+    ]
+   },
+   {
+    "note": "The conclusions say intake was lower for the majority of vitamins and minerals; in the results and Table 2, 7 of the 14 tested (B1, B2, C, K, zinc, iron, potassium) were significantly lower.",
+    "blocks": [
+     21,
+     29
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Treatment-seeking children and adolescents with a current interview-based ARFID diagnosis",
+   "n": "20",
+   "age": "7.5 ± 5.3 years (range 0 to 17)",
+   "sex": "9 female (45%), 11 male",
+   "country": "Germany",
+   "setting": "feeding and eating disorders unit, support group and community recruitment; 6 inpatient, 14 outpatient",
+   "how_identified": "ARFID module of the Eating Disorder Examination (semi-structured interview with parents and children over 7)"
+  },
+  {
+   "id": "g2",
+   "label": "Healthy controls without restrictive eating, individually matched to g1 for age and sex",
+   "n": "20",
+   "age": "7.5 ± 5.3 years",
+   "sex": "9 girls (45%)",
+   "country": "Germany",
+   "setting": "community",
+   "how_identified": "no restrictive eating behaviours on telephone screening; no eating disorder on diagnostic interview"
+  },
+  {
+   "id": "g3",
+   "label": "ARFID subtype: limited amount of food intake (with or without limited variety)",
+   "n": "9",
+   "age": "6.6 ± 6.4 years",
+   "sex": "44% male",
+   "country": "Germany",
+   "setting": "same as g1",
+   "how_identified": "ARFID module of the EDE"
+  },
+  {
+   "id": "g4",
+   "label": "ARFID subtype: limited variety of food intake",
+   "n": "11",
+   "age": "8.3 ± 4.3 years",
+   "sex": "64% male",
+   "country": "Germany",
+   "setting": "same as g1",
+   "how_identified": "ARFID module of the EDE"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Of 109 children and adolescents enrolled in the treatment-seeking context, 81 were assessed by interview with their parents, and 20 had a current ARFID diagnosis.",
+   "quote": "The remaining 81 children and adolescents and their parents were assessed via interview, revealing a current diagnosis of ARFID in 20 children and adolescents.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The 20 children and adolescents with ARFID were 7.5 ± 5.3 years old on average and 45% (n = 9) were female; all were of German nationality and seeking treatment.",
+   "quote": "The ARFID group (n = 20) was 7.5 ± 5.3 years old, with 45% (n = 9) being female.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Measured weight status of the children with ARFID: 9 (45%) severely underweight, 3 underweight and 8 normal weight, with a mean standardized BMI of −1.5 ± 1.0.",
+   "quote": "45% (n = 9) were severely underweight, 15% were underweight (n = 3), and 40% had a normal weight (n = 8), with a mean standardized body mass index (BMI, kg/m2) of −1.5 ± 1.0",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c2 A:c16"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Six (30%) of the children with ARFID received supplemental feeding by tube or oral nutritional supplements, half of them as inpatients; 6 were inpatients and 14 outpatients in all.",
+   "quote": "A total of n = 6 (30%) children received supplemental feeding via tube or oral nutritional supplements; half of them received inpatient treatment.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Among the 20 children and adolescents with ARFID, 11 had a limited variety of food intake and 9 had a limited amount of food intake, with or without limited variety.",
+   "quote": "Among those with ARFID, n = 11 (65%) were characterized by a limited variety of food intake, while n = 9 (45%) had a diet with a limited amount of food intake with or without limited variety.",
+   "block": 11,
+   "more_blocks": [
+    10
+   ],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c4 A:c17"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "The two ARFID subtypes did not differ significantly in age (p = 0.482), sex (p = 0.653) or mean standardized BMI (p = 0.746).",
+   "quote": "Both subtypes did not significantly differ in age, t(18) = −0.72, p = 0.482, or sex, Fisher’s exact test p = 0.653",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "limited variety versus limited amount subtype",
+   "result": [
+    {
+     "measure": "Age, t(18)",
+     "value": "−0.72",
+     "ci": null,
+     "p": "0.482"
+    },
+    {
+     "measure": "Sex, Fisher’s exact test",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.653"
+    },
+    {
+     "measure": "Standardized BMI, t(18)",
+     "value": "−0.33",
+     "ci": null,
+     "p": "0.746"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c17 B:c4",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Mean standardized BMI was −1.5 in the ARFID group and 0.0 in controls, a significant difference (p < 0.001); the groups did not differ in age or sex.",
+   "quote": "The ARFID and control group did not differ significantly in age, t(38) = 0.000, p = 0.999, or sex, Fisher’s exact test p = 0.999, but in mean standardized BMI, t(38) = −4.28, p < 0.001.",
+   "block": 12,
+   "more_blocks": [
+    10
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "Standardized BMI, mean ± SD",
+     "value": "−1.5 ± 1.0",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Standardized BMI, mean ± SD",
+     "value": "0.0 ± 1.1",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Standardized BMI, group difference, t(38)",
+     "value": "−4.28",
+     "ci": null,
+     "p": "< 0.001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c16 B:c5"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "In the matched control group, 13 of 20 children (65%) had normal weight.",
+   "quote": "The control group was 7.5 ± 5.3 years old as well, included 45% (n = 9) girls, and had majorly normal weight (n = 13, 65%) with a mean standardized BMI of 0.0 ± 1.1.",
+   "block": 12,
+   "more_blocks": [
+    8
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Children and adolescents with ARFID consumed on average 1089 ± 689 kcal, significantly less than the 1469 ± 389 kcal consumed by matched controls (p = 0.012). Energy from tube feeding or oral nutritional supplements was not counted.",
+   "quote": "Children and adolescents with ARFID consumed on average 1089 ± 689 kcal (range 0 to 2090, median 1322), which was significantly lower compared with the control group consuming 1469 ± 389 kcal (range 782 to 2166, median 1522), F(1, 19) = 7.807, p = 0.012, ηp2 = 0.29.",
+   "block": 20,
+   "more_blocks": [
+    14
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "Total energy intake, kcal, mean ± SD",
+     "value": "1089 ± 689",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Total energy intake, kcal, mean ± SD",
+     "value": "1469 ± 389",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Total energy intake, kcal, group difference, F(1, 19)",
+     "value": "7.807",
+     "ci": null,
+     "p": "0.012"
+    },
+    {
+     "measure": "Total energy intake, kcal, effect size ηp2",
+     "value": "0.29",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c6 A:c1"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "The achieved percentage of recommended energy intake was 64.7% (SD 41.0) in the ARFID group and 99.3% (SD 24.5) in controls, significantly lower in ARFID (p = 0.006, large effect).",
+   "quote": "Total kcal | 99.3 ± 24.5 | 47.2–150.4 | 64.7 ± 41.0 | 0–149.3 | 9.510 | 0.006 | 0.33",
+   "block": 47,
+   "more_blocks": [
+    20
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "% of recommended energy intake, mean ± SD",
+     "value": "64.7 ± 41.0",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended energy intake, mean ± SD",
+     "value": "99.3 ± 24.5",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended energy intake, group difference, F(1, 19)",
+     "value": "9.510",
+     "ci": null,
+     "p": "0.006"
+    },
+    {
+     "measure": "% of recommended energy intake, effect size ηp2",
+     "value": "0.33",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c7 A:c2"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Protein intake as a percentage of the recommended intake was 104.8% (SD 77.7) in ARFID, within the recommended range, and 195.3% (SD 84.8) in controls, a significantly higher intake in controls (p = 0.003, large effect).",
+   "quote": "The mean percentage of protein intake based on age- and sex-specific reference values was within the recommended range in those with ARFID, but the control group showed a significantly higher protein intake (p = 0.003, large effect).",
+   "block": 20,
+   "more_blocks": [
+    48
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "% of recommended protein intake, mean ± SD",
+     "value": "104.8 ± 77.7",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended protein intake, mean ± SD",
+     "value": "195.3 ± 84.8",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended protein intake, group difference, F(1, 19)",
+     "value": "12.147",
+     "ci": null,
+     "p": "0.003"
+    },
+    {
+     "measure": "% of recommended protein intake, effect size ηp2",
+     "value": "0.40",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c9 A:c3"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Fat and carbohydrate intake relative to recommendations was non-significantly lower in ARFID at the adjusted threshold (p < 0.0125): fat 78.1% vs 103.2% (p = 0.095), carbohydrates 58.9% vs 91.6% (p = 0.014).",
+   "quote": "The percentage of carbohydrate and fat intake relative to recommendations in the ARFID group was non-significantly lower compared with the control group (p > 0.0125, medium to large effects).",
+   "block": 20,
+   "more_blocks": [
+    49,
+    50
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "% of recommended fat intake, mean ± SD",
+     "value": "78.1 ± 63.7",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended fat intake, mean ± SD",
+     "value": "103.2 ± 31.9",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended fat intake, group difference, F(1, 19)",
+     "value": "3.106",
+     "ci": null,
+     "p": "0.095",
+     "p_note": "adjusted threshold p < 0.0125"
+    },
+    {
+     "measure": "% of recommended fat intake, effect size ηp2",
+     "value": "0.15",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended carbohydrate intake, mean ± SD",
+     "value": "58.9 ± 37.6",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended carbohydrate intake, mean ± SD",
+     "value": "91.6 ± 28.8",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended carbohydrate intake, group difference, F(1, 19)",
+     "value": "7.319",
+     "ci": null,
+     "p": "0.014",
+     "p_note": "adjusted threshold p < 0.0125"
+    },
+    {
+     "measure": "% of recommended carbohydrate intake, effect size ηp2",
+     "value": "0.29",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c10 A:c6"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The share of energy from macronutrients did not differ significantly between ARFID and controls at the adjusted threshold (p < 0.0125): protein 10.1% vs 12.3% (p = 0.033), fat 34.0% vs 34.1% (p = 0.972), carbohydrates 49.6% vs 52.1% (p = 0.541).",
+   "quote": "Children and adolescents with ARFID consumed a descriptively lower percentage of total kcal from protein (large effect) and carbohydrates (small effect) compared with controls, without reaching the adjusted significance threshold (p > 0.0125).",
+   "block": 20,
+   "more_blocks": [
+    43,
+    44,
+    45,
+    19
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "% of total energy from protein, mean ± SD",
+     "value": "10.1 ± 3.6",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of total energy from protein, mean ± SD",
+     "value": "12.3 ± 2.0",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of total energy from protein, group difference, F(1, 19)",
+     "value": "5.352",
+     "ci": null,
+     "p": "0.033",
+     "p_note": "adjusted threshold p < 0.0125"
+    },
+    {
+     "measure": "% of total energy from protein, effect size ηp2",
+     "value": "0.23",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of total energy from fat, mean ± SD",
+     "value": "34.0 ± 14.3",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of total energy from fat, mean ± SD",
+     "value": "34.1 ± 5.9",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of total energy from fat, group difference, F(1, 19)",
+     "value": "0.001",
+     "ci": null,
+     "p": "0.972",
+     "p_note": "adjusted threshold p < 0.0125"
+    },
+    {
+     "measure": "% of total energy from fat, effect size ηp2",
+     "value": "0.00",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of total energy from carbohydrates, mean ± SD",
+     "value": "49.6 ± 16.8",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of total energy from carbohydrates, mean ± SD",
+     "value": "52.1 ± 6.7",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of total energy from carbohydrates, group difference, F(1, 19)",
+     "value": "0.388",
+     "ci": null,
+     "p": "0.541",
+     "p_note": "adjusted threshold p < 0.0125"
+    },
+    {
+     "measure": "% of total energy from carbohydrates, effect size ηp2",
+     "value": "0.02",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c8 A:c4 A:c5"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Intake of vitamins B1, B2, C and K, as a percentage of recommended intake, was significantly lower in children and adolescents with ARFID than in matched controls (B1 19.4% vs 60.9%, B2 18.7% vs 41.5%, C 42.7% vs 143.6%, K 23.8% vs 64.5%), with medium to large effects.",
+   "quote": "group differences emerged in vitamin B1, B2, C, and K, with significantly lower values in the ARFID versus control group (p < 0.006, medium to large effects)",
+   "block": 21,
+   "more_blocks": [
+    56,
+    57,
+    60,
+    63
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "% of recommended vitamin B1, mean ± SD",
+     "value": "19.4 ± 21.8",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended vitamin B1, mean ± SD",
+     "value": "60.9 ± 52.4",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended vitamin B1, group difference, Z",
+     "value": "−3.114",
+     "ci": null,
+     "p": "0.002"
+    },
+    {
+     "measure": "% of recommended vitamin B1, effect size |d|",
+     "value": "1.0",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended vitamin B2, mean ± SD",
+     "value": "18.7 ± 18.6",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended vitamin B2, mean ± SD",
+     "value": "41.5 ± 23.8",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended vitamin B2, group difference, Z",
+     "value": "−3.245",
+     "ci": null,
+     "p": "0.001"
+    },
+    {
+     "measure": "% of recommended vitamin B2, effect size |d|",
+     "value": "1.1",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended vitamin C, mean ± SD",
+     "value": "42.7 ± 36.1",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended vitamin C, mean ± SD",
+     "value": "143.6 ± 138.1",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended vitamin C, group difference, Z",
+     "value": "−3.541",
+     "ci": null,
+     "p": "< 0.001"
+    },
+    {
+     "measure": "% of recommended vitamin C, effect size |d|",
+     "value": "0.7",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended vitamin K, mean ± SD",
+     "value": "23.8 ± 18.6",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended vitamin K, mean ± SD",
+     "value": "64.5 ± 45.0",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended vitamin K, group difference, Z",
+     "value": "−2.896",
+     "ci": null,
+     "p": "0.004"
+    },
+    {
+     "measure": "% of recommended vitamin K, effect size |d|",
+     "value": "1.2",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c11"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "No differences were found between children and adolescents with ARFID and matched controls in intake of vitamins B6, B12, D, E and folate at the adjusted significance threshold (p ≥ 0.006).",
+   "quote": "while no differences were observed in the intake of vitamin B6, B12, D, E, and folate (p ≥ 0.006)",
+   "block": 21,
+   "more_blocks": [
+    58,
+    59,
+    61,
+    62,
+    64
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "% of recommended vitamin B6, mean ± SD",
+     "value": "24.3 ± 21.4",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended vitamin B6, mean ± SD",
+     "value": "61.2 ± 48.0",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended vitamin B6, group difference, Z",
+     "value": "−2.504",
+     "ci": null,
+     "p": "0.012"
+    },
+    {
+     "measure": "% of recommended vitamin B6, effect size |d|",
+     "value": "1.0",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended vitamin B12, mean ± SD",
+     "value": "29.1 ± 62.8",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended vitamin B12, mean ± SD",
+     "value": "42.7 ± 31.9",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended vitamin B12, group difference, Z",
+     "value": "−2.330",
+     "ci": null,
+     "p": "0.020"
+    },
+    {
+     "measure": "% of recommended vitamin B12, effect size |d|",
+     "value": "0.3",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended vitamin D, mean ± SD",
+     "value": "8.0 ± 17.1",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended vitamin D, mean ± SD",
+     "value": "5.3 ± 8.6",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended vitamin D, group difference, Z",
+     "value": "−0.762",
+     "ci": null,
+     "p": "0.446"
+    },
+    {
+     "measure": "% of recommended vitamin D, effect size |d|",
+     "value": "0.2",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended vitamin E, mean ± SD",
+     "value": "25.0 ± 28.8",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended vitamin E, mean ± SD",
+     "value": "33.6 ± 23.0",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended vitamin E, group difference, Z",
+     "value": "−1.285",
+     "ci": null,
+     "p": "0.199"
+    },
+    {
+     "measure": "% of recommended vitamin E, effect size |d|",
+     "value": "0.3",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended folate, mean ± SD",
+     "value": "18.7 ± 27.0",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended folate, mean ± SD",
+     "value": "39.7 ± 21.7",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended folate, group difference, Z",
+     "value": "−2.373",
+     "ci": null,
+     "p": "0.018"
+    },
+    {
+     "measure": "% of recommended folate, effect size |d|",
+     "value": "0.9",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c11"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Intake of zinc, iron and potassium, as a percentage of recommended intake, was significantly lower in children and adolescents with ARFID than in matched controls (zinc 21.1% vs 52.5%, iron 17.4% vs 30.6%, potassium 20.3% vs 42.3%), with medium to large effects.",
+   "quote": "Analyses of children’s mineral intake revealed significant group differences in zinc, iron, and potassium intake, with lower values in ARFID versus controls (p < 0.01, medium to large effects)",
+   "block": 21,
+   "more_blocks": [
+    66,
+    68,
+    70
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "% of recommended zinc, mean ± SD",
+     "value": "21.1 ± 30.9",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended zinc, mean ± SD",
+     "value": "52.5 ± 28.7",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended zinc, group difference, Z",
+     "value": "−3.070",
+     "ci": null,
+     "p": "0.002"
+    },
+    {
+     "measure": "% of recommended zinc, effect size |d|",
+     "value": "1.1",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended iron, mean ± SD",
+     "value": "17.4 ± 22.8",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended iron, mean ± SD",
+     "value": "30.6 ± 16.5",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended iron, group difference, Z",
+     "value": "−2.635",
+     "ci": null,
+     "p": "0.008"
+    },
+    {
+     "measure": "% of recommended iron, effect size |d|",
+     "value": "0.7",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended potassium, mean ± SD",
+     "value": "20.3 ± 15.7",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended potassium, mean ± SD",
+     "value": "42.3 ± 24.3",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended potassium, group difference, Z",
+     "value": "−2.678",
+     "ci": null,
+     "p": "0.007"
+    },
+    {
+     "measure": "% of recommended potassium, effect size |d|",
+     "value": "2.0",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c12"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "No differences were found between children and adolescents with ARFID and matched controls in calcium and magnesium intake.",
+   "quote": "while no differential effects emerged for calcium and magnesium intake",
+   "block": 21,
+   "more_blocks": [
+    67,
+    69
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "% of recommended calcium, mean ± SD",
+     "value": "51.0 ± 60.3",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended calcium, mean ± SD",
+     "value": "47.4 ± 32.2",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended calcium, group difference, Z",
+     "value": "−0.174",
+     "ci": null,
+     "p": "0.862"
+    },
+    {
+     "measure": "% of recommended calcium, effect size |d|",
+     "value": "0.1",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "% of recommended magnesium, mean ± SD",
+     "value": "68.8 ± 70.1",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "% of recommended magnesium, mean ± SD",
+     "value": "71.5 ± 38.8",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "% of recommended magnesium, group difference, Z",
+     "value": "−0.283",
+     "ci": null,
+     "p": "0.777"
+    },
+    {
+     "measure": "% of recommended magnesium, effect size |d|",
+     "value": "0.0",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c12"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "According to the abstract, children and adolescents with ARFID met only 20 to 30% of the recommended intake for most vitamins and minerals.",
+   "quote": "Those with ARFID met only 20–30% of the recommended intake for most vitamins and minerals",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c13"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "The average macronutrient intakes of the ARFID group were below the 10th percentile of German reference data for 10- to 15-year-olds, though the authors note that intake varied a lot within the group.",
+   "quote": "these average values correspond to < 10th percentile in macronutrient intake compared with German reference data in 10- to 15-year-olds [27], although it should be noted that the ARFID group had a high variability in macronutrient intake",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "German reference data for 10- to 15-year-olds",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "new"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "On a food list (17 matched pairs), the ARFID group had a significantly lower range of accepted foods than controls for meat, sausage and fish, potato products, vegetables, fruits, and meals (p = 0.001 to 0.006).",
+   "quote": "the ARFID group had a significantly lower range of accepted foods than the control group for meat, sausage, fish, potato products, vegetables, fruits, and meals, F(1, 14) = 10.346–52.972, p = 0.001–0.006, ηp2 = 0.43–0.79",
+   "block": 23,
+   "more_blocks": [
+    17
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls (17 matched pairs with food list data)",
+   "result": [
+    {
+     "measure": "Number of accepted foods per group, F(1, 14)",
+     "value": "10.346–52.972",
+     "ci": null,
+     "p": "0.001–0.006"
+    },
+    {
+     "measure": "Number of accepted foods per group, effect size ηp2",
+     "value": "0.43–0.79",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Number of accepted foods per food group",
+     "value": "figure only",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c14"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "There was no significant difference between ARFID and controls in the number of accepted carbohydrate and bakery products (p = 0.106).",
+   "quote": "No significant group differences emerged for carbohydrates and bakery products, F(1, 14) = 2.987, p = 0.106, ηp2 = 0.18.",
+   "block": 23,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched healthy controls",
+   "result": [
+    {
+     "measure": "Accepted carbohydrates and bakery products, F(1, 14)",
+     "value": "2.987",
+     "ci": null,
+     "p": "0.106"
+    },
+    {
+     "measure": "Accepted carbohydrates and bakery products, effect size ηp2",
+     "value": "0.18",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c16 A:c15"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "Carbohydrates and bakery products, and sweets and snacks, were among the food groups consumed most often by children and adolescents with ARFID.",
+   "quote": "Among foods groups that were consumed most often by children and adolescents with ARFID were carbohydrates and bakery products as well as sweets and snacks, while meals and potato products were solely eaten.",
+   "block": 23,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c15 A:c15"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "In the control group, the food groups with the highest number of accepted foods were fruits, meat, sausage and fish, and carbohydrates and bakery products.",
+   "quote": "In the control group, fruits, meat, sausage, and fish, as well as carbohydrates and bakery products were the food groups with the highest number of accepted foods.",
+   "block": 23,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "Children and adolescents with ARFID and a reduced amount of food intake had a significantly lower total energy intake than those with reduced variety only (591.75 vs 1495.97 kcal, and 34.29% vs 89.65% of recommended intake, both p = 0.001).",
+   "quote": "significantly lower intake of total energy in kcal (591.75 ± 521.17 vs. 1495.97 ± 530.92, U = 8, p = 0.001) and % (34.29 ± 26.99 vs. 89.65 ± 33.02, U = 8, p = 0.001)",
+   "block": 22,
+   "more_blocks": [
+    18
+   ],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "ARFID with reduced variety only",
+   "result": [
+    {
+     "measure": "Total energy, kcal, mean ± SD",
+     "value": "591.75 ± 521.17",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "Total energy, kcal, mean ± SD",
+     "value": "1495.97 ± 530.92",
+     "ci": null,
+     "p": null,
+     "group": "g4"
+    },
+    {
+     "measure": "Total energy, kcal, Mann–Whitney U",
+     "value": "8",
+     "ci": null,
+     "p": "0.001"
+    },
+    {
+     "measure": "Total energy, % of recommended, mean ± SD",
+     "value": "34.29 ± 26.99",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "Total energy, % of recommended, mean ± SD",
+     "value": "89.65 ± 33.02",
+     "ci": null,
+     "p": null,
+     "group": "g4"
+    },
+    {
+     "measure": "Total energy, % of recommended, Mann–Whitney U",
+     "value": "8",
+     "ci": null,
+     "p": "0.001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c17 A:c11"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "Children and adolescents with ARFID and a reduced amount of food intake also had a significantly lower intake of protein, fat and carbohydrates (in %) than those with reduced variety only (p = 0.002 to 0.013).",
+   "quote": "and macronutrients in % (protein, fat, and carbohydrate, U = 9–14, p = 0.002–0.013) than those with reduced food variety only",
+   "block": 22,
+   "more_blocks": [
+    18
+   ],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "ARFID with reduced variety only",
+   "result": [
+    {
+     "measure": "Protein, fat and carbohydrate in %, range of Mann–Whitney U",
+     "value": "9–14",
+     "ci": null,
+     "p": "0.002–0.013"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c12 B:c17"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "The two ARFID subtypes (reduced amount versus reduced variety only) did not differ significantly in recommended vitamin and mineral intake (p ≥ 0.052).",
+   "quote": "No significant group differences were seen for levels of recommended vitamin and mineral intake (p ≥ 0.052).",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "ARFID with reduced variety only",
+   "result": [
+    {
+     "measure": "Vitamin and mineral intake, % of recommended, Mann–Whitney U",
+     "value": "not stated",
+     "ci": null,
+     "p": "≥ 0.052"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c18 A:c13"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "The authors conclude that ARFID goes along with reduced everyday macro- and micronutrient intake, which may increase the risk for developmental and health problems.",
+   "quote": "This study demonstrated that ARFID goes along with reduced everyday life macro- and micronutrient intake, which may increase the risk for developmental and health problems.",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c19 A:c18"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say children and adolescents with ARFID may have an undersupply of specific vitamins and minerals, which may increase their risk for nutritional deficiencies and need for supplementation, especially in younger children and with long-term undersupply.",
+   "quote": "children and adolescents with ARFID may have an undersupply of specific vitamins and minerals, which may increase their risk for nutritional deficiencies and need for supplementation, especially in younger children and long-term undersupply",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors say the significantly lower consumption of food groups other than carbohydrate-rich ones may help explain nutritional deficiencies reported previously in clinical and case samples with ARFID, and the present vitamin and mineral results.",
+   "quote": "Other food groups were significantly less consumed compared with healthy controls, which may help explain nutritional deficiencies reported previously in clinical and case samples with ARFID",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c20 A:c19"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors suggest that the lower vitamin B2 intake in ARFID may result from a lower range of accepted meat and vegetables.",
+   "quote": "Group differences in vitamin B2 intake may thus result from a lower range of accepted meat and vegetables.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors say ARFID was associated with lower vitamin K, likely due to a lower intake of (green) vegetables than in controls.",
+   "quote": "ARFID was associated with lower vitamin K levels, likely due to a lower intake of (green) vegetables in ARFID compared with controls",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say the limited variety of vegetables and fruits in ARFID may be related to the lower vitamin C intake compared with controls.",
+   "quote": "the limited variety of foods from vegetables and fruits in ARFID may be related to a lower vitamin C intake compared with controls",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors say that no difference in vitamin D intake, despite deficiency reported in case studies, may be due to the high prevalence of vitamin D deficiency in the general pediatric population or inappropriate reference values, and that food alone typically does not provide the required amount.",
+   "quote": "This may be due to the relatively high prevalence of vitamin D deficiency and insufficiency in the general pediatric population [27,29] or inappropriate reference values beyond the fact that food intake alone typically does not provide required amounts of vitamin D.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c21"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors say the lower zinc, iron and potassium intake places children and adolescents with ARFID at risk for impaired cognitive and physical performance and related development.",
+   "quote": "Mineral intake in children and adolescents with ARFID was lower for zinc, iron, and potassium, mirroring recent findings from clinical and case studies [12,13] and the population [13,15], placing them at risk for impaired cognitive and physical performance and related development.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c35",
+   "kind": "interpretation",
+   "statement": "The authors state that children with ARFID and reduced variety of intake had a relatively acceptable oral energy intake but a substantially lower vitamin and mineral intake than controls, comparable to children with a limited amount of intake.",
+   "quote": "While children and adolescents with ARFID with a reduced variety of food intake had a relatively acceptable total energy intake via oral intake, they showed a substantially lower vitamin and mineral intake than controls, comparable to that of children and adolescents with ARFID, who were described by a limited amount of food intake.",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g2",
+    "g3"
+   ],
+   "comparison": "controls and limited-amount subtype",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c22 A:c22"
+  },
+  {
+   "id": "c36",
+   "kind": "interpretation",
+   "statement": "The authors say the lower share of children with only a reduced variety of intake in their sample may explain why, unlike an earlier study, the percentage of calories from carbohydrates was not higher in ARFID.",
+   "quote": "in the present sample, percent calories from carbohydrates was not significantly higher in the ARFID group, which may be related to a lower relative proportion of those with a reduced variety of food intake",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c37",
+   "kind": "interpretation",
+   "statement": "The authors say the food variety results give theoretical support for ARFID being present in people with overweight or obesity, who may eat a very limited range of high-calorie foods with few micronutrients.",
+   "quote": "the results on food variety provide theoretical support for the presence of ARFID in individuals with overweight or obesity, who may have a highly limited range of high-calorie foods with low micronutrient density",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c38",
+   "kind": "interpretation",
+   "statement": "The authors say that, compared with published findings on anorexia nervosa, children and adolescents with ARFID seem to consume more energy from fat but fewer calories from protein, which should be examined further.",
+   "quote": "Compared with individuals with anorexia nervosa, children and adolescents with ARFID seem to consume more energy from fat, but less calories from protein [31,32,33]",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "individuals with anorexia nervosa in other studies",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "B:c30",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c39",
+   "kind": "interpretation",
+   "statement": "The authors say the quality and quantity of a patient's diet may likely be a differential indicator for eating disorder diagnosis.",
+   "quote": "The quality and quantity of a patient’s diet may likely be a differential indicator for eating disorder diagnosis.",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c23"
+  },
+  {
+   "id": "c40",
+   "kind": "recommendation",
+   "statement": "The authors recommend that clinicians focus on their patients' nutritional supply through oral intake during outpatient psychological treatment, ideally using both lab reports and food diaries.",
+   "quote": "clinicians should have a focus on their patients’ nutritional supply through oral intake during outpatient psychological treatment as well, ideally via both lab reports and food diaries.",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c24 A:c23"
+  },
+  {
+   "id": "c41",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future studies examine nutritional and energy intake in ARFID with more objective methods than food records, such as the doubly labeled water method.",
+   "quote": "future studies are welcomed to further examine nutritional and energy intake in individuals with ARFID using more objective methods than food records, such as the doubly labeled water method",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c25 A:c24"
+  },
+  {
+   "id": "c42",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future studies also measure serum nutrient levels in a larger sample, to explore differences in food intake across ARFID presentations.",
+   "quote": "Future studies additionally assessing serum nutrient levels in a larger sample may further explore differences in food intake across diverse ARFID presentations.",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c25"
+  },
+  {
+   "id": "c43",
+   "kind": "limitation",
+   "statement": "The authors state that the study was powered for detecting large effects, and that a larger sample would allow medium-sized effects to be detected.",
+   "quote": "Although the study was adequately powered for detecting large effects in a repeated measures design, a larger sample would allow for detecting medium-sized effects",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c26 A:c25"
+  },
+  {
+   "id": "c44",
+   "kind": "limitation",
+   "statement": "The authors state that the wide age range (0 to 17 years) made absolute comparisons of nutrient intake inadequate, so intake was compared as a percentage of recommended values.",
+   "quote": "a narrower age range would allow for absolute comparisons in nutrient intake; currently, absolute comparisons were deemed inadequate because of different nutritional needs in children and adolescents aged 0 to 17 years.",
+   "block": 28,
+   "more_blocks": [
+    14
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c27 A:c26"
+  },
+  {
+   "id": "c45",
+   "kind": "limitation",
+   "statement": "The authors state that also measuring micronutrients in serum would complement the food intake data.",
+   "quote": "the additional assessment of serum micronutrients would complement the data on food intake",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c28 A:c27"
+  },
+  {
+   "id": "c46",
+   "kind": "limitation",
+   "statement": "The authors state that medical comorbidities and medication likely to affect energy metabolism were not considered systematically.",
+   "quote": "medical comorbidities and medication intake with a likely effect on energy metabolism were not considered systematically in this study",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c28"
+  },
+  {
+   "id": "c47",
+   "kind": "limitation",
+   "statement": "The authors state that, because the design was cross-sectional, they could not show the course of nutritional status over time or differences in food intake between those with and without remission from ARFID.",
+   "quote": "as the study was cross-sectional in design, we were neither able to portray the course of the nutritional status over time, for example, over the course of treatment, nor to identify differences in food intake in those with and without remission from ARFID.",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c29 A:c28"
+  },
+  {
+   "id": "c48",
+   "kind": "cited",
+   "statement": "In 52 non-treatment-seeking people aged 9 to 22 years with full or subthreshold ARFID, total food intake did not differ from controls, but intake of foods high in carbohydrates and/or fat was higher and intake of foods high in protein, including vegetables, was lower.",
+   "quote": "Although the amount of food intake in those with ARFID was not different from that of a control group without an eating disorder, dietary quality was characterized by a higher intake of foods high in carbohydrates and/or fat, including bread and sweets, and a lower intake of foods high in protein, including vegetables, compared with controls.",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "[13] Harshman SG, Wons O, Rogers MS, et al. A diet high in processed foods, total carbohydrates and added sugars, and low in vegetables and protein is characteristic of youth with avoidant/restrictive food intake disorder. Nutrients 2019;11:2013",
+   "from": "B:c31 A:c29"
+  },
+  {
+   "id": "c49",
+   "kind": "cited",
+   "statement": "In an earlier study of a non-treatment-seeking sample, people with full or subthreshold ARFID had a lower intake of vitamin K and B12 than controls, and more of them did not meet national recommendations for magnesium and zinc.",
+   "quote": "individuals with full- or subthreshold ARFID had an absolute lower intake of vitamin K and B12 than controls, and a greater percentage of those with full- or subthreshold ARFID did not meet the national recommendations for magnesium and zinc intake",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "[13] Harshman SG, Wons O, Rogers MS, et al. A diet high in processed foods, total carbohydrates and added sugars, and low in vegetables and protein is characteristic of youth with avoidant/restrictive food intake disorder. Nutrients 2019;11:2013",
+   "from": "new"
+  },
+  {
+   "id": "c50",
+   "kind": "cited",
+   "statement": "In non-treatment-seeking children aged 8 to 13, those with full-syndrome ARFID (n = 7) showed considerably lower amount and variety of food intake than controls (n = 31) on an interview recall of a representative day.",
+   "quote": "those with interview-based, full-syndrome diagnosis of ARFID (n = 7) showed a considerably lower amount and variety of food intake than controls of the same age (n = 31)",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Schmidt R, Kirsten T, Hiemisch A, Kiess W, Hilbert A. Interview-based assessment of avoidant/restrictive food intake disorder (ARFID): A pilot study evaluating an ARFID module for the Eating Disorder Examination. Int J Eat Disord 2019;52:388-397.",
+   "from": "A:c31"
+  },
+  {
+   "id": "c51",
+   "kind": "cited",
+   "statement": "In a clinical sample of adolescents hospitalized for nutritional deficiencies, significantly more patients with ARFID than with anorexia nervosa needed enteral feeding.",
+   "quote": "In a clinical sample of adolescents hospitalized for nutritional deficiencies, a significantly greater number of patients with ARFID were in need of enteral feeding compared with patients with anorexia nervosa [11]",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "[11] Strandjord SE, Sieke EH, Richmond M, Rome ES. Avoidant/restrictive food intake disorder: Illness and hospital course in patients hospitalized for nutritional insufficiency. J Adolesc Health 2015;57:673-678",
+   "from": "B:c32 A:c30"
+  },
+  {
+   "id": "c52",
+   "kind": "cited",
+   "statement": "Blood samples of treatment-seeking people with ARFID have shown low protein, phosphate and potassium, and deficiencies of vitamins D, B2, B12, A, C, E and K, iron and folate.",
+   "quote": "Blood samples of treatment-seeking individuals with ARFID were characterized by hypoproteinemia, hypophosphatemia, and hypokalemia, as well as vitamin D, B2, B12, A, C, E, K, iron, and folate deficiency",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "[5] Chandran 2015; [6] Chiarello 2018; [8] Görmez 2018; [11] Strandjord 2015; [12] Bryant-Waugh 2013",
+   "from": "new"
+  }
+ ]
+}

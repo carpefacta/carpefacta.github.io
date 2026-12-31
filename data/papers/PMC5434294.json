@@ -1,0 +1,637 @@
+{
+ "paper": {
+  "pmcid": "PMC5434294",
+  "pmid": "28638212",
+  "doi": "10.11919/j.issn.1002-0829.216055",
+  "title": "Choking Phobia : An Uncommon Phobic Disorder, Treated with Behavior Therapy : A Case Report and Review of the Literature",
+  "year": "2016",
+  "journal": "Shanghai Arch Psychiatry",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "case-report",
+  "subjects": "human",
+  "funding": "No funding support was obtained for preparing this case report",
+  "conflicts": "The authors declare that they have no conflict of interest related to this manuscript.",
+  "terms_used": "choking phobia (also phagophobia, swallowing phobia); specific phobia 'Other (300.29/F40.298)' in DSM-IV and DSM-5; the case was diagnosed 'specific phobia choking phobia' with comorbid moderate depressive episode, criteria not stated",
+  "topics": [
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The case history says clonazepam was stopped within one week of starting behavior therapy; the Discussion says medication was continued during the course of behavior therapy, including for anxiety, and that clonazepam was later tapered off following improvement with behavior therapy.",
+    "blocks": [
+     8,
+     11
+    ]
+   },
+   {
+    "note": "Choking phobia is called rare and relatively uncommon, but the Introduction also says it is not uncommonly encountered in routine clinical practice by otorhinolaryngologists and psychiatrists.",
+    "blocks": [
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "One patient with choking phobia (index case)",
+   "n": "1",
+   "age": "20 years",
+   "sex": "female",
+   "country": "India",
+   "setting": "psychiatry outpatient department, referred from otorhinolaryngology",
+   "how_identified": "clinician diagnosis after psychiatric evaluation; organic causes excluded by clinical examination and barium swallow; criteria not stated"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "case",
+   "statement": "A 20-year-old woman had, for the past 5 months, a constant fear of swallowing solid or semi-solid foods and pills after a choking incident during dinner.",
+   "quote": "she had developed a constant fear of swallowing solid/semi- solid foods and pills for the past 5 months after a choking incident",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "case",
+   "statement": "The patient had a panic attack at the time of the choking incident. Within a week she feared being choked whenever she was given food, with severe anxiety and refusal to eat.",
+   "quote": "Within a week, she started to have fear whenever she would be given food to eat and would have thoughts that she would be choked by the food item, thereby leading to severe anxiety and refusal to eat.",
+   "block": 7,
+   "more_blocks": [
+    6
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "case",
+   "statement": "The patient's avoidance widened: she refused solid and semi-solid foods, moved to liquids such as juices and soups, then began to avoid fruit juices for fear of fine residues, and at times sieved or ground her food.",
+   "quote": "She started to refuse solid/ semisolid food items and completely shifted her diet to liquid based food items like fruit juices and soups. Later on, she even began to have doubts that fruit juices may contain some fine residues",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "case",
+   "statement": "The patient lost around 7-8 kg within two months.",
+   "quote": "She lost around 7-8 kg of weight within a span of two months.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "weight loss",
+     "value": "around 7-8 kg",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "within two months"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": true,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "case",
+   "statement": "Several otorhinolaryngologists found no organic cause for the patient's symptoms; clinical examination and barium swallow showed no obstructive pathology.",
+   "quote": "after ruling out all organicity (both clinical examination and barium swallow did not reveal any obstructive pathology) she was referred to us",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c6",
+   "kind": "case",
+   "statement": "The patient also developed depressive symptoms: persistent pervasive sadness, anhedonia, helplessness, ideas of worthlessness, low self-esteem and decreased sleep.",
+   "quote": "she also started to have depressive symptoms such as persistent pervasive sadness, anhedonia, feeling helpless, ideas of worthlessness, low self-esteem and decreased sleep",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c3"
+  },
+  {
+   "id": "c7",
+   "kind": "case",
+   "statement": "The patient had no history of constant preoccupation with body image or weight, of fear of any other specific object or situation, or of any previous mood episode.",
+   "quote": "There was no history of any suicidal ideations, delusions or hallucinations or any history of fear of any other specific object or situation. No history of constant preoccupation with body image or weight related issues or any previous mood episode could be elicited.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "case",
+   "statement": "The clinicians considered a diagnosis of specific phobia, 'choking phobia', with a comorbid moderate depressive episode.",
+   "quote": "A diagnosis of specific phobia “choking phobia” along with comorbid moderate depressive episode was considered.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "case",
+   "statement": "Personality assessment of the patient with the International Personality Disorder Examination revealed cluster B traits of the emotionally unstable borderline type.",
+   "quote": "Personality assessment using International Personality Disorder Examination (IPDE) revealed cluster B traits of emotionally unstable borderline type.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c8"
+  },
+  {
+   "id": "c10",
+   "kind": "case",
+   "statement": "The patient's father had been an alcoholic since her childhood and physically abused her mother; her mother appeared to have chronic depressive illness with a generalized anxiety disorder. No physical or sexual abuse of the patient was reported.",
+   "quote": "her father used to be an alcoholic since the patient’s childhood who would physically abuse her mother under intoxication. Her mother appeared to have chronic depressive illness along with a generalized anxiety disorder",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c8"
+  },
+  {
+   "id": "c11",
+   "kind": "case",
+   "statement": "After 2 weeks on escitalopram 10 mg and clonazepam 0.25 mg twice daily, the patient's depressive symptoms improved by nearly 60%, but her phobia about eating or swallowing food remained the same.",
+   "quote": "After 2 weeks, her symptoms suggestive of depression improved by nearly 60% but her phobia regarding eating or swallowing food remained the same",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "improvement in symptoms suggestive of depression",
+     "value": "nearly 60%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "2 weeks"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c5"
+  },
+  {
+   "id": "c12",
+   "kind": "case",
+   "statement": "The patient then had behavior therapy: a hierarchy of anxiety-provoking foods, progressive muscular relaxation, psycho-education, and biweekly sessions of eating in front of the therapist, starting with the food that caused least distress. A total of 25 sessions were taken.",
+   "quote": "Hierarchy of food items which cause anxiety were charted down with subjective unit of distress (SUD). Along with progressive muscular relaxation exercises and proper psycho-education regarding behavior therapy, biweekly sessions were started with the food item with the least SUD.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c6"
+  },
+  {
+   "id": "c13",
+   "kind": "case",
+   "statement": "By the end of 3 months and 25 sessions of behavior therapy, the patient reported very minimal or no anxiety while eating.",
+   "quote": "A total of 25 sessions were taken and by the end of 3 months, she reported very minimal or no anxiety while eating.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c7"
+  },
+  {
+   "id": "c14",
+   "kind": "case",
+   "statement": "The patient's clonazepam was stopped within one week of starting behavior therapy.",
+   "quote": "Clonazepam was stopped within one week of starting of behavior therapy.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c7"
+  },
+  {
+   "id": "c15",
+   "kind": "case",
+   "statement": "At 12 months follow-up there had been no recurrence of the patient's choking phobia symptoms, despite continuing family issues, and escitalopram had subsequently been stopped.",
+   "quote": "there had been no recurrence of symptoms of choking phobia at 12 months follow up and subsequently Escitalopram had been stopped",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c7"
+  },
+  {
+   "id": "c16",
+   "kind": "interpretation",
+   "statement": "The authors say this patient had the post-traumatic type of choking phobia, in which the psychic trauma follows an experience of gagging or choking.",
+   "quote": "The index case belonged to the former type of choking phobia and organicity was ruled out by clinical examination and detail investigations by several otorhinolaryngologists.",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c9"
+  },
+  {
+   "id": "c17",
+   "kind": "interpretation",
+   "statement": "The authors say that in this patient swallowing food became conditioned with the fear of being choked after the incident, and that panic attacks acted as a fear conditioning factor that maintained a vicious cycle of anxiety leading to avoidance.",
+   "quote": "Panic attacks in the index case acted as a fear conditioning factor and maintained the vicious cycle of anxiety leading to avoidance.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c9"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The authors say they ruled out conversion disorder (globus pharyngeus) in this patient because she had the sensation of being choked and the fear that food would become lodged in the throat was experienced only at mealtimes.",
+   "quote": "Conversion disorder was ruled out as our patient had the sensation of being choked and the fear that food would become lodged in the throat was experienced only during meal time.",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c11"
+  },
+  {
+   "id": "c19",
+   "kind": "interpretation",
+   "statement": "The authors say this patient's treatment, combining psycho-education, cognitive rechallenging and in-vivo exposure with medication, ultimately led to complete and sustained remission.",
+   "quote": "Treatment followed in the index case was holistic and complete (i.e. psycho-education, cognitive rechallenging and in-vivo exposure in front of therapist) which ultimately led to complete and sustained remission.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c12"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors combined pharmacotherapy and behavior therapy in this patient because of the severity and level of dysfunction.",
+   "quote": "Given the severity and level of dysfunction in the index case, both modalities of treatment (i.e. pharmacotherapy and behavior therapy) were combined.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c12"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors state that no controlled trials or guidelines are currently available for the treatment of choking phobia.",
+   "quote": "Currently, no controlled trials or guidelines are available for the treatment of choking phobia.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c14"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors say the literature on choking phobia is limited to a handful of case reports, series and review articles, that Indian data are almost not available, and that there is no common consensus on treatment.",
+   "quote": "Existing literature on this rare phobic disorder is limited to a handful of case reports/series and review articles.[6-8] Indian data on choking phobia is almost not available [...] there is no common consensus over an appropriate approach.",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c14"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors say that conditions such as this can have a very good outcome if appropriate treatment strategies are followed.",
+   "quote": "if appropriate treatment strategies are followed then such conditions can have a very good outcome",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c24",
+   "kind": "recommendation",
+   "statement": "The authors suggest that otolaryngologists should be aware of choking phobia and that psychogenic dysphagia needs to be evaluated in detail.",
+   "quote": "The index case highlights that otolaryngologists should be aware of this disorder along with the fact that psychogenic dysphagia needs to be evaluated in detail.",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c13"
+  },
+  {
+   "id": "c25",
+   "kind": "recommendation",
+   "statement": "The authors suggest that it is of the utmost importance to differentiate choking phobia from organic dysphagia before calling it psychogenic.",
+   "quote": "It is of the utmost importance to differentiate it from organic dysphagia before labeling it to be of psychogenic origin.",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c26",
+   "kind": "cited",
+   "statement": "Choking phobia is described as a rare condition with intense fear of choking and avoidance of swallowing solid food, liquids and pills in the absence of anatomical or physiological abnormalities.",
+   "quote": "Choking phobia is a rare condition characterized by intense fear of choking accompanied by avoidance of swallowing solid food, liquids and taking pills/ tablets in the absence of anatomical or physiological abnormalities.",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c15",
+   "cites": "Chorpita BF, Vitali AE, Barlow DH (1997) J Behav Ther Exp Psychiatry 28(4):307-315; Lopes R et al. (2014) Eat Weight Disord 19(1):125-131"
+  },
+  {
+   "id": "c27",
+   "kind": "cited",
+   "statement": "Choking phobia is classified under 'Other (300.29/F40.298)' in specific phobia disorder in DSM-IV, and this was retained in DSM-5.",
+   "quote": "Existing diagnostic systems have classified it under “Other (300.29/F40.298)” category in Specific phobia disorder of Anxiety disorders in DSM IV and the same has been retained in DSM 5.",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c16",
+   "cites": "American Psychiatric Association. DSM-IV (1994); American Psychiatric Association. DSM-5 (2013)"
+  },
+  {
+   "id": "c28",
+   "kind": "cited",
+   "statement": "Choking phobia is said to be phenomenologically distinct from eating disorders: its psychopathology is a phobic stimulus of swallowing, whereas in eating disorders the main psychopathology is preoccupation with losing weight or fear of becoming fat.",
+   "quote": "phenomenologically it is completely distinct from eating disorders, it is characterized by the phobic stimulus of swallowing that results in the avoidance of food or drinks, [...] whereas in eating disorders the main psychopathology is the constant preoccupation with losing weight or fear of becoming fat.",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c10",
+   "cites": "Lopes R, Melo R, Curral R, Coelho R, Roma-Torres A (2014) A case of choking phobia: towards a conceptual approach. Eat Weight Disord 19(1):125-131"
+  },
+  {
+   "id": "c29",
+   "kind": "cited",
+   "statement": "Choking phobia has been most commonly seen in females, across a wide age range (as low as 5 years to as high as 78 years).",
+   "quote": "choking phobia has been most commonly seen in females but in a very wide range of age groups (i.e.as low as 5 years to as high as 78 years).",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c17",
+   "cites": "McNally RJ (1994) Choking phobia: a review of the literature. Compr Psychiatry 35(1):83-89"
+  },
+  {
+   "id": "c30",
+   "kind": "cited",
+   "statement": "A treatment protocol of psychoeducation, cognitive restructuring, aversion/distraction and in-vivo exposure resulted in remission of symptoms in patients with choking phobia.",
+   "quote": "Treatment protocol consisting of psychoeducation, cognitive restructuring, aversion /distraction and in-vivo exposure had resulted in remission of symptoms in patients with choking phobia.[15]",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c18",
+   "cites": "15. Ball SG, Otto MW (1994). Cognitive-behavioral treatment of choking phobia: 3 case studies. Psychother Psychosom 62(3-4):207-211"
+  },
+  {
+   "id": "c31",
+   "kind": "cited",
+   "statement": "Behavioral approaches are said to have been used more commonly for choking phobia than drug treatment such as low-dose selective serotonin reuptake inhibitors.",
+   "quote": "Although pharmacotherapy like low dose selective serotonin reuptake inhibitors had been used for treatment,[13] behavioral approaches have been more commonly used.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "13. Banerjee SP, Bhandari RP, Rosenberg DR (2005). J Dev Behav Pediatr 26(2):123-127; 1. Chorpita BF et al. (1997); 14. Scemes S et al. (2009). Rev Bras Psiquiatr 31(3):257-260"
+  },
+  {
+   "id": "c32",
+   "kind": "cited",
+   "statement": "It has been proposed that choking phobia occurs most commonly secondary to a conditioning experience of being choked by food.",
+   "quote": "It has been proposed that choking phobia occurs most commonly secondary to a conditioning experience of being choked by food.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "7. McNally RJ (1994). Choking phobia: a review of the literature. Compr Psychiatry 35(1):83-89"
+  }
+ ]
+}

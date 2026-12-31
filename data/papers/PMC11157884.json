@@ -1,0 +1,1528 @@
+{
+ "paper": {
+  "pmcid": "PMC11157884",
+  "pmid": "38849953",
+  "doi": "10.1186/s40337-024-01021-z",
+  "title": "Avoidant restrictive food intake disorder: recent advances in neurobiology and treatment",
+  "year": "2024",
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "review",
+  "subjects": "human",
+  "funding": "This review has no funding support.",
+  "conflicts": "The authors declare no competing interests.",
+  "terms_used": "avoidant restrictive food intake disorder (ARFID), DSM-5 (criteria A to D described); earlier names given: 'selective eating disorder', Eating Disorder Unspecified; ARFID presentations: low appetite, sensory limitations, aversive (fear); anorexia nervosa (AN) and bulimia nervosa (BN) as comparators",
+  "topics": [
+   "arfid",
+   "autism",
+   "older-feeding-diagnosis",
+   "other-eating-disorder"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The DSM-5 diagnostic criteria are cited to reference 13, which the reference list gives as the DSM-IV-TR (2002).",
+    "blocks": [
+     11,
+     118
+    ]
+   },
+   {
+    "note": "The text attributes the reliability figures for the Nine Item ARFID Screen to a validation study in adults (Zickgraf and Ellis), but the reference given for those figures (72) is a validation in Mexican youths.",
+    "blocks": [
+     55,
+     177
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Published studies and reviews on ARFID summarised in a narrative review (searched MEDLINE/PubMed and Scopus to April 2023, English and Portuguese, since 2013)",
+   "n": "not stated",
+   "age": "mostly children and adolescents; some adult studies",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "mostly clinical eating disorder programs",
+   "how_identified": "not stated (varies by study)"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "interpretation",
+   "statement": "The authors say ARFID is a heterogeneous group of presentations with likely multiple etiologies, such as neurobiological, neurodevelopmental, genetic and sociobehavioral.",
+   "quote": "ARFID has a heterogeneous group of presentations with likely multiple etiologies, such as neurobiological, neurodevelopment, genetic, sociobehavioral among others.",
+   "block": 17,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c46"
+  },
+  {
+   "id": "c2",
+   "kind": "interpretation",
+   "statement": "The authors note a lack of evidence supporting the etiology behind the three commonly described ARFID presentations; they see the subtypes as illustrative examples to aid diagnosis, and say other causal processes may contribute to food restriction in children with ARFID.",
+   "quote": "although the DSM-5 criteria include these commonly observed clinical presentations of ARFID, there is a lack of evidence supporting the etiology behind these presentations.",
+   "block": 14,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c3",
+   "kind": "interpretation",
+   "statement": "The authors question whether the brain activation differences reported in ARFID result from the neurobiology of a specific clinical subtype or are consequences of impaired nutritional status; the direction of the relationship is not established.",
+   "quote": "it is important to question the directional relationship of these findings, namely whether such changes result from the neurobiology of a specific clinical subtype of ARFID or if they are consequences of the nutritional status impairment in these patients.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c47"
+  },
+  {
+   "id": "c4",
+   "kind": "interpretation",
+   "statement": "The authors say neuroendocrine changes in ARFID must be highly interconnected with homeostatic dysregulation, and that it is not yet clear whether they are part of the disorder's pathophysiology or directly associated with malnutrition.",
+   "quote": "Neuroendocrine changes must be highly interconnected with homeostatic dysregulation and must be further studied in the future, especially in research with weight recovery, to assess whether there is normalization in neuroendocrine levels, and thus identify whether this change is part of the pathophysiology of the disorder or directly associated with malnutrition.",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c53"
+  },
+  {
+   "id": "c5",
+   "kind": "interpretation",
+   "statement": "The authors say that repulsion (disgust) may play a significant role in food avoidance in ARFID and could provide an explanation for novel approaches towards more effective treatments.",
+   "quote": "Thus, repulsion may play a significant role in food avoidance and could provide an explanation for novel approaches towards more effective treatments.",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c48"
+  },
+  {
+   "id": "c6",
+   "kind": "interpretation",
+   "statement": "The authors say ARFID is a distinct clinical entity with unique psychopathology and its own predisposing, precipitating and maintaining factors, and is not always associated with underweight.",
+   "quote": "it is important to recognize that ARFID represents a distinct clinical entity. Therefore, adopting identical therapeutic protocols is not considered sufficient or recommended, as ARFID patients exhibit unique psychopathology and present distinct predisposing, precipitating, and maintaining factors",
+   "block": 84,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c49"
+  },
+  {
+   "id": "c7",
+   "kind": "interpretation",
+   "statement": "The authors say solid evidence on effective treatments for ARFID is limited, but that single case studies, case series and non-randomized trials of psychological interventions show promising results in reducing ARFID symptoms.",
+   "quote": "Solid evidence on effective treatments for ARFID is limited. Nonetheless, findings from single case studies, case series, and non-randomized clinical trials employing psychological interventions show promising results in reducing ARFID symptoms.",
+   "block": 85,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31"
+  },
+  {
+   "id": "c8",
+   "kind": "recommendation",
+   "statement": "The authors recommend a multidisciplinary approach to treating ARFID, with a team ideally including paediatricians, psychiatrists, psychologists, nurses, nutritionists and occupational therapists.",
+   "quote": "the treatment of ARFID requires a multidisciplinary approach involving a team of healthcare professionals, ideally including paediatricians, psychiatrists, psychologists, nurses, nutritionists, and occupational therapists.",
+   "block": 68,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c55 A:c33"
+  },
+  {
+   "id": "c9",
+   "kind": "recommendation",
+   "statement": "The authors recommend not isolating patients with ARFID into sub-profiles, for example treating them solely as 'sensory' patients, but targeting personalized treatment to each individual.",
+   "quote": "it is important not to isolate patients into sub-profiles and treat them solely as “sensory” patients, for example, but rather to target personalized treatment to each individual.",
+   "block": 66,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c33 B:c54"
+  },
+  {
+   "id": "c10",
+   "kind": "recommendation",
+   "statement": "The authors suggest not adopting treatment protocols identical to those used for other eating disorders such as anorexia nervosa for ARFID, as they do not consider this sufficient.",
+   "quote": "adopting identical therapeutic protocols is not considered sufficient or recommended, as ARFID patients exhibit unique psychopathology and present distinct predisposing, precipitating, and maintaining factors",
+   "block": 84,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c56 A:c32"
+  },
+  {
+   "id": "c11",
+   "kind": "recommendation",
+   "statement": "The authors suggest that nutritional treatment of ARFID aim first to restore body weight, with adequate nutrient and calorie intake from foods the person more readily accepts or from oral or enteral supplements, without immediately adding new or avoided foods.",
+   "quote": "The primary objective is to restore body weight initially. Nutritional strategies employed for weight recovery and prevention of further weight loss should ensure adequate nutrient intake, particularly concerning calories.",
+   "block": 71,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c57"
+  },
+  {
+   "id": "c12",
+   "kind": "recommendation",
+   "statement": "The authors suggest caution with enteral nutrition in ARFID, which they regard as a temporary measure, because it can lead to iatrogenic effects such as reduced expectations about eating solid foods, hindered development of sensory skills related to eating, and gastrointestinal symptoms.",
+   "quote": "enteral administration is regarded as a temporary measure as part of the treatment. However, caution is required when opting for its use, as it can lead to iatrogenic effects",
+   "block": 76,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c34"
+  },
+  {
+   "id": "c13",
+   "kind": "recommendation",
+   "statement": "The authors recommend close monitoring for electrolyte abnormalities, which may arise from refeeding syndrome, when refeeding is started.",
+   "quote": "during the initiation of the refeeding protocol, close monitoring for electrolyte abnormalities, which may arise from refeeding syndrome—a serious and potentially fatal complication—is essential",
+   "block": 75,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c34"
+  },
+  {
+   "id": "c14",
+   "kind": "recommendation",
+   "statement": "The authors recommend placebo-controlled randomized clinical trials to establish the efficacy of pharmacological interventions for ARFID.",
+   "quote": "Future placebo-controlled randomized clinical trials are necessary to establish the efficacy of these pharmacological interventions as potential strategies for the treatment of ARFID",
+   "block": 82,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c58 A:c28"
+  },
+  {
+   "id": "c15",
+   "kind": "recommendation",
+   "statement": "The authors recommend rigorous randomized clinical trials with reliable control conditions and standardized measures to determine which treatments are effective for different presentations of ARFID.",
+   "quote": "Rigorous randomized clinical trials, incorporating reliable control conditions and standardized measures, are needed to determine which treatments or combinations of treatments are effective for different presentations and phenotypes of ARFID",
+   "block": 96,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c35 B:c61"
+  },
+  {
+   "id": "c16",
+   "kind": "recommendation",
+   "statement": "The authors recommend educational and awareness programs for health professionals to promote best practices in the care and treatment of ARFID.",
+   "quote": "Lastly, educational and awareness programs targeting health professionals are of utmost importance to promote best practices in the care and treatment of this relatively unknown and highly challenging eating disorder.",
+   "block": 96,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c62 A:c35"
+  },
+  {
+   "id": "c17",
+   "kind": "recommendation",
+   "statement": "The authors recommend prospective and long-term follow-up studies of the course of ARFID and its potential impairments in the development of physical and social skills.",
+   "quote": "Prospective and long-term follow-up studies are necessary to comprehend the course of the disorder and the potential impairments in the development of physical and social skills.",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c36 B:c59"
+  },
+  {
+   "id": "c18",
+   "kind": "recommendation",
+   "statement": "The authors recommend larger-scale studies of the psychometric properties of ARFID screening and diagnostic tools, in more extensive samples from diverse clinical settings over extended observation periods.",
+   "quote": "larger-scale studies are required to test their psychometric properties in more extensive samples and cohorts from diverse clinical settings over extended observation periods.",
+   "block": 94,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c60 A:c36"
+  },
+  {
+   "id": "c19",
+   "kind": "recommendation",
+   "statement": "The authors recommend further study of neuroendocrine changes in ARFID, especially with weight recovery, to assess whether neuroendocrine levels normalize.",
+   "quote": "Neuroendocrine changes must be highly interconnected with homeostatic dysregulation and must be further studied in the future, especially in research with weight recovery, to assess whether there is normalization in neuroendocrine levels, and thus identify whether this change is part of the pathophysiology of the disorder or directly associated with malnutrition.",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c53 A:c13"
+  },
+  {
+   "id": "c20",
+   "kind": "recommendation",
+   "statement": "The authors recommend further research into the neurobiological models already proposed for ARFID.",
+   "quote": "in-depth research into existing neurobiological models for ARFID is crucial.",
+   "block": 95,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c36"
+  },
+  {
+   "id": "c21",
+   "kind": "limitation",
+   "statement": "The authors state that most available knowledge on ARFID is based on relatively small clinical samples, mainly people in eating disorder programs or seeking specialized medical help.",
+   "quote": "the majority of the available knowledge on ARFID is based on studies involving relatively small clinical samples, primarily comprising individuals from eating disorder programs or those seeking specialized medical help",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c50"
+  },
+  {
+   "id": "c22",
+   "kind": "limitation",
+   "statement": "The authors state that, because the diagnostic criteria are recent, research on the prevalence and etiology of ARFID has mainly relied on retrospective studies.",
+   "quote": "due to the relatively recent establishment of diagnostic criteria, investigations into the prevalence and etiology of ARFID have mainly relied on retrospective studies",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c51 A:c30"
+  },
+  {
+   "id": "c23",
+   "kind": "limitation",
+   "statement": "The authors state that characteristics of ARFID in adults are a knowledge gap, as most studies have focused on paediatric samples.",
+   "quote": "Another knowledge gap lies in understanding the characteristics associated with ARFID in adults, as most studies have focused on pediatric samples covering childhood and adolescence",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c52 A:c30"
+  },
+  {
+   "id": "c24",
+   "kind": "cited",
+   "statement": "Studies on the neurobiological basis of ARFID are said to support a three-dimensional model explaining the three primary clinical presentations: alterations in sensory perception, appetite homeostasis and negative valence systems.",
+   "quote": "Studies on the neurobiological basis of ARFID support a three-dimensional model that explains the three primary clinical presentations: neurobiological alterations in sensory perception, appetite homeostasis, and negative valence systems.",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c1",
+   "cites": "5 Reilly EE, Brown TA, Gray EK, Kaye WH, Menzel JE. Exploring the cooccurrence of behavioural phenotypes for avoidant/restrictive food intake disorder in a partial hospitalization sample. Eur Eat Disord Rev 2019;27:429-435; 6 Thomas JJ, Lawson EA, Micali N, Misra M, Deckersbach T, Eddy KT. Avoidant/restrictive food intake disorder: a three-dimensional model of neurobiology with implications for etiology and treatment. Curr Psychiatry Rep 2017;19:54"
+  },
+  {
+   "id": "c25",
+   "kind": "cited",
+   "statement": "Before DSM-5, some children, adolescents and young adults whose eating difficulties did not fit existing categories often received various diagnoses, including the residual diagnosis Eating Disorder Unspecified, which was inadequate because they did not show weight or shape concerns.",
+   "quote": "These patients often received various diagnoses, including the residual diagnosis of Eating Disorder Unspecified [7, 8], which was inadequate as these individuals did not exhibit weight and/or shape concerns",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c2",
+   "cites": "7 Fisher MM, Rosen DS, Ornstein RM, et al. Characteristics of avoidant/restrictive food intake disorder in children and adolescents: a 'new disorder' in DSM-5. J Adolesc Health 2014;55:49-52; 8 Norris ML, Spettigue WJ, Katzman DK. Update on eating disorders: current perspectives on avoidant/restrictive food intake disorder in children and youth. Neuropsychiatr Dis Treat 2016;12:213-218; 1 Bryant-Waugh R, Markham L, Kreipe RE, Walsh BT. Feeding and eating disorders in childhood. Int J Eat Disord 2010;43:98-111"
+  },
+  {
+   "id": "c26",
+   "kind": "cited",
+   "statement": "The diagnostic category was initially limited to children under the age of 6 and focused on the dysfunctional relationship between the eating disorder and caregiver-child interactions.",
+   "quote": "Initially, the diagnostic category was limited to children under the age of 6 and focused on the dysfunctional relationship between the eating disorder and caregiver-child interactions",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c3",
+   "cites": "1 Bryant-Waugh R, Markham L, Kreipe RE, Walsh BT. Feeding and eating disorders in childhood. Int J Eat Disord 2010;43:98-111"
+  },
+  {
+   "id": "c27",
+   "kind": "cited",
+   "statement": "In ARFID, restriction based on the sensory characteristics of foods tends to appear in the first decade of child development and can last throughout adult life.",
+   "quote": "Restriction by the sensory characteristics of foods tends to appear in the first decade of child development and can last throughout adult life",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c4",
+   "cites": "13 American Psychiatric Association. Diagnostic and statistical manual of mental disorders, fourth edition, text revision (DSM-IV-TR) 2002 (as listed in the paper's reference list)"
+  },
+  {
+   "id": "c28",
+   "kind": "cited",
+   "statement": "The prevalence of ARFID in the general population, adults and children, is estimated at 0.5% to 5%, 'even without exact data'.",
+   "quote": "Even without exact data, a prevalence range of 0.5–5% is estimated in the general population, both in adults and children",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c9",
+   "cites": "22 Kennedy HL, Dinkler L, Kennedy MA, Bulik CM, Jordan J. How genetic analysis may contribute to the understanding of avoidant/restrictive food intake disorder (ARFID). J Eat Disord 2022;10:53"
+  },
+  {
+   "id": "c29",
+   "kind": "cited",
+   "statement": "A Canadian paediatric surveillance study of 207 children and adolescents reported an ARFID incidence of 2.02 per 100.000 at ages 5 to 18 (95% CI 1.76 to 2.31).",
+   "quote": "The incidence of ARFID in children 5 to 18 years of age was 2.02 (95% CI 1.76–2.31) per 100.000 patients in a study with 207 children and adolescents based on the Canadian Paediatric Surveillance Program survey",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "incidence of ARFID per 100.000, ages 5 to 18, Canada",
+     "value": "2.02",
+     "ci": "1.76–2.31",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c10",
+   "cites": "23 Katzman DK, Spettigue W, Agostino H, et al. Incidence and age- and sex-specific differences in the clinical presentation of children and adolescents with avoidant restrictive food intake disorder. JAMA Pediatr 2021;175:e213861"
+  },
+  {
+   "id": "c30",
+   "kind": "cited",
+   "statement": "Compared with anorexia nervosa or bulimia nervosa, individuals with ARFID tended to be significantly younger (mean age 11.1 to 14.6 years versus 14 to 15.6 and 14.9 to 16.7 years), to have a longer duration of illness (12 to 33 months versus 8 to 23 in other eating disorders) and to include more males (21 to 50%).",
+   "quote": "individuals diagnosed with ARFID tended to be significantly younger (mean age in ARFID ranged from 11.1 to 14.6 years versus 14–15.6 years in AN and 14.9– 16.7 years in BN), have a longer duration of illness (12–33 months in ARFID vs. 8–23 months in other EDs) and have more male patients (men ranging from 21 to 50%)",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "anorexia nervosa and bulimia nervosa",
+   "result": [
+    {
+     "measure": "mean age range, ARFID (years)",
+     "value": "11.1 to 14.6",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "mean age range, anorexia nervosa (years)",
+     "value": "14–15.6",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "mean age range, bulimia nervosa (years)",
+     "value": "14.9– 16.7",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "duration of illness, ARFID (months)",
+     "value": "12–33",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "duration of illness, other eating disorders (months)",
+     "value": "8–23",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "male patients, ARFID",
+     "value": "21 to 50%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c5 A:c4",
+   "cites": "7 Fisher MM, Rosen DS, Ornstein RM, et al. Characteristics of avoidant/restrictive food intake disorder in children and adolescents: a 'new disorder' in DSM-5. J Adolesc Health 2014;55:49-52; 16 Nicely TA, Lane-Loney S, Masciulli E, Hollenbeak CS, Ornstein RM. Prevalence and characteristics of avoidant/restrictive food intake disorder in a cohort of young patients in day treatment for eating disorders. J Eat Disord 2014;2:21; 17 Norris ML, Robinson A, Obeid N, et al. Exploring avoidant/restrictive food intake disorder in eating disordered patients: a descriptive study. Int J Eat Disord 2014;47:495-499"
+  },
+  {
+   "id": "c31",
+   "kind": "cited",
+   "statement": "Patients with ARFID were more likely to have a medical condition or an anxiety disorder, and less likely to have mood disorders, than patients with anorexia nervosa or bulimia nervosa.",
+   "quote": "Patients with ARFID were more likely to have a medical condition or an anxiety disorder compared to patients with AN or BN, however, they were less likely to have mood disorders",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "anorexia nervosa and bulimia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c6 A:c4",
+   "cites": "7 Fisher MM, Rosen DS, Ornstein RM, et al. Characteristics of avoidant/restrictive food intake disorder in children and adolescents: a 'new disorder' in DSM-5. J Adolesc Health 2014;55:49-52; 16 Nicely TA, Lane-Loney S, Masciulli E, Hollenbeak CS, Ornstein RM. Prevalence and characteristics of avoidant/restrictive food intake disorder in a cohort of young patients in day treatment for eating disorders. J Eat Disord 2014;2:21"
+  },
+  {
+   "id": "c32",
+   "kind": "cited",
+   "statement": "Patients with ARFID are consistently at a lower weight than patients with bulimia nervosa, but at a similar or slightly higher weight than patients with anorexia nervosa.",
+   "quote": "In terms of weight, patients with ARFID consistently are at a lower weight than patients with BN, but at a similar weight or a slightly higher weight compared to patients with AN",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "bulimia nervosa and anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c7",
+   "cites": "7 Fisher MM, Rosen DS, Ornstein RM, et al. Characteristics of avoidant/restrictive food intake disorder in children and adolescents: a 'new disorder' in DSM-5. J Adolesc Health 2014;55:49-52; 17 Norris ML, Robinson A, Obeid N, et al. Exploring avoidant/restrictive food intake disorder in eating disordered patients: a descriptive study. Int J Eat Disord 2014;47:495-499; 15 Bourne L, Bryant-Waugh R, Cook J, Mandy W. Avoidant/restrictive food intake disorder: a systematic scoping review of the current literature. Psychiatry Res 2020;288:112961; 19 Forman SF, McKenzie N, Hehn R, et al. Predictors of outcome at 1 year in adolescents with DSM-5 restrictive eating disorders. J Adolesc Health 2014;55:750-756"
+  },
+  {
+   "id": "c33",
+   "kind": "cited",
+   "statement": "During admission interviews for day programs targeting eating disorders, patients with ARFID reported no body image distortion or desire for weight loss and showed fewer compensatory behaviors such as purging or excessive exercise.",
+   "quote": "Patients with ARFID, during admission interviews for daily programs targeting eating disorders, report no body image distortion or desire for weight loss. They also exhibit fewer compensatory behaviors commonly associated with eating disorders, such as purging or excessive exercise",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "other eating disorders",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "B:c8 A:c5",
+   "cites": "16 Nicely TA, Lane-Loney S, Masciulli E, Hollenbeak CS, Ornstein RM. Prevalence and characteristics of avoidant/restrictive food intake disorder in a cohort of young patients in day treatment for eating disorders. J Eat Disord 2014;2:21"
+  },
+  {
+   "id": "c34",
+   "kind": "cited",
+   "statement": "Neurodevelopmental disorders, especially autism spectrum disorder and ADHD, are comorbid with some ARFID presentations and are more common.",
+   "quote": "Neurodevelopmental disorders are comorbid some presentations and are more common especially Autism Spectrum Disorder (ASD) and Attention Deficit Hyperactivity Disorder (ADHD).",
+   "block": 18,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c12",
+   "cites": "14 Mairs R, Nicholls D. Assessment and treatment of eating disorders in children and adolescents. Arch Dis Child 2016;101:1168-1175"
+  },
+  {
+   "id": "c35",
+   "kind": "cited",
+   "statement": "In one study of ARFID, patients with comorbid autism spectrum disorder (28%) showed more food-related sensory sensitivities (RR = 1.26) and greater lack of interest in eating (RR = 1.18) than patients without it (49%).",
+   "quote": "Patients with comorbid autism spectrum disorder (ASD; 28%) showed more food-related sensory sensitivities (RR = 1.26) and greater lack of interest in eating (RR = 1.18) than those of patients without ASD (49%)",
+   "block": 18,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "patients without autism spectrum disorder",
+   "result": [
+    {
+     "measure": "relative risk, food-related sensory sensitivities",
+     "value": "1.26",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "relative risk, lack of interest in eating",
+     "value": "1.18",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c11 A:c6",
+   "cites": "24 Watts R, Archibald T, Hembry P, et al. The clinical presentation of avoidant restrictive food intake disorder in children and adolescents is largely independent of sex, autism spectrum disorder and anxiety traits. EClinicalMedicine 2023;63:102190"
+  },
+  {
+   "id": "c36",
+   "kind": "cited",
+   "statement": "In one study of ARFID, patients' anxiety traits showed the greatest positive correlations with symptoms of concern about aversive consequences of eating.",
+   "quote": "Patients' anxiety traits showed the greatest positive correlations with symptoms of concern about aversive consequences of eating",
+   "block": 18,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c13",
+   "cites": "24 Watts R, Archibald T, Hembry P, et al. The clinical presentation of avoidant restrictive food intake disorder in children and adolescents is largely independent of sex, autism spectrum disorder and anxiety traits. EClinicalMedicine 2023;63:102190"
+  },
+  {
+   "id": "c37",
+   "kind": "cited",
+   "statement": "On average, 13% to 50% of patients with ARFID have comorbid autism spectrum disorder.",
+   "quote": "On average, 13–50% of patients with ARFID present comorbidities with ASD",
+   "block": 31,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ARFID patients with comorbid autism spectrum disorder",
+     "value": "13–50%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c14",
+   "cites": "35 Bourne L, Mandy W, Bryant-Waugh R. Avoidant/restrictive food intake disorder and severe food selectivity in children and young people with autism: a scoping review. Dev Med Child Neurol 2022;64:691-700"
+  },
+  {
+   "id": "c38",
+   "kind": "cited",
+   "statement": "In the literature on children and young people with autism, sensory sensitivities are the most cited reason for food avoidance and restriction, and texture aversion is the most commonly reported concern.",
+   "quote": "sensory sensitivities are currently the most cited. Given the atypical sensory processing associated with ASD, texture aversion is the most commonly reported concern",
+   "block": 31,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c15",
+   "cites": "35 Bourne L, Mandy W, Bryant-Waugh R. Avoidant/restrictive food intake disorder and severe food selectivity in children and young people with autism: a scoping review. Dev Med Child Neurol 2022;64:691-700"
+  },
+  {
+   "id": "c39",
+   "kind": "cited",
+   "statement": "ASD is more commonly diagnosed in boys than in girls.",
+   "quote": "One consistent feature of ASD is that it is more commonly diagnosed in boys than in girls",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c16",
+   "cites": "36 Loomes R, Hull L, Mandy WPL. What is the male-to-female ratio in autism spectrum disorder? A systematic review and meta-analysis. J Am Acad Child Adolesc Psychiatry 2017;56:466-474"
+  },
+  {
+   "id": "c40",
+   "kind": "cited",
+   "statement": "In 207 children and adolescents with ARFID, boys had a higher rate of refusal based on sensory characteristics (51.2%; 95% CI 40.2% to 62.2%) than girls (31.5%; 95% CI 23.9% to 40.2%; P = 0.007).",
+   "quote": "Katzman et al. (2021) show that boys had a higher rate of refusal based on sensory characteristics (51.2%; 95% CI 40.2–62.2%) compared with girls (31.5%; 95% CI 23.9–40.2%; P = 0.007) in a sample of 207 children and adolescents with ARFID",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "girls",
+   "result": [
+    {
+     "measure": "refusal based on sensory characteristics, boys",
+     "value": "51.2%",
+     "ci": "40.2–62.2%",
+     "p": "P = 0.007"
+    },
+    {
+     "measure": "refusal based on sensory characteristics, girls",
+     "value": "31.5%",
+     "ci": "23.9–40.2%",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c17 A:c8",
+   "cites": "23 Katzman DK, Spettigue W, Agostino H, et al. Incidence and age- and sex-specific differences in the clinical presentation of children and adolescents with avoidant restrictive food intake disorder. JAMA Pediatr 2021;175:e213861"
+  },
+  {
+   "id": "c41",
+   "kind": "cited",
+   "statement": "In a Canadian study, refusal based on sensory characteristics was more common in younger children with ARFID: 66.7% at 5 to 9 years, 38.6% at 10 to 14 years and 22.2% at 15 to 18 years (P < 0.001).",
+   "quote": "The rate of refusal based on sensory characteristics (5–9 years of age: 66.7%; 95% CI 47.9–81.3%; 10–14 years of age: 38.6%; 95% CI 30.7–47.3%; 15–18 years of age: 22.2%; 95% CI 12.3–36.9%; P < 0.001) was higher among younger children whit ARFID",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "between age groups",
+   "result": [
+    {
+     "measure": "refusal based on sensory characteristics, 5-9 years",
+     "value": "66.7%",
+     "ci": "47.9–81.3%",
+     "p": "P < 0.001"
+    },
+    {
+     "measure": "refusal based on sensory characteristics, 10-14 years",
+     "value": "38.6%",
+     "ci": "30.7–47.3%",
+     "p": null
+    },
+    {
+     "measure": "refusal based on sensory characteristics, 15-18 years",
+     "value": "22.2%",
+     "ci": "12.3–36.9%",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c18 A:c9",
+   "cites": "23 Katzman DK, Spettigue W, Agostino H, et al. Incidence and age- and sex-specific differences in the clinical presentation of children and adolescents with avoidant restrictive food intake disorder. JAMA Pediatr 2021;175:e213861"
+  },
+  {
+   "id": "c42",
+   "kind": "cited",
+   "statement": "In a retrospective study in a paediatric eating disorder program, 71.4% of patients with ARFID reported a triggering factor for their eating disorder, such as abdominal pain, bullying, death of a family member or friend, vomiting or witnessing vomiting, or food allergy concern.",
+   "quote": "The authors observed that 71.4% of patients reported a triggering factor for their eating disorder",
+   "block": 24,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "patients reporting a triggering factor",
+     "value": "71.4%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15",
+   "cites": "27 Cooney M, Lieberman M, Guimond T, Katzman DK. Clinical and psychological features of children and adolescents diagnosed with avoidant/restrictive food intake disorder in a pediatric tertiary care eating disorder program: a descriptive study. J Eat Disord 2018;6:7"
+  },
+  {
+   "id": "c43",
+   "kind": "cited",
+   "statement": "One study found hyperactivation of the orbitofrontal cortex and anterior insula in fasted individuals with ARFID and overweight/obesity compared with individuals with ARFID and normal weight.",
+   "quote": "The authors identified significant hyperactivation in the brain regions of the orbitofrontal cortex and anterior insula (regions associated with food anticipation and reward processing in response to visual cues of palatable food) in fasted individuals with ARFID and overweight/obesity, compared to individuals with ARFID and normal weight.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "ARFID with normal weight",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c19",
+   "cites": "48 Kerem L, Van-De-Water AL, Kuhnle MC, et al. Neurobiology of avoidant/restrictive food intake disorder in youth with overweight/obesity versus healthy weight. J Clin Child Adolesc Psychol 2022;51:701-714"
+  },
+  {
+   "id": "c44",
+   "kind": "cited",
+   "statement": "One study found that low-weight ARFID had lower total ghrelin around a meal than anorexia nervosa, did not differ from anorexia nervosa or healthy controls in peptide YY (PYY) levels, and did not show sustained high PYY after a meal.",
+   "quote": "Becker et al. (2021) show low-weight ARFID showed lower levels of total ghrelin around a meal than AN, low-weight ARFID did not differ from AN or healthy controls in PYY levels and did not show sustained high PYY levels post-meal",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "anorexia nervosa and healthy controls",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c20 A:c12",
+   "cites": "50 Becker KR, Mancuso C, Dreier MJ, et al. Ghrelin and PYY in low-weight females with avoidant/restrictive food intake disorder compared to anorexia nervosa and healthy controls. Psychoneuroendocrinology 2021;129:105243"
+  },
+  {
+   "id": "c45",
+   "kind": "cited",
+   "statement": "One study found fasting cholecystokinin (CCK) was higher in full/subthreshold ARFID than in healthy controls, with a large effect, controlling for age, sex and BMI percentile.",
+   "quote": "Murray et al. (2022) found fasting CCK was higher in those with full/subthreshold ARFID versus healthy controls with a large effect, controlling for age, sex, and BMI percentile",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "healthy controls",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c21 A:c12",
+   "cites": "51 Burton Murray H, Becker KR, Harshman S, et al. Elevated fasting satiety-promoting cholecystokinin (CCK) in avoidant/restrictive food intake disorder compared to healthy controls. J Clin Psychiatry 2022;83:21m14111",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c46",
+   "kind": "cited",
+   "statement": "One study observed distinct medical and endocrine alterations in ARFID compared with anorexia nervosa: fewer missed menses, higher total T3 and a lower total T4 to total T3 ratio.",
+   "quote": "Aulinas et al. (2020) also observed distinct medical and endocrine alterations in ARFID compared to AN, such as a lower number of menses missed, higher total T3 levels, and lower total T4: total T3 ratio",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c22",
+   "cites": "52 Aulinas A, Marengi DA, Galbiati F, et al. Medical comorbidities and endocrine dysfunction in low-weight females with avoidant/restrictive food intake disorder compared to anorexia nervosa and healthy controls. Int J Eat Disord 2020;53:631-636"
+  },
+  {
+   "id": "c47",
+   "kind": "cited",
+   "statement": "Thomas and colleagues hypothesise that the fear-of-aversive-consequences presentation of ARFID may involve hyperactivation of brain circuits including the amygdala and anterior cingulate cortex, or of the defence system.",
+   "quote": "suggesting a possible hyperactivation of brain circuits involving the amygdala and anterior cingulate cortex, which are key structures in the limbic system involved in fear processing, or hyperactivation of the defence system",
+   "block": 43,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c23 A:c14",
+   "cites": "6 Thomas JJ, Lawson EA, Micali N, Misra M, Deckersbach T, Eddy KT. Avoidant/restrictive food intake disorder: a three-dimensional model of neurobiology with implications for etiology and treatment. Curr Psychiatry Rep 2017;19:54; 21 Strand M, von Hausswolff-Juhlin Y, Welch E. A systematic scoping review of diagnostic validity in avoidant/restrictive food intake disorder. Int J Eat Disord 2019;52:331-360"
+  },
+  {
+   "id": "c48",
+   "kind": "cited",
+   "statement": "Daily exposure to the visual, olfactory and harmless consequences of eating food alone does not appear to reduce avoidant behaviour in individuals with ARFID, unlike exposure-based treatments in patients with anxiety disorders.",
+   "quote": "daily exposure to the visual, olfactory, and harmless consequences of consuming food alone does not appear to reduce avoidant behaviour in individuals with ARFID",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "exposure-based treatments in anxiety disorders",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c41 A:c20",
+   "cites": "62 Mascola AJ, Bryson SW, Agras WS. Picky eating during childhood: a longitudinal study to age 11 years. Eat Behav 2010;11:253-257; 63 Wildes JE, Zucker NL, Marcus MD. Picky eating in adults: results of a web-based survey. Int J Eat Disord 2012;45:575-582"
+  },
+  {
+   "id": "c49",
+   "kind": "cited",
+   "statement": "An exploratory study of 1,644 adults found that disgust fully mediated the association between anxiety and ARFID.",
+   "quote": "An exploratory study involving 1,644 adults analysed the contributions of sensory sensitivity, anxiety, and the experience of disgust to elucidate the potential role of disgust in food avoidance within ARFID. The findings revealed that disgust fully mediated the association between anxiety and ARFID.",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c24 A:c16",
+   "cites": "not given in the text for this study (no reference number follows the sentence)"
+  },
+  {
+   "id": "c50",
+   "kind": "cited",
+   "statement": "There is a lack of a standard assessment tool for the specific psychopathology of ARFID.",
+   "quote": "currently, there is a lack of a standard assessment tool for its specific psychopathology.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c44",
+   "cites": "12 Thomas JJ, Eddy KT. Cognitive-behavioral therapy for avoidant/restrictive food intake disorder. Cambridge University Press 2018"
+  },
+  {
+   "id": "c51",
+   "kind": "cited",
+   "statement": "Many psychometric measures commonly used in eating disorder contexts are not specific enough to facilitate a diagnosis of ARFID, resulting in low sensitivity if used as assessment tools.",
+   "quote": "many psychometric measures commonly used in eating disorder contexts are not specific enough to facilitate a diagnosis of ARFID, thereby resulting in low sensitivity if used as assessment tools",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c45",
+   "cites": "27 Cooney M, Lieberman M, Guimond T, Katzman DK. Clinical and psychological features of children and adolescents diagnosed with avoidant/restrictive food intake disorder in a pediatric tertiary care eating disorder program: a descriptive study. J Eat Disord 2018;6:7"
+  },
+  {
+   "id": "c52",
+   "kind": "cited",
+   "statement": "In a pilot study of the Pica, ARFID and Rumination Disorder Interview (PARDI), internal consistency (Cronbach's alpha) was 0.77 for sensory sensitivity, 0.89 for lack of interest, 0.79 for fear of aversive consequences and 0.89 for overall severity; Cohen's kappa for the ARFID diagnosis was 0.75.",
+   "quote": "Cronbach’s alphas as follows: sensory sensitivity (0.77), lack of interest food or eating (0.89), fear of aversive consequences (0.79), and overall severity (0.89). Cohen’s κ for the ARFID diagnosis (coded as yes or no) was 0.75.",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Cronbach's alpha, sensory sensitivity",
+     "value": "0.77",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Cronbach's alpha, lack of interest",
+     "value": "0.89",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Cronbach's alpha, fear of aversive consequences",
+     "value": "0.79",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Cronbach's alpha, overall severity",
+     "value": "0.89",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Cohen's kappa, ARFID diagnosis",
+     "value": "0.75",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c25",
+   "cites": "66 Bryant-Waugh R, Micali N, Cooke L, Lawson EA, Eddy KT, Thomas JJ. Development of the Pica, ARFID, and Rumination Disorder Interview, a multi-informant, semi-structured interview of feeding disorders across the lifespan: a pilot study for ages 10-22. Int J Eat Disord 2019;52:378-387"
+  },
+  {
+   "id": "c53",
+   "kind": "cited",
+   "statement": "A pilot study of the ARFID module of the Eating Disorder Examination, in a non-clinical sample of children aged 8 to 13 with low weight and/or restrictive eating, reported high reliability, convergent and divergent validity, and ability to distinguish children with and without ARFID.",
+   "quote": "In a non-clinical sample of children aged 8 to 13 years with low weight and/or restrictive eating behaviors, the EDE-ARFID module demonstrated high reliability, convergent and divergent validity, and the ability to distinguish between children with and without ARFID based on anthropometric and clinical characteristics",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c26",
+   "cites": "67 Schmidt R, Kirsten T, Hiemisch A, Kiess W, Hilbert A. Interview-based assessment of avoidant/restrictive food intake disorder (ARFID): a pilot study evaluating an ARFID module for the eating disorder examination. Int J Eat Disord 2019;52:388-397"
+  },
+  {
+   "id": "c54",
+   "kind": "cited",
+   "statement": "The Eating Disorders in Youth-Questionnaire (EDY-Q) is a 14-item self-report tool for children aged 8 to 13 years; its total mean score had internal consistency of Cronbach's alpha 0.62.",
+   "quote": "The EDY-Q [70] is a self-report tool consisting of 14 items designed to detect early-onset eating disorders in children aged 8 to 13 years. The total mean score had an internal consistency of Cronbach's α = 0.62, reflecting heterogeneity of EDY-Q items",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Cronbach's alpha, total mean score",
+     "value": "0.62",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c27",
+   "cites": "70 Hilbert A, Zenger M, Eichler J, Brahler E. Psychometric evaluation of the Eating Disorders in Youth-Questionnaire when used in adults. Int J Eat Disord 2021;54:399-408 (as listed for the EDY-Q in the paper)"
+  },
+  {
+   "id": "c55",
+   "kind": "cited",
+   "statement": "For the Nine Item ARFID Screen (NIAS), the total scale had a Cronbach's alpha of 0.84 and an omega of 0.90; subscale alphas were 0.77 for selective/neophobic eating, 0.74 for appetite and 0.80 for fear.",
+   "quote": "For the total scale α = 0.84, ω = 0.90; the selective/neophobic eating subscale was α = 0.77, ω = 0.77, while the appetite subscale was α = 0.74,ω = 0.70, and lastly, for fear subscale were α = 0.80, ω = 0.80",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Cronbach's alpha, total scale",
+     "value": "0.84",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "omega, total scale",
+     "value": "0.90",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Cronbach's alpha, selective/neophobic eating subscale",
+     "value": "0.77",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Cronbach's alpha, appetite subscale",
+     "value": "0.74",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Cronbach's alpha, fear subscale",
+     "value": "0.80",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c28",
+   "cites": "72 Medina-Tepal KA, Vazquez-Arevalo R, Trujillo-ChiVacuan EM, Zickgraf HF, Mancilla-Diaz JM. Cross-cultural adaptation and validation of the Nine Item ARFID Screen (NIAS) in Mexican youths. Int J Eat Disord 2023;56:721-726"
+  },
+  {
+   "id": "c56",
+   "kind": "cited",
+   "statement": "The Food Neophobia Scale, a 10-item measure of reluctance to try new foods, had a Cronbach's alpha of 0.82.",
+   "quote": "Cronbach's alpha for the Food Neophobia Scale was 0.82, indicating a high degree of internal validity.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Cronbach's alpha",
+     "value": "0.82",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "75 Soucier VD, Doma KM, Farrell EL, Leith-Bailey ER, Duncan AM. An examination of food neophobia in older adults. Food Quality and Preference 2019;72 (reference follows the next sentence)"
+  },
+  {
+   "id": "c57",
+   "kind": "cited",
+   "statement": "Compared with children without eating disorders, children diagnosed with ARFID have lower levels of vitamin K (due to reduced vegetable consumption) and vitamin B12 (from decreased consumption of animal proteins).",
+   "quote": "Compared to children without eating disorders, children diagnosed with ARFID exhibit lower levels of vitamin K (due to reduced vegetable consumption) and vitamin B12 (resulting from decreased consumption of animal proteins)",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "children without eating disorders",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c29",
+   "cites": "77 Harshman SG, Wons O, Rogers MS, et al. A diet high in processed foods, total carbohydrates and added sugars, and low in vegetables and protein is characteristic of youth with avoidant/restrictive food intake disorder. Nutrients 2019;11:2013; 82 Dovey TM, Kumari V, Blissett J, Gang MHP. Eating behaviour, behavioural problems and sensory profiles of children with ARFID, autistic spectrum disorders or picky eating: same or different? Eur Psychiatry 2019;61:56-62"
+  },
+  {
+   "id": "c58",
+   "kind": "cited",
+   "statement": "Some patients with severe ARFID show signs of malnutrition such as fatigue, difficulty concentrating, constipation, hypothermia, electrolyte abnormalities, lanugo, bradycardia and hypotension.",
+   "quote": "In severe cases of ARFID, patients may display signs and symptoms of malnutrition, such as fatigue, lethargy, difficulty concentrating, memory deficits, presyncope, constipation, hypersensitivity to cold, hypothermia, electrolyte abnormalities (e.g., hypokalemia), dry skin, lanugo, alopecia, bradycardia",
+   "block": 61,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "26 Brigham KS, Manzo LD, Eddy KT, Thomas JJ. Evaluation and treatment of avoidant/restrictive food intake disorder (ARFID) in adolescents. Curr Pediatr Rep 2018;6:107-113; 69 Iron-Segev S, Best D, Arad-Rubinstein S, et al. Feeding, eating, and emotional disturbances in children with avoidant/restrictive food intake disorder (ARFID). Nutrients 2020;12:3385; 71 Mammel KA, Ornstein RM. Avoidant/restrictive food intake disorder: a new eating disorder diagnosis in the diagnostic and statistical manual 5. Curr Opin Pediatr 2017;29:407-413; 85 Seetharaman S, Fields EL. Avoidant/restrictive food intake disorder. Pediatr Rev 2020;41:613-622"
+  },
+  {
+   "id": "c59",
+   "kind": "cited",
+   "statement": "The severity of ARFID, particularly fear of aversive consequences of eating, is associated with higher levels of anxiety, obsessive-compulsive disorder and trauma-related disorders.",
+   "quote": "The severity of ARFID, particularly in terms of fear of aversive consequences related to eating, is associated with higher levels of anxiety, obsessive–compulsive disorder, and trauma-related disorders",
+   "block": 64,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "86 Kambanis PE, Kuhnle MC, Wons OB, et al. Prevalence and correlates of psychiatric comorbidities in children and adolescents with full and subthreshold avoidant/restrictive food intake disorder. Int J Eat Disord 2020;53:256-265; 87 Kambanis PE, Harshman SG, Kuhnle MC, et al. Differential comorbidity profiles in avoidant/restrictive food intake disorder and anorexia nervosa: does age play a role? Int J Eat Disord 2022;55:1397-1403; 88 Norris ML, Obeid N, Santos A, et al. Treatment needs and rates of mental health comorbidity in adolescent patients with ARFID. Front Psychiatry 2021;12:680298"
+  },
+  {
+   "id": "c60",
+   "kind": "cited",
+   "statement": "Compared with anorexia nervosa, patients with ARFID tend to develop the eating disorder at an earlier age and require longer hospital stays for medical and nutritional stabilization.",
+   "quote": "compared to the clinical course of AN, patients diagnosed with ARFID tend to develop the eating disorder at an earlier age and require longer hospital stays for medical and nutritional stabilization",
+   "block": 60,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c30 A:c18",
+   "cites": "76 Bryson AE, Scipioni AM, Essayli JH, Mahoney JR, Ornstein RM. Outcomes of low-weight patients with avoidant/restrictive food intake disorder and anorexia nervosa at long-term follow-up after treatment in a partial hospitalization program for eating disorders. Int J Eat Disord 2018;51:470-474; 83 Canas L, Palma C, Molano AM, et al. Avoidant/restrictive food intake disorder: psychopathological similarities and differences in comparison to anorexia nervosa and the general population. Eur Eat Disord Rev 2021;29:245-256; 84 Strandjord SE, Sieke EH, Richmond M, Rome ES. Avoidant/restrictive food intake disorder: illness and hospital course in patients hospitalized for nutritional insufficiency. J Adolesc Health 2015;57:673-678"
+  },
+  {
+   "id": "c61",
+   "kind": "cited",
+   "statement": "Patients with ARFID may have a similar BMI to those with anorexia nervosa, but typically experience less significant weight loss before treatment.",
+   "quote": "Although patients with ARFID may have a similar BMI to those with AN, they typically experience less significant weight loss before treatment",
+   "block": 60,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c31 A:c18",
+   "cites": "76 Bryson AE, Scipioni AM, Essayli JH, Mahoney JR, Ornstein RM. Outcomes of low-weight patients with avoidant/restrictive food intake disorder and anorexia nervosa at long-term follow-up after treatment in a partial hospitalization program for eating disorders. Int J Eat Disord 2018;51:470-474"
+  },
+  {
+   "id": "c62",
+   "kind": "cited",
+   "statement": "During hospitalization, patients with ARFID more frequently require enteral nutrition, and show less resistance and distress during treatment, than patients with anorexia nervosa.",
+   "quote": "during hospitalization, patients with ARFID more frequently require enteral nutrition to meet their energy needs and exhibit less resistance and distress during the therapeutic process compared to those with AN",
+   "block": 60,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c32 A:c19",
+   "cites": "80 Ornstein RM, Essayli JH, Nicely TA, Masciulli E, Lane-Loney S. Treatment of avoidant/restrictive food intake disorder in a cohort of young patients in a partial hospitalization program for eating disorders. Int J Eat Disord 2017;50:1067-1074; 81 Feillet F, Bocquet A, Briend A, et al. Nutritional risks of ARFID and related behavior. Arch Pediatr 2019;26:437-441; 84 Strandjord SE, Sieke EH, Richmond M, Rome ES. Avoidant/restrictive food intake disorder: illness and hospital course in patients hospitalized for nutritional insufficiency. J Adolesc Health 2015;57:673-678"
+  },
+  {
+   "id": "c63",
+   "kind": "cited",
+   "statement": "There is limited evidence to guide healthcare professionals in the treatment of ARFID, and no specific guidelines or consensus have been established.",
+   "quote": "There is limited evidence available to guide healthcare professionals in the treatment of ARFID, and no specific guidelines or consensus have been established.",
+   "block": 68,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c43 A:c31",
+   "cites": "8 Norris ML, Spettigue WJ, Katzman DK. Update on eating disorders: current perspectives on avoidant/restrictive food intake disorder in children and youth. Neuropsychiatr Dis Treat 2016;12:213-218; 26 Brigham KS, Manzo LD, Eddy KT, Thomas JJ. Evaluation and treatment of avoidant/restrictive food intake disorder (ARFID) in adolescents. Curr Pediatr Rep 2018;6:107-113"
+  },
+  {
+   "id": "c64",
+   "kind": "cited",
+   "statement": "In an eating disorder program for children and adolescents, a case study found a statistically significant difference in weight gain between individuals who received low-dose olanzapine added to conventional treatment and those who did not; olanzapine was also reported to help reduce anxiety, depressive symptoms and cognitive impairments.",
+   "quote": "The study compared individuals who received olanzapine with those who did not and found a statistically significant difference in weight gain. Adjuvant olanzapine also helped reduce associated anxiety, depressive symptoms, and cognitive impairments",
+   "block": 79,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "individuals who did not receive olanzapine",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c33",
+   "cites": "26 Brigham KS, Manzo LD, Eddy KT, Thomas JJ. Evaluation and treatment of avoidant/restrictive food intake disorder (ARFID) in adolescents. Curr Pediatr Rep 2018;6:107-113; 95 Sharp WG, Stubbs KH. Avoidant/restrictive food intake disorder: a diagnosis at the intersection of feeding and eating disorders necessitating subtype differentiation. Int J Eat Disord 2019;52:398-401"
+  },
+  {
+   "id": "c65",
+   "kind": "cited",
+   "statement": "One study reported an average weekly change in BMI of 0.10 before and 0.23 after starting mirtazapine, which the review says suggests that mirtazapine may promote weight gain in patients with ARFID.",
+   "quote": "The study observed an average weekly change in BMI of 0.10 before starting mirtazapine and an average weekly change in BMI of 0.23 after mirtazapine treatment, suggesting that mirtazapine may promote weight gain in patients with ARFID.",
+   "block": 80,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": "before starting mirtazapine",
+   "result": [
+    {
+     "measure": "average weekly change in BMI",
+     "value": "0.10",
+     "ci": null,
+     "p": null,
+     "time": "before mirtazapine"
+    },
+    {
+     "measure": "average weekly change in BMI",
+     "value": "0.23",
+     "ci": null,
+     "p": null,
+     "time": "after mirtazapine"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c21 B:c34",
+   "cites": "118 Gray E, Chen T, Menzel J, Schwartz T, Kaye WH. Mirtazapine and weight gain in avoidant and restrictive food intake disorder. J Am Acad Child Adolesc Psychiatry 2018;57:288-289"
+  },
+  {
+   "id": "c66",
+   "kind": "cited",
+   "statement": "In one pediatric patient with food avoidance after an aversive eating experience and an ARFID diagnosis, anxiety and fear symptoms fell and appetite and weight increased after mirtazapine was started.",
+   "quote": "The patient exhibited a reduction in anxiety and fear symptoms, increased appetite, and weight gain following the initiation of mirtazapine treatment",
+   "block": 80,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "119 Tanidir C, Herguner S. Mirtazapine for choking phobia: report of a pediatric case. J Child Adolesc Psychopharmacol 2015;25:659-660"
+  },
+  {
+   "id": "c67",
+   "kind": "cited",
+   "statement": "One case report described the use of buspirone in a female adolescent with ARFID resulting from an aversive eating experience: anxiety symptoms and fear of vomiting were reduced, eating behaviours improved and she gained weight.",
+   "quote": "A case report described the successful use of buspirone in reducing anxiety symptoms, improving eating behaviours by reducing fear of vomiting, and promoting weight gain in a female adolescent with ARFID resulting from an aversive eating experience",
+   "block": 81,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c35",
+   "cites": "120 Okereke NK. Buspirone treatment of anxiety in an adolescent female with avoidant/restrictive food intake disorder. J Child Adolesc Psychopharmacol 2018;28:425-426"
+  },
+  {
+   "id": "c68",
+   "kind": "cited",
+   "statement": "In a case series of six patients with ARFID treated in a hospital-based eating disorder program with family therapy, cognitive-behavioural therapy, medical monitoring and medication (olanzapine, fluoxetine and cyproheptadine), all six achieved the desired BMI.",
+   "quote": "a case series detailed six patients diagnosed with ARFID who received treatment in a hospital-based eating disorder program. [...] After treatment, all six patients achieved the desired BMI",
+   "block": 81,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "patients achieving the desired BMI",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "count": "6/6"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c36",
+   "cites": "122 Spettigue W, Norris ML, Santos A, Obeid N. Treatment of children and adolescents with ARFID: a case series examining the feasibility of family therapy and adjunctive treatments. J Eat Disord 2018;6:20"
+  },
+  {
+   "id": "c69",
+   "kind": "cited",
+   "statement": "No psychotropic medication for the treatment of ARFID is approved by the U.S. Food and Drug Administration.",
+   "quote": "There is currently no psychotropic medication for treatment of ARFID approved by the U.S. Food and Drug Administration.",
+   "block": 82,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c42",
+   "cites": "26 Brigham KS, Manzo LD, Eddy KT, Thomas JJ. Evaluation and treatment of avoidant/restrictive food intake disorder (ARFID) in adolescents. Curr Pediatr Rep 2018;6:107-113 (the reference follows the next sentence)"
+  },
+  {
+   "id": "c70",
+   "kind": "cited",
+   "statement": "A case report described treatment of a patient whose food intake was limited by fear of aversive consequences with a cognitive-behavioural approach; reported outcomes included weight gain, increased daily caloric consumption and a general reduction in anxiety.",
+   "quote": "Positive outcomes included weight gain, increased daily caloric consumption, improvements in cognition and energy levels, and a general reduction in anxiety",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "124 King LA, Urbach JR, Stewart KE. Illness anxiety and avoidant/restrictive food intake disorder: cognitive-behavioral conceptualization and treatment. Eat Behav 2015;19:106-109"
+  },
+  {
+   "id": "c71",
+   "kind": "cited",
+   "statement": "In a case series of eleven patients with ARFID aged 10 to 18 given four weeks of daily cognitive-behavioural therapy, symptoms were reduced (more food acceptance, less anxiety, less psychosocial interference) and tube feeding was discontinued in six of the eleven.",
+   "quote": "demonstrating preliminary success in treating various clinical presentations of ARFID by reducing symptoms, such as increased food acceptance, reduced anxiety, and decreased psychosocial interference. Tube feeding was discontinued in six out of the eleven patients observed",
+   "block": 87,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "tube feeding discontinued",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "count": "6/11"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c37",
+   "cites": "123 Dumont E, Jansen A, Kroes D, de Haan E, Mulkens S. A new cognitive behavior therapy for adolescents with avoidant/restrictive food intake disorder in a day treatment setting: a clinical case series. Int J Eat Disord 2019;52:447-458"
+  },
+  {
+   "id": "c72",
+   "kind": "cited",
+   "statement": "In a feasibility study of cognitive-behavioral treatment for ARFID in people aged 10 and older, preliminary results showed a significant reduction in symptoms and PARDI severity scores, more food variety, and weight gain in underweight patients.",
+   "quote": "Preliminary results indicated a significant reduction in symptoms and ARFID severity scores on the PARDI. Patients also exhibited increased variety in their food consumption, incorporating new foods into their routines following treatment, and weight gain was observed in underweight patients",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c38",
+   "cites": "127 Thomas JJ, Becker KR, Kuhnle MC, et al. Cognitive-behavioral therapy for ARFID: feasibility, acceptability, and proof-of-concept for children and adolescents. Int J Eat Disord 2020;53:1636-1646"
+  },
+  {
+   "id": "c73",
+   "kind": "cited",
+   "statement": "In a proof-of-concept study of cognitive-behavioral treatment for ARFID in an adult clinical sample, PARDI severity scores and sensory sensitivity decreased significantly and weight rose, but anxiety and depression levels did not change significantly.",
+   "quote": "Significant decreases in ARFID severity scores on the PARDI and sensory sensitivity were observed, along with notable weight gain. However, anxiety and depression levels did not show significant changes.",
+   "block": 89,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c39",
+   "cites": "128 Thomas JJ, Becker KR, Breithaupt L, Murray HB, Jo JH, Kuhnle MC. Cognitive-behavioral therapy for adults with ARFID. J Behav Cogn Ther 2021;31:47-55"
+  },
+  {
+   "id": "c74",
+   "kind": "cited",
+   "statement": "Three case reports of family-based treatment adapted for ARFID in preadolescents described progress in reducing symptoms, including weight gain, more food variety and less anxiety; the review says the data are limited and should be interpreted with caution.",
+   "quote": "These reports demonstrated significant clinical progress in reducing symptoms, including weight gain, increased food variety in the diet, and decreased anxiety symptoms.",
+   "block": 91,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c40",
+   "cites": "130 Lock J, Robinson A, Sadeh-Sharvit S, et al. Applying family-based treatment (FBT) to three clinical presentations of avoidant/restrictive food intake disorder: similarities and differences from FBT for anorexia nervosa. Int J Eat Disord 2019;52:439-446"
+  }
+ ]
+}

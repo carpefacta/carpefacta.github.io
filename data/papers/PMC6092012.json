@@ -1,0 +1,1165 @@
+{
+ "paper": {
+  "pmcid": "PMC6092012",
+  "pmid": "30186077",
+  "doi": "10.1016/j.hkjot.2017.10.001",
+  "title": "Development of an Intervention Programme for Selective Eating in Children with Autism Spectrum Disorder",
+  "year": "2017",
+  "journal": "Hong Kong J Occup Ther",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "trial-other",
+  "subjects": "human",
+  "funding": "No financial or material support of any kind was received for the work described in this article.",
+  "conflicts": "All contributing authors declare that they have no conflicts of interest.",
+  "terms_used": "autism spectrum disorder (ASD), with DSM-5 cited for the description; children counted as ASD if diagnosed (including pervasive developmental disorder or autism) or if Social Communication Questionnaire (SCQ) score above 15; 'selective eating' / 'food selectivity' / 'picky eaters' (no operational definition; the authors state this as a limitation); criteria for selective eating not stated",
+  "topics": [
+   "autism"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The Results report significant changes in food items eaten (p = .004) and dietary imbalance (p < .001), and the abstract and Discussion say all outcomes differed or improved. The Limitations paragraph says there was no significant change in the degree of dietary imbalance or the number of food items acceptable to the children.",
+    "blocks": [
+     5,
+     135,
+     136,
+     137,
+     139,
+     140
+    ]
+   },
+   {
+    "note": "The Discussion says there were significant differences in all outcome measures; Table 3 shows the number of foods needing attempts as not significant (p = 0.164).",
+    "blocks": [
+     123,
+     137
+    ]
+   },
+   {
+    "note": "The text gives the number of food items children consumed as 20.52 rising to 25.17. In Table 3 those values are in the 'no need attempts' sub-row, and the 'eatable food' row is 32.48 rising to 35.04.",
+    "blocks": [
+     135,
+     121,
+     122
+    ]
+   },
+   {
+    "note": "The text gives p < .001 for the self-efficacy area 'correspondence to selective eating', then p = .018 when calling it the most significant increase.",
+    "blocks": [
+     118,
+     132
+    ]
+   },
+   {
+    "note": "Some stated changes do not match the before and after values printed with them: a fall of 17.87 points from 54.65 to 37.22 (difference 17.43), a rise of 7.39 items from 26.17 to 33.13 (difference 6.96), and a rise of 4.35 items from 20.52 to 25.17 (difference 4.65).",
+    "blocks": [
+     130,
+     133,
+     135
+    ]
+   },
+   {
+    "note": "The Limitations paragraph says the programme gave short-term improvements in the quality of life of parents and children; no quality of life measure is described in the Methods or Results.",
+    "blocks": [
+     24,
+     54,
+     140
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Parents of young children with ASD who attended all programme sessions and reported difficulty with selective eating",
+   "n": "23 parents (of 49 who attended session 1)",
+   "age": "parents: 2 aged 20-29, 9 aged 30-39, 12 aged 40-49; children aged 3 to 6 years, mean 52.83 months (SD 12.10)",
+   "sex": "parents all female (23); children 18 boys and 5 girls",
+   "country": "Japan",
+   "setting": "two outpatient developmental support centres, Osaka prefecture; programme delivered as part of the centres' regular seminars",
+   "how_identified": "children diagnosed with ASD (19) or SCQ score above 15 without diagnosis (4); parents reported difficulty with selective eating (parent report)"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Forty-nine parents attended session 1; fourteen (28.6%) could not attend session 2 and 35 attended the whole programme. Of these, 24 had a child diagnosed with autism spectrum disorder (ASD) or scoring above the Social Communication Questionnaire cut-off, and the 23 who reported difficulties with selective eating (46.9% of 49) were analysed.",
+   "quote": "Forty-nine participants attended the session 1. Fourteen (28.6%) out of the 49 participants were unable to attend the session 2 due to working, personal business or illness of their children. A total of 35 participants attended all the programmes.",
+   "block": 127,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c10"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The 23 analysed parents were all female. Their children were aged 3 to 6 years (mean 52.83 months), 18 boys and 5 girls; 19 had a diagnosis of ASD (including pervasive developmental disorder or autism) and four were undiagnosed but scored above 15 on the Social Communication Questionnaire.",
+   "quote": "Of the 23 children, 19 were diagnosed with ASD (including pervasive developmental disorder or autism) and four were undiagnosed but had SCO scores of >15 points (the ASD cut-off score).",
+   "block": 128,
+   "more_blocks": [
+    70,
+    74,
+    75,
+    81,
+    82,
+    83
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c11"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "All 23 parents reported difficulties at mealtime and suspected that the diets of their children were imbalanced.",
+   "quote": "All 23 parents reported difficulties at mealtime and suspected that the diets of their children were imbalanced.",
+   "block": 128,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c11"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Before the programme, five of the 23 children (21%) ate 1 to 10 of the 47 listed food items, seven (31%) ate 11 to 20, seven (31%) ate 21 to 30, and four (17%) ate more than 31.",
+   "quote": "Eatable food items before intervention (in 47 items) | 1–10 | 5 | 21%",
+   "block": 107,
+   "more_blocks": [
+    98,
+    108,
+    109,
+    110
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ate 1-10 of 47 items",
+     "value": "21%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "before intervention",
+     "count": "5/23"
+    },
+    {
+     "measure": "ate 11-20 of 47 items",
+     "value": "31%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "before intervention",
+     "count": "7/23"
+    },
+    {
+     "measure": "ate 21-30 of 47 items",
+     "value": "31%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "before intervention",
+     "count": "7/23"
+    },
+    {
+     "measure": "ate more than 31 of 47 items",
+     "value": "17%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "before intervention",
+     "count": "4/23"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "In the results table, scores at baseline (2 months earlier) and just before the programme were almost the same, for example parents' perceived difficulty 54.13 and 54.65, total self-efficacy 39.3 and 39.3, and dietary imbalance 57.78 and 58.09.",
+   "quote": "degree of difficulty | VAS | 0–100 | points | 54.13 ± 25.05 | 54.65 ± 25.01 | 37.22 ± 24.54 | 0.000b",
+   "block": 114,
+   "more_blocks": [
+    23,
+    115,
+    125
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same parents 2 months earlier",
+   "result": [
+    {
+     "measure": "perceived difficulty, VAS 0-100",
+     "value": "54.13 ± 25.05",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "perceived difficulty, VAS 0-100",
+     "value": "54.65 ± 25.01",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "SAPS total",
+     "value": "39.3 ± 6.92",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "SAPS total",
+     "value": "39.3 ± 6.92",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "dietary imbalance, VAS 0-100",
+     "value": "57.78 ± 23.95",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "dietary imbalance, VAS 0-100",
+     "value": "58.09 ± 24.28",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "before intervention"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Parents' perceived degree of difficulty (visual analogue scale, 0-100) fell significantly from 54.65 before to 37.22 after the programme (p < .001); the text gives the fall as 17.87 points.",
+   "quote": "the VAS score significantly decreased by 17.87 points from 54.65 to 37.22 after the intervention (p < .001).",
+   "block": 130,
+   "more_blocks": [
+    114
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same parents before the programme (single group)",
+   "result": [
+    {
+     "measure": "perceived difficulty, VAS 0-100",
+     "value": "54.13 ± 25.05",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "perceived difficulty, VAS 0-100",
+     "value": "54.65 ± 25.01",
+     "ci": "not stated",
+     "p": "< .001",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "perceived difficulty, VAS 0-100",
+     "value": "37.22 ± 24.54",
+     "ci": "not stated",
+     "p": "< .001",
+     "group": "g1",
+     "time": "after intervention"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c1"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Parents' total self-efficacy score (Self-efficacy Assessment for Parents of Children with Selective Eating, 12-60 points) rose significantly by 5.35 points, from 39.3 before to 44.65 after the programme (p = .018).",
+   "quote": "the total score significantly increased by 5.35 points from 39.3 to 44.65 after the intervention (p = .018).",
+   "block": 131,
+   "more_blocks": [
+    115
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same parents before the programme (single group)",
+   "result": [
+    {
+     "measure": "SAPS total, 12-60",
+     "value": "39.3 ± 6.92",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "SAPS total, 12-60",
+     "value": "39.3 ± 6.92",
+     "ci": "not stated",
+     "p": ".018",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "SAPS total, 12-60",
+     "value": "44.65 ± 6.64",
+     "ci": "not stated",
+     "p": ".018",
+     "group": "g1",
+     "time": "after intervention"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c2"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Self-efficacy rose in each of three domains: basic attitudes to eating (9.52 to 10.35, p = .018), factors of likes and dislikes (14.48 to 16.39, p = .002), and correspondence to selective eating (15.31 to 17.95, p < .001).",
+   "quote": "Basic attitudes to eating: three items increased from 9.52 to 10.35 points (p = .018); 2) Factors of likes and dislikes: four items increased from 14.48 to 16.39 points (p = .002); and 3) Correspondence to selective eating: five items increased from 15.31 to 17.95 points (p < .001).",
+   "block": 132,
+   "more_blocks": [
+    116,
+    117,
+    118
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same parents before the programme (single group)",
+   "result": [
+    {
+     "measure": "SAPS basic attitudes, 3-15",
+     "value": "9.52 ± 2.59",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "SAPS basic attitudes, 3-15",
+     "value": "9.52 ± 2.59",
+     "ci": "not stated",
+     "p": ".018",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "SAPS basic attitudes, 3-15",
+     "value": "10.35 ± 2.19",
+     "ci": "not stated",
+     "p": ".018",
+     "group": "g1",
+     "time": "after intervention"
+    },
+    {
+     "measure": "SAPS factors of likes and dislikes, 4-20",
+     "value": "14.48 ± 3.10",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "SAPS factors of likes and dislikes, 4-20",
+     "value": "14.48 ± 3.10",
+     "ci": "not stated",
+     "p": ".002",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "SAPS factors of likes and dislikes, 4-20",
+     "value": "16.39 ± 2.84",
+     "ci": "not stated",
+     "p": ".002",
+     "group": "g1",
+     "time": "after intervention"
+    },
+    {
+     "measure": "SAPS correspondence to selective eating, 5-25",
+     "value": "15.31 ± 3.74",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "SAPS correspondence to selective eating, 5-25",
+     "value": "15.31 ± 3.74",
+     "ci": "not stated",
+     "p": "< .001",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "SAPS correspondence to selective eating, 5-25",
+     "value": "17.95 ± 3.07",
+     "ci": "not stated",
+     "p": "< .001",
+     "group": "g1",
+     "time": "after intervention"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c3"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "The number of recommended approaches parents were carrying out rose significantly from 18.39 to 25.39 of 50 items, and the number they had already tried rose from 26.17 to 33.13 (both p < .01).",
+   "quote": "There was a significant increase in the number of recommendations carried out by parents (increase of 7.00 items from 18.39 to 25.39) and the number of approaches attempted by parents (increase of 7.39 items from 26.17 to 33.13) (both, p < .01).",
+   "block": 133,
+   "more_blocks": [
+    119,
+    120
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same parents before the programme (single group)",
+   "result": [
+    {
+     "measure": "approaches practised now, of 50",
+     "value": "18.22 ± 6.91",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "approaches practised now, of 50",
+     "value": "18.39 ± 6.89",
+     "ci": "not stated",
+     "p": "< .01",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "approaches practised now, of 50",
+     "value": "25.39 ± 7.73",
+     "ci": "not stated",
+     "p": "< .01",
+     "group": "g1",
+     "time": "after intervention"
+    },
+    {
+     "measure": "approaches tried already",
+     "value": "26 ± 9.52",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "approaches tried already",
+     "value": "26.17 ± 9.56",
+     "ci": "not stated",
+     "p": "< .01",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "approaches tried already",
+     "value": "33.13 ± 7.63",
+     "ci": "not stated",
+     "p": "< .01",
+     "group": "g1",
+     "time": "after intervention"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c4"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "The most common approaches parents reported were changing the hated texture, changing to a favoured texture and gradually mixing a favoured texture (10 parents each), and changing to favoured flavours and tastes (nine parents).",
+   "quote": "The most common approaches among parents of children with ASD were ‘change the hated texture’ (10 parents), ‘change to favoured texture’ (10 parents), ‘gradually mix favoured texture’ (10 parents), and ‘change to favoured flavours and tastes’ (nine parents).",
+   "block": 133,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c5"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "According to the results text, the number of the 47 listed food items that children ate rose significantly from 20.52 to 25.17 after the programme (p = .004); the text gives the rise as 4.35.",
+   "quote": "Among the 47 listed food items, the number of food items that children consumed significantly increased by 4.35 from 20.52 to 25.17 items (p = .004) after the intervention.",
+   "block": 135,
+   "more_blocks": [
+    122
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same children before the programme (single group)",
+   "result": [
+    {
+     "measure": "food items eaten, of 47 (Table 3 row: no need attempts)",
+     "value": "20.26 ± 10.83",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "food items eaten, of 47 (Table 3 row: no need attempts)",
+     "value": "20.52 ± 10.79",
+     "ci": "not stated",
+     "p": ".004",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "food items eaten, of 47 (Table 3 row: no need attempts)",
+     "value": "25.17 ± 13.04",
+     "ci": "not stated",
+     "p": ".004",
+     "group": "g1",
+     "time": "after intervention"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c6"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "In the results table, the total number of eatable foods (of 47 items) was 32.48 before and 35.04 after the programme (p = 0.000 as printed).",
+   "quote": "eatable food | 47 items | 0–47 | items | 32.13 ± 11.61 | 32.48 ± 11.68 | 35.04 ± 12.00 | 0.000b | ***",
+   "block": 121,
+   "more_blocks": [
+    113
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same children before the programme (single group)",
+   "result": [
+    {
+     "measure": "eatable food total, of 47",
+     "value": "32.13 ± 11.61",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "eatable food total, of 47",
+     "value": "32.48 ± 11.68",
+     "ci": "not stated",
+     "p": "0.000",
+     "group": "g1",
+     "time": "before intervention",
+     "p_note": "p is for the test across the three time points in Table 3"
+    },
+    {
+     "measure": "eatable food total, of 47",
+     "value": "35.04 ± 12.00",
+     "ci": "not stated",
+     "p": "0.000",
+     "group": "g1",
+     "time": "after intervention",
+     "p_note": "p is for the test across the three time points in Table 3"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c10"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "In the results table, the number of foods that needed attempts to be eaten did not change significantly (11.96 before, 10.04 after, p = 0.164).",
+   "quote": "need attempts |  |  |  | 11.87 ± 6.49 | 11.96 ± 6.43 | 10.04 ± 6.89 | 0.164a | ns",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same children before the programme (single group)",
+   "result": [
+    {
+     "measure": "food items needing attempts",
+     "value": "11.87 ± 6.49",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "food items needing attempts",
+     "value": "11.96 ± 6.43",
+     "ci": "not stated",
+     "p": "0.164",
+     "group": "g1",
+     "time": "before intervention",
+     "p_note": "p is for the test across the three time points in Table 3"
+    },
+    {
+     "measure": "food items needing attempts",
+     "value": "10.04 ± 6.89",
+     "ci": "not stated",
+     "p": "0.164",
+     "group": "g1",
+     "time": "after intervention",
+     "p_note": "p is for the test across the three time points in Table 3"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c9"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "The number of the 47 listed food items that children did not accept fell significantly by 2.73, from 14.52 to 11.79, after the programme (p < .001).",
+   "quote": "the number of unaccepted food items significantly decreased by 2.73 from 14.52 to 11.79 items after the intervention (p < .001).",
+   "block": 135,
+   "more_blocks": [
+    124
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same children before the programme (single group)",
+   "result": [
+    {
+     "measure": "unaccepted food items, of 47",
+     "value": "14.87 ± 10.83",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "unaccepted food items, of 47",
+     "value": "14.52 ± 10.79",
+     "ci": "not stated",
+     "p": "< .001",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "unaccepted food items, of 47",
+     "value": "11.79 ± 13.04",
+     "ci": "not stated",
+     "p": "< .001",
+     "group": "g1",
+     "time": "after intervention"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c7"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Parents' subjective view of the degree of dietary imbalance (visual analogue scale, 0-100) fell by 13.65 points, from 58.09 to 44.43, after the programme (p < .001).",
+   "quote": "showed a significant decrease of 13.65 points from 58.09 to 44.43 points after the intervention (p < .001).",
+   "block": 136,
+   "more_blocks": [
+    125
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same parents before the programme (single group)",
+   "result": [
+    {
+     "measure": "dietary imbalance as seen by parents, VAS 0-100",
+     "value": "57.78 ± 23.95",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "time": "baseline (2 months before)"
+    },
+    {
+     "measure": "dietary imbalance as seen by parents, VAS 0-100",
+     "value": "58.09 ± 24.28",
+     "ci": "not stated",
+     "p": "< .001",
+     "group": "g1",
+     "time": "before intervention"
+    },
+    {
+     "measure": "dietary imbalance as seen by parents, VAS 0-100",
+     "value": "44.43 ± 29.46",
+     "ci": "not stated",
+     "p": "< .001",
+     "group": "g1",
+     "time": "after intervention"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c8"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "The Limitations paragraph states that there was no significant change in the degree of dietary imbalance or in the number of food items acceptable to the children.",
+   "quote": "there was no significant change in the degree of dietary imbalance or the number of food items acceptable to their children",
+   "block": 140,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same parents before the programme (single group)",
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "An occupational therapist interviewed 12 of the 23 parents (52.2%) who requested advice; five of those 12 had children who consumed fewer than 10 different food items.",
+   "quote": "An occupational therapist interviewed 12 of the 23 (52.2%) parents, who requested advice. Of the 12 parents, five had children who consumed less than 10 different food items.",
+   "block": 129,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c12"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The authors say they developed an interventional programme for parents of children with ASD and found it to be useful.",
+   "quote": "we developed an interventional programme for parents of children with ASD and this programme was found to be useful.",
+   "block": 142,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c13"
+  },
+  {
+   "id": "c19",
+   "kind": "interpretation",
+   "statement": "The authors say the increase in recommendations carried out was possibly because parents understood the factors of food preferences taught in the programme and were influenced to implement the approaches.",
+   "quote": "This is possibly because the parents of children with ASD understood the factors of food preferences addressed in the programme, and they were influenced to implement these approaches to improve selective eating.",
+   "block": 138,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c14"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors believe that the improvement in acceptable food items and in parents' view of dietary imbalance is a direct consequence of improved communication among parents in small groups.",
+   "quote": "We believe that this result is a direct consequence of the improved communication among the parents in small groups",
+   "block": 139,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c15"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors say their results show that increasing the number of approaches parents use can increase the number of food items acceptable to children with ASD.",
+   "quote": "The results of this study show that increasing the number of approaches by parents can increase the number of food items acceptable to children with ASD.",
+   "block": 139,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c15"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors say that increasing the number of approaches can improve the degree of difficulty and self-efficacy perceived by parents, although the programme was short.",
+   "quote": "although the intervention was short, increasing the number of approaches can improve the degree of difficulty and self-efficacy perceived by parents",
+   "block": 139,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors expect the improvements in dietary imbalance as seen by parents and in acceptable food items to be maintained over time.",
+   "quote": "the parents' subjective view of the degree of dietary imbalance and the number of food items acceptable to the children improved after the intervention, and these perceptions are expected to maintain across time",
+   "block": 139,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors say the programme was useful as an introductory programme for parents who have difficulty with selective eating in their children, and that it resulted in short-term improvements in the quality of life of both parents and children.",
+   "quote": "the results of this study demonstrated that the proposed programme was useful as an introductory programme for parents who experience difficulty with regard to selective eating in their children and that it resulted in short-term improvements in the quality of life of both the parents and children.",
+   "block": 140,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c16"
+  },
+  {
+   "id": "c25",
+   "kind": "recommendation",
+   "statement": "The authors suggest that it is important for occupational therapists to consider the factors and approaches for selective eating in children with ASD in order to provide early intervention for their parents.",
+   "quote": "It is important for occupational therapists to consider the factors and approaches for selective eating in children with ASD in order to provide early intervention for their parents.",
+   "block": 142,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c17"
+  },
+  {
+   "id": "c26",
+   "kind": "recommendation",
+   "statement": "The authors suggest enrolling parents at an earlier stage, to familiarise them with the problems of putting new approaches into practice.",
+   "quote": "we suggest enrolling parents at an earlier stage to familiarise them with the problems associated with implementation of new approaches",
+   "block": 141,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c18"
+  },
+  {
+   "id": "c27",
+   "kind": "recommendation",
+   "statement": "The authors suggest longer-term intervention with one-to-one approaches for children with strong selective eating, such as those who choose only one or two food items.",
+   "quote": "some children who demonstrate strong selective eating, such as those who choose only one or two food items. For such cases, we suggest longer-term intervention with one-to-one approaches",
+   "block": 141,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c18"
+  },
+  {
+   "id": "c28",
+   "kind": "limitation",
+   "statement": "The authors state that selective eating has not been operationally defined in a consistent manner, which they call an important limitation of the study.",
+   "quote": "An important limitation of this study was the definition of selective eating, as food selectivity has not been operationally defined in a consistent manner.",
+   "block": 140,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c19"
+  },
+  {
+   "id": "c29",
+   "kind": "limitation",
+   "statement": "The authors say many parents had difficulty following the recommendations, which reduced the number of parents attending each session and might be a challenge in future.",
+   "quote": "Many parents had difficulties following the recommendations to improve selective eating in their children with ASD, which resulted in a decrease in the number of parents who participated in each session, and this might be a challenge in the future.",
+   "block": 141,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c20"
+  },
+  {
+   "id": "c30",
+   "kind": "cited",
+   "statement": "An estimated 58%-67% of parents of children with ASD experience selective eating behaviours in their children, in countries such as Japan.",
+   "quote": "an estimated 58%–67% of parents of children with ASD experience the selective eating behaviours of their children in countries such as Japan",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c21",
+   "cites": "Bicer & Alsaffar (2013) Res Dev Disabil 34(11):3978-3987; Kerwin, Eicher & Gelsinger (2005) Children's Health Care 34(3):217-234; Tateyama, Miyajima & Shimizu (2013) Urakami Foundation Memoirs 20:117-132; Williams, Dalrymple & Neal (2000) Pediatric Nursing 26:259-264"
+  },
+  {
+   "id": "c31",
+   "kind": "cited",
+   "statement": "Selective eating patterns are cited as five times more likely in children with ASD than in children with typical neurological development.",
+   "quote": "Selective eating patterns are five times more likely in children with ASD than in children with typical neurological development (Sharp et al., 2013).",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c22",
+   "cites": "Sharp WG, Berry RC, McCracken C, et al. (2013). Feeding problems and nutrient intake in children with autism spectrum disorders: a meta-analysis and comprehensive review of the literature. J Autism Dev Disord 43(9), 2159-2173"
+  },
+  {
+   "id": "c32",
+   "kind": "cited",
+   "statement": "Several studies concluded that dietary variety is lower in children with ASD than in children with normal cognitive development or other developmental disabilities, and that children with ASD are more likely to refuse food.",
+   "quote": "these studies concluded that the dietary variety is lower in children with ASD and that these children are more likely to refuse food",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c23",
+   "cites": "Bandini et al. (2010) J Pediatr 157(2):259-264; Marshall, Hill, Ziviani & Dodrill (2013); Williams, Hendy & Knecht (2008) J Dev Phys Disabil 20:231-242; Zimmer et al. (2012)"
+  },
+  {
+   "id": "c33",
+   "kind": "cited",
+   "statement": "In the authors' earlier investigation, more than 80% of parents of young children with ASD reported that selective eating resulted in parental difficulties.",
+   "quote": "In our pre-study investigation, more than 80% of the parents of young children with ASD reported that selective eating resulted in parental difficulties (Miyajima, Tateyama, Hirao, Nakaoka, & Higaki, 2014).",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c24",
+   "cites": "Miyajima A, Tateyama K, Hirao K, Nakaoka K, Higaki K (2014). An exploratory study on the factors of food preferences and approaches for selective eating in children with ASD. Japanese Occupational Therapy Research 33(2), 124-136"
+  },
+  {
+   "id": "c34",
+   "kind": "cited",
+   "statement": "Cited studies report that children with ASD may be at greater risk for nutritional deficits from limited dietary variety, but the authors note these findings are not conclusive.",
+   "quote": "Several studies have reported that children with ASD may be at greater risk for nutritional deficits as a result of limited dietary variety; however, these findings are not conclusive",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c25",
+   "cites": "Emond, Emmett, Steer & Golding (2010); Hyman et al. (2012); Zimmer et al. (2012)"
+  },
+  {
+   "id": "c35",
+   "kind": "cited",
+   "statement": "Parents in a cited survey reported that factors influencing food selectivity were food texture (69%), appearance (58%), taste (45%), smell (36%) and temperature (22%).",
+   "quote": "Williams et al. (2000) stated that the most likely factors to influence food selectivity reported by parents were food texture (69%), appearance (58%), taste (45%), smell (36%), and temperature (22%).",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c26",
+   "cites": "Williams PG, Dalrymple N, Neal J (2000). Eating habits of children with autism. Pediatric Nursing 26, 259-264"
+  },
+  {
+   "id": "c36",
+   "kind": "cited",
+   "statement": "In the authors' earlier pilot study, parent-reported factors of food preferences in children with ASD fell into sensory functions (80%), oral functions (11%) and cognitive functions (9%).",
+   "quote": "sensory functions (taste, texture, appearance, sound, smell, and temperature; 80%), oral functions (chewing and swallowing; 11%), and cognitive functions (habituation, forecast, and obsession; 9%)",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c27",
+   "cites": "Miyajima A, Tateyama K, Hirao K, Nakaoka K, Higaki K (2014). Japanese Occupational Therapy Research 33(2), 124-136"
+  },
+  {
+   "id": "c37",
+   "kind": "cited",
+   "statement": "Feeding problems have been associated in the literature with repetitive behaviour, anxiety and sensory reactivity.",
+   "quote": "feeding problems have been associated with various factors, including repetitive behaviour, anxiety, and sensory reactivity (Johnson et al., 2014)",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Johnson CR, Turner K, Stewart PA, Schmidt B, Shui A, Macklin E, et al. (2014). J Autism Dev Disord 44(9), 2175-2184"
+  }
+ ]
+}

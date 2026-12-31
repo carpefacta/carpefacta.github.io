@@ -1,0 +1,1605 @@
+{
+ "paper": {
+  "pmcid": "PMC10807227",
+  "pmid": "38263130",
+  "doi": "10.1186/s40337-024-00973-6",
+  "title": "Clinical characteristics, treatment course and outcome of adults treated for avoidant/restrictive food intake disorder (ARFID) at a tertiary care eating disorders program",
+  "year": "2024",
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "The Loretta Anne Rogers Chair in Eating Disorders at University Health Network and the University of Toronto provided support. The funding source had no role in study design, data collection, analysis, interpretation, or writing.",
+  "conflicts": "Two authors have no conflicts of interest to disclose; the third author is the Provincial Clinical Lead for Eating Disorders with the Centre of Excellence, Ontario Health, Canada.",
+  "terms_used": "avoidant/restrictive food intake disorder (ARFID), DSM-5 criteria (semi-structured clinical interview based on DSM-5 developed for the program; no ARFID-specific assessment measure used)",
+  "topics": [
+   "arfid",
+   "autism",
+   "crohns",
+   "intellectual-disability",
+   "older-feeding-diagnosis",
+   "other-eating-disorder"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The paper is about adults, but the sample age range is given as 17 to 48 years.",
+    "blocks": [
+     3,
+     55
+    ]
+   },
+   {
+    "note": "The abstract says 40% had posttraumatic stress disorder; the Results say 40.5% screened positive for PTSD on the PCL-5 questionnaire, while documented PTSD or other trauma/stressor-related diagnoses were 21.4%.",
+    "blocks": [
+     5,
+     108,
+     84
+    ]
+   },
+   {
+    "note": "Table 3 gives 'Other gastrointestinal disorders' as 3.1% with n = 3; 3 of 42 would be 7.1%.",
+    "blocks": [
+     93
+    ]
+   },
+   {
+    "note": "Inpatient dispositions say two patients who ended treatment early and moved to outpatient services were 2.7% of inpatients; 2 of 27 would be 7.4%.",
+    "blocks": [
+     100
+    ]
+   },
+   {
+    "note": "The abstract says those who were underweight were not underweight at end of treatment. The Results say the average BMI was no longer in the underweight range, with an end-of-treatment range starting at 17.4, just under the paper's own cut-off of 17.5.",
+    "blocks": [
+     5,
+     103,
+     104
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Adults with a DSM-5 ARFID diagnosis treated in a tertiary care eating disorders program, retrospective chart review",
+   "n": "42",
+   "age": "mean 26.0 years (SD 6.9), range 17 to 48",
+   "sex": "26 cisgender women (61.9%), 9 cisgender men (21.4%), 7 transgender, non-binary or other gender identity (16.7%)",
+   "country": "Canada",
+   "setting": "publicly funded tertiary care eating disorder program (inpatient, intensive outpatient, outpatient individual therapy)",
+   "how_identified": "clinician diagnosis from a semi-structured clinical interview based on DSM-5 criteria"
+  },
+  {
+   "id": "g2",
+   "label": "Patients who received inpatient treatment",
+   "n": "27",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "Canada",
+   "setting": "specialized inpatient eating disorders service",
+   "how_identified": "clinician diagnosis, DSM-5 based interview"
+  },
+  {
+   "id": "g3",
+   "label": "Patients who entered outpatient treatment directly",
+   "n": "15",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "Canada",
+   "setting": "intensive outpatient program (3) or individual therapy (12)",
+   "how_identified": "clinician diagnosis, DSM-5 based interview"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "The review covered 42 unique patients with a DSM-5 diagnosis of ARFID who started treatment at one tertiary care eating disorders program in Canada between April 2020 and March 2023.",
+   "quote": "A total of 42 unique patients with ARFID participated in treatment in our program during the study period.",
+   "block": 24,
+   "more_blocks": [
+    14,
+    15
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "patients with ARFID",
+     "value": "42",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The 42 patients treated for ARFID ranged in age from 17 to 48 years, with a mean age of 26.0 years (SD 6.9).",
+   "quote": "The sample ranged in age from 17 to 48 years old, with an average age of 26.0 years (SD = 6.9)",
+   "block": 55,
+   "more_blocks": [
+    24
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean age, years",
+     "value": "26.0 (SD = 6.9)",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Of the patients treated for ARFID, 61.9% identified as cisgender women, 21.4% as cisgender men and 16.7% as transgender, gender non-binary or another gender identity.",
+   "quote": "with 61.9% identifying as cisgender women, 21.4% identifying as cisgender men, and 16.7% identifying as transgender, gender non-binary, or another diverse gender identity.",
+   "block": 55,
+   "more_blocks": [
+    25,
+    29,
+    30,
+    31
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "cisgender women",
+     "value": "61.9%",
+     "ci": null,
+     "p": null,
+     "count": "26/42"
+    },
+    {
+     "measure": "cisgender men",
+     "value": "21.4%",
+     "ci": null,
+     "p": null,
+     "count": "9/42"
+    },
+    {
+     "measure": "transgender, non-binary or other gender identity",
+     "value": "16.7%",
+     "ci": null,
+     "p": null,
+     "count": "7/42"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c3 A:c1"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Of 41 patients with ARFID with data on race and ethnicity, 65.9% were White, 7.3% Asian, 4.9% Indigenous, 17.1% Black, Middle Eastern or other, and 4.9% biracial or multi-racial.",
+   "quote": "White | 65.9% | 27",
+   "block": 33,
+   "more_blocks": [
+    32,
+    34,
+    35,
+    36,
+    37
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "White",
+     "value": "65.9%",
+     "ci": null,
+     "p": null,
+     "count": "27/41"
+    },
+    {
+     "measure": "Asian",
+     "value": "7.3%",
+     "ci": null,
+     "p": null,
+     "count": "3/41"
+    },
+    {
+     "measure": "Indigenous",
+     "value": "4.9%",
+     "ci": null,
+     "p": null,
+     "count": "2/41"
+    },
+    {
+     "measure": "Black, Middle Eastern or other",
+     "value": "17.1%",
+     "ci": null,
+     "p": null,
+     "count": "7/41"
+    },
+    {
+     "measure": "biracial or multi-racial",
+     "value": "4.9%",
+     "ci": null,
+     "p": null,
+     "count": "2/41"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Most patients treated for ARFID were single (90.2%), not employed (68.3%) and not enrolled in school (75.6%); 76.9% received some government or other financial support, and the highest education was high school for 41.5% and less than high school for 22.0%.",
+   "quote": "most were single (90.2%). The majority were not employed (68.3%) or enrolled in school (75.6%), and most (76.9%) received some government or other financial support (with more than 40% of the sample fully financially dependent).",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "single",
+     "value": "90.2%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "not employed",
+     "value": "68.3%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "not enrolled in school",
+     "value": "75.6%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "received some financial support",
+     "value": "76.9%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "high school as highest education",
+     "value": "41.5%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "less than high school",
+     "value": "22.0%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c4"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Among the patients treated for ARFID, 69.0% had fear of aversive consequences, 57.1% sensory sensitivities and 47.6% lack of appetite/interest as a maintaining mechanism; 61.9% had two or more mechanisms.",
+   "quote": "Of the total sample, 47.6% had the lack of appetite/interest presentation, 57.1% had the sensory sensitivities presentation, and 69.0% had the fear of aversive consequences. The majority (61.9%) exhibited two or more of the maintaining mechanisms.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "fear of aversive consequences",
+     "value": "69.0%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "sensory sensitivities",
+     "value": "57.1%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "lack of appetite/interest",
+     "value": "47.6%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "two or more mechanisms",
+     "value": "61.9%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c5"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Fear of aversive consequences was the only maintaining mechanism in 28.6% of patients with ARFID, lack of appetite/interest the only one in 4.8% and sensory sensitivities the only one in 4.8%.",
+   "quote": "Fear of aversive consequences only | 28.6% | 12",
+   "block": 61,
+   "more_blocks": [
+    57,
+    59,
+    60
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "fear of aversive consequences only",
+     "value": "28.6%",
+     "ci": null,
+     "p": null,
+     "count": "12/42"
+    },
+    {
+     "measure": "lack of appetite/interest only",
+     "value": "4.8%",
+     "ci": null,
+     "p": null,
+     "count": "2/42"
+    },
+    {
+     "measure": "sensory sensitivities only",
+     "value": "4.8%",
+     "ci": null,
+     "p": null,
+     "count": "2/42"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c6"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Among combined ARFID mechanisms, lack of appetite/interest with sensory sensitivities was found in 21.4% of patients, sensory sensitivities with fear in 19.0%, lack of appetite/interest with fear in 9.5% and all 3 in 11.9%.",
+   "quote": "Lack of appetite/interest and sensory sensitivities | 21.4% | 9",
+   "block": 62,
+   "more_blocks": [
+    57,
+    63,
+    64,
+    65
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "lack of appetite/interest and sensory sensitivities",
+     "value": "21.4%",
+     "ci": null,
+     "p": null,
+     "count": "9/42"
+    },
+    {
+     "measure": "sensory sensitivities and fear",
+     "value": "19.0%",
+     "ci": null,
+     "p": null,
+     "count": "8/42"
+    },
+    {
+     "measure": "lack of appetite/interest and fear",
+     "value": "9.5%",
+     "ci": null,
+     "p": null,
+     "count": "4/42"
+    },
+    {
+     "measure": "all 3 mechanisms",
+     "value": "11.9%",
+     "ci": null,
+     "p": null,
+     "count": "5/42"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Psychiatric comorbidities documented in the patients with ARFID were anxiety disorders (61.9%), mood disorders (52.4%), neurodevelopmental disorders (42.9%), trauma- and stressor-related disorders (21.4%), obsessive compulsive disorder (16.7%), borderline personality disorder (9.5%), somatic symptom disorder (7.1%) and substance use disorder (4.8%).",
+   "quote": "Our sample had a diverse array of psychiatric comorbidities, including: Neurodevelopmental disorders (42.9%); mood disorders (52.4%); anxiety disorders (61.9%); obsessive compulsive disorder (16.7%); trauma- and stressor-related disorders (21.4%); somatic symptom disorder (7.1%); substance use disorder (4.8%); and borderline personality disorder (9.5%).",
+   "block": 67,
+   "more_blocks": [
+    68,
+    71,
+    75,
+    78,
+    83,
+    84,
+    85,
+    86,
+    87
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "anxiety disorders",
+     "value": "61.9%",
+     "ci": null,
+     "p": null,
+     "count": "26/42"
+    },
+    {
+     "measure": "mood disorders",
+     "value": "52.4%",
+     "ci": null,
+     "p": null,
+     "count": "22/42"
+    },
+    {
+     "measure": "neurodevelopmental disorders",
+     "value": "42.9%",
+     "ci": null,
+     "p": null,
+     "count": "18/42"
+    },
+    {
+     "measure": "trauma- and stressor-related disorders",
+     "value": "21.4%",
+     "ci": null,
+     "p": null,
+     "count": "9/42"
+    },
+    {
+     "measure": "obsessive compulsive disorder",
+     "value": "16.7%",
+     "ci": null,
+     "p": null,
+     "count": "7/42"
+    },
+    {
+     "measure": "borderline personality disorder",
+     "value": "9.5%",
+     "ci": null,
+     "p": null,
+     "count": "4/42"
+    },
+    {
+     "measure": "somatic symptom disorder",
+     "value": "7.1%",
+     "ci": null,
+     "p": null,
+     "count": "3/42"
+    },
+    {
+     "measure": "substance use disorder",
+     "value": "4.8%",
+     "ci": null,
+     "p": null,
+     "count": "2/42"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c7 A:c5"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Among the 42 patients with ARFID, autism spectrum disorder was documented in 16.7%, attention deficit hyperactivity disorder in 26.2% and learning disability or intellectual disability in 14.3%.",
+   "quote": "Autism spectrum disorder | 16.7 | 7",
+   "block": 72,
+   "more_blocks": [
+    68,
+    73,
+    74
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "autism spectrum disorder",
+     "value": "16.7",
+     "ci": null,
+     "p": null,
+     "count": "7/42"
+    },
+    {
+     "measure": "attention deficit hyperactivity disorder",
+     "value": "26.2",
+     "ci": null,
+     "p": null,
+     "count": "11/42"
+    },
+    {
+     "measure": "learning disability or intellectual disability",
+     "value": "14.3",
+     "ci": null,
+     "p": null,
+     "count": "6/42"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c8"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Of the patients with ARFID, 15 (35.7%) were documented as having one or more medical conditions that may affect food, eating, digestion or the gastrointestinal system.",
+   "quote": "A subset of patients (n = 15; 35.7%) were also documented as having one or more comorbid medical condition that may affect food, eating, digestion, or their gastrointestinal system (e.g., Crohn’s disease, Celiac disease, GERD).",
+   "block": 67,
+   "more_blocks": [
+    68
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "comorbid medical condition affecting eating or digestion",
+     "value": "35.7%",
+     "ci": null,
+     "p": null,
+     "count": "15/42"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c9 A:c5"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Crohn's disease was documented in 3 of the 42 patients with ARFID (7.1%); celiac disease, GERD and food allergies were each documented in the same number.",
+   "quote": "Crohn’s disease | 7.1 | 3",
+   "block": 90,
+   "more_blocks": [
+    68,
+    89,
+    91,
+    92
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Crohn's disease",
+     "value": "7.1",
+     "ci": null,
+     "p": null,
+     "count": "3/42"
+    },
+    {
+     "measure": "celiac disease",
+     "value": "7.1",
+     "ci": null,
+     "p": null,
+     "count": "3/42"
+    },
+    {
+     "measure": "GERD",
+     "value": "7.1",
+     "ci": null,
+     "p": null,
+     "count": "3/42"
+    },
+    {
+     "measure": "food allergies",
+     "value": "7.1",
+     "ci": null,
+     "p": null,
+     "count": "3/42"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c10"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "Descriptively, neurodevelopmental disorders were found in 46.2% and anxiety disorders in 53.8% of patients with only the lack of appetite and/or sensory sensitivities presentation of ARFID, against 25.0% and 50.0% of those with only the fear of aversive consequences presentation; the groups were not compared statistically.",
+   "quote": "In the participants with exclusively the lack of appetite and/or sensory sensitivities presentation, 46.2% had neurodevelopmental disorders and 53.8% had anxiety disorders. In contrast, in participants with exclusively the fear of aversive consequences presentation, 25.0% had neurodevelopmental disorders whereas 50.0% had anxiety disorders.",
+   "block": 96,
+   "more_blocks": [
+    111
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "fear-only presentation compared with appetite and/or sensory presentation (descriptive only)",
+   "result": [
+    {
+     "measure": "neurodevelopmental disorders, appetite and/or sensory presentation",
+     "value": "46.2%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "anxiety disorders, appetite and/or sensory presentation",
+     "value": "53.8%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "neurodevelopmental disorders, fear presentation",
+     "value": "25.0%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "anxiety disorders, fear presentation",
+     "value": "50.0%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c13"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "At baseline, 17 patients with ARFID (40.5%) screened positive for PTSD on the PCL-5 self-report questionnaire (37.0% of the inpatient group and 46.7% of the outpatient group); this is a screen, not a diagnosis.",
+   "quote": "Seventeen patients (40.5% of the sample) screened positive for PTSD at baseline using the PCL-5 (37.0% of the inpatient group and 46.7% of the outpatient group).",
+   "block": 108,
+   "more_blocks": [
+    21,
+    24
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "screened positive for PTSD, all",
+     "value": "40.5%",
+     "ci": null,
+     "p": null,
+     "count": "17/42",
+     "group": "g1",
+     "time": "baseline"
+    },
+    {
+     "measure": "screened positive for PTSD, inpatients",
+     "value": "37.0%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "baseline"
+    },
+    {
+     "measure": "screened positive for PTSD, outpatients",
+     "value": "46.7%",
+     "ci": null,
+     "p": null,
+     "group": "g3",
+     "time": "baseline"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c11"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Among patients with ARFID who reported a DSM-5 criterion A trauma, mean PCL-5 scores were 41.00 (SD 20.75, n = 11) in inpatients and 46.50 (SD 15.76, n = 6) in outpatients, which the authors say reflect high levels of PTSD symptom severity.",
+   "quote": "Mean PCL-5 scores for those who reported a DSM-5 criterion A trauma were M = 41.00 (SD = 20.75, n = 11) for inpatients and M = 46.50 (SD = 15.76, n = 6) for outpatients. These scores reflect high levels of PTSD symptom severity.",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean PCL-5 score, inpatients",
+     "value": "41.00 (SD = 20.75)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "baseline"
+    },
+    {
+     "measure": "mean PCL-5 score, outpatients",
+     "value": "46.50 (SD = 15.76)",
+     "ci": null,
+     "p": null,
+     "group": "g3",
+     "time": "baseline"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c12"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Baseline Eating Disorder Examination Global scores were low in inpatients (mean 1.02, SD 0.72) and outpatients (mean 0.91, SD 0.63) with ARFID, less than one standard deviation from the mean of a community sample of women without eating disorders; post-treatment scores were therefore not examined.",
+   "quote": "Pre-treatment EDE Global scores were low at baseline for both inpatients (M = 1.02, SD = 0.72, n = 26) and outpatients (M = 0.91, SD = 0.63, n = 15).",
+   "block": 106,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "published community norm sample of women without eating disorders (M = 0.932, SD = 0.805)",
+   "result": [
+    {
+     "measure": "EDE Global score, inpatients",
+     "value": "1.02 (SD = 0.72)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "baseline"
+    },
+    {
+     "measure": "EDE Global score, outpatients",
+     "value": "0.91 (SD = 0.63)",
+     "ci": null,
+     "p": null,
+     "group": "g3",
+     "time": "baseline"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c23"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Baseline Clinical Impairment Assessment global scores exceeded the published cut-off of 16.0 in inpatients (mean 22.67, SD 13.76) and outpatients (mean 20.10, SD 11.61) with ARFID, which the authors take to indicate significant clinical impairment due to the eating disorder.",
+   "quote": "Pre-treatment CIA global scores exceeded the published cut-off score of 16.0 for inpatients (M = 22.67, SD = 13.76) and outpatients (M = 20.10, SD = 11.61)",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "published cut-off score 16.0",
+   "result": [
+    {
+     "measure": "CIA global score, inpatients",
+     "value": "22.67 (SD = 13.76)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "baseline"
+    },
+    {
+     "measure": "CIA global score, outpatients",
+     "value": "20.10 (SD = 11.61)",
+     "ci": null,
+     "p": null,
+     "group": "g3",
+     "time": "baseline"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c24"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Of the 42 patients with ARFID, 27 (64.3%) received inpatient treatment and 15 started their course of treatment as outpatients.",
+   "quote": "Of the 42 unique patients in the study, 27 (64.3%) received inpatient treatment.",
+   "block": 100,
+   "more_blocks": [
+    102
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "received inpatient treatment",
+     "value": "64.3%",
+     "ci": null,
+     "p": null,
+     "count": "27/42"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c14 A:c13"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Of 27 inpatients with ARFID, eight (29.6%) completed treatment and moved to the intensive outpatient program, five (18.5%) completed and moved to individual CBT-AR only, two completed with no further ARFID treatment recommended, and 10 (37.0%) were discharged prematurely; two more ended inpatient treatment prematurely but moved to outpatient services.",
+   "quote": "eight completed and transitioned to the IOP (29.6% of inpatients); five completed and transitioned to CBT-AR only (18.5% of inpatients) [...] two completed inpatient treatment and no further ARFID treatment was recommended; and 10 (37.0% of the total inpatients) were discharged prematurely.",
+   "block": 100,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "completed, moved to intensive outpatient program",
+     "value": "29.6%",
+     "ci": null,
+     "p": null,
+     "count": "8/27"
+    },
+    {
+     "measure": "completed, moved to CBT-AR only",
+     "value": "18.5%",
+     "ci": null,
+     "p": null,
+     "count": "5/27"
+    },
+    {
+     "measure": "discharged prematurely without outpatient transition",
+     "value": "37.0%",
+     "ci": null,
+     "p": null,
+     "count": "10/27"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c15"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "Of nine inpatients with ARFID who moved to the intensive outpatient program, eight (88.9%) completed it; of six who moved to individual therapy only, three (50.0%) completed CBT-AR.",
+   "quote": "Of the nine patients who transitioned from inpatient to IOP, eight (88.9%) completed IOP and one (11.1%) ended treatment early. For the six patients who transitioned from inpatient to individual therapy only, three (50.0%) completed CBT-AR, and three (50.0%) ended treatment early.",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "completed intensive outpatient program",
+     "value": "88.9%",
+     "ci": null,
+     "p": null,
+     "count": "8/9"
+    },
+    {
+     "measure": "completed individual CBT-AR",
+     "value": "50.0%",
+     "ci": null,
+     "p": null,
+     "count": "3/6"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c16"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "Of 15 patients with ARFID who entered outpatient care directly, all three in the intensive outpatient program completed treatment, as did 11 of the 12 (91.7%) in individual therapy; one was withdrawn for low motivation and engagement.",
+   "quote": "Three patients (7.1% of the total sample) had a direct entry to IOP, all of whom (100%) completed treatment. Twelve patients (28.6% of the total sample) received individual therapy only. Of these, 11 (91.7%) completed treatment, and one (8.3%) was withdrawn due to low motivation and engagement.",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "completed intensive outpatient program",
+     "value": "100%",
+     "ci": null,
+     "p": null,
+     "count": "3/3"
+    },
+    {
+     "measure": "completed individual therapy",
+     "value": "91.7%",
+     "ci": null,
+     "p": null,
+     "count": "11/12"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c17"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "Of the inpatients with ARFID, 21 (77.8%) were significantly underweight (BMI under 17.5) at admission, with an admission BMI range of 12.0 to 16.7.",
+   "quote": "The majority of individuals who were admitted as inpatients (n = 21; 77.8%) were significantly underweight (BMI < 17.5) at admission, with an admission BMI range of 12.0 to 16.7.",
+   "block": 103,
+   "more_blocks": [
+    100
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "significantly underweight at admission",
+     "value": "77.8%",
+     "ci": null,
+     "p": null,
+     "count": "21/27"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c16 B:c18"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "In 12 underweight patients with ARFID who completed inpatient treatment, BMI increased significantly from admission to discharge, by a mean of 3.6 points (SD 1.4; p < 0.001); there was no control group.",
+   "quote": "BMI increased significantly from pre- to post-admission, t(11) = -8.91, p < 0.001, with a mean increase of 3.6 (SD = 1.4) BMI points.",
+   "block": 103,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "BMI at admission (before-after, no control group)",
+   "result": [
+    {
+     "measure": "mean BMI increase during inpatient treatment",
+     "value": "3.6 (SD = 1.4)",
+     "ci": null,
+     "p": "p < 0.001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c19 A:c17"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "Underweight patients with ARFID who completed the recommended inpatient treatment gained an average of 10.4 kg (SD 4.6; p < 0.001) over a mean stay of 6.0 weeks (SD 2.0).",
+   "quote": "Underweight patients who completed the recommended course of treatment gained an average of 10.4 (SD = 4.6) kg during inpatient treatment (Length of stay: M = 6.0 weeks [SD = 2.0], Range = 4.0 to 11.0), t(11) = -7.78, p < 0.001.",
+   "block": 103,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "weight at admission (before-after, no control group)",
+   "result": [
+    {
+     "measure": "mean weight gain during inpatient treatment (kg)",
+     "value": "10.4 (SD = 4.6)",
+     "ci": null,
+     "p": "p < 0.001"
+    },
+    {
+     "measure": "mean length of stay (weeks)",
+     "value": "6.0 (SD = 2.0)",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c20 A:c17"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "In 11 patients with ARFID who were underweight at admission and moved to outpatient treatment, mean BMI rose further from 18.5 (SD 0.9) at transition to 19.7 (SD 1.0) at the end of outpatient treatment (1.21 points; p = 0.008), and the average was no longer in the underweight range.",
+   "quote": "BMI at transition to outpatient treatment was M = 18.5 (SD = 0.9; Range = 16.7 to 19.8) and BMI at end of outpatient treatment was M = 19.7 (SD = 1.0; Range = 17.4 to 21.7). [...] these patients increased an additional 1.21 BMI points during outpatient treatment, t (10) = -3.28, p = 0.008.",
+   "block": 104,
+   "more_blocks": [
+    103
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "BMI at transition to outpatient treatment (before-after, no control group)",
+   "result": [
+    {
+     "measure": "mean BMI",
+     "value": "18.5 (SD = 0.9)",
+     "ci": null,
+     "p": null,
+     "time": "transition to outpatient treatment"
+    },
+    {
+     "measure": "mean BMI",
+     "value": "19.7 (SD = 1.0)",
+     "ci": null,
+     "p": null,
+     "time": "end of outpatient treatment"
+    },
+    {
+     "measure": "BMI increase during outpatient treatment",
+     "value": "1.21",
+     "ci": null,
+     "p": "p = 0.008"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c21 A:c18"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "None of the patients with ARFID who started treatment as outpatients was significantly underweight (BMI under 17.5) at baseline, so change in BMI was not examined in them.",
+   "quote": "None of the patients who started treatment as an outpatient were significantly underweight (BMI < 17.5) at baseline. Therefore, BMI change over time was not examined.",
+   "block": 105,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "significantly underweight at baseline",
+     "value": "None",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c22 A:c18"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "In 28 patients with ARFID who had baseline and post-treatment data, mean Clinical Impairment Assessment scores decreased significantly from 20.38 (SD 12.37) to 12.49 (SD 12.86) (p = 0.004); there was no control group.",
+   "quote": "Over the course of treatment, patients made significant improvements in CIA scores, t(27) = 3.19, p = 0.004. The overall mean decreased from 20.38 (SD = 12.37) at baseline to 12.49 (SD = 12.86) at end-of-treatment",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "baseline (before-after, no control group)",
+   "result": [
+    {
+     "measure": "mean CIA global score",
+     "value": "20.38 (SD = 12.37)",
+     "ci": null,
+     "p": null,
+     "time": "baseline"
+    },
+    {
+     "measure": "mean CIA global score",
+     "value": "12.49 (SD = 12.86)",
+     "ci": null,
+     "p": "p = 0.004",
+     "time": "end of treatment"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c25"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "At end of treatment, 71.4% of the 28 patients with ARFID who had data were below the threshold for clinically significant impairment on the Clinical Impairment Assessment.",
+   "quote": "71.4% were below the threshold for clinically significant impairment.",
+   "block": 107,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "below impairment threshold",
+     "value": "71.4%",
+     "ci": null,
+     "p": null,
+     "time": "end of treatment"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c25"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors say their findings indicate that patients with ARFID are commonly male or have diverse gender identities, and have high rates of neurodevelopmental, mood, anxiety and gastrointestinal disorders.",
+   "quote": "These findings add to the literature by indicating that ARFID patients are commonly male or have diverse gender identities, and have high rates of neurodevelopmental, mood, anxiety, and gastrointestinal disorders.",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c26"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors say the relatively high prevalence of neurodevelopmental disorders in their adult ARFID sample, including autism spectrum disorder, ADHD and learning disorders, was striking and, like the high rates of anxiety disorders, consistent with prior ARFID research.",
+   "quote": "the relatively high prevalence of neurodevelopmental disorders that typically emerge in childhood, including ASD, ADHD, and learning disorders, was striking and is consistent with prior research on ARFID",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c19"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors say that PTSD symptoms have been postulated to help maintain non-ARFID eating disorders, and that their data may suggest a similar relationship in ARFID, which warrants further investigation.",
+   "quote": "It has been postulated that PTSD symptoms likely play a mechanistic role in the maintenance of non-ARFID eating disorder psychopathology [...] This may suggest a similar relationship in ARFID and warrants further investigation.",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c28"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say the pattern of ARFID mechanisms and comorbidity may reflect different etiological pathways for the fear of aversive consequences presentation and the lack of appetite and sensory sensitivities presentations, but that they cannot draw conclusions from these descriptive findings.",
+   "quote": "Although we did not compare these findings statistically due to small sample sizes, and although we cannot draw conclusions about these descriptive findings, our data echo prior research suggesting the possibility of unique etiological pathways between the different ARFID presentations",
+   "block": 111,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c29"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors say low employment, school enrolment and educational attainment and high financial dependence may be further evidence of functional impairment, though the study cannot assess their temporal relationship and they may only be correlated.",
+   "quote": "The low levels of employment and current enrollment in school, relatively low educational attainment, and significant rates of financial dependence may be further evidence of functional impairment in this group",
+   "block": 109,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c27"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors say that, although the samples were small, treatment completion rates and outcomes for adults with ARFID were generally good, with more than half of inpatients and more than 80% of all outpatients completing treatment.",
+   "quote": "although the samples were small, treatment completion rates and outcomes were generally good. More than half of inpatients completed treatment [...] More than 80% of all outpatients completed treatment.",
+   "block": 112,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c30"
+  },
+  {
+   "id": "c35",
+   "kind": "interpretation",
+   "statement": "The authors say the study provides naturalistic evidence that CBT-AR can be used successfully both as a standalone treatment and as part of an intensive outpatient package, while noting that randomized controlled trial data are not yet available.",
+   "quote": "The current study provides naturalistic evidence that CBT-AR can be used successfully as both a standalone treatment and as part of an IOP treatment package.",
+   "block": 114,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c31"
+  },
+  {
+   "id": "c36",
+   "kind": "recommendation",
+   "statement": "The authors suggest using ARFID-specific assessments such as the PARDI, the Nine Item ARFID Screen or the Food Neophobia Scale in routine clinical care.",
+   "quote": "Future directions to advance ARFID treatment research include use of ARFID-specific assessments in routine clinical care, such as the Pica, ARFID, and Rumination Disorder Interview (PARDI) [41], the Nine Item Avoidant/Restrictive Food Intake Disorder Screen (NIAS) [42], or the Food Neophobia Scale",
+   "block": 115,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c38 A:c28"
+  },
+  {
+   "id": "c37",
+   "kind": "recommendation",
+   "statement": "The authors recommend further evaluation of CBT-AR, including a randomized controlled trial, to determine whether it is an efficacious treatment for ARFID.",
+   "quote": "Further evaluation of CBT-AR, including using a randomized controlled trial design, will be important to determining whether this is an efficacious treatment for ARFID.",
+   "block": 115,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c39 A:c28"
+  },
+  {
+   "id": "c38",
+   "kind": "recommendation",
+   "statement": "The authors suggest further research on ARFID psychopathology, including the different mechanisms, mixed presentations and comorbidity profiles.",
+   "quote": "Finally, further research on understanding ARFID psychopathology—including the various ARFID mechanisms, the occurrence of ARFID-type mixed presentations, and the comorbidity profiles—may help further elucidate the psychopathology of ARFID.",
+   "block": 115,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c40"
+  },
+  {
+   "id": "c39",
+   "kind": "limitation",
+   "statement": "The authors state that, as a retrospective study, it could only describe routine clinical practice, with variability in assessment and treatment, and no conclusions can be drawn about treatment effectiveness.",
+   "quote": "as a retrospective study, we were only able to describe and document what occurred in routine clinical practice. As a result, there is variability in assessment and treatment procedures, and we cannot draw conclusions about effectiveness of treatments from such data.",
+   "block": 114,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c32 A:c25"
+  },
+  {
+   "id": "c40",
+   "kind": "limitation",
+   "statement": "The authors state that although diagnoses were based on DSM-5 criteria, the clinic does not use an ARFID-specific assessment measure.",
+   "quote": "although ARFID diagnoses were based on DSM-5 criteria, our clinic does not utilize an ARFID-specific assessment measure.",
+   "block": 114,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c33 A:c25"
+  },
+  {
+   "id": "c41",
+   "kind": "limitation",
+   "statement": "The authors state that comorbid conditions were extracted from charts, including patient-reported prior diagnoses, and must be interpreted cautiously because of likely variability in how they were diagnosed.",
+   "quote": "because we extracted the comorbid conditions from the chart review (which includes patient-reported prior diagnoses), these comorbidities must be interpreted cautiously, as there is likely variability in how these conditions were diagnosed.",
+   "block": 114,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c34 A:c26"
+  },
+  {
+   "id": "c42",
+   "kind": "limitation",
+   "statement": "The authors state that the descriptive comparisons by ARFID mechanism were not tested statistically because of small sample sizes and that no conclusions can be drawn from them.",
+   "quote": "Although we did not compare these findings statistically due to small sample sizes, and although we cannot draw conclusions about these descriptive findings",
+   "block": 111,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c35 A:c21"
+  },
+  {
+   "id": "c43",
+   "kind": "limitation",
+   "statement": "The authors note that some outpatient treatment groups were very small (3 to 4 patients), so medians and ranges were reported instead of means for those.",
+   "quote": "some of the outpatient treatment cells/results had small sample sizes (i.e., ns = 3 to 4). In these instances, medians and ranges are reported",
+   "block": 97,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c36"
+  },
+  {
+   "id": "c44",
+   "kind": "limitation",
+   "statement": "The authors state that there are no published psychometrics on the Eating Disorder Examination or the Clinical Impairment Assessment in adults with ARFID.",
+   "quote": "To our knowledge, there are no published psychometrics on the EDE in adults with ARFID.",
+   "block": 19,
+   "more_blocks": [
+    20
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c37 A:c27"
+  },
+  {
+   "id": "c45",
+   "kind": "cited",
+   "statement": "ARFID was previously classified as a feeding/eating disorder limited to infancy and early childhood.",
+   "quote": "ARFID was previously classified as a feeding/eating disorder limited to infancy and early childhood",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c41",
+   "cites": "2 American Psychiatric Association. Diagnostic and statistical manual of mental disorders (2000 edition, as listed in the paper)"
+  },
+  {
+   "id": "c46",
+   "kind": "cited",
+   "statement": "Earlier research indicated ARFID may be more likely in boys and men than in girls and women, but more recent research suggests the sex distribution may be relatively equal.",
+   "quote": "Earlier research indicated that ARFID may be more likely to occur in boys and men than in girls and women [4], but more recent research suggests that the sex distribution of ARFID may be relatively equal",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c42 A:c30",
+   "cites": "4 Bourne L, Bryant-Waugh R, Cook J, Mandy W. Avoidant/restrictive food intake disorder: a systematic scoping review of the current literature. Psychiatry Res 2020;288:112961; 3 Archibald T, Bryant-Waugh R. Current evidence for avoidant restrictive food intake disorder: implications for clinical practice and future directions. JCCP Adv 2023;3:e12160; 5 Manwaring JL, Blalock DV, Riencke RD, Le Grange D, Mehler PS. A descriptive study of treatment-seeking adults with avoidant/restrictive food intake disorder at residential and inpatient levels of care. Eat Disord 2023;31:1-16"
+  },
+  {
+   "id": "c47",
+   "kind": "cited",
+   "statement": "In one recent study, 20% of an ARFID sample had a trauma- or stressor-related disorder.",
+   "quote": "one recent study reported that 20% of the sample had a trauma- or stressor-related disorder",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31",
+   "cites": "6 Nitsch A, Watters A, Manwaring J, Bauschka M, Hebert M, Mehler PS. Clinical features of adult patients with avoidant/restrictive food intake disorder presenting for medical stabilization: a descriptive study. Int J Eat Disord 2023;56:978-990"
+  },
+  {
+   "id": "c48",
+   "kind": "cited",
+   "statement": "Gastrointestinal disorders and complaints are the most frequently reported co-occurring medical concern among patients with ARFID.",
+   "quote": "Gastrointestinal disorders and complaints are the most frequently reported co-occurring medical concern among patients with ARFID",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c43 A:c31",
+   "cites": "6 Nitsch A, Watters A, Manwaring J, Bauschka M, Hebert M, Mehler PS. Clinical features of adult patients with avoidant/restrictive food intake disorder presenting for medical stabilization: a descriptive study. Int J Eat Disord 2023;56:978-990"
+  },
+  {
+   "id": "c49",
+   "kind": "cited",
+   "statement": "An initial uncontrolled trial of CBT-AR in 15 adults, the first known prospective treatment study of ARFID in adults, found strong acceptability, good completion rates and significant pre- to post-treatment improvements on clinical indicators.",
+   "quote": "An initial uncontrolled trial of CBT-AR in 15 adults (and the first known prospective treatment study of ARFID in adults) found strong treatment acceptability, good completion rates, and significant improvements on clinical indicators from pre- to post-treatment",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c44",
+   "cites": "20 Thomas JJ, Becker KR, Breithaupt L, Murray HB, Jo JH, Kuhnle MC, et al. Cognitive-behavioral therapy for adults with avoidant/restrictive food intake disorder. J Behav Cogn Ther 2021;31:47-55"
+  },
+  {
+   "id": "c50",
+   "kind": "cited",
+   "statement": "In an uncontrolled trial of CBT-AR in 15 adults with ARFID, nearly half were considered fully remitted at end of treatment, and clinicians rated 80% as much improved.",
+   "quote": "Nearly half of patients were considered fully remitted by end-of-treatment, and irrespective of remission status, clinicians rated 80% of the sample as much improved in their symptoms from pre- to post-treatment",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c45 A:c29",
+   "cites": "20 Thomas JJ, Becker KR, Breithaupt L, Murray HB, Jo JH, Kuhnle MC, et al. Cognitive-behavioral therapy for adults with avoidant/restrictive food intake disorder. J Behav Cogn Ther 2021;31:47-55"
+  }
+ ]
+}

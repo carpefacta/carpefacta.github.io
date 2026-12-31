@@ -1,0 +1,14 @@
+import fs from 'node:fs';import assert from 'node:assert';const OUT=process.argv[2];
+globalThis.fetch=async u=>{const p=OUT+new URL(u).pathname;return fs.existsSync(p)?new Response(fs.readFileSync(p)):new Response('',{status:404})};
+const W=(await import('data:text/javascript;base64,'+fs.readFileSync(new URL('../worker.js',import.meta.url)).toString('base64'))).default;
+const post=async(m,p)=>{const r=await W.fetch(new Request('https://mcp.carpefacta.org/mcp',{method:'POST',body:JSON.stringify({jsonrpc:'2.0',id:1,method:m,params:p})}));return r.json()};
+const t=async(n,a)=>{const s=performance.now();const r=(await post('tools/call',{name:n,arguments:a})).result;console.log(n,JSON.stringify(a),(performance.now()-s).toFixed(1)+'ms',r.isError?'ERR '+r.content[0].text:JSON.stringify(r.structuredContent).length+' chars');return r};
+assert.equal((await post('initialize',{protocolVersion:'2025-06-18'})).result.serverInfo.name,'carpe-facta');assert.equal((await post('tools/list')).result.tools.length,3);
+let r=await t('search_claims',{query:'autism ARFID prevalence'});assert(r.structuredContent.total>0);console.log(r.structuredContent.claims[0]);
+r=await t('search_claims',{query:'iron deficiency',topic:'pica',subjects:'human',limit:3});assert(r.structuredContent.claims.length===3);
+r=await t('search_claims',{});assert(r.isError);r=await t('get_paper',{pmcid:'PMC1'});assert(r.isError);
+r=await t('get_paper',{pmcid:'PMC5922027'});assert(r.structuredContent.held_back>0&&!JSON.stringify(r.structuredContent.claims).includes('"sensitive":true'));
+r=await t('get_paper',{pmcid:'pmc5922027',include_sensitive:true});assert(r.structuredContent.held_back===0);r=await t('list_papers',{topic:'crohns'});
+r=await t('search_claims',{query:'kg'});const s=await t('search_claims',{query:'kg',include_sensitive:true});assert(s.structuredContent.total>=r.structuredContent.total);
+let x=await W.fetch(new Request('https://carpefacta.com/about.html?a=1'));assert.equal(x.headers.get('location'),'https://carpefacta.org/about.html?a=1');x=await W.fetch(new Request('https://mcp.carpefacta.org/mcp'));assert.equal(x.status,405);
+x=await W.fetch(new Request('https://mcp.carpefacta.org/mcp',{method:'POST',body:JSON.stringify({jsonrpc:'2.0',method:'notifications/initialized'})}));assert.equal(x.status,202);console.log('all checks ok');

@@ -1,0 +1,1397 @@
+{
+ "paper": {
+  "pmcid": "PMC11836757",
+  "pmid": "39964683",
+  "doi": "10.1001/jamanetworkopen.2024.60101",
+  "title": "Neural Response to Food Cues in Avoidant/Restrictive Food Intake Disorder",
+  "year": "2025",
+  "journal": "JAMA Netw Open",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "case-control",
+  "subjects": "human",
+  "funding": "not stated",
+  "conflicts": "not stated",
+  "terms_used": "Avoidant/restrictive food intake disorder (ARFID), full or subthreshold, by DSM-5 criteria via the Eating Disorder Assessment for DSM-5 (EDA-5), KSADS screening, and confirmation by the Pica, ARFID, and Rumination Disorder Interview (PARDI) or the Eating Disorder Examination plus LIFE-EAT-3; phenotypes ARFID-fear, ARFID-lack of interest, ARFID-sensory sensitivity defined by PARDI subscale cut-offs; anorexia nervosa and atypical anorexia nervosa mentioned for comparison",
+  "topics": [
+   "arfid",
+   "other-eating-disorder"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The mean age of the ARFID group is 16.2 years with an SD of 3.8 in the abstract and Table 1, and an SD of 2.8 in the results text.",
+    "blocks": [
+     12,
+     35,
+     42
+    ]
+   },
+   {
+    "note": "The abstract gives 27 (69%) female healthy control participants; the results text and Table 1 give 24 (69%).",
+    "blocks": [
+     12,
+     35,
+     41
+    ]
+   },
+   {
+    "note": "Table 1 gives the sensory sensitivity presentation as 58 (73%) of 75 participants; 58 of 75 is 77%.",
+    "blocks": [
+     38,
+     64
+    ]
+   },
+   {
+    "note": "The text and tables give 35 healthy control participants; the legends of Figures 1 and 2 give 34.",
+    "blocks": [
+     35,
+     90,
+     91,
+     113
+    ]
+   },
+   {
+    "note": "The key points say the sensory sensitivity phenotype showed greater activation of the supplementary motor cortex; the results text and Table 3 list no supplementary motor cortex finding for that group.",
+    "blocks": [
+     4,
+     107,
+     108,
+     109,
+     114
+    ]
+   },
+   {
+    "note": "The abstract and key points name the somatosensory cortex for the sensory sensitivity phenotype; the results text and tables name the same clusters as the sensory association cortex.",
+    "blocks": [
+     4,
+     12,
+     108,
+     109,
+     114
+    ]
+   },
+   {
+    "note": "The participants section says those with ARFID were drawn from study 1; other methods passages describe confirming ARFID diagnoses in study 2 with a different interview.",
+    "blocks": [
+     21,
+     22,
+     27
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Youths with full or subthreshold ARFID",
+   "n": "75",
+   "age": "mean 16.2 years (SD 3.8), recruited aged 10-23",
+   "sex": "41 female (55%), 34 male (45%)",
+   "country": "not stated (Massachusetts General Hospital, one academic medical center)",
+   "setting": "single academic medical center, recruited July 2016 to January 2021 via online advertisements, pediatric practices and eating disorder clinics",
+   "how_identified": "interview: EDA-5 or KSADS screen, confirmed with PARDI (study 1) or EDE plus LIFE-EAT-3 (study 2)"
+  },
+  {
+   "id": "g2",
+   "label": "Healthy control (HC) participants, age-matched",
+   "n": "35",
+   "age": "mean 17.3 years (SD 4.0)",
+   "sex": "24 female (69%), 11 male (31%)",
+   "country": "not stated",
+   "setting": "same academic medical center; drawn from the ARFID study and a related restrictive eating disorders study",
+   "how_identified": "interview: no eating-disorder psychopathology on EDA-5, KSADS and PARDI or EDE; BMI 10th-90th percentile, no lifetime psychiatric disorder"
+  },
+  {
+   "id": "g3",
+   "label": "ARFID-fear phenotype subgroup (overlaps with other phenotype groups)",
+   "n": "20",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "same",
+   "how_identified": "interview: PARDI fear of aversive consequences score of 0.5 or higher"
+  },
+  {
+   "id": "g4",
+   "label": "ARFID-lack of interest phenotype subgroup (overlaps with other phenotype groups)",
+   "n": "48",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "same",
+   "how_identified": "interview: PARDI lack of interest score of 0.625 or higher"
+  },
+  {
+   "id": "g5",
+   "label": "ARFID-sensory sensitivity phenotype subgroup (overlaps with other phenotype groups)",
+   "n": "58",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "same",
+   "how_identified": "interview: PARDI sensory sensitivity score of 1.125 or higher"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "The study included 110 children, adolescents and young adults aged 10 to 23 years: 75 with full or subthreshold ARFID and 35 age-matched healthy control participants.",
+   "quote": "One hundred and ten children, adolescents, and young adults (aged 10-23 years; 65 [59%] female) with full or subthreshold ARFID (75 participants; mean [SD] age, 16.2 [2.8] years; 41 [55%] female)",
+   "block": 35,
+   "more_blocks": [
+    4
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The ARFID and healthy control groups did not differ significantly in age or sex.",
+   "quote": "Age, mean (SD), y | 16.2 (3.8) | 17.3 (4.0) | t = −1.44 | .15",
+   "block": 42,
+   "more_blocks": [
+    40,
+    41
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "age, years, mean (SD)",
+     "value": "16.2 (3.8)",
+     "group": "g1",
+     "ci": "not stated",
+     "p": ".15"
+    },
+    {
+     "measure": "age, years, mean (SD)",
+     "value": "17.3 (4.0)",
+     "group": "g2",
+     "ci": "not stated",
+     "p": ".15"
+    },
+    {
+     "measure": "female",
+     "value": "55%",
+     "group": "g1",
+     "count": "41/75",
+     "ci": "not stated",
+     "p": ".24"
+    },
+    {
+     "measure": "female",
+     "value": "69%",
+     "group": "g2",
+     "count": "24/35",
+     "ci": "not stated",
+     "p": ".24"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Mean BMI percentile was 39.2 in the ARFID group and 51.7 in the healthy control group, a difference that did not reach significance (P = 0.054).",
+   "quote": "BMI percentile, mean (SD) | 39.2 (34.9) | 51.7 (23.2) | t = −1.95 | 0.054",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "BMI percentile, mean (SD)",
+     "value": "39.2 (34.9)",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "0.054"
+    },
+    {
+     "measure": "BMI percentile, mean (SD)",
+     "value": "51.7 (23.2)",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "0.054"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c2 B:c1"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "The ARFID and healthy control groups did not differ significantly in race, ethnicity or handedness; 92% of the ARFID group and 79% of the control group were White.",
+   "quote": "White | 69 (92) | 27 (79)",
+   "block": 46,
+   "more_blocks": [
+    44,
+    50,
+    54,
+    73
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy controls",
+   "result": [
+    {
+     "measure": "White",
+     "value": "92%",
+     "group": "g1",
+     "count": "69",
+     "ci": "not stated",
+     "p": ".12"
+    },
+    {
+     "measure": "White",
+     "value": "79%",
+     "group": "g2",
+     "count": "27",
+     "ci": "not stated",
+     "p": ".12"
+    },
+    {
+     "measure": "ethnicity, ARFID compared with controls",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": ".96"
+    },
+    {
+     "measure": "handedness, ARFID compared with controls",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": ".33"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c1"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Interview scores on all three ARFID dimensions were higher in the ARFID group than in healthy controls: fear of aversive consequences, lack of interest in eating or food, and sensory sensitivity.",
+   "quote": "Lack of interest in eating of food | 2.10 (1.64) | 0.14 (0.27) | t = 6.10 | <.001",
+   "block": 59,
+   "more_blocks": [
+    57,
+    58,
+    60,
+    73
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "PARDI fear of aversive consequences, mean (SD)",
+     "value": "0.48 (0.87)",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "<.001"
+    },
+    {
+     "measure": "PARDI fear of aversive consequences, mean (SD)",
+     "value": "0",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<.001"
+    },
+    {
+     "measure": "PARDI lack of interest, mean (SD)",
+     "value": "2.10 (1.64)",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "<.001"
+    },
+    {
+     "measure": "PARDI lack of interest, mean (SD)",
+     "value": "0.14 (0.27)",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<.001"
+    },
+    {
+     "measure": "PARDI sensory sensitivity, mean (SD)",
+     "value": "1.62 (1.30)",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "<.001"
+    },
+    {
+     "measure": "PARDI sensory sensitivity, mean (SD)",
+     "value": "0.20 (0.10)",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "<.001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "In the ARFID group, 20 (27%) had the fear of aversive consequences phenotype, 48 (64%) lack of interest in eating or food, and 58 (73%) sensory sensitivity; percentages add up to more than 100% because profiles can overlap.",
+   "quote": "Fear of aversive consequences | 20 (27) | 0 | NA | NA",
+   "block": 62,
+   "more_blocks": [
+    63,
+    64,
+    73
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "fear of aversive consequences presentation",
+     "value": "27%",
+     "group": "g1",
+     "count": "20/75",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "lack of interest presentation",
+     "value": "64%",
+     "group": "g1",
+     "count": "48/75",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "sensory sensitivity presentation",
+     "value": "73%",
+     "group": "g1",
+     "count": "58/75",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c1"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "In the ARFID group, current interview (KSADS-PL) diagnoses included anxiety, obsessive-compulsive and trauma-related disorders in 33 (44%), neurodevelopmental, disruptive and conduct disorders in 15 (20%), and depressive and bipolar-related disorders in 10 (13%). These were not compared statistically with controls.",
+   "quote": "Anxiety, obsessive-compulsive, and trauma-related disorders | 33 (44) | 0",
+   "block": 67,
+   "more_blocks": [
+    66,
+    68,
+    73
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy control participants (none had a psychiatric disorder by design); not compared statistically",
+   "result": [
+    {
+     "measure": "anxiety, obsessive-compulsive and trauma-related disorders",
+     "value": "44%",
+     "group": "g1",
+     "count": "33/75",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "neurodevelopmental, disruptive and conduct disorders",
+     "value": "20%",
+     "group": "g1",
+     "count": "15/75",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "depressive and bipolar-related disorders",
+     "value": "13%",
+     "group": "g1",
+     "count": "10/75",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "In the ARFID group, 29 (39%) took antidepressants or anxiolytics, 13 (17%) psychostimulants and 7 (9%) antipsychotics.",
+   "quote": "Antidepressants or anxiolytics | 29 (39) | 0 | NA | NA",
+   "block": 70,
+   "more_blocks": [
+    71,
+    72
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy control participants (none had a psychiatric disorder by design); not compared statistically",
+   "result": [
+    {
+     "measure": "antidepressants or anxiolytics",
+     "value": "39%",
+     "group": "g1",
+     "count": "29/75",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "psychostimulants",
+     "value": "17%",
+     "group": "g1",
+     "count": "13/75",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "antipsychotics",
+     "value": "9%",
+     "group": "g1",
+     "count": "7/75",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "In a region-of-interest analysis of responses to food versus nonfood images, the ARFID group showed greater anterior cingulate cortex (ACC) activation than healthy controls (mean difference 0.48, 95% CI 0.19-0.77; FWE-corrected P = .009; d = 0.71).",
+   "quote": "the ARFID group demonstrated greater activation of the ACC, relative to the HC group, in response to food (vs nonfood) images (mean difference, 0.48 [95% CI, 0.19-0.77]; FWE-corrected P = .009 at ROI level)",
+   "block": 74,
+   "more_blocks": [
+    82
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "mean difference in activation from healthy controls, ACC, region of interest",
+     "value": "0.48",
+     "group": "g1",
+     "ci": "95% CI 0.19-0.77",
+     "p": ".009",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, ACC, region of interest",
+     "value": "0.71",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c2"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Contrary to the authors' hypotheses, activation in the amygdala, hypothalamus and insula in response to food versus nonfood images did not differ between the ARFID and healthy control groups.",
+   "quote": "Contrary to hypotheses, activation in the remaining ROIs (amygdala, hypothalamus, insula) in response to food (vs nonfood) images did not differ between ARFID and HC groups.",
+   "block": 74,
+   "more_blocks": [
+    79,
+    80,
+    81
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "amygdala, hypothalamus and insula activation, region of interest",
+     "value": "no significant cluster",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c3"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "At the whole-brain level, the ARFID group had greater ACC activation than healthy controls (mean difference 0.48, 95% CI 0.29-0.69; FWE-corrected P < .001).",
+   "quote": "At the whole-brain level, there was hyperactivation in the ARFID group (vs HC) in the ACC (mean difference, 0.48 [95% CI, 0.29-0.69]; FWE-corrected P < .001)",
+   "block": 74,
+   "more_blocks": [
+    96
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "mean difference in activation from healthy controls, ACC, whole brain",
+     "value": "0.48",
+     "group": "g1",
+     "ci": "95% CI 0.29-0.69",
+     "p": "< .001",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, ACC, whole brain",
+     "value": "0.99",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c4"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "At the whole-brain level, the ARFID group had greater activation than healthy controls in the bilateral sensory association cortex (left mean difference 0.54, 95% CI 0.29-0.79, P = .005; right 0.52, 95% CI 0.28-0.76, P = .02).",
+   "quote": "bilateral sensory association cortex (left mean difference, 0.54 [95% CI, 0.29-0.79]; FWE-corrected P = .005; right mean difference, 0.52 [95% CI, 0.28-0.76]; FWE-corrected P = .02)",
+   "block": 74,
+   "more_blocks": [
+    97,
+    98
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "mean difference in activation from healthy controls, left sensory association cortex, whole brain",
+     "value": "0.54",
+     "group": "g1",
+     "ci": "95% CI 0.29-0.79",
+     "p": ".005",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, left sensory association cortex, whole brain",
+     "value": "0.82",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "mean difference in activation from healthy controls, right sensory association cortex, whole brain",
+     "value": "0.52",
+     "group": "g1",
+     "ci": "95% CI 0.28-0.76",
+     "p": ".02",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, right sensory association cortex, whole brain",
+     "value": "0.85",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c4"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "At the whole-brain level, the ARFID group had greater supplementary motor cortex activation than healthy controls (mean difference 0.81, 95% CI 0.47-1.15; FWE-corrected P = .04).",
+   "quote": "supplementary motor cortex (mean difference, 0.81 [95% CI, 0.47-1.15]; FWE-corrected P = .04",
+   "block": 74,
+   "more_blocks": [
+    99
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "mean difference in activation from healthy controls, supplementary motor cortex, whole brain",
+     "value": "0.81",
+     "group": "g1",
+     "ci": "95% CI 0.47-1.15",
+     "p": ".04",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, supplementary motor cortex, whole brain",
+     "value": "1.00",
+     "group": "g1",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c4"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "The ARFID-fear group showed greater left amygdala activation than healthy controls in the region-of-interest analysis (mean difference 0.49, 95% CI 0.16-0.82; FWE-corrected P = .04; d = 0.86).",
+   "quote": "the ARFID-fear group showed greater activation, compared with HC, in the left amygdala while viewing food (vs nonfood) images (mean difference, 0.49 [95% CI, 0.16-0.82]; FWE-corrected P = .04 at the ROI level)",
+   "block": 111,
+   "more_blocks": [
+    84
+   ],
+   "groups": [
+    "g3",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "mean difference in activation from healthy controls, left amygdala, region of interest",
+     "value": "0.49",
+     "group": "g3",
+     "ci": "95% CI 0.16-0.82",
+     "p": ".04",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, left amygdala, region of interest",
+     "value": "0.86",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c5"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Within the ARFID-fear group, severity of fear of aversive consequences was not significantly associated with amygdala activation.",
+   "quote": "within the ARFID-fear group, the PARDI fear of aversive consequences subscale was not significantly associated with amgydala activation",
+   "block": 111,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "PARDI fear score with amygdala activation",
+     "value": "not stated",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "not significant"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c6"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "At the whole-brain level, there were no significant differences in activation between the ARFID-fear group and healthy controls.",
+   "quote": "At the whole-brain level, there were no significant differences between the ARFID-fear group and HC group",
+   "block": 111,
+   "more_blocks": [
+    101
+   ],
+   "groups": [
+    "g3",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "whole-brain activation compared with healthy controls",
+     "value": "no significant clusters",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c6"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Contrary to the authors' hypothesis, the ARFID-lack of interest group did not show lower hypothalamus activation than healthy controls in the region-of-interest analysis.",
+   "quote": "Contrary to hypotheses, at the ROI level, the ARFID–lack of interest group did not show lower hypothalamus activation vs HC while viewing food (vs nonfood) images.",
+   "block": 112,
+   "more_blocks": [
+    86
+   ],
+   "groups": [
+    "g4",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "hypothalamus activation, region of interest",
+     "value": "no significant cluster",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c7"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Within the ARFID-lack of interest group, higher PARDI lack of interest scores were associated with lower right hypothalamus activation (r = -0.38, 95% CI -0.69 to -0.11; FWE-corrected P = .03).",
+   "quote": "within the ARFID–lack of interest group, higher scores on PARDI lack of interest were associated with lower right hypothalamus activation at the ROI level (t = 3.33; cluster size, 7; FWE-corrected P = .03; coordinates: x = 9; y = 2; z = −13) with a medium effect size (r = −0.38 [95% CI, −0.69 to −0.11])",
+   "block": 112,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "correlation of PARDI lack of interest with right hypothalamus activation",
+     "value": "r = -0.38",
+     "group": "g4",
+     "ci": "95% CI -0.69 to -0.11",
+     "p": ".03",
+     "p_note": "family-wise error corrected"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c8"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "At the whole-brain level, the ARFID-lack of interest group had greater ACC activation than healthy controls (mean difference 0.48, 95% CI 0.30 to 0.66; FWE-corrected P = .001).",
+   "quote": "relative to HC, the ARFID–lack of interest group exhibited greater activation in the ACC (mean difference, 0.48 [95% CI, 0.30 to 0.66]; FWE-corrected P = .001) and bilateral sensory association cortex",
+   "block": 112,
+   "more_blocks": [
+    103
+   ],
+   "groups": [
+    "g4",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "mean difference in activation from healthy controls, ACC, whole brain",
+     "value": "0.48",
+     "group": "g4",
+     "ci": "95% CI 0.30 to 0.66",
+     "p": ".001",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, ACC, whole brain",
+     "value": "1.21",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c7"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "At the whole-brain level, the ARFID-lack of interest group had greater activation than healthy controls in the bilateral sensory association cortex (left mean difference 0.56, 95% CI 0.30 to 0.82, P = .006; right 0.57, 95% CI 0.30 to 0.84, P = .04).",
+   "quote": "bilateral sensory association cortex (left mean difference, 0.56 [95% CI, 0.30 to 0.82]; FWE-corrected P = .006; right mean difference, 0.57 [95% CI, 0.30 to 0.84]; FWE-corrected P = .04)",
+   "block": 112,
+   "more_blocks": [
+    104,
+    105
+   ],
+   "groups": [
+    "g4",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "mean difference in activation from healthy controls, left sensory association cortex, whole brain",
+     "value": "0.56",
+     "group": "g4",
+     "ci": "95% CI 0.30 to 0.82",
+     "p": ".006",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, left sensory association cortex, whole brain",
+     "value": "0.92",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "mean difference in activation from healthy controls, right sensory association cortex, whole brain",
+     "value": "0.57",
+     "group": "g4",
+     "ci": "95% CI 0.30 to 0.84",
+     "p": ".04",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, right sensory association cortex, whole brain",
+     "value": "0.9",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c7"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "The ARFID-sensory sensitivity group showed greater ACC activation than healthy controls in the region-of-interest analysis (mean difference 0.48, 95% CI 0.22-0.74; FWE-corrected P = .005; d = 0.80).",
+   "quote": "the ARFID–sensory sensitivity group showed greater activation to food (vs nonfood) images in the ACC compared with HC participants (mean difference, 0.48 [95% CI, 0.22-0.74]; FWE-corrected P = .005)",
+   "block": 114,
+   "more_blocks": [
+    89
+   ],
+   "groups": [
+    "g5",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "mean difference in activation from healthy controls, ACC, region of interest",
+     "value": "0.48",
+     "group": "g5",
+     "ci": "95% CI 0.22-0.74",
+     "p": ".005",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, ACC, region of interest",
+     "value": "0.80",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c9"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "Contrary to the authors' hypothesis, insula activation did not differ between the ARFID-sensory sensitivity group and healthy controls.",
+   "quote": "However, contrary to hypotheses, groups did not differ in insula activation.",
+   "block": 114,
+   "more_blocks": [
+    88
+   ],
+   "groups": [
+    "g5",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "insula activation, region of interest",
+     "value": "no significant cluster",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c9"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "At the whole-brain level, the ARFID-sensory sensitivity group had greater ACC activation than healthy controls (mean difference 0.52, 95% CI 0.33-0.71; FWE-corrected P < .001).",
+   "quote": "the ARFID–sensory sensitivity group showed significantly greater activation in the ACC (mean difference, 0.52 [95% CI, 0.33-0.71]; FWE-corrected P < .001) and bilateral sensory association cortex",
+   "block": 114,
+   "more_blocks": [
+    107
+   ],
+   "groups": [
+    "g5",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "mean difference in activation from healthy controls, ACC, whole brain",
+     "value": "0.52",
+     "group": "g5",
+     "ci": "95% CI 0.33-0.71",
+     "p": "< .001",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, ACC, whole brain",
+     "value": "1.18",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c10"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "At the whole-brain level, the ARFID-sensory sensitivity group had greater activation than healthy controls in the bilateral sensory association cortex (left mean difference 0.60, 95% CI 0.33-0.87, P = .001; right 0.54, 95% CI 0.29-0.80, P = .03).",
+   "quote": "bilateral sensory association cortex (left mean difference, 0.60 [95% CI, 0.33-0.87]; FWE-corrected P = .001; right mean difference, 0.54 [95% CI, 0.29-0.80], FWE-corrected P = .03)",
+   "block": 114,
+   "more_blocks": [
+    108,
+    109
+   ],
+   "groups": [
+    "g5",
+    "g2"
+   ],
+   "comparison": "healthy control participants",
+   "result": [
+    {
+     "measure": "mean difference in activation from healthy controls, left sensory association cortex, whole brain",
+     "value": "0.60",
+     "group": "g5",
+     "ci": "95% CI 0.33-0.87",
+     "p": ".001",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, left sensory association cortex, whole brain",
+     "value": "0.92",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "mean difference in activation from healthy controls, right sensory association cortex, whole brain",
+     "value": "0.54",
+     "group": "g5",
+     "ci": "95% CI 0.29-0.80",
+     "p": ".03",
+     "p_note": "family-wise error corrected, one-sided test"
+    },
+    {
+     "measure": "effect size d, right sensory association cortex, whole brain",
+     "value": "0.87",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c10"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "In the regression model, severity of sensory sensitivity was not associated with activation in either the ACC or the insula in the ARFID-sensory sensitivity group.",
+   "quote": "In the regression model, severity of sensory sensitivity was not association with activation in either ACC or insula.",
+   "block": 114,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "PARDI sensory sensitivity score with ACC and insula activation",
+     "value": "not stated",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "no association"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c10"
+  },
+  {
+   "id": "c26",
+   "kind": "interpretation",
+   "statement": "The authors say the results indicate generalized hyperactivation of the ACC, sensory association cortex and supplementary motor cortex in response to food images in children, adolescents and young adults with ARFID, suggesting a novel neurobiological circuit associated with the disorder.",
+   "quote": "Results indicate generalized hyperactivation of ACC, sensory association cortex, and supplementary motor cortex in response to visual food stimuli in children, adolescents, and young adults with ARFID, suggesting a novel neurobiological circuit associated with this disorder.",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "healthy control participants",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c11"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "The authors say that hyperactivation in the ACC and sensory association cortex appeared to be driven by the lack of interest and sensory sensitivity phenotypes, which had high membership overlap in the sample.",
+   "quote": "Hyperactivation in regions associated with attention and cognitive interference (ACC) and multisensory perception and integration (sensory association cortex) appeared to be driven by ARFID–lack of interest and ARFID–sensory sensitivity phenotypes, groups that had high membership overlap in our sample",
+   "block": 116,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c12"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say their findings differ from a previous study of adolescent females with anorexia nervosa and atypical anorexia nervosa, which found greater activation of reward regions; they did not observe hyperactivation of reward regions in ARFID in the whole-brain analysis, which they say suggests a distinct neurobiological mechanism unassociated with shape and weight concerns.",
+   "quote": "we did not observe hyperactivation of reward regions in ARFID in our whole-brain analysis. Instead, ARFID was characterized by hyperactivation in regions associated with cognitive interference, fear conditioning, and multisensory processing, suggesting a distinct neurobiological mechanism for this eating disorder, unassociated with shape and weight concerns.",
+   "block": 116,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "previous study of adolescent females with AN and atypical AN (cited in the paper)",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c13"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors say the amygdala hyperactivation in the ARFID-fear group is consistent with amygdala hyperactivation reported in specific phobia and posttraumatic stress disorder.",
+   "quote": "participants with the ARFID-fear phenotype showed hyperactivation of the amygdala, a key region for aversive conditioning and processing of fearful stimuli, relative to HC participants. This finding is consistent with amygdala hyperactivation reported in individuals with specific phobia and posttraumatic stress disorder.",
+   "block": 117,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "healthy control participants",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c14"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors say that lower hypothalamus activation with greater lack of interest within the ARFID-lack of interest group is consistent with the clinical presentation of low hunger and early satiety, although the group as a whole did not differ from controls.",
+   "quote": "Hypoactivation of this key appetite region is consistent with the clinical presentation of ARFID–lack of interest, characterized by low hunger and early satiety.",
+   "block": 117,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c14"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors say the insula result ran contrary to their hypotheses about disgust processing in the ARFID-sensory sensitivity group, which instead showed hyperactivation in multisensory integration regions including the sensory association cortex.",
+   "quote": "contrary to hypotheses related to disgust processing in the ARFID–sensory sensitivity group, these individuals did not differ from HC on insula activation, but exhibited hyperactivation in multisensory integration regions, including the sensory association cortex",
+   "block": 117,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": "healthy control participants",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say activation varied by clinical phenotype, which they say provides insights into neural disruptions to target in future interventional studies.",
+   "quote": "Activation varied by clinical phenotype, which provides insights into neural disruptions to target in future interventional studies.",
+   "block": 119,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c15"
+  },
+  {
+   "id": "c33",
+   "kind": "limitation",
+   "statement": "The sample size was modest for certain phenotype comparisons, so some findings were significant at the ROI level but not at the whole-brain level.",
+   "quote": "our sample size was modest for certain phenotype comparisons, resulting in some findings being significant at the ROI level but not at whole-brain level.",
+   "block": 118,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c16"
+  },
+  {
+   "id": "c34",
+   "kind": "limitation",
+   "statement": "Phenotype overlap prevented the authors from ruling out whether neural activation was unique to pure versus combined phenotypes.",
+   "quote": "phenotype overlap prevented us from ruling out whether neural activation was unique to the pure vs combined phenotypes.",
+   "block": 118,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c17"
+  },
+  {
+   "id": "c35",
+   "kind": "limitation",
+   "statement": "The use of a passive viewing task required the authors to reason backward from observed differences in activation between ARFID and healthy controls.",
+   "quote": "the use of a passive viewing task required us to reason backward from observed differences in activation between ARFID and HC.",
+   "block": 118,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c21"
+  },
+  {
+   "id": "c36",
+   "kind": "limitation",
+   "statement": "Psychotropic medication use and a wide age range contributed to sample heterogeneity.",
+   "quote": "psychotropic medication use and a wide age range contributed to sample heterogeneity",
+   "block": 118,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c18"
+  },
+  {
+   "id": "c37",
+   "kind": "limitation",
+   "statement": "The sample was predominantly non-Hispanic White and may not generalize to other groups.",
+   "quote": "our sample was predominantly non-Hispanic White and may not generalize to other groups.",
+   "block": 118,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c20"
+  },
+  {
+   "id": "c38",
+   "kind": "cited",
+   "statement": "ARFID affects 0.3% to 15.5% of children and 0.3% to 4% of adults.",
+   "quote": "affects 0.3% to 15.5% of children and 0.3% to 4% of adults",
+   "block": 14,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c19",
+   "cites": "1. Sanchez-Cerezo J, Nagularaj L, Gledhill J, Nicholls D. Eur Eat Disord Rev 2023;31(2):226-246 (children); 2. Chua SN et al. Estimated prevalence of eating disorders in Singapore. Int J Eat Disord 2021;54(1):7-18; 3. Hay P et al. J Eat Disord 2017;5:21 (adults)"
+  },
+  {
+   "id": "c39",
+   "kind": "cited",
+   "statement": "ARFID follows a persistent course.",
+   "quote": "follows a persistent course",
+   "block": 14,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c32",
+   "cites": "5. Kambanis PE, Tabri N, McPherson I, et al. Prospective 2-year course and predictors of outcome in avoidant/restrictive food intake disorder. J Am Acad Child Adolesc Psychiatry. Published online May 6, 2024"
+  },
+  {
+   "id": "c40",
+   "kind": "cited",
+   "statement": "One small prior study compared brain responses to food cues across the weight spectrum in full and subthreshold ARFID, but did not compare ARFID with healthy controls.",
+   "quote": "One small prior study compared fMRI response to food cues across the weight spectrum in full and subthreshold ARFID but did not compare ARFID with health control (HC) participants.",
+   "block": 19,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "27. Kerem L et al. Neurobiology of avoidant/restrictive food intake disorder in youth with overweight/obesity versus healthy weight. J Clin Child Adolesc Psychol 2022;51(5):701-714"
+  }
+ ]
+}

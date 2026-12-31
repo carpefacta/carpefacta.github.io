@@ -1,0 +1,1520 @@
+{
+ "paper": {
+  "pmcid": "PMC8375627",
+  "pmid": "34423319",
+  "doi": "10.1016/j.jbct.2020.10.004",
+  "title": "Cognitive-behavioral therapy for adults with avoidant/restrictive food intake disorder",
+  "year": "2021",
+  "journal": "J Behav Cogn Ther",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "trial-other",
+  "subjects": "human",
+  "funding": "Hilda & Preston Davis Foundation, American Psychological Foundation, Global Foundation for Eating Disorders, and the National Institute of Mental Health (R01 MH108595, K24 MH120568); funders played no role in design, analysis or reporting.",
+  "conflicts": "JJT, KTE and KRB receive royalties from Cambridge University Press for the sale of their books on ARFID; all other authors declare no competing interest.",
+  "terms_used": "avoidant/restrictive food intake disorder (ARFID), a DSM-5 feeding and eating disorder; diagnosis made with the Pica, ARFID, and Rumination Disorder Interview (PARDI)",
+  "topics": [
+   "arfid"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "For the underweight subgroup (n = 4), the results text gives the BMI increase as p = .04, while Table 2 gives p = 0.03.",
+    "blocks": [
+     29,
+     106
+    ]
+   },
+   {
+    "note": "The results text reads \"93% (n = 14)\" scoring above the satisfaction cut-off, but Table 2 says satisfaction data exist only for the 14 completers, so n = 14 is all completers and not 93% of them.",
+    "blocks": [
+     28,
+     112
+    ]
+   },
+   {
+    "note": "The abstract says all patients endorsed high ratings of credibility and expected improvement; the results text says only that average ratings were high.",
+    "blocks": [
+     3,
+     28
+    ]
+   },
+   {
+    "note": "The methods give the credibility scale as 1 to 10; Table 2 gives it as 0 to 10.",
+    "blocks": [
+     17,
+     89
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Adults with ARFID who started CBT-AR (intent-to-treat sample)",
+   "n": "15",
+   "age": "mean 25.0 years (SD 10.1); range 18 to 55 years",
+   "sex": "10 female, 5 male",
+   "country": "USA (Massachusetts)",
+   "setting": "outpatient clinic and research program",
+   "how_identified": "met full ARFID criteria on the PARDI structured interview"
+  },
+  {
+   "id": "g2",
+   "label": "Underweight subgroup of adults who started CBT-AR",
+   "n": "4",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "USA",
+   "setting": "outpatient clinic and research program",
+   "how_identified": "underweight (BMI below 18.5) at pre-treatment"
+  },
+  {
+   "id": "g3",
+   "label": "Adults who completed CBT-AR",
+   "n": "14",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "USA",
+   "setting": "outpatient clinic and research program",
+   "how_identified": "completed treatment"
+  },
+  {
+   "id": "g4",
+   "label": "Adults who completed CBT-AR and were not underweight",
+   "n": "10",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "USA (Massachusetts)",
+   "setting": "outpatient clinic and research program",
+   "how_identified": "completed treatment; not underweight at pre-treatment"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Of 26 potential participants, eight were excluded, three declined and 15 started treatment.",
+   "quote": "Of 26 potential participants, eight (31%) were excluded, three (11%) declined participation, and 15 (58%) initiated treatment.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Of 18 adults offered CBT-AR, 15 chose to participate, and 14 of them completed treatment.",
+   "quote": "Of the 18 patients offered CBT-AR, 15 chose to participate. [...] Fourteen patients completed treatment.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c2 A:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "One patient dropped out after two sessions with flu-like and gastrointestinal symptoms, and one other patient developed flu-like symptoms but completed treatment; both tested negative for COVID-19. The authors classified both as adverse events of moderate severity, unrelated to the study protocol.",
+   "quote": "One patient dropped out after two sessions in the setting of flu-like and gastrointestinal symptoms. [...] Both patients sought evaluation for COVID-19 but tested negative. We classified these as adverse events that were unrelated to the study protocol and of moderate severity.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c3"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Underweight completers (n = 4) attended an average of 24.5 sessions (SD 10.72) and completers who were not underweight (n = 10) an average of 20.7 sessions (SD 3.6); sessions were delivered over an average of 29.3 weeks.",
+   "quote": "underweight patients (n = 4) completed an average of 24.5 (SD = 10.72) sessions, and patients who were not underweight (n = 10) completed an average of 20.7 (SD = 3.6) sessions. Sessions were delivered over an average of 29.3 weeks.",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Sessions completed, mean (SD)",
+     "value": "24.5 (10.72)",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Sessions completed, mean (SD)",
+     "value": "20.7 (3.6)",
+     "ci": null,
+     "p": null,
+     "group": "g4"
+    },
+    {
+     "measure": "Weeks of treatment, mean",
+     "value": "29.3",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c4 A:c5"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "After session 1, patients gave high average ratings of treatment credibility (mean 7.96 on a 0 to 10 scale, SD 1.31) and of expected improvement (mean expected change in ARFID symptoms 68.00%, SD 20.07).",
+   "quote": "Patients endorsed high average ratings of treatment credibility and expectations for improvement after session 1.",
+   "block": 28,
+   "more_blocks": [
+    89,
+    91
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Credibility, mean (SD)",
+     "value": "7.96 (1.31)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "after session 1"
+    },
+    {
+     "measure": "Expected percent change in ARFID symptoms, mean (SD)",
+     "value": "68.00 (20.07)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "after session 1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c5 A:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "At post-treatment, 93% of completers scored above the cut-off of 26 for high satisfaction on the Client Satisfaction Questionnaire; the mean score was 29.43 (SD 3.30) on a scale of 8 to 32.",
+   "quote": "At post-treatment, patients reported high ratings of treatment satisfaction, with 93% (n = 14) scoring above the cut-off of 26 on the CSQ (Table 2).",
+   "block": 28,
+   "more_blocks": [
+    93,
+    112
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "CSQ score above 26",
+     "value": "93%",
+     "ci": null,
+     "p": null,
+     "group": "g3",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "CSQ score, mean (SD)",
+     "value": "29.43 (3.30)",
+     "ci": null,
+     "p": null,
+     "group": "g3",
+     "time": "post-treatment"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c6 A:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Therapists rated 80% of patients (12 of 15) as much improved or very much improved on the Clinical Global Impression scale at post-treatment.",
+   "quote": "Therapists rated 80% of patients as “much improved” or “very much improved” on the CGI.",
+   "block": 29,
+   "more_blocks": [
+    94
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Rated much or very much improved on the CGI",
+     "value": "80%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "post-treatment",
+     "count": "12/15"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c7 A:c6"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "In an intent-to-treat analysis without a control group, overall ARFID severity on the PARDI (scale 0 to 6) decreased significantly from pre- to post-treatment, from a mean of 2.59 to 1.46 (95% CI for the change 0.75 to 1.56), a large effect size.",
+   "quote": "Overall Severity | 0–6 | 2.59 (0.88) | 1.46 (0.82) | 6.17 | <.001 | 0.75, 1.56 | 1.35",
+   "block": 98,
+   "more_blocks": [
+    29
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "PARDI overall severity, mean (SD)",
+     "value": "2.59 (0.88)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "pre-treatment"
+    },
+    {
+     "measure": "PARDI overall severity, mean (SD)",
+     "value": "1.46 (0.82)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "PARDI overall severity, pre to post change, paired t",
+     "value": "6.17",
+     "ci": "0.75, 1.56",
+     "p": "<.001",
+     "group": "g1",
+     "p_note": "CI is for the mean difference; no correction for multiple tests"
+    },
+    {
+     "measure": "PARDI overall severity, effect size (Cohen d)",
+     "value": "1.35",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c8 A:c7"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "In an intent-to-treat analysis without a control group, PARDI sensory sensitivity scores decreased significantly from pre- to post-treatment, from a mean of 1.47 to 0.7 (95% CI for the change 0.39 to 1.15), a large effect size.",
+   "quote": "Sensory Sensitivity | 0–6 | 1.47 (0.81) | 0.7 (0.58) | 4.39 | <.001 | 0.39, 1.15 | 1.06",
+   "block": 99,
+   "more_blocks": [
+    29
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "PARDI sensory sensitivity, mean (SD)",
+     "value": "1.47 (0.81)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "pre-treatment"
+    },
+    {
+     "measure": "PARDI sensory sensitivity, mean (SD)",
+     "value": "0.7 (0.58)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "PARDI sensory sensitivity, pre to post change, paired t",
+     "value": "4.39",
+     "ci": "0.39, 1.15",
+     "p": "<.001",
+     "group": "g1",
+     "p_note": "CI is for the mean difference; no correction for multiple tests"
+    },
+    {
+     "measure": "PARDI sensory sensitivity, effect size (Cohen d)",
+     "value": "1.06",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c9 A:c7"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "PARDI lack of interest scores decreased significantly from pre- to post-treatment, from a mean of 1.53 to 1.02 (95% CI for the change 0.07 to 0.94), a small effect size.",
+   "quote": "PARDI lack of interest decreased significantly (p = .03) with a small effect size",
+   "block": 29,
+   "more_blocks": [
+    100
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "PARDI lack of interest, mean (SD)",
+     "value": "1.53 (1.38)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "pre-treatment"
+    },
+    {
+     "measure": "PARDI lack of interest, mean (SD)",
+     "value": "1.02 (0.98)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "PARDI lack of interest, pre to post change, paired t",
+     "value": "2.48",
+     "ci": "0.07, 0.94",
+     "p": "0.03",
+     "group": "g1",
+     "p_note": "CI is for the mean difference; no correction for multiple tests"
+    },
+    {
+     "measure": "PARDI lack of interest, effect size (Cohen d)",
+     "value": "0.37",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c10 A:c8"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "PARDI fear of aversive consequences scores decreased from pre- to post-treatment only at trend level (mean 0.93 to 0.35, 95% CI for the change −0.02 to 1.18, p = .06), a small effect size.",
+   "quote": "PARDI fear of aversive consequences decreased at trend level with a small effect size (p = .06)",
+   "block": 29,
+   "more_blocks": [
+    101
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "PARDI fear of aversive consequences, mean (SD)",
+     "value": "0.93 (1.36)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "pre-treatment"
+    },
+    {
+     "measure": "PARDI fear of aversive consequences, mean (SD)",
+     "value": "0.35 (0.58)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "PARDI fear of aversive consequences, pre to post change, paired t",
+     "value": "2.06",
+     "ci": "−0.02, 1.18",
+     "p": "0.06",
+     "group": "g1",
+     "p_note": "CI is for the mean difference; no correction for multiple tests"
+    },
+    {
+     "measure": "PARDI fear of aversive consequences, effect size (Cohen d)",
+     "value": "0.46",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c10 A:c8"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Food neophobia (reluctance to try new foods, self-reported on the Food Neophobia Scale) decreased significantly from pre- to post-treatment, from a mean of 61.0 to 53.5 (95% CI for the change 4.09 to 10.98), reported as a large effect size.",
+   "quote": "Food Neophobia Scale | 10–70 | 61.0 (8.8) | 53.5 (10.3) | 4.69 | <.001 | 4.09, 10.98 | 1.95",
+   "block": 102,
+   "more_blocks": [
+    29
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "Food Neophobia Scale, mean (SD)",
+     "value": "61.0 (8.8)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "pre-treatment"
+    },
+    {
+     "measure": "Food Neophobia Scale, mean (SD)",
+     "value": "53.5 (10.3)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "Food Neophobia Scale, pre to post change, paired t",
+     "value": "4.69",
+     "ci": "4.09, 10.98",
+     "p": "<.001",
+     "group": "g1",
+     "p_note": "CI is for the mean difference; no correction for multiple tests"
+    },
+    {
+     "measure": "Food Neophobia Scale, effect size (Cohen d)",
+     "value": "1.95",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c11 A:c9"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "Patients incorporated a mean of 18.0 new foods (SD 13.2) from pre- to post-treatment, primarily from groups underrepresented in their diets, including fruits, vegetables and proteins.",
+   "quote": "Patients incorporated a mean of 18.0 (SD = 13.2) new foods from pre- to post-treatment, primarily from groups underrepresented in their diets including fruits, vegetables, and proteins.",
+   "block": 29,
+   "more_blocks": [
+    103
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "New foods incorporated, mean (SD)",
+     "value": "18.0 (13.2)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "pre- to post-treatment"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c12"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "The underweight subgroup (n = 4) gained an average of 11.38 pounds (SD 7.47), a trend-level increase in weight (95% CI −0.51 to 23.27, p = .06) with a large effect size.",
+   "quote": "The underweight subgroup (n = 4) gained an average of 11.38 (SD = 7.47) pounds, moving from an average BMI in the underweight range to an average BMI in the normal-weight range, representing a trend-level increase in weight (p = .06)",
+   "block": 29,
+   "more_blocks": [
+    105
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "Weight in pounds, mean (SD)",
+     "value": "107.45 (2.86)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "pre-treatment"
+    },
+    {
+     "measure": "Weight in pounds, mean (SD)",
+     "value": "118.83 (7.08)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "Weight in pounds, pre to post change, paired t",
+     "value": "3.05",
+     "ci": "−0.51, 23.27",
+     "p": "0.06",
+     "group": "g2",
+     "p_note": "CI is for the mean difference; no correction for multiple tests"
+    },
+    {
+     "measure": "Weight in pounds, effect size (Cohen d)",
+     "value": "2.09",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c13 A:c11"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "In the underweight subgroup (n = 4), mean BMI rose from 17.65 to 19.49 (95% CI for the change 0.23 to 3.45), reported as a significant increase with a large effect size (p = .04 in the text, 0.03 in Table 2). All four reached a BMI above 18.5.",
+   "quote": "a significant increase in BMI (p = .04), both with large effect sizes. All four patients who were underweight at pre-treatment achieved a BMI > 18.5 at post-treatment.",
+   "block": 29,
+   "more_blocks": [
+    106
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "BMI, mean (SD)",
+     "value": "17.65 (1.23)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "pre-treatment"
+    },
+    {
+     "measure": "BMI, mean (SD)",
+     "value": "19.49 (0.53)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "BMI, pre to post change, paired t",
+     "value": "3.65",
+     "ci": "0.23, 3.45",
+     "p": "0.03 (Table 2); .04 (text)",
+     "group": "g2",
+     "p_note": "CI is for the mean difference; no correction for multiple tests"
+    },
+    {
+     "measure": "BMI, effect size (Cohen d)",
+     "value": "1.95",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c14 A:c11"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "At post-treatment, 47% of patients (7 of 15) no longer met criteria for ARFID on the PARDI, a significant change from pre-treatment, when 100% met criteria (p = .01).",
+   "quote": "Using the PARDI diagnostic algorithm, 47% (n = 7) of patients no longer met criteria for ARFID at post-treatment, representing a significant change from pre-treatment when 100% met criteria (p = .01).",
+   "block": 29,
+   "more_blocks": [
+    107
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "Met ARFID criteria on the PARDI",
+     "value": "15 (100%)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "pre-treatment",
+     "count": "15/15"
+    },
+    {
+     "measure": "Met ARFID criteria on the PARDI",
+     "value": "8 (53%)",
+     "ci": null,
+     "p": "0.01",
+     "group": "g1",
+     "time": "post-treatment",
+     "count": "8/15"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c15 A:c12"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Self-reported clinical impairment (Clinical Impairment Assessment) decreased significantly from pre- to post-treatment, from a mean of 15.1 to 9.07 (95% CI for the change 1.15 to 10.98), a medium effect size.",
+   "quote": "Clinical impairment also decreased significantly (p = .02) with a medium effect size",
+   "block": 29,
+   "more_blocks": [
+    111
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "Clinical Impairment Assessment, mean (SD)",
+     "value": "15.1 (8.9)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "pre-treatment"
+    },
+    {
+     "measure": "Clinical Impairment Assessment, mean (SD)",
+     "value": "9.07 (6.5)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "Clinical Impairment Assessment, pre to post change, paired t",
+     "value": "2.65",
+     "ci": "1.15, 10.98",
+     "p": "0.02",
+     "group": "g1",
+     "p_note": "CI is for the mean difference; no correction for multiple tests"
+    },
+    {
+     "measure": "Clinical Impairment Assessment, effect size (Cohen d)",
+     "value": "0.77",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c16 A:c13"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Self-reported trait anxiety (STAI-Trait) did not change from pre- to post-treatment (mean T score 59.4 to 57.9, 95% CI for the change −9.64 to 12.71, p = .78).",
+   "quote": "anxiety (p = .78) and depression (p = .26) did not change",
+   "block": 29,
+   "more_blocks": [
+    109,
+    112
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "STAI-Trait T score, mean (SD)",
+     "value": "59.4 (14.3)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "pre-treatment"
+    },
+    {
+     "measure": "STAI-Trait T score, mean (SD)",
+     "value": "57.9 (12.7)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "STAI-Trait T score, pre to post change, paired t",
+     "value": "0.29",
+     "ci": "−9.64, 12.71",
+     "p": "0.78",
+     "group": "g1",
+     "p_note": "CI is for the mean difference; no correction for multiple tests"
+    },
+    {
+     "measure": "STAI-Trait T score, effect size (Cohen d)",
+     "value": "0.11",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c17 A:c13"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Self-reported depression (BDI-II) did not change from pre- to post-treatment (mean T score 51.5 to 47.6, 95% CI for the change −3.28 to 11.14, p = .26).",
+   "quote": "anxiety (p = .78) and depression (p = .26) did not change",
+   "block": 29,
+   "more_blocks": [
+    110,
+    112
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same patients before treatment (no control group)",
+   "result": [
+    {
+     "measure": "BDI-II T score, mean (SD)",
+     "value": "51.5 (8.2)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "pre-treatment"
+    },
+    {
+     "measure": "BDI-II T score, mean (SD)",
+     "value": "47.6 (8.4)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "post-treatment"
+    },
+    {
+     "measure": "BDI-II T score, pre to post change, paired t",
+     "value": "1.17",
+     "ci": "−3.28, 11.14",
+     "p": "0.26",
+     "group": "g1",
+     "p_note": "CI is for the mean difference; no correction for multiple tests"
+    },
+    {
+     "measure": "BDI-II T score, effect size (Cohen d)",
+     "value": "0.47",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c17 A:c13"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "Treatment fidelity ratings of two random sessions per patient were high (mean 6.96 on a 7-point scale) and competence ratings were high (mean 4.99 on a 5-point scale).",
+   "quote": "indicated high levels of fidelity (M = 6.96, SD = 0.21, on a 7-point scale) and competence (M = 4.99, SD = 0.11, on a 5-point scale)",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Fidelity rating (7-point scale), mean (SD)",
+     "value": "6.96 (0.21)",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Competence rating (5-point scale), mean (SD)",
+     "value": "4.99 (0.11)",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c18"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "Approximately half of the patients received some or all of their CBT-AR sessions by video, because the clinic moved to telehealth in March 2020 during the COVID-19 pandemic.",
+   "quote": "Approximately half of our sample received some or all CBT-AR sessions via video.",
+   "block": 32,
+   "more_blocks": [
+    12
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c26"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "The 15 patients had a mean age of 25.0 years (SD 10.1), 10 were female and 5 male, all 15 were Caucasian, and the mean duration of ARFID was 16.9 years (SD 12.3).",
+   "quote": "Duration of ARFID (years) | 16.9 (12.3)",
+   "block": 64,
+   "more_blocks": [
+    42,
+    44,
+    45,
+    47
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Age in years, mean (SD)",
+     "value": "25.0 (10.1)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Duration of ARFID in years, mean (SD)",
+     "value": "16.9 (12.3)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c19 A:c14"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "Nearly half of the 15 adults with ARFID (47%) reported earlier treatment attempts that had not worked.",
+   "quote": "our sample reported an average illness duration of 17 years and nearly half (47%) reported prior unsuccessful treatment attempts",
+   "block": 33,
+   "more_blocks": [
+    42,
+    40
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Prior unsuccessful treatment attempts",
+     "value": "47%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "Baseline ARFID presentations among the 15 patients: sensory sensitivity only 6, lack of interest only 1, fear of aversive consequences only 3, sensory sensitivity plus lack of interest 3, lack of interest plus fear 1, all three presentations 1.",
+   "quote": "Sensory Sensitivity only | 6 (40%)",
+   "block": 53,
+   "more_blocks": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    40
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c20 A:c14"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "On the PARDI, 14 of the 15 patients (93%) met the DSM-5 ARFID criterion of psychosocial impairment, 6 (40%) dependence on nutritional supplements, 4 (27%) low weight or weight loss, and 3 (20%) nutritional deficiency.",
+   "quote": "A4 Psychosocial impairment (one or more PARDI impairment items > = 4) | 14 (93%)",
+   "block": 63,
+   "more_blocks": [
+    40,
+    59,
+    60,
+    61,
+    62
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "A1 low weight, weight loss or growth failure",
+     "value": "4 (27%)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "A2 nutritional deficiency",
+     "value": "3 (20%)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "A3 dependence on nutritional supplements",
+     "value": "6 (40%)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "A4 psychosocial impairment",
+     "value": "14 (93%)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "At baseline, 6 of 15 patients had no comorbid psychiatric diagnosis; panic disorder and generalized anxiety disorder were each found in 6, obsessive-compulsive disorder in 3, social anxiety disorder in 2, and agoraphobia, ADHD, autism spectrum disorder and oppositional defiant disorder in 1 each.",
+   "quote": "No comorbid diagnoses | 6 (40%)",
+   "block": 74,
+   "more_blocks": [
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    40
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c21 A:c15"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "At baseline 4 of the 15 patients were underweight, 4 normal weight and 7 overweight (mean BMI 17.65, 22.10 and 31.51).",
+   "quote": "Underweight (n = 4) |",
+   "block": 76,
+   "more_blocks": [
+    77,
+    78,
+    79,
+    80,
+    81,
+    40
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "BMI, mean (SD), underweight",
+     "value": "17.65 (1.23)",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "BMI, mean (SD), normal weight",
+     "value": "22.10 (2.26)",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "BMI, mean (SD), overweight",
+     "value": "31.51 (3.53)",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c22"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "Seven patients (47%) continued to take a stable dose of psychotropic medication started at least 12 weeks before the trial.",
+   "quote": "a subset (n = 7, 47%) continued to take a stable dose of psychotropic medication that had been initiated at least 12 weeks prior to the trial.",
+   "block": 14,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c23"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors say their findings suggest that CBT-AR is a potentially efficacious treatment for adults with ARFID that requires more rigorous evaluation.",
+   "quote": "Taken together, findings suggest that CBT-AR is a potentially efficacious treatment for adults with ARFID that requires more rigorous evaluation.",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c24 A:c18"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors say that in this first study of 15 adults, CBT-AR showed preliminary evidence of feasibility, acceptability and proof-of-concept.",
+   "quote": "In our initial study of 15 patients, CBT-AR showed preliminary evidence of feasibility, acceptability, and proof-of-concept.",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors note the 47% post-treatment remission in adults was somewhat lower than the 70% in their earlier trial in children and adolescents, and say children and adolescents may respond more fully than adults or may have a better prognosis.",
+   "quote": "the post-treatment remission rate of 47% was somewhat lower than the 70% we reported for our previous trial of CBT-AR in children and adolescents",
+   "block": 31,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "earlier CBT-AR trial in children and adolescents ages 10 to 17",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c25 A:c19"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors propose that children and adolescents with ARFID may do better than adults because of shorter illness duration, shorter history of accommodations to the illness, lower psychiatric comorbidity, or greater family involvement in the youth version of CBT-AR.",
+   "quote": "Potential reasons for superior outcomes in children and adolescents with ARFID may include shorter illness duration, shorter history of illness-related accommodations, and lower level of psychiatric comorbidity. Furthermore, greater family involvement in the youth version of CBT-AR may increase treatment efficacy.",
+   "block": 31,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children and adolescents in the authors' earlier trial",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors say video delivery of CBT-AR had benefits such as immediate access to food in the home and more convenient sessions, which may have contributed to low dropout.",
+   "quote": "the immediate accessibility of food in the home (which facilitated the completion of in-session food preparation and exposures), and the increased convenience of attending sessions (which may have contributed to low dropout)",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c26 A:c17"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors say the COVID-19 pandemic itself had negative impacts on treatment, including higher patient stress, fewer chances for social eating, and difficulty getting specific foods.",
+   "quote": "The pandemic itself had several negative impacts on treatment including higher patient stress levels due to worry about the virus, reduced opportunities for social eating due to physical distancing, and the inability to procure specific foods due to supply chain disruptions.",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17"
+  },
+  {
+   "id": "c35",
+   "kind": "recommendation",
+   "statement": "The authors recommend randomized controlled trials to confirm these findings on CBT-AR in adults with ARFID.",
+   "quote": "Randomized controlled trials are needed to confirm these findings.",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c27"
+  },
+  {
+   "id": "c36",
+   "kind": "recommendation",
+   "statement": "The authors suggest that CBT-AR is a promising new treatment worthy of further evaluation for adults with ARFID.",
+   "quote": "suggest that CBT-AR is a promising new treatment worthy of further evaluation for adults with ARFID.",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c27"
+  },
+  {
+   "id": "c37",
+   "kind": "limitation",
+   "statement": "The authors state that the sample size was small, which made effect size estimates potentially unstable and p-values in need of cautious interpretation.",
+   "quote": "the sample size was small, rendering effect size estimates potentially unstable and requiring cautious interpretation of p-values.",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c28 A:c21"
+  },
+  {
+   "id": "c38",
+   "kind": "limitation",
+   "statement": "The authors did not correct for multiple statistical tests, given the preliminary nature of the study.",
+   "quote": "did not correct for family-wise error given the preliminary nature of the study",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21"
+  },
+  {
+   "id": "c39",
+   "kind": "limitation",
+   "statement": "The authors state that with no control group they cannot rule out rival explanations for the improvements, such as therapist attention or passage of time.",
+   "quote": "with no control group we cannot rule out alternative rival hypotheses for the observed improvements (e.g., therapist attention, passage of time).",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c29 A:c22"
+  },
+  {
+   "id": "c40",
+   "kind": "limitation",
+   "statement": "The authors state that recruiting people already in a neurobiology study, and paying them for assessments, may have contributed to the low dropout rate.",
+   "quote": "it is possible that recruiting participants from those who were already willing to take part in an intensive longitudinal neurobiology study, and then paying them for completing assessments, may have contributed to the low rate of treatment dropout.",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c30 A:c23"
+  },
+  {
+   "id": "c41",
+   "kind": "limitation",
+   "statement": "The authors state as a limitation that most of the sample was non-Hispanic white.",
+   "quote": "most of the sample was non-Hispanic white",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c31 A:c23"
+  },
+  {
+   "id": "c42",
+   "kind": "limitation",
+   "statement": "The authors state as a limitation that the KSADS, an interview originally designed for children and adolescents, was used with a subset of the young adults.",
+   "quote": "we used the KSADS (originally designed for use with children and adolescents) with a subset of young adults",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c31 A:c23"
+  },
+  {
+   "id": "c43",
+   "kind": "limitation",
+   "statement": "The authors state that they have limited ability to draw conclusions about family-supported CBT-AR for adults, because most patients received the individual version.",
+   "quote": "we have limited ability to draw conclusions about proof-of-concept for family-supported CBT-AR for adults given that most patients received the individual version",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c31 A:c23"
+  },
+  {
+   "id": "c44",
+   "kind": "cited",
+   "statement": "In a study of 3005 Australians aged 15 and older, the point prevalence of ARFID in 2014 was reported as 0.3%, compared with 0.4% for anorexia nervosa.",
+   "quote": "In a recent study of 3005 Australians ages 15 and older, the point prevalence of ARFID in 2014 was 0.3%, compared to 0.4% for anorexia nervosa (Hay et al., 2017).",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "Hay P, Mitchison D, Collado AEL, González-Chica DA, Stocks N, Touyz S (2017). Burden and health-related quality of life of eating disorders, including Avoidant/Restrictive Food Intake Disorder (ARFID), in the Australian population. Journal of Eating Disorders 5(1), 21.",
+   "from": "B:c32 A:c24"
+  },
+  {
+   "id": "c45",
+   "kind": "cited",
+   "statement": "In the authors' earlier study of CBT-AR in children and adolescents aged 10 to 17, 85% completed treatment, patients added an average of 16.7 novel foods, and 70% no longer met ARFID criteria at the end of treatment.",
+   "quote": "the majority of patients (85%) completed treatment, and completers reported high levels of treatment satisfaction. Furthermore, patients demonstrated significant decreases in ARFID severity from pre- to post-treatment, added an average of 16.7 novel foods to their diet, and—at the conclusion of treatment—70% no longer met criteria for ARFID (Thomas et al., 2020).",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Thomas JJ, Becker KR, Kuhnle MC, Jo JH, Harshman SG, Wons OB, Keshishian AC, Hauser K, Breithaupt L, Liebman RE, Misra M, Wilhelm S, Lawson EA, Eddy KT (2020). Cognitive-behavioral therapy for avoidant/restrictive food intake disorder: Feasibility, acceptability, and proof-of-concept for children and adolescents. International Journal of Eating Disorders, 53(10).",
+   "from": "B:c33 A:c25"
+  },
+  {
+   "id": "c46",
+   "kind": "cited",
+   "statement": "The few studies of ARFID in adults suggest that its symptoms are severe and impairing.",
+   "quote": "The few studies that have examined ARFID and associated psychopathology in adults suggest that its symptoms are severe and impairing",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Nakai Y, Nin K, Noma SI, Teramukai S, Wonderlich SA (2016). Characteristics of avoidant/restrictive food intake disorder in a cohort of adult patients. European Eating Disorders Review 24(6), 528-530; Zickgraf HF, Franklin ME, Rozin P (2016). Adult picky eaters with symptoms of avoidant/restrictive food intake disorder. Journal of Eating Disorders 4(1), 26.",
+   "from": "new"
+  },
+  {
+   "id": "c47",
+   "kind": "cited",
+   "statement": "A few recent case reports have highlighted the potential of cognitive-behavioral therapy for adults with ARFID.",
+   "quote": "A handful of recent case reports have highlighted the potential of cognitive-behavioral therapy (CBT) for adults",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Aloi M, Sinopoli F, Segura-Garcia C (2018), Psychiatria Danubina 30(3), 370-373; Görmez A, Kılıç A, Kırpınar İ (2018), Clinical Case Studies 17, 443-452; Steen E, Wade TD (2018), International Journal of Eating Disorders 51, 373-377.",
+   "from": "new"
+  }
+ ]
+}

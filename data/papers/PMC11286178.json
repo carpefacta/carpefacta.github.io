@@ -1,0 +1,353 @@
+{
+ "paper": {
+  "pmcid": "PMC11286178",
+  "pmid": "39074860",
+  "doi": "10.1503/cmaj.240393",
+  "title": "Pica in a patient with schizophrenia",
+  "year": 2024,
+  "journal": "CMAJ",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "case-report",
+  "subjects": "human",
+  "funding": "not stated",
+  "conflicts": "Competing interests: None declared.",
+  "terms_used": [
+   "pica",
+   "severe chronic schizophrenia",
+   "malnutrition",
+   "anemia of mixed cause (gastrointestinal blood loss and chronic disease)",
+   "criteria not stated"
+  ],
+  "topics": [
+   "pica",
+   "iron-deficiency",
+   "other"
+  ],
+  "conflicts_inside": [],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "One man with severe chronic schizophrenia, on no medications",
+   "n": "1",
+   "age": "42 years",
+   "sex": "male",
+   "country": "not stated",
+   "setting": "internal medicine ward",
+   "how_identified": "clinician diagnosis"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "case",
+   "statement": "A 42-year-old man with severe chronic schizophrenia, on no medications, presented with a 2-week history of vomiting and a 10-kg weight loss in the past 3 months.",
+   "quote": "A 42-year-old man with severe chronic schizophrenia who was on no medications presented to the internal medicine ward with a 2-week history of vomiting and 10-kg weight loss in the past 3 months.",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": true,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "case",
+   "statement": "This patient was known to ingest small objects, which had passed through the gastrointestinal tract without requiring intervention.",
+   "quote": "He was known to ingest small objects, which passed the gastrointestinal tract without requiring intervention.",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "case",
+   "statement": "On examination this patient appeared malnourished but had normal vital signs, and a mass with irregular borders was felt in his upper abdomen.",
+   "quote": "He appeared malnourished but his vital signs were normal. We felt a mass with irregular borders in his upper abdomen.",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "case",
+   "statement": "A computed tomography scan showed that this patient's stomach was filled with radiopaque material.",
+   "quote": "A computed tomography scan [...] showed that his stomach was filled with radiopaque material",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c5",
+   "kind": "case",
+   "statement": "Laboratory tests in this patient showed erythrocyte sedimentation rate 110 mm/h (normal < 15), hemoglobin 6 g/dL (normal 14–18), iron 18 μg/dL (normal 50–180) and serum albumin 2.5 g/dL (normal 3.4–5.4).",
+   "quote": "His erythrocyte sedimentation rate was 110 (normal value < 15) mm/h, hemoglobin 6 (normal range 14–18) g/dL, iron 18 (normal range 50–180) μg/dL, and serum albumin 2.5 (normal range 3.4–5.4) g/dL.",
+   "block": 4,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "normal ranges given in the paper",
+   "result": [
+    {
+     "measure": "erythrocyte sedimentation rate",
+     "value": "110 mm/h",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "hemoglobin",
+     "value": "6 g/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "iron",
+     "value": "18 μg/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "serum albumin",
+     "value": "2.5 g/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "case",
+   "statement": "The authors diagnosed pica, malnutrition, and anemia of mixed cause (gastrointestinal blood loss and chronic disease) in this patient.",
+   "quote": "We diagnosed pica, malnutrition, and anemia of mixed cause (gastrointestinal blood loss and chronic disease).",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "case",
+   "statement": "This patient was transfused with 2 units of packed red cells and had a laparotomy; numerous plastic, metal, and wood objects were removed through a gastrotomy.",
+   "quote": "We transfused 2 units of packed red cells and performed a laparotomy; through a gastrotomy we removed numerous plastic, metal, and wood objects",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "case",
+   "statement": "After surgery this patient's symptoms improved. Ferric carboxymaltose was infused and his hemoglobin normalized.",
+   "quote": "After surgery, the patient’s symptoms improved. We infused ferric carboxymaltose and his hemoglobin normalized.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "case",
+   "statement": "Despite management by psychiatrists, this patient continued to ingest objects, and two months after discharge he required endoscopic removal of some objects.",
+   "quote": "Despite management by psychiatrists, the patient continued to ingest objects. Two months after discharge, he required endoscopic removal of some objects.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c10",
+   "kind": "case",
+   "statement": "In this patient the number of objects, about 400, and the clinical presentation were decisive factors in choosing surgery.",
+   "quote": "For our patient, the number of objects — about 400 — and the clinical presentation were decisive factors in choosing surgery.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ingested objects",
+     "value": "about 400",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c6"
+  },
+  {
+   "id": "c11",
+   "kind": "interpretation",
+   "statement": "The authors state that many ingested objects pass through the digestive tract harmlessly, but some items can cause life-threatening consequences.",
+   "quote": "Although many objects pass through the digestive tract harmlessly, some items can cause life-threatening consequences.",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c8"
+  },
+  {
+   "id": "c12",
+   "kind": "interpretation",
+   "statement": "The authors state that ingestion of button batteries is a particular concern: they require urgent removal owing to the considerable morbidity and mortality resulting from the leakage of hydroxide ions.",
+   "quote": "A particular concern is the ingestion of button batteries, which require urgent removal owing to the considerable morbidity and mortality resulting from the leakage of hydroxide ions.",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c8"
+  },
+  {
+   "id": "c13",
+   "kind": "cited",
+   "statement": "Pica is characterized by the compulsive ingestion of non-nutritive items.",
+   "quote": "Pica is characterized by the compulsive ingestion of non-nutritive items.",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "1. Johnson BE. Chapter 148: Pica. In: Walker HK, Hall WD, Hurst JW, editors. Clinical Methods: The History, Physical, and Laboratory Examinations. 3rd Edition. Butterworths; Boston: 1990",
+   "from": "A:c7 B:c8"
+  },
+  {
+   "id": "c14",
+   "kind": "cited",
+   "statement": "Endoscopy is the method usually preferred for removing objects from the stomach.",
+   "quote": "Endoscopy is the method usually preferred for the removal of intragastric objects.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "2. Birk M, Bauerfeind P, Deprez PH. Removal of foreign bodies in the upper gastrointestinal tract in adults: European Society of Gastrointestinal Endoscopy (ESGE) clinical guideline. Endoscopy 2016;48:489-96",
+   "from": "A:c6 B:c7"
+  },
+  {
+   "id": "c15",
+   "kind": "cited",
+   "statement": "Surgery may be necessary to remove ingested objects, depending on the clinical presentation and the type, shape, size, and number of objects.",
+   "quote": "surgery may be necessary depending on the clinical presentation and the type, shape, size, and number of objects ingested.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "3. Fung BM, Sweetser S, Wong Kee Song LM. Foreign object ingestion and esophageal food impaction: an update and review on endoscopic management. World J Gastrointest Endosc 2019;11:174-92",
+   "from": "B:c7"
+  }
+ ]
+}

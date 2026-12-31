@@ -1,0 +1,1457 @@
+{
+ "paper": {
+  "pmcid": "PMC12232339",
+  "pmid": "40265508",
+  "doi": "10.1002/eat.24449",
+  "title": "Mirtazapine Is Associated With Shorter Hospital Stay in Pediatric Avoidant Restrictive Food Intake Disorder-A Retrospective Chart Review",
+  "year": 2025,
+  "journal": "Int J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "topics": [
+   "arfid"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The discussion says that, because only a minority had a comorbid major depressive or anxiety disorder, medication was prescribed to treat ARFID behaviors. Later it says starting an SSRI or antipsychotic in the hospital was due to comorbid major depressive disorder or anxiety and unrelated to the ARFID diagnosis.",
+    "blocks": [
+     44,
+     47
+    ]
+   },
+   {
+    "note": "The text says 29 of the 38 patients on mirtazapine, printed as 77%, started it in the hospital; 29 of 38 is 76%.",
+    "blocks": [
+     19
+    ]
+   },
+   {
+    "note": "The results give a race and ethnicity breakdown and then say sociodemographic variables were not recorded.",
+    "blocks": [
+     17
+    ]
+   }
+  ],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "not stated",
+  "conflicts": "The authors declare no conflicts of interest.",
+  "terms_used": "avoidant restrictive food intake disorder (ARFID), DSM-5 named in the introduction; diagnosis from clinical assessment by a psychologist, psychiatrist or both; primary subtypes: sensory sensitivity, lack of interest in eating, fear of aversive consequences of eating, mixed",
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "All children and adolescents with ARFID treated in the inpatient unit",
+   "n": "87",
+   "age": "under 20 years",
+   "sex": "58 (67%) female",
+   "country": "not stated",
+   "setting": "specialized eating disorder inpatient Medical Behavior Unit (medical stabilization), charts 2017 to 2022, stay of at least 10 days",
+   "how_identified": "records search; ARFID determined by clinical assessment by a psychologist, psychiatrist or both"
+  },
+  {
+   "id": "g2",
+   "label": "Inpatients with ARFID treated with mirtazapine, with or without other medication",
+   "n": "38",
+   "age": "mean 12.7 years (SD 1.0)",
+   "sex": "25 female, 13 male",
+   "country": "not stated",
+   "setting": "specialized eating disorder inpatient Medical Behavior Unit (medical stabilization), charts 2017 to 2022, stay of at least 10 days",
+   "how_identified": "records search; ARFID determined by clinical assessment by a psychologist, psychiatrist or both"
+  },
+  {
+   "id": "g3",
+   "label": "Inpatients with ARFID not treated with mirtazapine (other medication or none)",
+   "n": "49",
+   "age": "mean 13.1 years (SD 1.0)",
+   "sex": "33 female, 16 male",
+   "country": "not stated",
+   "setting": "specialized eating disorder inpatient Medical Behavior Unit (medical stabilization), charts 2017 to 2022, stay of at least 10 days",
+   "how_identified": "records search; ARFID determined by clinical assessment by a psychologist, psychiatrist or both"
+  },
+  {
+   "id": "g4",
+   "label": "Inpatients with ARFID treated with mirtazapine only",
+   "n": "32",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "specialized eating disorder inpatient Medical Behavior Unit (medical stabilization), charts 2017 to 2022, stay of at least 10 days",
+   "how_identified": "records search; ARFID determined by clinical assessment by a psychologist, psychiatrist or both"
+  },
+  {
+   "id": "g5",
+   "label": "Inpatients with ARFID on no medication",
+   "n": "22",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "specialized eating disorder inpatient Medical Behavior Unit (medical stabilization), charts 2017 to 2022, stay of at least 10 days",
+   "how_identified": "records search; ARFID determined by clinical assessment by a psychologist, psychiatrist or both"
+  },
+  {
+   "id": "g6",
+   "label": "Inpatients with ARFID treated with aripiprazole",
+   "n": "8",
+   "age": "mean 12.6 years (SD 1.5)",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "specialized eating disorder inpatient Medical Behavior Unit (medical stabilization), charts 2017 to 2022, stay of at least 10 days",
+   "how_identified": "records search; ARFID determined by clinical assessment by a psychologist, psychiatrist or both"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "The review covered 87 youth with ARFID, of whom 58 (67%) identified as female, thirty-six (41%) were non-Hispanic White and 41 (47%) Hispanic/Latinx.",
+   "quote": "The chart review selection process yielded 87 youth with ARFID (Figure S1). Of these, 58 (67%) identified as female gender.",
+   "block": 17,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Female",
+     "value": "67%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "58/87"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c14"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "By primary ARFID subtype, 51 (59%) patients had fear of aversive consequences, 25 (29%) lack of interest in food or eating and 7 (8%) sensory sensitivity; 4 (4%) had no predominant subtype (mixed).",
+   "quote": "51 (59%) patients were of the primarily fear of aversive consequences subtype, 25 (29%) of the lack of interest in food or eating subtype, 7 (8%) of the sensory sensitivity subtype, and for 4 (4%) no specific subtype was determined",
+   "block": 18,
+   "more_blocks": [
+    17
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Fear of aversive consequences subtype",
+     "value": "59%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "51/87"
+    },
+    {
+     "measure": "Lack of interest subtype",
+     "value": "29%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "25/87"
+    },
+    {
+     "measure": "Sensory sensitivity subtype",
+     "value": "8%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "7/87"
+    },
+    {
+     "measure": "Mixed subtype",
+     "value": "4%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "4/87"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c14"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Thirty-eight (44%) of the patients were treated with and discharged on mirtazapine, and 29 (77%) of those started it in the hospital.",
+   "quote": "38 (44%) were treated with and discharged on mirtazapine 29 [77%] of which were started on mirtazapine in the hospital)",
+   "block": 19,
+   "more_blocks": [
+    17
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Treated with mirtazapine",
+     "value": "44%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "38/87"
+    },
+    {
+     "measure": "Mirtazapine started in the hospital",
+     "value": "77%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "count": "29/38"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c14"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Of all patients, twenty-two (25%) were on no medication, 28 (32%) were treated with SSRIs, 17 (20%) with olanzapine or risperidone and 8 (9%) with aripiprazole. Some patients took more than one medication.",
+   "quote": "8 (9%) with aripiprazole (2 [25%] started in the hospital), 17 (20%) with other antipsychotics olanzapine or risperidone (2 [12%] started in the hospital), and 28 (32%) with the SSRIs escitalopram, fluoxetine, fluvoxamine, or sertraline",
+   "block": 19,
+   "more_blocks": [
+    17
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "No medication",
+     "value": "25%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "22/87"
+    },
+    {
+     "measure": "SSRI",
+     "value": "32%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "28/87"
+    },
+    {
+     "measure": "Olanzapine or risperidone",
+     "value": "20%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "17/87"
+    },
+    {
+     "measure": "Aripiprazole",
+     "value": "9%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "8/87"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Age was similar in patients treated with and without mirtazapine (12.7 ± 1.0 versus 13.1 ± 1.0 years, p = 0.829), as were the sex distribution (p = 0.879) and the ARFID subtype distribution (p = 0.729).",
+   "quote": "Age was similar between individuals treated with versus without mirtazapine (12.7 ± 1.0 years vs. 13.1 ± 1.0 years, F = 0.047, p = 0.829)",
+   "block": 37,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "patients treated with versus without mirtazapine",
+   "result": [
+    {
+     "measure": "Age, years, mean (± SD)",
+     "value": "12.7 (±1.0)",
+     "ci": null,
+     "p": "0.829",
+     "group": "g2",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Age, years, mean (± SD)",
+     "value": "13.1 (±1.0)",
+     "ci": null,
+     "p": "0.829",
+     "group": "g3",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Sex distribution, chi-square",
+     "value": "0.023",
+     "ci": null,
+     "p": "0.879"
+    },
+    {
+     "measure": "Subtype distribution, chi-square",
+     "value": "1.302",
+     "ci": null,
+     "p": "0.729"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c13"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Comorbid major depressive disorder (18% with mirtazapine, 14% without, p = 0.603) and anxiety disorder (16% with, 24% without, p = 0.320) were distributed similarly in the two groups.",
+   "quote": "Comorbid conditions observed were major depressive and anxiety (generalized and social) disorders, which were distributed similarly across medication groups.",
+   "block": 20,
+   "more_blocks": [
+    23,
+    34,
+    35
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "patients treated with versus without mirtazapine",
+   "result": [
+    {
+     "measure": "Major depressive disorder",
+     "value": "18%",
+     "ci": null,
+     "p": "0.603",
+     "group": "g2",
+     "count": "7/38"
+    },
+    {
+     "measure": "Major depressive disorder",
+     "value": "14%",
+     "ci": null,
+     "p": "0.603",
+     "group": "g3",
+     "count": "7/49"
+    },
+    {
+     "measure": "Anxiety disorder",
+     "value": "16%",
+     "ci": null,
+     "p": "0.320",
+     "group": "g2",
+     "count": "6/38"
+    },
+    {
+     "measure": "Anxiety disorder",
+     "value": "24%",
+     "ci": null,
+     "p": "0.320",
+     "group": "g3",
+     "count": "12/49"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c13"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "In a multivariate analysis of all patients that included other medications and comorbid depression and anxiety, mirtazapine treatment had a statistically significant overall result across the outcome measures (Wilks' lambda = 0.741, F = 3.322, p = 0.007, partial eta squared = 0.26).",
+   "quote": "Treatment with mirtazapine showed a statistically significant multivariate result (Wilks' λ = 0.741, F = 3.322, p = 0.007, partial η 2 = 0.26, power = 0.908).",
+   "block": 41,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "patients treated with versus without mirtazapine",
+   "result": [
+    {
+     "measure": "MANOVA, mirtazapine, Wilks' lambda",
+     "value": "0.741",
+     "ci": null,
+     "p": "0.007"
+    },
+    {
+     "measure": "MANOVA, mirtazapine, F",
+     "value": "3.322",
+     "ci": null,
+     "p": "0.007"
+    },
+    {
+     "measure": "MANOVA, mirtazapine, partial eta squared",
+     "value": "0.26",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c1"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Mirtazapine was associated with a shorter length of stay: an estimated mean of 18.5 days (SE 2.8) with mirtazapine versus 30.1 days (SE 2.4) without (F = 10.041, p = 0.002, partial eta squared = 0.14).",
+   "quote": "Length of stay (days) | 18.5 (±2.8 b ) | 30.1 (±2.4 b ) | 10.041 | 0.002 | 0.14",
+   "block": 29,
+   "more_blocks": [
+    21,
+    36,
+    42
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "patients treated with versus without mirtazapine",
+   "result": [
+    {
+     "measure": "Length of stay, days, estimated marginal mean",
+     "value": "18.5 (SE 2.8)",
+     "ci": null,
+     "p": "0.002",
+     "group": "g2",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Length of stay, days, estimated marginal mean",
+     "value": "30.1 (SE 2.4)",
+     "ci": null,
+     "p": "0.002",
+     "group": "g3",
+     "p_note": "mirtazapine versus no mirtazapine"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c2"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Mirtazapine was associated with fewer total nasogastric (NG) feeding tube days: an estimated mean of 9.1 days (SE 2.6) with mirtazapine versus 17.8 days (SE 2.3) without (F = 6.202, p = 0.015, partial eta squared = 0.09).",
+   "quote": "Total NG days | 9.1 (±2.6 b ) | 17.8 (±2.3 b ) | 6.202 | 0.015 | 0.09",
+   "block": 30,
+   "more_blocks": [
+    21,
+    36,
+    42
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "patients treated with versus without mirtazapine",
+   "result": [
+    {
+     "measure": "Total NG tube days, estimated marginal mean",
+     "value": "9.1 (SE 2.6)",
+     "ci": null,
+     "p": "0.015",
+     "group": "g2",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Total NG tube days, estimated marginal mean",
+     "value": "17.8 (SE 2.3)",
+     "ci": null,
+     "p": "0.015",
+     "group": "g3",
+     "p_note": "mirtazapine versus no mirtazapine"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c3"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "The share of hospital days with nasogastric (NG) tube feeding was similar with and without mirtazapine (0.5 in both groups, p = 0.761).",
+   "quote": "Percent NG days | 0.5 (±0.1 b ) | 0.5 (±0.1 b ) | 0.094 | 0.761 | 0.00",
+   "block": 31,
+   "more_blocks": [
+    36,
+    46
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "patients treated with versus without mirtazapine",
+   "result": [
+    {
+     "measure": "Percent NG days, estimated marginal mean, as printed",
+     "value": "0.5 (SE 0.1)",
+     "ci": null,
+     "p": "0.761",
+     "group": "g2",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Percent NG days, estimated marginal mean, as printed",
+     "value": "0.5 (SE 0.1)",
+     "ci": null,
+     "p": "0.761",
+     "group": "g3",
+     "p_note": "mirtazapine versus no mirtazapine"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c6"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Percent solid food intake at discharge was not significantly different with and without mirtazapine (79 versus 62, p = 0.080).",
+   "quote": "Percent solid food on discharge | 79 (±7 b ) | 62 (±6 b ) | 3.179 | 0.080 | 0.05",
+   "block": 32,
+   "more_blocks": [
+    36
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "patients treated with versus without mirtazapine",
+   "result": [
+    {
+     "measure": "Percent solid food on discharge, estimated marginal mean",
+     "value": "79 (SE 7)",
+     "ci": null,
+     "p": "0.080",
+     "group": "g2",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Percent solid food on discharge, estimated marginal mean",
+     "value": "62 (SE 6)",
+     "ci": null,
+     "p": "0.080",
+     "group": "g3",
+     "p_note": "mirtazapine versus no mirtazapine"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c6"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "In a post hoc analysis, the rate of weight gain was higher in the mirtazapine group (0.12 kg per day) than in patients not on mirtazapine (0.08 kg per day; F = 4.121, p = 0.046, partial eta squared = 0.05, power = 0.518).",
+   "quote": "A post hoc analysis on the rate of weight gain indicated significantly higher rate of weight gain in the mirtazapine treated group (0.12 kgday) versus patients not on mirtazapine (0.08 kgday, F = 4.121, p = 0.046, partial η 2 = 0.05, power = 0.518).",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "patients treated with versus without mirtazapine",
+   "result": [
+    {
+     "measure": "Rate of weight gain, kg per day (post hoc)",
+     "value": "0.12",
+     "ci": null,
+     "p": "0.046",
+     "group": "g2",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Rate of weight gain, kg per day (post hoc)",
+     "value": "0.08",
+     "ci": null,
+     "p": "0.046",
+     "group": "g3",
+     "p_note": "mirtazapine versus no mirtazapine"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c9 B:c4"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The change in BMI Z-score from admission to discharge did not differ between patients with and without mirtazapine (0.8 in both groups, p = 0.951). Admission and discharge BMI Z-scores were also not significantly different.",
+   "quote": "BMI Z-score difference | 0.8 (±0.2 b ) | 0.8 (±0.1 b ) | 0.004 | 0.951 | 0.00",
+   "block": 28,
+   "more_blocks": [
+    26,
+    27,
+    36,
+    45
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "patients treated with versus without mirtazapine",
+   "result": [
+    {
+     "measure": "BMI Z-score difference, estimated marginal mean",
+     "value": "0.8 (SE 0.2)",
+     "ci": null,
+     "p": "0.951",
+     "group": "g2",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "BMI Z-score difference, estimated marginal mean",
+     "value": "0.8 (SE 0.1)",
+     "ci": null,
+     "p": "0.951",
+     "group": "g3",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Admission BMI Z-score, estimated marginal mean",
+     "value": "-2.2 (SE 0.4)",
+     "ci": null,
+     "p": "0.527",
+     "group": "g2",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Admission BMI Z-score, estimated marginal mean",
+     "value": "-1.9 (SE 0.4)",
+     "ci": null,
+     "p": "0.527",
+     "group": "g3",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Discharge BMI Z-score, estimated marginal mean",
+     "value": "-1.4 (SE 0.3)",
+     "ci": null,
+     "p": "0.442",
+     "group": "g2",
+     "p_note": "mirtazapine versus no mirtazapine"
+    },
+    {
+     "measure": "Discharge BMI Z-score, estimated marginal mean",
+     "value": "-1.1 (SE 0.3)",
+     "ci": null,
+     "p": "0.442",
+     "group": "g3",
+     "p_note": "mirtazapine versus no mirtazapine"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c10 B:c5"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "A mixed-model comparison of age-adjusted BMI Z-score before and after treatment was not significant for mirtazapine (p = 0.303), SSRIs (p = 0.908), aripiprazole (p = 0.287), other antipsychotics (p = 0.380), major depression (p = 0.708) or anxiety disorder (p = 0.545).",
+   "quote": "The mixed model ANOVA comparing age-adjusted BMI Z-score before and after treatment was not significant by medication intervention",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Mirtazapine, F",
+     "value": "1.078",
+     "ci": null,
+     "p": "0.303"
+    },
+    {
+     "measure": "SSRI, F",
+     "value": "0.014",
+     "ci": null,
+     "p": "0.908"
+    },
+    {
+     "measure": "Aripiprazole, F",
+     "value": "1.555",
+     "ci": null,
+     "p": "0.287"
+    },
+    {
+     "measure": "Other antipsychotic, F",
+     "value": "0.783",
+     "ci": null,
+     "p": "0.380"
+    },
+    {
+     "measure": "Major depression, F",
+     "value": "0.142",
+     "ci": null,
+     "p": "0.708"
+    },
+    {
+     "measure": "Anxiety disorder, F",
+     "value": "0.371",
+     "ci": null,
+     "p": "0.545"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c11 B:c7",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "The mean mirtazapine dose was 11.25 ± 4.4 mg (range 3.75 to 15 mg). The dose was not associated with discharge BMI percentile or other outcome measures.",
+   "quote": "The mean dose administered for mirtazapine was 11.25 ± 4.4 mg, ranging from 3.75 mg to 15 mg. The dose was not associated with discharge BMI percentile or other outcome measures.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Mirtazapine dose, mean",
+     "value": "11.25 ± 4.4 mg",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c12 B:c12",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Patients treated with mirtazapine only (n = 32) were compared with patients on no medication, with depression and anxiety in the model. The overall drug effect was significant (Wilks' lambda = 0.501, p = 0.005), and post hoc analysis indicated a shorter stay (p = 0.027) and fewer total NG tube feeding days (p = 0.002) for mirtazapine.",
+   "quote": "Post hoc analysis indicated a lower length of stay (p = 0.027) and number of total NG tube feeding days (p = 0.002) for mirtazapine treatment.",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": "mirtazapine only versus no medication",
+   "result": [
+    {
+     "measure": "MANOVA, drug, Wilks' lambda",
+     "value": "0.501",
+     "ci": null,
+     "p": "0.005"
+    },
+    {
+     "measure": "MANOVA, drug, F",
+     "value": "1.598",
+     "ci": null,
+     "p": "0.005"
+    },
+    {
+     "measure": "MANOVA, drug, partial eta squared",
+     "value": "0.13",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Length of stay",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.027",
+     "p_note": "post hoc"
+    },
+    {
+     "measure": "Total NG tube feeding days",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.002",
+     "p_note": "post hoc"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c8"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Major depressive disorder in the no-medication group, versus the mirtazapine group, was associated with longer hospitalization (p < 0.001) and with more total (p < 0.001) and percent (p = 0.017) NG tube feeding days.",
+   "quote": "Major depressive disorder in the no-medication group versus the mirtazapine group was associated with longer hospitalization (p < 0.001) and total (p < 0.001) and percent (p = 0.017) NG tube feeding days.",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": "major depressive disorder in the no-medication group versus the mirtazapine-only group",
+   "result": [
+    {
+     "measure": "Length of hospitalization",
+     "value": "not stated",
+     "ci": null,
+     "p": "< 0.001"
+    },
+    {
+     "measure": "Total NG tube feeding days",
+     "value": "not stated",
+     "ci": null,
+     "p": "< 0.001"
+    },
+    {
+     "measure": "Percent NG tube feeding days",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.017"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c9"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "In the full-sample multivariate analysis, aripiprazole treatment also had a statistically significant overall result (Wilks' lambda = 0.702, F = 4.039, p = 0.002, partial eta squared = 0.30). Aripiprazole was associated with higher total and percentage of NG tube feeding days.",
+   "quote": "Treatment with aripiprazole also yielded a statistically significant multivariate result (Wilks' λ = 0.702, F = 4.039, p = 0.002, partial η 2 = 0.30, power = 0.958).",
+   "block": 41,
+   "more_blocks": [
+    42
+   ],
+   "groups": [
+    "g1",
+    "g6"
+   ],
+   "comparison": "patients treated with versus without aripiprazole",
+   "result": [
+    {
+     "measure": "MANOVA, aripiprazole, Wilks' lambda",
+     "value": "0.702",
+     "ci": null,
+     "p": "0.002"
+    },
+    {
+     "measure": "MANOVA, aripiprazole, partial eta squared",
+     "value": "0.30",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c10"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Length of stay was not different in patients treated with aripiprazole compared with the untreated group, and the aripiprazole group was less underweight than patients not on aripiprazole.",
+   "quote": "had more total NG days and % NG days, while the length of stay was not different compared to the untreated group. [...] While the aripiprazole-treated group had more NG days, this group was less underweight compared to the no-aripiprazole comparison individuals.",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g6"
+   ],
+   "comparison": "patients not treated with aripiprazole",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "SSRIs (p = 0.103), other antipsychotics (p = 0.749), comorbid major depressive disorder (p = 0.373) and comorbid anxiety disorder (p = 0.944) were not significantly associated with the outcome measures in the full-sample multivariate analysis.",
+   "quote": "were not significantly associated with the outcome measures in the multivariate analysis.",
+   "block": 41,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "MANOVA, SSRI, Wilks' lambda",
+     "value": "0.836",
+     "ci": null,
+     "p": "0.103"
+    },
+    {
+     "measure": "MANOVA, other antipsychotic, Wilks' lambda",
+     "value": "0.943",
+     "ci": null,
+     "p": "0.749"
+    },
+    {
+     "measure": "MANOVA, major depressive disorder, Wilks' lambda",
+     "value": "0.879",
+     "ci": null,
+     "p": "0.373"
+    },
+    {
+     "measure": "MANOVA, anxiety disorder, Wilks' lambda",
+     "value": "0.962",
+     "ci": null,
+     "p": "0.944"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c11"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors say their results suggest that mirtazapine treatment is associated with a shorter inpatient stay and fewer total NG tube feeding days, and that the data need replication in a randomized controlled trial.",
+   "quote": "The results of this retrospective chart review suggest that treatment with mirtazapine is associated with reduced length of inpatient stay and total NG tube feeding days throughout a patient's stay.",
+   "block": 43,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c15"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors say the study suggests that mirtazapine's mechanism of action targets pathophysiology relevant to ARFID and could be beneficial for treating the disorder.",
+   "quote": "the study suggests that mirtazapine's mechanism of action targets pathophysiology that is relevant to ARFID and could be beneficial for treating the disorder.",
+   "block": 43,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c15"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors expect that BMI Z-score change was similar in all groups because of a ceiling effect of weight gain in a highly structured program with NG feeding support. They say patients given mirtazapine reached their target weight faster.",
+   "quote": "We expect that this is due to a ceiling effect of weight gain in a highly structured program that includes NG feeding support. However, patients who were administered mirtazapine reached their target weight faster.",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c16"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors say the lower number of hospital days in the mirtazapine group suggests that the medication facilitated appetite increase and weight gain, and they expect that its metabolic effects played a role.",
+   "quote": "The lower number of hospital days for the mirtazapine group suggests that the medication facilitated appetite increase and weight gain over untreated individuals.",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c17"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The authors say a faster transition to eating by mouth might be related to the anxiolytic effects of mirtazapine. Patients anecdotally reported reduced anxiety and improved mood, but whether this contributed requires further study.",
+   "quote": "An overall faster transition to food intake by mouth might be related to the anxiolytic effects of mirtazapine.",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c17"
+  },
+  {
+   "id": "c26",
+   "kind": "interpretation",
+   "statement": "The authors say it is possible that mirtazapine reduced gastrointestinal discomfort and supported food intake by reducing anxiety, pain and the sensation of fullness.",
+   "quote": "possible that mirtazapine could have reduced gastrointestinal discomfort in our sample and supported food intake by reducing anxiety and pain and the sensation of fullness in response to eating",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "The authors found the aripiprazole result unexpected. They expect that higher oppositionality in those patients, together with a lack of metabolic and appetite-stimulating factors, contributed, and note that aripiprazole is associated with nausea and other gastrointestinal symptoms.",
+   "quote": "we expect that higher oppositionality, together with a lack of metabolic and appetite-stimulating factors, contributed to the result.",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g6"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c19"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say worse outcomes with depression in the unmedicated ARFID group could indicate that depression interferes with ARFID treatments and requires treatment, but that such a link needs further study.",
+   "quote": "The result could indicate that depression interferes with ARFID treatments and requires treatment, but such a link needs further study.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c18"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors conclude that the review supports the hypothesis that adolescents with ARFID who are prescribed mirtazapine during an inpatient stay show improved short-term outcomes.",
+   "quote": "this retrospective chart review supports the hypothesis that adolescent patients with ARFID who are prescribed mirtazapine during an inpatient stay show improved short-term outcomes.",
+   "block": 51,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "patients treated with versus without mirtazapine",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c30",
+   "kind": "recommendation",
+   "statement": "The authors suggest that clinicians should diagnose and treat comorbid depression in this population to facilitate recovery.",
+   "quote": "The results indicate that clinicians should diagnose and treat comorbid depression in this population to facilitate recovery.",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c18"
+  },
+  {
+   "id": "c31",
+   "kind": "recommendation",
+   "statement": "The authors recommend further controlled research to better understand the mechanism and potential benefits of mirtazapine for pediatric patients diagnosed with ARFID.",
+   "quote": "Further controlled research is needed to better understand the mechanism and potential benefits of mirtazapine as a valuable treatment option for pediatric patients diagnosed with ARFID.",
+   "block": 51,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c20"
+  },
+  {
+   "id": "c32",
+   "kind": "limitation",
+   "statement": "The authors state that retrospective chart reviews highlight associations, are not as rigorous as randomized controlled trials, and cannot allow conclusions about causation.",
+   "quote": "Retrospective chart reviews highlight associations but are not as rigorous as randomized controlled trials and thus cannot allow for conclusions to be drawn about causation.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c21"
+  },
+  {
+   "id": "c33",
+   "kind": "limitation",
+   "statement": "The authors say the lack of significant effects of SSRIs, other antipsychotics, comorbid depression and anxiety in the full sample may be due to the small sample sizes of the subgroups.",
+   "quote": "Neither the effects of SSRI or other antipsychotic medications nor comorbid major depression or anxiety disorder were significant in the full sample multivariate ANOVA, which may be due to the small sample sizes of subgroups.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c22"
+  },
+  {
+   "id": "c34",
+   "kind": "limitation",
+   "statement": "Starting mirtazapine depended on the decision of the patient and parent, and the chart review could not reliably determine reasons for accepting or declining it.",
+   "quote": "The decision to start mirtazapine was based on the patient and parent decision and their perception of whether this medication could be beneficial, while the retrospective chart review could not reliably determine reasons for accepting or declining the medication.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c23"
+  },
+  {
+   "id": "c35",
+   "kind": "limitation",
+   "statement": "Some patients took as-needed medication, and its effects could not be determined in this analysis.",
+   "quote": "Some patients took as-needed medication, and their effects could not be determined in this analysis.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c23"
+  },
+  {
+   "id": "c36",
+   "kind": "limitation",
+   "statement": "Charts noted, anecdotally, increased tiredness and at times more vivid dreams on mirtazapine, but the retrospective design did not allow a systematic analysis of side effects.",
+   "quote": "Patients' charts indicated anecdotally increased tiredness on mirtazapine or, at times, more vivid dreams on mirtazapine, but the retrospective study design did not allow for a systematic side effects analysis.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c24"
+  },
+  {
+   "id": "c37",
+   "kind": "limitation",
+   "statement": "The aripiprazole sample was too small to draw firm conclusions about mechanisms. The authors say it is possible that aripiprazole was prescribed to particularly severe patients who had failed other interventions.",
+   "quote": "the sample was too small to draw firm conclusions as to the underlying mechanisms. [...] it is further possible that the medication was prescribed to particularly severe patients who had failed other interventions.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g6"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c26"
+  },
+  {
+   "id": "c38",
+   "kind": "limitation",
+   "statement": "Because the patients were treated in an inpatient unit, the authors say the findings may not be generalizable to less severely ill patients with ARFID.",
+   "quote": "Given such patients' added complexity and comorbidities, these findings may not be generalizable to less severely ill patients with ARFID.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c25"
+  },
+  {
+   "id": "c39",
+   "kind": "limitation",
+   "statement": "The authors state that whether ADHD or autism spectrum disorder affects the effectiveness of mirtazapine cannot be determined from this study.",
+   "quote": "whether ADHD or autism spectrum disorder affects mirtazapine effectiveness cannot be determined from this study.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c27"
+  },
+  {
+   "id": "c40",
+   "kind": "limitation",
+   "statement": "The authors say it is possible that secondary medical factors played a role in patients' symptoms, although organic causes were ruled out before admission.",
+   "quote": "it is possible that secondary medical factors could have played a role in patients' symptom presentation.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c27"
+  },
+  {
+   "id": "c41",
+   "kind": "limitation",
+   "statement": "The authors note that ARFID subtypes have not been formally recognized and that the chart review did not allow a more structured assessment, such as the Nine Item ARFID Screen.",
+   "quote": "ARFID subtypes have not been formally recognized, and the retrospective chart review did not allow for a more structured assessment such as using the Nine Item ARFID Screen",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c24"
+  },
+  {
+   "id": "c42",
+   "kind": "limitation",
+   "statement": "The authors state that variables that were not measured could have contributed to the findings.",
+   "quote": "there could have been variables not measured that could have contributed to the observed findings.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c24"
+  },
+  {
+   "id": "c43",
+   "kind": "cited",
+   "statement": "Reported prevalence of ARFID varies widely, from 1.5% to 64%, within eating disorder populations.",
+   "quote": "Reported prevalence of ARFID varies widely from 1.5% to 64% within eating disorder populations",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Eddy et al. 2019; Zickgraf et al. 2019; Kambanis et al. 2020",
+   "from": "A:c32"
+  },
+  {
+   "id": "c44",
+   "kind": "cited",
+   "statement": "Studies in adults who are gastroenterology patients or seeking gastroenterological care have found ARFID symptoms in between 5% and 30% of patients.",
+   "quote": "ARFID symptoms are present in between 5% and 30% of patients",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Burton Murray et al. 2022; Murray et al. 2020",
+   "from": "new"
+  },
+  {
+   "id": "c45",
+   "kind": "cited",
+   "statement": "A retrospective study found ARFID symptoms in 23% of pediatric neuro-gastroenterology patients.",
+   "quote": "one retrospective study found that ARFID symptoms were present in 23% of pediatric neuro-gastroenterology patients",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Murray HB et al. 2022, Journal of Pediatric Gastroenterology and Nutrition 74:588-592",
+   "from": "A:c33"
+  },
+  {
+   "id": "c46",
+   "kind": "cited",
+   "statement": "A study reported ARFID symptoms in 42% of youth treated in a gastroenterology clinic for disorders of gut-brain interaction.",
+   "quote": "another recent study reported ARFID symptoms in 42% of youth who were treated in a gastroenterology clinic for disorders of gut-brain interaction",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Matherne et al. 2025, International Journal of Eating Disorders 58(5):977-985",
+   "from": "A:c33"
+  },
+  {
+   "id": "c47",
+   "kind": "cited",
+   "statement": "A few case reports have suggested that mirtazapine could be beneficial for ARFID treatment.",
+   "quote": "A few case reports have been published that suggested that mirtazapine could be beneficial for ARFID treatment",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Naguy et al. 2023, American Journal of Therapeutics 30:173-175; Naviaux 2019, Psychiatria Danubina 31:421-426",
+   "from": "B:c28"
+  },
+  {
+   "id": "c48",
+   "kind": "cited",
+   "statement": "A retrospective chart review of SSRIs with and without added hydroxyzine found comparable outcomes at the end of treatment for both approaches.",
+   "quote": "A retrospective chart review on serotonin reuptake inhibitors (SSRIs) with and without added hydroxyzine showed both approaches had comparable outcomes at the end of treatment",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Mahr et al. 2022, Journal of Child and Adolescent Psychopharmacology 32:117-121",
+   "from": "B:c29"
+  }
+ ]
+}

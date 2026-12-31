@@ -1,0 +1,864 @@
+{
+ "paper": {
+  "pmcid": "PMC5355430",
+  "pmid": "28367131",
+  "doi": "10.3389/fpsyg.2017.00376",
+  "title": "Infantile Anorexia and Co-parenting: A Pilot Study on Mother–Father–Child Triadic Interactions during Feeding and Play",
+  "year": "2017",
+  "journal": "Front Psychol",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "case-control",
+  "subjects": "human",
+  "funding": "Grants from the University of Cagliari, Department of Pedagogy, Psychology, Philosophy to LL (Principal investigator) for the research project: Parenting at risk and feeding disorders during infancy: models of clinical assessment and intervention.",
+  "conflicts": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. The reviewer GDF declared a shared affiliation with the author MA.",
+  "terms_used": "Infantile Anorexia (IA), as defined by the DC:0-3R (Diagnostic Classification of Mental Health and Developmental Disorders of Infancy and Early Childhood, Revised; Zero To Three, 2005); also feeding disorders, non-organic-based food refusal (cited)",
+  "topics": [
+   "older-feeding-diagnosis"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "In the feeding comparison, child's self-regulation is printed as Z = 2.45 (positive) while every other Z is negative, yet the text describes the same direction for all of them (IA families and children doing worse, with less competencies in self-regulation).",
+    "blocks": [
+     33
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Families of children diagnosed with infantile anorexia (IA-Group)",
+   "n": "5 families",
+   "age": "children mean 42.6 months (SD 2.97); mothers mean 35 years (SD 4); fathers mean 39 years (SD 4.5)",
+   "sex": "not stated",
+   "country": "Italy",
+   "setting": "Pediatric Hospital of Rome; extracted from a larger group of 51 families with a child with IA",
+   "how_identified": "clinical and diagnostic assessment excluding current organic causes; malnutrition by Waterlow criteria; diagnosis by two clinicians independently (k = 0.93) using DC:0-3R criteria"
+  },
+  {
+   "id": "g2",
+   "label": "Control families with normally developing children (CTRL Group)",
+   "n": "5 families (stated in the abstract, not in the Methods)",
+   "age": "not stated (matched for child's age)",
+   "sex": "not stated (matched for child's gender)",
+   "country": "Italy (from the larger project it was drawn from)",
+   "setting": "non-referred parents extracted from a larger research project",
+   "how_identified": "non-referred parents and normally developing children; no IA diagnosis"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "During the feeding task, families of children with infantile anorexia (IA) and control families differed significantly on global scores of three of the four parts of the Lausanne Trilogue Play: the first part (2 + 1), the third part (3-together) and the fourth part (parents' dialog). There were five families in each group.",
+   "quote": "significant differences emerged with respect to the first part (2 + 1) (Z = -2.312, p < 0.05), the third part (3-together) (Z = -2.694, p < 0.05), and the fourth part (Parents’ dialog) (Z = -2.635, p < 0.05)",
+   "block": 33,
+   "more_blocks": [
+    3
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "control families, Mann-Whitney U-test, feeding context",
+   "result": [
+    {
+     "measure": "Part 1 (2 + 1), Z",
+     "value": "-2.312",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Part 3 (3-together), Z",
+     "value": "-2.694",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Part 4 (parents' dialog), Z",
+     "value": "-2.635",
+     "ci": "not stated",
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "In the feeding context, families of children with IA and control families differed significantly on seven Family Alliance Assessment Scales variables: postures and gazes, co-construction, interactive mistakes and their resolution during activities, family warmth, validation of the child's emotional experience, child's involvement and child's self-regulation. The authors describe the IA families as seeming to have more difficulty, and the children with IA as less engaged and less able to self-regulate.",
+   "quote": "the differences between the two groups emerged in Postures and gazes (Z = -2.69, p < 0.05), Co-construction (Z = -2.65, p < 0.05), [...] Family warmth (Z = -2.69, p < 0.05), [...] Child’s involvement (Z = -2.71, p < 0.05) and Child’s self-regulation (Z = 2.45, p < 0.05)",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "control families, feeding context",
+   "result": [
+    {
+     "measure": "Z, Postures and gazes",
+     "value": "-2.69",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Co-construction",
+     "value": "-2.65",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Interactive mistakes and their resolution during activities",
+     "value": "-2.54",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Family warmth",
+     "value": "-2.69",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Validation of the child’s emotional experience",
+     "value": "-2.65",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Child’s involvement",
+     "value": "-2.71",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Child’s self-regulation",
+     "value": "2.45",
+     "ci": "not stated",
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "During play, families of children with IA and control families differed significantly on global scores of two of the four parts of the Lausanne Trilogue Play, the first (2 + 1) and the third (3-together). The play context showed fewer differences than the feeding context.",
+   "quote": "the Play context reported less differences than the Feeding one. More specifically, as far as it concerns the comparison of the four parts, the results showed statistically significant differences concerning the first (2 + 1) (Z = -3.53, p < 0.05) and the third part (3- together) (Z = -2.40, p < 0.05)",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "control families, Mann-Whitney U-test, play context",
+   "result": [
+    {
+     "measure": "Part 1 (2 + 1), Z",
+     "value": "-3.53",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Part 3 (3-together), Z",
+     "value": "-2.40",
+     "ci": "not stated",
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "During play, families of children with IA and control families differed significantly on three Family Alliance Assessment Scales variables: postures and gazes, family warmth, and validation of the child's emotional experience. The IA families seemed to have more difficulty on these.",
+   "quote": "differences were found concerning Postures and gazes (Z = -2.43, p < 0.05), Family warmth (Z = -2.51, p < 0.05) and Validation of the child’s emotional experience (Z = -2.79, p < 0.05)",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "control families, Mann-Whitney U-test, play context",
+   "result": [
+    {
+     "measure": "Postures and gazes, Z",
+     "value": "-2.43",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Family warmth, Z",
+     "value": "-2.51",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Validation of the child's emotional experience, Z",
+     "value": "-2.79",
+     "ci": "not stated",
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Within the IA-Group, scores were lower in the feeding situation than in play on seven variables: postures and gazes, implication of each partner in his role, co-construction, family warmth, validation of the child's emotional experience, support and child's involvement (Wilcoxon signed-rank test).",
+   "quote": "statistically significant differences regarding several LTP variables, as far as it concerns Postures and gazes (Z = -2.03, p < 0.05), [...] Child’s involvement (Z = -2.07, p < 0.05), with lower scores in the Feeding situation.",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "same IA families, play context",
+   "result": [
+    {
+     "measure": "Z, Postures and gazes",
+     "value": "-2.03",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Implication of each partner in his role",
+     "value": "-2.03",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Co-construction",
+     "value": "-2.03",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Family Warmth",
+     "value": "-2.04",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Validation of the child’s emotional experience",
+     "value": "-2.03",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Support",
+     "value": "-2.03",
+     "ci": "not stated",
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Z, Child’s involvement",
+     "value": "-2.07",
+     "ci": "not stated",
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Two judges blind to the IA diagnosis coded the videos; inter-rater reliability ranged from r = 0.81 to r = 0.97. Cronbach's alpha was 0.737 to 0.761 in the play context and 0.753 to 0.767 in the feeding context.",
+   "quote": "good inter-rater reliability, ranging from r = 0.81 to r = 0.97 [...] Play (0.737 < α < 0.761) and in the Feeding interactional contexts (0.753 < α < 0.767)",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "inter-rater reliability r",
+     "value": "0.81 to 0.97",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Cronbach's alpha, play",
+     "value": "0.737 to 0.761",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Cronbach's alpha, feeding",
+     "value": "0.753 to 0.767",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c6"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "The Lausanne Trilogue Play adapted to a meal appeared feasible and well tolerated by the families.",
+   "quote": "the adaptations of setting and assignments (i.e., the request to interact in a triadic way focusing on a meal rather than on toys or games) appeared feasible and well-tolerated by the families",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c7"
+  },
+  {
+   "id": "c8",
+   "kind": "case",
+   "statement": "In two of the IA families (families 1 and 4), one parent took the initiative to begin the task unilaterally without announcing or negotiating it with the partner; another family (family 2) showed general clumsiness and began only after prolonged hesitation.",
+   "quote": "In family 1 and family 4, for example, it was possible to observe that one parent took the initiative in a unilateral way, without announcing it and without negotiating it with the partner",
+   "block": 44,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c12"
+  },
+  {
+   "id": "c9",
+   "kind": "case",
+   "statement": "In the IA families, the move to the three-together part often happened when difficulties in the two-plus-one part became intensely pronounced, and the families rarely benefited from this kind of support.",
+   "quote": "the transition to this part often occurred when the difficulties in the configuration (2 + 1) became intensely pronounced [...] Unfortunately, it was rare for the subjects to benefit from this kind of “support.”",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c10",
+   "kind": "case",
+   "statement": "In the IA families, partners alternated between signals of readiness to interact and moments of clear unavailability and disengagement, such as the body oriented elsewhere or a lack of eye contact. Depending on the family this was more intense in the parents or in the children.",
+   "quote": "The partners repeatedly alternated bodily signals that showed “readiness to interact” and a focus on the task, and moments where they clearly displayed signs of unavailability and disengagement; the body could be oriented elsewhere and the interaction could lack of eye contact.",
+   "block": 47,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c11",
+   "kind": "case",
+   "statement": "In the IA families the emotional climate was rarely clearly positive or pleasant. In two of the families, affects could be shared only between two members while the third often appeared emotionally incoherent.",
+   "quote": "Rarely the emotional climate of the LTP appeared clearly positive or pleasant; at times the atmosphere seemed tense. In family 4 and 5, for example, it was possible to observe that affects could be shared only by dyadic sub-systems, while the third partner often appeared emotionally incoherent",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c12",
+   "kind": "case",
+   "statement": "In two of the IA families, the parents showed clear difficulties in following their children's initiatives and in respecting adequate timing, and the child's distress increased. When intensely distressed, the children markedly refused the adults' initiatives.",
+   "quote": "in family 3 and 4 the parents showed clear difficulties in following their children’s initiatives and in respecting adequate timing during the activities, resulting in an increase in the child’s distress. When intensely distressed, the children markedly refused the adults’ initiatives",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c13",
+   "kind": "case",
+   "statement": "Some children with IA preferred to be fed by their parents rather than eating alone, despite their age.",
+   "quote": "despite their age, in fact, some children preferred to be fed by their parents, rather than eating alone",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c14",
+   "kind": "interpretation",
+   "statement": "The authors say that good internal consistency in the feeding context appears to support the suitability of applying the Lausanne Trilogue Play to contexts other than play.",
+   "quote": "the presence of such good indexes of internal consistency in all the variables considered appears to support the suitability of the application of the procedure to contexts which are different from the original one represented by the play situation",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c15",
+   "kind": "interpretation",
+   "statement": "The authors interpret their pilot results as showing lower quality triadic parents-child interactions in families of children diagnosed with IA than in matched families with normally developing children.",
+   "quote": "the results of our pilot study pointed out the lower quality of triadic parents–child interactions in families of children diagnosed with IA, when compared to matched families with normally developing children.",
+   "block": 51,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "matched control families",
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c8"
+  },
+  {
+   "id": "c16",
+   "kind": "interpretation",
+   "statement": "The authors say that the higher number of significant differences in the feeding context suggests specific interactive difficulties in families with children diagnosed with IA.",
+   "quote": "the Feeding context showed a higher number of significant differences, suggesting the presence of specific interactive difficulties in families with children diagnosed with IA.",
+   "block": 43,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "play context",
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c8"
+  },
+  {
+   "id": "c17",
+   "kind": "interpretation",
+   "statement": "The authors state that their three hypotheses were confirmed: lower quality triadic interactions in the IA group than in controls during feeding and during play, and lower scores in feeding than in play within the IA group.",
+   "quote": "These hypotheses were both confirmed, with significant differences on the LTP global scores of the parts and on the single FAAS variables in both situations. [...] As expected, the results confirmed this hypothesis, with significant differences on several FAAS variables.",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "control families; play context",
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c9"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The authors say the IA group seemed to show specific difficulties in creating, through gaze and body posture, a triangular space for family interaction, and in sharing and validating emotional states.",
+   "quote": "the IA-Group seemed to show specific difficulties in the bodily creation of a triangular space able to allow familial interactions (through the adoption of adequate gazes and body postures) and in the sharing and validation of emotional states",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c19",
+   "kind": "interpretation",
+   "statement": "The authors say that parents' failures to coordinate the play or the meal seemed at times to depend on contrasting individual approaches, for example one parent very stimulating and at times intrusive and the other very passive.",
+   "quote": "At times, this seemed to depend on the contrast and the incoherence between the different individual approaches that the parents adopted when interacting with the child (for example with one partner being very stimulating, at times rather intrusive, and the other one being very passive, and under-stimulating).",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors say children with IA showed poor social competence for age, little autonomy and difficulties in self-regulation and in engaging with both parents, and that this shows the possible impact of lower quality triadic interactions on these children's emotional and social development.",
+   "quote": "children with IA showed poor social competence for age, little autonomy and difficulties in self-regulation, and in the possibility to be engaged in the interaction with both parents in a developmentally adequate way",
+   "block": 50,
+   "more_blocks": [
+    3
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c10"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors suggest that dysfunctional family interactions are a critical issue for IA that affects dyadic, co-parental and family subsystems.",
+   "quote": "suggest that dysfunctional family interactions are a critical issue for IA that affects dyadic, co-parental and family subsystems",
+   "block": 51,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c11"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors suggest a model in which difficulties in feeding, and in adult-child interactions more generally, might influence and be influenced by the functioning of the broader mother-father-child triadic system.",
+   "quote": "we suggest a model where difficulties in feeding, and more generally in adult–child interactions, might influence and be influenced in a specific way by the functioning of the broader triadic mother–father–child system",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c11"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors say their results seem to suggest that not only mother-child but also mother-father-child interactions are at risk in families of children with IA.",
+   "quote": "our results seem to suggest that it is not only the mother–child but also the mother–father–child interactions, and the triadic configuration mother–father–child taken together as a system, which are at risk in these families",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c24",
+   "kind": "recommendation",
+   "statement": "The authors suggest that fathers, although they do not usually bear the primary feeding responsibility, should be given more consideration in the diagnostic and intervention process of infantile feeding disorders.",
+   "quote": "although fathers do not usually bear the primary feeding responsibility, they should be given more consideration in the diagnostic and intervention process of infantile feeding disorders.",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c13"
+  },
+  {
+   "id": "c25",
+   "kind": "recommendation",
+   "statement": "The authors suggest replicating the research design in wider samples to test the psychometric properties of the Lausanne Trilogue Play adapted to feeding.",
+   "quote": "it would be desirable, in the future, to replicate this research design in wider samples, in order to be able to test with more statistical strength the psychometric properties of the LTP procedure adapted to the feeding context.",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c14"
+  },
+  {
+   "id": "c26",
+   "kind": "recommendation",
+   "statement": "The authors suggest the importance of an articulated diagnostic assessment of families in IA in order to target effective treatment approaches.",
+   "quote": "stressing the importance of an articulated diagnostic assessment in order to target effective treatment approaches",
+   "block": 51,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c27",
+   "kind": "recommendation",
+   "statement": "The authors suggest that raising professional awareness of the role of fathers may lead to interventions that focus on the co-parental and family subsystems as well as the mother-child relationship.",
+   "quote": "Raising professional awareness to the role of fathers [...] may lead to the construction of specific interventions that focus not only on the mother–child relationship but also on the co-parental and family subsystems",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c28",
+   "kind": "limitation",
+   "statement": "The authors state that the small number of participants (five IA families and five control families) prevents them from generalizing the results.",
+   "quote": "The first limit regards the sample; the small amount of participants prevent us to generalize the obtained results.",
+   "block": 52,
+   "more_blocks": [
+    3
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c15"
+  },
+  {
+   "id": "c29",
+   "kind": "limitation",
+   "statement": "The authors state that this was the first study to apply the Lausanne Trilogue Play to the feeding context, a methodological limit.",
+   "quote": "A second limit concerns an issue which is more of methodological concern, i.e., the fact that this was the first study to specifically apply the LTP procedure to the feeding context.",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c16"
+  },
+  {
+   "id": "c30",
+   "kind": "cited",
+   "statement": "Early feeding disturbances are reported to be quite frequent in the infantile population, affecting around 25-35% of children.",
+   "quote": "early feeding disturbances are quite frequent in the infantile population, affecting around 25–35% of children (Lyons-Ruth et al., 1996; Benoit, 2000; Chatoor, 2009)",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c18",
+   "cites": "Lyons-Ruth K, Zeanah CH, Benoit D (1996), Disorders and risk for disorder during infancy and toddlerhood; Benoit D (2000), Feeding disorders, failure to thrive, and obesity; Chatoor I (2009), Diagnosis and Treatment of Feeding Disorders in Infants, Toddlers, and Young Children"
+  },
+  {
+   "id": "c31",
+   "kind": "cited",
+   "statement": "It is estimated that only 16-30% of early malnutrition and failure to thrive have their origin in an organic disease that might explain growth problems.",
+   "quote": "only 16–30% have their origin in an organic disease that might explain growth problems (Benoit, 2000)",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c19",
+   "cites": "Benoit D (2000), Feeding disorders, failure to thrive, and obesity, in Handbook of Infant Mental Health"
+  },
+  {
+   "id": "c32",
+   "kind": "cited",
+   "statement": "Families with a child diagnosed with a non-organic-based food refusal were reported to have less than optimal quality of maternal and paternal dyadic interactions during feeding and play, higher maternal and lower paternal involvement in child care, compared with controls.",
+   "quote": "less than optimal quality of maternal and paternal dyadic interactions during feeding and play, higher maternal involvement and lower paternal involvement in child care, compared with controls, have been found in families with a child diagnosed with a non-organic-based food refusal (Atzaba-Poria et al., 2010)",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c18",
+   "cites": "Atzaba-Poria N, Meiri G, Millikovsky M, Barkai A, Dunaevsky-Idan M, Yerushalmi B (2010), Father-child and mother-child interactions in families with a child feeding disorder: the role of paternal involvement. Infant Ment Health J 31:682-698"
+  },
+  {
+   "id": "c33",
+   "kind": "cited",
+   "statement": "Earlier work reported that mother-child conflict during feeding correlated strongly with the child's weight, with higher conflict associated with lower weight.",
+   "quote": "Studies also showed that the mother–child conflict during feeding correlated strongly with the child’s weight, indicating that a higher conflict between mother and child was associated with lower child’s weight (Chatoor et al., 2000).",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c17",
+   "cites": "Chatoor I, Ganiban J, Hirsh R, Borman-Spurrell E, Mrazek DA (2000). Maternal characteristics and toddler temperament in infantile anorexia. J Am Acad Child Adolesc Psychiatry 39 959-967"
+  },
+  {
+   "id": "c34",
+   "kind": "cited",
+   "statement": "Toddlers with infantile anorexia have been found to have a higher level of physiological arousal and more difficulty down-regulating it.",
+   "quote": "Toddlers with IA have been found to have a higher level of physiological arousal and more difficulty down-regulating their arousal (Chatoor et al., 2004).",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Chatoor I, Ganiban J, Surles J, Doussard-Roosevelt J (2004). Physiological regulation and infantile anorexia: a pilot study. J Am Acad Child Adolesc Psychiatry 43 1019-1025"
+  },
+  {
+   "id": "c35",
+   "kind": "cited",
+   "statement": "Mothers' insecure attachment to their own parents, drive for thinness and bulimia, anxiety, and depression were reported to correlate significantly with mother-child conflict during feeding.",
+   "quote": "mothers’ insecure attachment to their own parents and mothers’ drive for thinness and bulimia, anxiety, and depression also correlated significantly with mother–child conflict during feeding",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Stein et al. 1999; Chatoor I, Ganiban J, Hirsh R, Borman-Spurrell E, Mrazek DA (2000). Maternal characteristics and toddler temperament in infantile anorexia. J Am Acad Child Adolesc Psychiatry 39 959-967; Ammaniti et al. 2004b, 2010; Cooper et al. 2004; Lucarelli and Speranza 2014"
+  },
+  {
+   "id": "c36",
+   "kind": "cited",
+   "statement": "The quality of maternal models of attachment was reported to be a significant predictor of the severity of malnutrition in children diagnosed with IA.",
+   "quote": "the quality of maternal models of attachment is a significant predictor of the severity of malnutrition in the children diagnosed with IA (Lucarelli and Speranza, 2014)",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Lucarelli L, Speranza AM (2014). The relationship between maternal attachment/psychopathology and the severity of Infantile Anorexia. Infant Mental Health Journal Vol. 35, 106-107"
+  }
+ ]
+}

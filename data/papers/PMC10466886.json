@@ -1,0 +1,66 @@
+{
+ "paper": {
+  "pmcid": "PMC10466886",
+  "pmid": "37644590",
+  "doi": "10.1186/s40337-023-00873-1",
+  "title": "Correction: The prevalence and burden of avoidant/restrictive food intake disorder (ARFID) in a general adolescent population",
+  "year": "2023",
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "correction",
+  "related": [
+   "Corrects: Van Buuren L, Fleming CAK, Hay P, J Eat Disord 11, 104 (2023), 10.1186/s40337-023-00831-x (PMC10311698)"
+  ],
+  "study_type": "correction",
+  "subjects": "none",
+  "funding": "not stated",
+  "conflicts": "not stated",
+  "terms_used": "criteria not stated (ARFID is named only in the title of the corrected article)",
+  "topics": [
+   "arfid"
+  ],
+  "conflicts_inside": [],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "The authors of the original article reported that the review process had been mistakenly included in it.",
+   "quote": "Following publication of the original article [1], the authors reported that the review process was mistakenly included in the article.",
+   "block": 4,
+   "more_blocks": [
+    3
+   ],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The review process was removed and the original article was updated.",
+   "quote": "The review process has been removed and the original article [1] has been updated.",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c1"
+  }
+ ]
+}

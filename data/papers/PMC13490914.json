@@ -1,0 +1,2662 @@
+{
+ "paper": {
+  "pmcid": "PMC13490914",
+  "pmid": "42625913",
+  "doi": "10.1155/anem/5589148",
+  "title": "Pica in Sickle Cell Disease: A Systematic Review and Meta-Analysis",
+  "year": "2026",
+  "journal": "Anemia",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "meta-analysis",
+  "subjects": "human",
+  "funding": "This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.",
+  "conflicts": "One author's institution has received research and travel grants and speaker fees from several funders and pharmaceutical companies, and fees for that author's steering board membership for Roche, Bayer and Novartis; the other authors declare no conflicts of interest.",
+  "terms_used": "pica (persistent ingestion of non-nutritive, non-food substances for at least 1 month at a developmentally inappropriate age; DSM-5 cited); criteria not stated for the included studies, none of which used a validated tool; sickle cell disease (SCD)",
+  "topics": [
+   "pica",
+   "sickle-cell",
+   "iron-deficiency"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract does not list Scopus among the databases searched; the Methods do.",
+    "blocks": [
+     3,
+     9
+    ]
+   },
+   {
+    "note": "The abstract says individuals 2 years or older (≥ 2 years); the Methods say older than 2 years (> 2 years).",
+    "blocks": [
+     3,
+     11
+    ]
+   },
+   {
+    "note": "The abstract defines pica as lasting ≥ 1 month; the Introduction says > 1 month.",
+    "blocks": [
+     3,
+     4
+    ]
+   },
+   {
+    "note": "The Discussion says the pooled prevalence of 34% is 11 times higher than in the general population; the Introduction gives the general-population figure as around 2%, which would make it about 17 times.",
+    "blocks": [
+     5,
+     95
+    ]
+   },
+   {
+    "note": "The conclusion describes the 34% prevalence as \"among children with SCD\"; the Results give it for individuals with SCD, including two studies of adults.",
+    "blocks": [
+     17,
+     33,
+     103
+    ]
+   },
+   {
+    "note": "The Results say all four studies that investigated age found an association with younger age; the next paragraph says one of them (Ahmed) did not directly compare the ages of children with and without pica.",
+    "blocks": [
+     62,
+     63
+    ]
+   },
+   {
+    "note": "The abstract names lower haemoglobin as a potential correlate in SCD generally; the Discussion and conclusion limit it to HbSS patients.",
+    "blocks": [
+     3,
+     97,
+     103
+    ]
+   },
+   {
+    "note": "The Results cite Neikirk et al. (reference 3) among the included studies and among those reporting materials; the Discussion says that study was excluded.",
+    "blocks": [
+     17,
+     36,
+     102
+    ]
+   },
+   {
+    "note": "The text says five studies reported materials ingested but cites six references.",
+    "blocks": [
+     36
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "People with sickle cell disease in the 10 included studies, pooled for pica prevalence",
+   "n": "1585 (study samples 55 to 395, median 150)",
+   "age": "older than 2 years; two studies focused on adults",
+   "sex": "not stated",
+   "country": "United States (6 studies), Sudan, Belgium, Brazil, Saudi Arabia (1 each)",
+   "setting": "cross-sectional studies (7) and retrospective chart reviews (3), 2001 to 2023",
+   "how_identified": "pica: no validated tool; all cross-sectional studies used similar screening questions"
+  },
+  {
+   "id": "g2",
+   "label": "Patients with sickle cell disease and pica in the four studies pooled for materials ingested",
+   "n": "280",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "four of the included studies",
+   "how_identified": "pica as reported in each study, no validated tool"
+  },
+  {
+   "id": "g3",
+   "label": "Included studies reporting a given correlate of pica in sickle cell disease (narrative synthesis, not pooled)",
+   "n": "varies by correlate",
+   "age": "mostly children",
+   "sex": "not stated",
+   "country": "varies by study",
+   "setting": "one or a few included studies at a time",
+   "how_identified": "as in each study, no validated tool"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "In 10 studies (1585 people with sickle cell disease), the pooled prevalence of pica was 34% (95% CI 24 to 46%, I2 = 94%, p < 0.0001).",
+   "quote": "The pooled prevalence was 34% (REM 34, 95% CI 24‐46, I2 = 94%, p < 0.0001) among individuals with SCD.",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pooled prevalence of pica (random effects)",
+     "value": "34%",
+     "ci": "24-46",
+     "p": "< 0.0001"
+    },
+    {
+     "measure": "heterogeneity I2",
+     "value": "94%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Pica prevalence in the individual studies ranged from 15% to 66%, with 567 of 1585 patients with sickle cell disease affected.",
+   "quote": "with pica prevalence ranging from 15% to 66% (n = 567 affected by pica)",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "lowest study prevalence",
+     "value": "15%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "highest study prevalence",
+     "value": "66%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "patients affected by pica",
+     "value": "567",
+     "ci": null,
+     "p": null,
+     "count": "567/1585"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "In the subgroup analysis by geographical region, differences were significant, with a notably higher pica prevalence in Africa (p < 0.0001); only one study came from Africa (Sudan).",
+   "quote": "Subgroup differences for the geographical region based on REMs were found to be significant, with a notably higher pica prevalence in Africa (p < 0.0001).",
+   "block": 35,
+   "more_blocks": [
+    17
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "other regions",
+   "result": [
+    {
+     "measure": "subgroup difference by region",
+     "value": "not stated",
+     "ci": null,
+     "p": "< 0.0001"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Subgroup differences across study designs (cross-sectional versus retrospective) were not significant (p = 0.7534).",
+   "quote": "Subgroup differences across study designs were insignificant (p = 0.7534).",
+   "block": 35,
+   "more_blocks": [
+    95
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "cross-sectional against retrospective studies",
+   "result": [
+    {
+     "measure": "subgroup difference by study design",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.7534"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c4"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Pooling four studies (280 patients with SCD and pica), the most commonly ingested materials were clay or dirt (110 patients, 39.3%), paper (60, 21.4%) and fabric (29, 10.4%); some patients ate two or three materials.",
+   "quote": "Data from the remaining four studies (n = 280) were pooled (Table 2), showing clay/dirt (n = 110, 39.3%), paper (n = 60, 21.4%) and fabric (n = 29, 10.4%) as the most common materials.",
+   "block": 36,
+   "more_blocks": [
+    39,
+    40,
+    41,
+    61
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "clay or dirt",
+     "value": "39.3%",
+     "ci": null,
+     "p": null,
+     "count": "110/280"
+    },
+    {
+     "measure": "paper",
+     "value": "21.4%",
+     "ci": null,
+     "p": null,
+     "count": "60/280"
+    },
+    {
+     "measure": "fabric",
+     "value": "10.4%",
+     "ci": null,
+     "p": null,
+     "count": "29/280"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c5"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Other materials eaten by the 280 pooled patients with sickle cell disease and pica included powder (18, 6.4%), starch (16, 5.7%), foam (12, 4.3%), pencils (9, 3.2%), coal (8, 2.9%), limestone (6, 2.1%), nails (5, 1.8%) and soap (5, 1.8%).",
+   "quote": "The sum of the number of patients exceeds 280 as some patients consumed two or three materials.",
+   "block": 61,
+   "more_blocks": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "powder",
+     "value": "6.4%",
+     "ci": null,
+     "p": null,
+     "count": "18/280"
+    },
+    {
+     "measure": "starch",
+     "value": "5.7%",
+     "ci": null,
+     "p": null,
+     "count": "16/280"
+    },
+    {
+     "measure": "foam",
+     "value": "4.3%",
+     "ci": null,
+     "p": null,
+     "count": "12/280"
+    },
+    {
+     "measure": "pencils",
+     "value": "3.2%",
+     "ci": null,
+     "p": null,
+     "count": "9/280"
+    },
+    {
+     "measure": "coal",
+     "value": "2.9%",
+     "ci": null,
+     "p": null,
+     "count": "8/280"
+    },
+    {
+     "measure": "limestone",
+     "value": "2.1%",
+     "ci": null,
+     "p": null,
+     "count": "6/280"
+    },
+    {
+     "measure": "nails",
+     "value": "1.8%",
+     "ci": null,
+     "p": null,
+     "count": "5/280"
+    },
+    {
+     "measure": "soap",
+     "value": "1.8%",
+     "ci": null,
+     "p": null,
+     "count": "5/280"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c5"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "In one study of sickle cell disease that could not be pooled (Rodrigues), the most ingested materials were paper (30), fabric (13) and clay/dirt (9).",
+   "quote": "This study from Rodrigues reported paper (n = 30), fabric (n = 13) and clay/dirt (n = 9) as the most ingested materials",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "paper",
+     "value": "30",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "fabric",
+     "value": "13",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "clay/dirt",
+     "value": "9",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "B:c6"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "The high clay/dirt count in the pooled data was largely driven by the Sudan study, in which 90 patients consumed clay.",
+   "quote": "The high clay/dirt count was largely driven by the Sudan study, in which 90 patients consumed clay",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "patients who consumed clay, Sudan study",
+     "value": "90",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c6"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "In most of the included studies other than the Sudanese one, paper was the most frequently reported material eaten; the authors say this possibly reflects regional differences in the availability of materials.",
+   "quote": "In most other studies, paper was most frequently reported, possibly reflecting regional differences in the availability of materials.",
+   "block": 96,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "On the modified Newcastle-Ottawa Scale, 4 included studies were rated unsatisfactory, 5 satisfactory, none good and 1 very good quality.",
+   "quote": "Quality assessment of included studies (Table 1) resulted in the following classifications: unsatisfactory (n = 4), satisfactory (n = 5), good (n = 0) and very good quality (n = 1).",
+   "block": 18,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c7"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "None of the included studies used a validated tool to identify pica; all cross-sectional studies used similar questions (such as whether the child eats anything that is not food).",
+   "quote": "None of included studies used validated tools (e.g., PARDI‐interview) to identify pica, but all cross‐sectional studies employed similar questions",
+   "block": 18,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c8"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Four studies directly investigated age and pica in SCD, and all four found an association between younger age and pica; one of them (Ahmed) did not directly compare ages of children with and without pica.",
+   "quote": "Four studies directly investigated the relationship between age and pica in SCD. All four studies found an association between younger age and pica in SCD.",
+   "block": 62,
+   "more_blocks": [
+    63
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c9"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "In one study (Ivascu), children with sickle cell disease and pica were significantly younger than those without pica (mean 7.9 versus 10.1 years, p ≤ 0.001), and the difference persisted within the HbSS/HbSβ0 and HbSC/HbSβ+ genotype groups.",
+   "quote": "Ivascu et al. found that children with pica were significantly younger compared to those without pica (mean 7.9 ± 3.7 vs. 10.1 ± 4.0 years, p ≤ 0.001).",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "children with SCD without pica",
+   "result": [
+    {
+     "measure": "mean age, pica",
+     "value": "7.9 ± 3.7 years",
+     "ci": null,
+     "p": "≤ 0.001"
+    },
+    {
+     "measure": "mean age, no pica",
+     "value": "10.1 ± 4.0 years",
+     "ci": null,
+     "p": "≤ 0.001"
+    },
+    {
+     "measure": "mean age, HbSS/HbSβ0 with pica",
+     "value": "8.5 years",
+     "ci": null,
+     "p": "≤ 0.001"
+    },
+    {
+     "measure": "mean age, HbSS/HbSβ0 without pica",
+     "value": "10.4 years",
+     "ci": null,
+     "p": "≤ 0.001"
+    },
+    {
+     "measure": "mean age, HbSC/HbSβ+ with pica",
+     "value": "6.6 years",
+     "ci": null,
+     "p": "≤ 0.001"
+    },
+    {
+     "measure": "mean age, HbSC/HbSβ+ without pica",
+     "value": "9.7 years",
+     "ci": null,
+     "p": "≤ 0.001"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c10"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "In one study (Aloni), the median age of patients with sickle cell disease and pica (7.4 years) was significantly lower than that of those without pica (9.3 years, p < 0.05).",
+   "quote": "Aloni et al. reported that the median age of SCD patients with pica (7.4 years; range: 5.4–10.7) was significantly lower than that of those without pica (9.3 years; range: 7.0–12.3; p < 0.05)",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "patients with sickle cell disease without pica",
+   "result": [
+    {
+     "measure": "median age, pica",
+     "value": "7.4 years (range 5.4-10.7)",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "median age, no pica",
+     "value": "9.3 years (range 7.0-12.3)",
+     "ci": null,
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "In one study (Rodrigues), descriptive ages of children with pica (mean 10.16 years) and without pica (mean 9.86 years) seemed similar, but no comparative analysis was done.",
+   "quote": "descriptive data from Rodrigues’s mixed‐method analysis of pica in SCD and ages between patients with pica (M = 10.16 years ± 4.02 SD) and without pica (M = 9.86 years ± 3.87 SD) seemed similar, although no comparative analysis was undertaken",
+   "block": 64,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "children with sickle cell disease without pica",
+   "result": [
+    {
+     "measure": "mean age, pica",
+     "value": "10.16 ± 4.02 years",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "mean age, no pica",
+     "value": "9.86 ± 3.87 years",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c11"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Of four studies on sex and pica in SCD, only two compared statistically; one (Lemanek) reported that sex was not associated with dysfunctional eating behaviour, including pica, and Ivascu reported 49.6% females and 50.4% males among patients with pica.",
+   "quote": "Moreover, Lemanek et al. reported that sex was not associated with dysfunctional eating behaviour, including pica",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "females among patients with pica (Ivascu)",
+     "value": "49.6%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "males among patients with pica (Ivascu)",
+     "value": "50.4%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c12"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Two studies gave only descriptive data on sex: Rodrigues had 53.4% males in the pica group and 49.1% in the non-pica group, and Redding-Lallinger (adults) reported pica more frequently in females than in males (60% versus 40%).",
+   "quote": "Second, Redding‐Lallinger et al. reported that pica occurred more frequently in females than in males (60% versus 40%)",
+   "block": 66,
+   "more_blocks": [
+    17
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "males, pica group (Rodrigues)",
+     "value": "53.4%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "males, non-pica group (Rodrigues)",
+     "value": "49.1%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "females (Redding-Lallinger)",
+     "value": "60%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "males (Redding-Lallinger)",
+     "value": "40%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "B:c13"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "In one study (Ivascu), pica was more prevalent in HbSS patients (35.7%) than in HbSC/HbSβ+ patients (25.5%, p = 0.03).",
+   "quote": "Ivascu et al. found a higher prevalence of pica in HbSS patients (35.7%) versus HbSC/HbSβ+ (25.5%, p = 0.03)",
+   "block": 67,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "HbSC/HbSβ+ genotypes",
+   "result": [
+    {
+     "measure": "pica prevalence, HbSS",
+     "value": "35.7%",
+     "ci": null,
+     "p": "0.03"
+    },
+    {
+     "measure": "pica prevalence, HbSC/HbSβ+",
+     "value": "25.5%",
+     "ci": null,
+     "p": "0.03"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c14"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Two other studies found no genotype difference: Lemanek found no correlation between genotype and dysfunctional eating including pica, and Viswanathan found similar pica proportions in HbSS/HbSβ0 (29.6%) and HbSC/HbSβ+ (26.8%, p = 0.7).",
+   "quote": "Viswanathan et al. reported similar proportion of patients having pica in the HbSS/HbSβ0 groups (32/108 = 29.6%) and HbSC/HbSβ+ groups (19/71, 26.8%, p = 0.7).",
+   "block": 67,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "HbSC/HbSβ+ genotypes",
+   "result": [
+    {
+     "measure": "pica, HbSS/HbSβ0 (Viswanathan)",
+     "value": "29.6%",
+     "ci": null,
+     "p": "0.7",
+     "count": "32/108"
+    },
+    {
+     "measure": "pica, HbSC/HbSβ+ (Viswanathan)",
+     "value": "26.8%",
+     "ci": null,
+     "p": "0.7",
+     "count": "19/71"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c15"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "In one study (Viswanathan), spontaneous resolution of pica was observed more often in patients with HbSC/HbSβ+ genotypes (68.4%) than in HbSS/HbSβ0 patients not on hydroxyurea or regular transfusion (28.6%, p = 0.01).",
+   "quote": "spontaneous resolution was observed more often in patients with HbSC/B+ (13/19 = 68.4%) genotypes compared to patients with HbSS/HbSβ0 genotypes who were not on hydroxyurea or regular transfusion therapy and pica (6/21 = 28.6%, p = 0.01)",
+   "block": 67,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "HbSS/HbSβ0 patients not on hydroxyurea or regular transfusion",
+   "result": [
+    {
+     "measure": "spontaneous resolution, HbSC/HbSβ+",
+     "value": "68.4%",
+     "ci": null,
+     "p": "0.01",
+     "count": "13/19"
+    },
+    {
+     "measure": "spontaneous resolution, HbSS/HbSβ0 untreated",
+     "value": "28.6%",
+     "ci": null,
+     "p": "0.01",
+     "count": "6/21"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "B:c16"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "One study found no significant association between G6PD deficiency and pica in SCD (OR 4.15, 95% CI 0.62 to 27.72, p = 0.148); the authors note the small sample may have limited statistical power.",
+   "quote": "found no significant association between pica and G6PD deficiency (OR = 4.15, 95% CI 0.62 – 27.72, p = 0.148), though the small sample (pica n = 31, non‐pica n = 24) may have limited statistical power",
+   "block": 68,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "G6PD deficiency and pica, OR",
+     "value": "4.15",
+     "ci": "0.62-27.72",
+     "p": "0.148"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c17"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "In one study (Ahmed, Sudan), children with sickle cell disease and pica had lower growth parameters: 64.7% were below -3 SD for height (versus 35.3% of those without pica) and 66.9% below -3 SD for bodyweight (versus 33.1%).",
+   "quote": "Ahmed et al. found that children with pica had lower growth parameters with 64.7% below −3 SD for height (vs. 35.3% non‐pica, p ~ 0.001) and 66.9% below −3 SD for bodyweight (vs. 33.1% non‐pica, p ∼ 0.001)",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "non-pica children with SCD",
+   "result": [
+    {
+     "measure": "below -3 SD for height, pica",
+     "value": "64.7%",
+     "ci": null,
+     "p": "~ 0.001"
+    },
+    {
+     "measure": "below -3 SD for height, no pica",
+     "value": "35.3%",
+     "ci": null,
+     "p": "~ 0.001"
+    },
+    {
+     "measure": "below -3 SD for bodyweight, pica",
+     "value": "66.9%",
+     "ci": null,
+     "p": "~ 0.001"
+    },
+    {
+     "measure": "below -3 SD for bodyweight, no pica",
+     "value": "33.1%",
+     "ci": null,
+     "p": "~ 0.001"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": true,
+   "from": "A:c12 B:c18"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "In one study (Ivascu), patients with pica had significantly lower bodyweight overall (p < 0.001), though the authors say this should be read cautiously because pica patients were on average 2.2 years younger; no significant height differences were reported.",
+   "quote": "Overall, patients with pica in their study had significantly lower bodyweight (p < 0.001), although this finding should be interpreted cautiously, as pica patients were on average 2.2 years younger than non‐pica patients.",
+   "block": 70,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "SCD patients without pica",
+   "result": [
+    {
+     "measure": "bodyweight overall, pica versus no pica",
+     "value": "not stated",
+     "ci": null,
+     "p": "< 0.001"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c19"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "In the same study (Ivascu), bodyweight was significantly lower with pica at ages 5.0-9.9 years (mean 23.5 versus 28.0 kg, p = 0.03) and 15.0-19.0 years (54.6 versus 65.1 kg, p = 0.02), though results may be skewed by outliers in a small sample.",
+   "quote": "Ivascu et al. reported significantly lower bodyweight in patients with pica aged 5.0–9.9 years [...] though results may be skewed by outliers in a small sample",
+   "block": 70,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "patients with sickle cell disease without pica",
+   "result": [
+    {
+     "measure": "bodyweight, age 5.0-9.9, pica",
+     "value": "23.5 kg (SD 1.3)",
+     "ci": null,
+     "p": "0.03"
+    },
+    {
+     "measure": "bodyweight, age 5.0-9.9, no pica",
+     "value": "28.0 kg (SD 1.6)",
+     "ci": null,
+     "p": "0.03"
+    },
+    {
+     "measure": "bodyweight, age 15.0-19.0, pica",
+     "value": "54.6 kg (SD 2.6)",
+     "ci": null,
+     "p": "0.02"
+    },
+    {
+     "measure": "bodyweight, age 15.0-19.0, no pica",
+     "value": "65.1 kg (SD 3.5)",
+     "ci": null,
+     "p": "0.02"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": true,
+   "from": "new"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "Two studies found no significant BMI difference with pica in sickle cell disease: Aloni reported 16.1 versus 16.4 kg/m2, and Rodrigues found no difference in BMI percentiles among children with current, past or no pica.",
+   "quote": "Aloni et al. found nearly identical BMI values between pica (M = 16.1 kg/m2, range 15.3–17.6) and non‐pica groups (M = 16.4 kg/m2, range 14.9–18.9) (p > 0.05)",
+   "block": 71,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "children with SCD without pica",
+   "result": [
+    {
+     "measure": "BMI, pica (Aloni)",
+     "value": "16.1 kg/m2 (range 15.3-17.6)",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "BMI, no pica (Aloni)",
+     "value": "16.4 kg/m2 (range 14.9-18.9)",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "BMI percentiles, current versus past versus no pica (Rodrigues)",
+     "value": "not stated",
+     "ci": null,
+     "p": "> 0.05"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": true,
+   "from": "A:c14 B:c20"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "In one study of adults (Redding-Lallinger), males with current pica had lower BMI than those without (20 versus 23 kg/m2, p = 0.0002).",
+   "quote": "In contrast, Redding‐Lallinger et al. reported lower BMI in adult males with current pica (20 vs. 23 kg/m2, p = 0.0002)",
+   "block": 71,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "adult males without current pica",
+   "result": [
+    {
+     "measure": "BMI, adult males with current pica",
+     "value": "20 kg/m2",
+     "ci": null,
+     "p": "0.0002"
+    },
+    {
+     "measure": "BMI, adult males without",
+     "value": "23 kg/m2",
+     "ci": null,
+     "p": "0.0002"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": true,
+   "from": "A:c14 B:c21"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "In one study (Aloni), hydroxyurea use was not significantly associated with pica (OR 0.59, 95% CI 0.16 to 2.18, p = 0.493).",
+   "quote": "Aloni et al. found no significant association between hydroxyurea use and pica (OR = 0.59, 95% CI: 0.16–2.18; p = 0.493)",
+   "block": 72,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "hydroxyurea use and pica, OR",
+     "value": "0.59",
+     "ci": "0.16-2.18",
+     "p": "0.493"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c22"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "In one study (Viswanathan), HbSS/HbSβ0 patients receiving hydroxyurea or transfusion therapy were more likely to show improvement or resolution of pica than those not receiving them (60% versus 21%, p = 0.04), hypothetically due to increased foetal haemoglobin. The two treatments were not analysed separately.",
+   "quote": "HbSS/HbSβ0 patients receiving hydroxyurea or transfusion therapy were more likely to show improvement or resolution of pica (60% vs. 21%; p = 0.04) compared to patients not receiving hydroxyurea or transfusion therapy, hypothetically due to increased foetal haemoglobin",
+   "block": 72,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "HbSS/HbSβ0 patients not receiving hydroxyurea or transfusion",
+   "result": [
+    {
+     "measure": "improvement or resolution, treated",
+     "value": "60%",
+     "ci": null,
+     "p": "0.04"
+    },
+    {
+     "measure": "improvement or resolution, not treated",
+     "value": "21%",
+     "ci": null,
+     "p": "0.04"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c23"
+  },
+  {
+   "id": "c29",
+   "kind": "finding",
+   "statement": "In one study (Ivascu), a history of pica was present in 34.6% of 26 patients with stroke and 31.6% of the non-stroke group.",
+   "quote": "Ivascu et al. reported that 34.6% of 26 patients with stroke had a history of pica, similar to 31.6% in the non‐stroke group",
+   "block": 73,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "SCD patients without stroke",
+   "result": [
+    {
+     "measure": "history of pica, stroke",
+     "value": "34.6%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "history of pica, no stroke",
+     "value": "31.6%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c24"
+  },
+  {
+   "id": "c30",
+   "kind": "finding",
+   "statement": "In one study (Aloni), abnormal transcranial Doppler findings were not significantly associated with pica (OR 0.85, 95% CI 0.22 to 3.21, p = 1.00); the cutoff for abnormal was not specified.",
+   "quote": "Aloni et al. found no significant association between abnormal transcranial Doppler findings and pica (OR = 0.85, 95% CI 0.22–3.21; p = 1.00)",
+   "block": 73,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "abnormal transcranial Doppler and pica, OR",
+     "value": "0.85",
+     "ci": "0.22-3.21",
+     "p": "1.00"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c25"
+  },
+  {
+   "id": "c31",
+   "kind": "finding",
+   "statement": "In one study (Lemanek), caregiver-reported and child-reported pain frequency correlated with Child Eating Behaviour Inventory (CEBI) scores including pica items, but not with Eating Attitude Test (ChEAT) scores including pica items. Average pain intensity during a crisis correlated with neither.",
+   "quote": "Lemanek et al. found correlations between caregiver‐reported (p < 0.05) and child‐reported (p < 0.01) pain frequency scores and scores on the Child Eating Behaviour Inventory (CEBI) including pica items, but not with scores on the Children’s Version of the Eating Attitude Test (CHEAT) including pica items.",
+   "block": 75,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pain frequency and CEBI with pica items, caregiver report",
+     "value": "not stated",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "pain frequency and CEBI with pica items, child report",
+     "value": "not stated",
+     "ci": null,
+     "p": "< 0.01"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c26"
+  },
+  {
+   "id": "c32",
+   "kind": "finding",
+   "statement": "In one study (Lemanek), the number of hospitalizations in the last year correlated with ChEAT scores including pica items but not with CEBI scores including pica items.",
+   "quote": "number of hospitalizations in the last year correlated with Pica CHEAT scores but not with Pica CEBI scores",
+   "block": 75,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c33",
+   "kind": "finding",
+   "statement": "Three other studies found no difference in disease severity with pica: mean hospital days were similar with and without pica (Ivascu, 3.08 versus 3.21, p = 0.85), emergency visits were comparable across current, past and never pica (Rodrigues, p > 0.05), and pica prevalence did not differ between mild and moderate-severe disease (Viswanathan, p = 0.85).",
+   "quote": "Ivascu et al. reported similar mean hospital days for pica versus non‐pica patients (3.08 vs. 3.21; p = 0.85)",
+   "block": 75,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "SCD patients without pica",
+   "result": [
+    {
+     "measure": "mean hospital days, pica (Ivascu)",
+     "value": "3.08",
+     "ci": null,
+     "p": "0.85"
+    },
+    {
+     "measure": "mean hospital days, no pica (Ivascu)",
+     "value": "3.21",
+     "ci": null,
+     "p": "0.85"
+    },
+    {
+     "measure": "emergency visits, current pica (Rodrigues)",
+     "value": "2.80 ± 2.71",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "emergency visits, past pica (Rodrigues)",
+     "value": "2.32 ± 1.76",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "emergency visits, never pica (Rodrigues)",
+     "value": "1.97 ± 1.86",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "pica prevalence, mild versus moderate-severe disease (Viswanathan)",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.85"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c27"
+  },
+  {
+   "id": "c34",
+   "kind": "finding",
+   "statement": "Three studies found lower haemoglobin in SCD patients with pica: Ahmed (HbSS only) 79.3 versus 90.2 g/L (p = 0.02), Aloni median 8.3 versus 9.1 g/dL (p < 0.01), and Ivascu HbSS 7.6 versus 8.2 g/dL (p < 0.001).",
+   "quote": "Ahmed et al. (HbSS only) reported lower Hb in the pica group (79.3 ± 18.3 g/L) compared to that in the non‐pica group (90.2 ± 28.0 g/L; p = 0.02) [...] Aloni et al. also found lower median Hb in the pica group (8.3 g/dL) versus non‐pica (9.1 g/dL; p < 0.01)",
+   "block": 76,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "SCD patients without pica",
+   "result": [
+    {
+     "measure": "Hb, pica (Ahmed, HbSS)",
+     "value": "79.3 ± 18.3 g/L",
+     "ci": null,
+     "p": "0.02"
+    },
+    {
+     "measure": "Hb, no pica (Ahmed, HbSS)",
+     "value": "90.2 ± 28.0 g/L",
+     "ci": null,
+     "p": "0.02"
+    },
+    {
+     "measure": "median Hb, pica (Aloni)",
+     "value": "8.3 g/dL",
+     "ci": null,
+     "p": "< 0.01"
+    },
+    {
+     "measure": "median Hb, no pica (Aloni)",
+     "value": "9.1 g/dL",
+     "ci": null,
+     "p": "< 0.01"
+    },
+    {
+     "measure": "Hb, HbSS with pica (Ivascu)",
+     "value": "7.6 ± 1.0 g/dL",
+     "ci": null,
+     "p": "< 0.001"
+    },
+    {
+     "measure": "Hb, HbSS without pica (Ivascu)",
+     "value": "8.2 ± 1.1 g/dL",
+     "ci": null,
+     "p": "< 0.001"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c28"
+  },
+  {
+   "id": "c35",
+   "kind": "finding",
+   "statement": "In one study (Ivascu), haemoglobin in HbSC/HbSβ+ patients was 10.7 g/dL with pica and 11.1 g/dL without, a trend that did not reach significance (p = 0.07).",
+   "quote": "with a near‐significant trend in HbSC/HbSβ+ pica (10.7 ± 1.3 g/dL) versus non‐pica (11.1 ± 1.1 g/dL; p = 0.07)",
+   "block": 76,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "HbSC/HbSβ+ patients without pica",
+   "result": [
+    {
+     "measure": "Hb, HbSC/HbSβ+ with pica",
+     "value": "10.7 ± 1.3 g/dL",
+     "ci": null,
+     "p": "0.07"
+    },
+    {
+     "measure": "Hb, HbSC/HbSβ+ without pica",
+     "value": "11.1 ± 1.1 g/dL",
+     "ci": null,
+     "p": "0.07"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c29"
+  },
+  {
+   "id": "c36",
+   "kind": "finding",
+   "statement": "Lemanek found no correlation between haemoglobin and pica scores on the CEBI or ChEAT, and Rodrigues reported similar numbers of anaemia episodes in children with current, past and never pica (p > 0.05).",
+   "quote": "In contrast, Lemanek et al. found no correlation between Hb and CEBI or ChEAT pica scores [...] , and Rodrigues reported similar number of anaemia episodes across groups",
+   "block": 76,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "anaemia episodes, current pica (Rodrigues)",
+     "value": "2.05 ± 1.55",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "anaemia episodes, past pica (Rodrigues)",
+     "value": "2.05 ± 1.8",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "anaemia episodes, never pica (Rodrigues)",
+     "value": "1.85 ± 1.7",
+     "ci": null,
+     "p": "> 0.05"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c29"
+  },
+  {
+   "id": "c37",
+   "kind": "finding",
+   "statement": "In one study (Lemanek), haematocrit was not significantly correlated with scores on the CEBI and ChEAT including pica items.",
+   "quote": "Lemanek et al. found no significant correlations between haematocrit and scores on the CEBI and ChEAT including pica items",
+   "block": 77,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c30"
+  },
+  {
+   "id": "c38",
+   "kind": "finding",
+   "statement": "In one study (Ivascu), red blood cell counts did not differ between patients with and without pica, overall or by genotype.",
+   "quote": "No differences were found between pica and non‐pica groups overall, or when stratified by genotype",
+   "block": 78,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "p for RBC count, HbSS",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.24"
+    },
+    {
+     "measure": "p for RBC count, HbSC/HbSβ+",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.36"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c30"
+  },
+  {
+   "id": "c39",
+   "kind": "finding",
+   "statement": "Four studies found no significant association between mean corpuscular volume and pica in SCD.",
+   "quote": "Four studies investigated the relationship between MCV and pica in SCD, with no significant associations reported.",
+   "block": 79,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "MCV, pica (Ahmed)",
+     "value": "78.3 ± 14.6 fL",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "MCV, no pica (Ahmed)",
+     "value": "81.4 ± 9.1 fL",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "MCV, pica (Aloni)",
+     "value": "88.5 ± 9.5 fL",
+     "ci": null,
+     "p": "0.157"
+    },
+    {
+     "measure": "MCV, no pica (Aloni)",
+     "value": "83.7 ± 11.1 fL",
+     "ci": null,
+     "p": "0.157"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c31"
+  },
+  {
+   "id": "c40",
+   "kind": "finding",
+   "statement": "Reticulocyte counts gave varying results: Ahmed found significantly higher counts in children with pica (10.3% versus 6.0%, p = 0.002), while Aloni (p = 0.288) and Ivascu found no significant difference.",
+   "quote": "Ahmed et al. reported significantly higher counts in children with pica (10.3 ± 9.8% vs. 6.0 ± 6.4%; p = 0.002)",
+   "block": 80,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "reticulocytes, pica (Ahmed)",
+     "value": "10.3 ± 9.8%",
+     "ci": null,
+     "p": "0.002"
+    },
+    {
+     "measure": "reticulocytes, no pica (Ahmed)",
+     "value": "6.0 ± 6.4%",
+     "ci": null,
+     "p": "0.002"
+    },
+    {
+     "measure": "reticulocytes, pica (Aloni)",
+     "value": "334.3 × 10^3/μL",
+     "ci": null,
+     "p": "0.288"
+    },
+    {
+     "measure": "reticulocytes, no pica (Aloni)",
+     "value": "270.6 × 10^3/μL",
+     "ci": null,
+     "p": "0.288"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c32"
+  },
+  {
+   "id": "c41",
+   "kind": "finding",
+   "statement": "In one study (Aloni), lactate dehydrogenase did not differ significantly between patients with and without pica.",
+   "quote": "Aloni et al. assessed LDH levels in SCD patients and found no significant difference between the pica (942.5 UI/L) and non‐pica groups (925 UI/L; p > 0.05)",
+   "block": 81,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "LDH, pica",
+     "value": "942.5 UI/L",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "LDH, no pica",
+     "value": "925 UI/L",
+     "ci": null,
+     "p": "> 0.05"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c33"
+  },
+  {
+   "id": "c42",
+   "kind": "finding",
+   "statement": "In one study (Ivascu), foetal haemoglobin levels did not differ between patients with and without pica, overall or by genotype.",
+   "quote": "Ivascu et al. found no differences in HbF levels between patients with and without pica, both overall and by genotype",
+   "block": 82,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c33"
+  },
+  {
+   "id": "c43",
+   "kind": "finding",
+   "statement": "In one study (Viswanathan), foetal haemoglobin rose more in patients whose pica improved or resolved after hydroxyurea or transfusion than in those without improvement (19.8% versus 4.6%), but the difference was not statistically significant (p = 0.06).",
+   "quote": "reported greater HbF increases in patients whose pica improved or resolved after hydroxyurea or transfusion therapy compared to those without improvement (19.8% vs. 4.6%; p = 0.06), excluding non‐adherent patients, although not statistically significant",
+   "block": 82,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "treated patients whose pica did not improve",
+   "result": [
+    {
+     "measure": "HbF increase, pica improved or resolved",
+     "value": "19.8%",
+     "ci": null,
+     "p": "0.06"
+    },
+    {
+     "measure": "HbF increase, no improvement",
+     "value": "4.6%",
+     "ci": null,
+     "p": "0.06"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c44",
+   "kind": "finding",
+   "statement": "Serum zinc results differed: Ahmed reported lower mean serum zinc in patients with pica than without (46.4 versus 51.8 mg/dL), whereas Aloni found no significant difference (p > 0.05).",
+   "quote": "Ahmed et al. reported lower mean serum zinc in patients with pica (46.4 mg/dL, SD 8.6) compared to those without (51.8 mg/dL, SD 10.7; p ~ 0.001) [...] , whereas Aloni et al. found no significant difference",
+   "block": 83,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "SCD patients without pica",
+   "result": [
+    {
+     "measure": "mean serum zinc, pica (Ahmed)",
+     "value": "46.4 mg/dL (SD 8.6)",
+     "ci": null,
+     "p": "~ 0.001"
+    },
+    {
+     "measure": "mean serum zinc, no pica (Ahmed)",
+     "value": "51.8 mg/dL (SD 10.7)",
+     "ci": null,
+     "p": "~ 0.001"
+    },
+    {
+     "measure": "zinc, pica (Aloni)",
+     "value": "76 μg/L",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "zinc, no pica (Aloni)",
+     "value": "77 μg/L",
+     "ci": null,
+     "p": "> 0.05"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c34"
+  },
+  {
+   "id": "c45",
+   "kind": "finding",
+   "statement": "In one study (Aloni), copper and lead levels did not differ between patients with and without pica (p > 0.05), and all values were within normal ranges.",
+   "quote": "Aloni et al. also measured copper and lead levels, finding no differences between pica and non‐pica groups (copper: 140.4 vs. 135.0 μg/dL; lead: 20.5 vs. 13.0 μg/dL; p > 0.05), with all values within normal ranges",
+   "block": 84,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "copper, pica",
+     "value": "140.4 μg/dL",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "copper, no pica",
+     "value": "135.0 μg/dL",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "lead, pica",
+     "value": "20.5 μg/dL",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "lead, no pica",
+     "value": "13.0 μg/dL",
+     "ci": null,
+     "p": "> 0.05"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c35"
+  },
+  {
+   "id": "c46",
+   "kind": "finding",
+   "statement": "Redding-Lallinger et al. reported that adults with current pica were more likely to have a diagnosed nutritional deficiency than those without (39% vs 14%), though the deficiencies were not specified.",
+   "quote": "Redding‐Lallinger et al. reported that patients with current pica were more likely to have a diagnosed nutritional deficiency compared to those without (39% vs. 14%; p = 0.04), though it was not specified which deficiencies were examined",
+   "block": 84,
+   "more_blocks": [
+    17
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "patients without current pica",
+   "result": [
+    {
+     "measure": "diagnosed nutritional deficiency, current pica",
+     "value": "39%",
+     "ci": null,
+     "p": "0.04"
+    },
+    {
+     "measure": "diagnosed nutritional deficiency, no current pica",
+     "value": "14%",
+     "ci": null,
+     "p": "0.04"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c35"
+  },
+  {
+   "id": "c47",
+   "kind": "finding",
+   "statement": "In one study (Aloni), ferritin was not associated with pica in sickle cell disease (155 ng/mL with pica versus 122 ng/mL without, p > 0.05).",
+   "quote": "Aloni et al. found no association between ferritin and pica, with levels of 155 ng/mL (range 77–275) in patients with pica versus 122 ng/mL (range 87–188) in those without (p > 0.05)",
+   "block": 85,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "patients with sickle cell disease without pica",
+   "result": [
+    {
+     "measure": "ferritin, pica",
+     "value": "155 ng/mL (range 77-275)",
+     "ci": null,
+     "p": "> 0.05"
+    },
+    {
+     "measure": "ferritin, no pica",
+     "value": "122 ng/mL (range 87-188)",
+     "ci": null,
+     "p": "> 0.05"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c36"
+  },
+  {
+   "id": "c48",
+   "kind": "finding",
+   "statement": "In one study (Redding-Lallinger), mean ferritin was lower in patients with current pica than in those without (374 versus 1256 ng/mL, p = 0.0069), though none were iron deficient.",
+   "quote": "Redding‐Lallinger et al. observed lower mean ferritin in patients with current pica compared to those without (374 vs. 1256 ng/mL; p = 0.0069), though none were iron deficient",
+   "block": 85,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "patients without current pica",
+   "result": [
+    {
+     "measure": "mean ferritin, current pica",
+     "value": "374 ng/mL",
+     "ci": null,
+     "p": "0.0069"
+    },
+    {
+     "measure": "mean ferritin, no current pica",
+     "value": "1256 ng/mL",
+     "ci": null,
+     "p": "0.0069"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c36"
+  },
+  {
+   "id": "c49",
+   "kind": "finding",
+   "statement": "In one study (Ahmed), all patients with sickle cell disease and pica had normal serum iron levels; no further group comparison was made.",
+   "quote": "Ahmed et al. reported that all patients with pica in their study had normal serum iron levels, and conducted no further group comparisons",
+   "block": 85,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c36"
+  },
+  {
+   "id": "c50",
+   "kind": "finding",
+   "statement": "One study (Teixeira) found no significant association between dietary iron intake and pica in SCD.",
+   "quote": "Texeira et al. examined the relationship between dietary iron intake and pica and found no significant association",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c37"
+  },
+  {
+   "id": "c51",
+   "kind": "finding",
+   "statement": "In one study of Saudi Arabian children with sickle cell disease (Khan), 26 of 66 participants had pica before 6 months of omega-3 supplementation and no cases were reported afterwards; daily caloric intake increased significantly.",
+   "quote": "Before the intervention, 26 of 66 participants had pica; afterward, no cases were reported, and the daily caloric intake increased significantly regardless of age or sex",
+   "block": 87,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "before the omega-3 intervention",
+   "result": [
+    {
+     "measure": "participants with pica",
+     "value": "26",
+     "ci": null,
+     "p": null,
+     "count": "26/66",
+     "time": "before omega-3"
+    },
+    {
+     "measure": "participants with pica",
+     "value": "no cases",
+     "ci": null,
+     "p": null,
+     "time": "after 6 months of omega-3"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c38"
+  },
+  {
+   "id": "c52",
+   "kind": "finding",
+   "statement": "In one study (Lemanek), children with severe pica (reported often or always) had higher overall dysfunctional eating scores on the CEBI than non-pica controls; no association was seen with mild to moderate pica or when the ChEAT was used.",
+   "quote": "Children with severe pica had higher overall dysfunctional eating scores on the CEBI compared to non‐pica controls, but no association was seen in children with mild to moderate pica, nor when dysfunctional eating was assessed using the ChEAT",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "controls without pica",
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c39"
+  },
+  {
+   "id": "c53",
+   "kind": "finding",
+   "statement": "In one study (Rodrigues), CEBI dysfunctional eating scores did not differ significantly among controls (mean 8.68), past pica (9.41) and current pica (11.77), though scores were slightly higher in current pica.",
+   "quote": "found no significant differences among controls (M = 8.68, SD = 6.99), children with a history of pica (M = 9.41, SD = 5.57) and current pica (M = 11.77, SD = 5.78)",
+   "block": 89,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "CEBI dysfunctional eating, controls",
+     "value": "8.68 (SD 6.99)",
+     "ci": null,
+     "p": "not significant"
+    },
+    {
+     "measure": "CEBI dysfunctional eating, past pica",
+     "value": "9.41 (SD 5.57)",
+     "ci": null,
+     "p": "not significant"
+    },
+    {
+     "measure": "CEBI dysfunctional eating, current pica",
+     "value": "11.77 (SD 5.78)",
+     "ci": null,
+     "p": "not significant"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c40"
+  },
+  {
+   "id": "c54",
+   "kind": "finding",
+   "statement": "In one study (Rodrigues), children with SCD and current pica had higher parent-reported emotional impulsivity scores (mean 11.07) than those with past pica (4.42) or no history of pica (4.50; p < 0.05).",
+   "quote": "Children with current pica had higher scores (M = 11.07, SD = 10.23) than those with past pica (M = 4.42, SD = 6.05) or no history of pica (M = 4.50, SD = 6.55; p < 0.05)",
+   "block": 90,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "past pica or no history of pica",
+   "result": [
+    {
+     "measure": "UPPS urgency score, current pica",
+     "value": "11.07 (SD 10.23)",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "UPPS urgency score, past pica",
+     "value": "4.42 (SD 6.05)",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "UPPS urgency score, no history of pica",
+     "value": "4.50 (SD 6.55)",
+     "ci": null,
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c41"
+  },
+  {
+   "id": "c55",
+   "kind": "finding",
+   "statement": "In one study (Redding-Lallinger), 75% of individuals with sickle cell disease and pica had a sibling with pica versus 34% of those without pica (p = 0.007), and 83% of those with current pica had observed a family member consume non-food items versus 50% of those without (descriptive only).",
+   "quote": "Redding‐Lallinger et al. reported that 75% of individuals with pica had a sibling with pica versus 34% of without pica (p = 0.007)",
+   "block": 91,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "individuals without pica",
+   "result": [
+    {
+     "measure": "sibling with pica, pica",
+     "value": "75%",
+     "ci": null,
+     "p": "0.007"
+    },
+    {
+     "measure": "sibling with pica, no pica",
+     "value": "34%",
+     "ci": null,
+     "p": "0.007"
+    },
+    {
+     "measure": "observed a family member eat non-food items, current pica",
+     "value": "83%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "observed a family member eat non-food items, no current pica",
+     "value": "50%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c42"
+  },
+  {
+   "id": "c56",
+   "kind": "finding",
+   "statement": "In one study (Ahmed), a family history of pica was more frequent in children with sickle cell disease than in healthy controls (63.6% versus 28%), but patients with and without pica were not directly compared.",
+   "quote": "a family history of pica was significantly higher in the study group compared to that in the control group (63.6% versus 28%, respectively",
+   "block": 91,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "healthy children (controls)",
+   "result": [
+    {
+     "measure": "family history of pica, SCD",
+     "value": "63.6%",
+     "ci": null,
+     "p": "~ 0.001"
+    },
+    {
+     "measure": "family history of pica, controls",
+     "value": "28%",
+     "ci": null,
+     "p": "~ 0.001"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c42"
+  },
+  {
+   "id": "c57",
+   "kind": "finding",
+   "statement": "In one Sudanese study (Ahmed), 66.2% of 154 children with sickle cell disease had pica, compared to 40% of 50 healthy controls.",
+   "quote": "They report that 66.2% of the study group had pica compared to 40% in the control group",
+   "block": 91,
+   "more_blocks": [
+    17
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "healthy children (controls)",
+   "result": [
+    {
+     "measure": "pica, SCD",
+     "value": "66.2%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "pica, healthy controls",
+     "value": "40%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c58",
+   "kind": "finding",
+   "statement": "In one study (Rodrigues), parents of children with current pica reported significantly lower family satisfaction on the FACES subscale (mean 37.88) than those of children with past pica (44.32) or no history (42.42; p < 0.05).",
+   "quote": "Parents of children with current pica reported significantly lower satisfaction (M = 37.88, SD = 8.44) than those with past pica (M = 44.32, SD = 4.64) or no history of pica (M = 42.42, SD = 6.79; p < 0.05)",
+   "block": 92,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "past pica or no history of pica",
+   "result": [
+    {
+     "measure": "family satisfaction (FACES), current pica",
+     "value": "37.88 (SD 8.44)",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "family satisfaction (FACES), past pica",
+     "value": "44.32 (SD 4.64)",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "family satisfaction (FACES), no history of pica",
+     "value": "42.42 (SD 6.79)",
+     "ci": null,
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c43"
+  },
+  {
+   "id": "c59",
+   "kind": "finding",
+   "statement": "One study (Lemanek) found that lower socioeconomic status, defined by maternal income and education, was significantly associated with the frequency of caregiver-reported pica symptoms (p < 0.05).",
+   "quote": "lower SES was significantly associated with frequency of pica symptoms reported by caregivers (p < 0.05)",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "lower SES and frequency of pica symptoms",
+     "value": "not stated",
+     "ci": null,
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c44"
+  },
+  {
+   "id": "c60",
+   "kind": "finding",
+   "statement": "In one study (Rodrigues), descriptive data showed lower annual family income in children with sickle cell disease and current pica ($39,795.92) than in those without current pica ($46,489.36).",
+   "quote": "Rodrigues only provided descriptive data, reporting lower annual family incomes ($39,795.92, SD 29,667) in those with current pica",
+   "block": 93,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "children without current pica",
+   "result": [
+    {
+     "measure": "annual family income, current pica",
+     "value": "$39,795.92 (SD 29,667)",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "annual family income, no current pica",
+     "value": "$46,489.36 (SD 30,161)",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c61",
+   "kind": "finding",
+   "statement": "In one study (Rodrigues), food insecurity scores were slightly higher in children with current pica (mean 2.16) than past pica (1.32) or no history (1.39), but the differences were not significant, possibly due to limited power.",
+   "quote": "Children with current pica had slightly higher scores (M = 2.16, SD = 1.87) than those with past pica (M = 1.32, SD = 0.78) or no history of pica (M = 1.39, SD = 1.15), though differences were not significant, possibly due to limited power to detect small effects",
+   "block": 94,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "past pica or no history of pica",
+   "result": [
+    {
+     "measure": "food insecurity score, current pica",
+     "value": "2.16 (SD 1.87)",
+     "ci": null,
+     "p": "not significant"
+    },
+    {
+     "measure": "food insecurity score, past pica",
+     "value": "1.32 (SD 0.78)",
+     "ci": null,
+     "p": "not significant"
+    },
+    {
+     "measure": "food insecurity score, no history of pica",
+     "value": "1.39 (SD 1.15)",
+     "ci": null,
+     "p": "not significant"
+    }
+   ],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c45"
+  },
+  {
+   "id": "c62",
+   "kind": "finding",
+   "statement": "In the authors' narrative synthesis, younger age, lower bodyweight, and lower haemoglobin among HbSS patients were associated with pica; HbSS genotype, low height/BMI, frequent pain crises, hospitalizations, reticulocyte counts, zinc, ferritin and low omega-3 intake were suggested but inconsistently or insufficiently supported.",
+   "quote": "Our literature synthesis of biological factors showed that younger age, lower bodyweight, and lower haemoglobin levels among HbSS patients were associated with pica.",
+   "block": 97,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": true,
+   "from": "A:c31 B:c48",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c63",
+   "kind": "finding",
+   "statement": "The authors say that social factors associated with pica in SCD in their synthesis were positive family history, lower SES and lower family satisfaction.",
+   "quote": "Social factors associated with pica in SCD in our literature syntheses include positive family history, lower SES and lower family satisfaction.",
+   "block": 99,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "B:c51"
+  },
+  {
+   "id": "c64",
+   "kind": "finding",
+   "statement": "In this review, iron deficiency could not be associated with pica in sickle cell disease, and a relationship between zinc deficiency or zinc levels and pica could not be confirmed.",
+   "quote": "iron deficiency, often linked to pica among both anaemic and non‐anaemic individuals without SCD [...] , could not be associated with pica in SCD.",
+   "block": 97,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c49"
+  },
+  {
+   "id": "c65",
+   "kind": "interpretation",
+   "statement": "The authors state that, to date, no studies have specifically investigated neurobiological factors in pica among patients with sickle cell disease.",
+   "quote": "To date, no studies have specifically investigated neurobiological factors in pica among patients with SCD.",
+   "block": 100,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c35 B:c52"
+  },
+  {
+   "id": "c66",
+   "kind": "interpretation",
+   "statement": "The authors say the pooled prevalence of 34% is 11 times higher than in the general population.",
+   "quote": "at 34% (REM 34%, 95% CI 24–46%, I2 = 94%, p < 0.0001), 11 times higher than in the general population",
+   "block": 95,
+   "more_blocks": [
+    5
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "general population",
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "B:c46"
+  },
+  {
+   "id": "c67",
+   "kind": "interpretation",
+   "statement": "The authors say elevated rates of pica in Africa may reflect underlying factors such as low SES, food insecurity, or nutritional deficiencies.",
+   "quote": "These elevated rates may reflect underlying factors such as low SES, food insecurity, or nutritional deficiencies.",
+   "block": 95,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c34 B:c47"
+  },
+  {
+   "id": "c68",
+   "kind": "interpretation",
+   "statement": "The authors say that higher impulsivity is associated with pica in SCD, possibly suggesting impaired behavioural inhibition, and that impaired inhibition and impulsivity may be key mechanisms in the development of pica in SCD.",
+   "quote": "Impaired inhibition and impulsivity may therefore represent key mechanisms in the development of pica in SCD.",
+   "block": 98,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c33 B:c50"
+  },
+  {
+   "id": "c69",
+   "kind": "interpretation",
+   "statement": "The authors say psychosocial determinants may play a larger role in pica in sickle cell disease than previously anticipated, alongside biological and disease-related contributors.",
+   "quote": "Psychosocial determinants may play a larger role than previously anticipated, alongside biological and disease‐related contributors.",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c33"
+  },
+  {
+   "id": "c70",
+   "kind": "interpretation",
+   "statement": "The authors say that because pica typically resolves in most children as they grow older while brain damage accumulates with age, neurological damage alone is insufficient to explain pica in SCD, and behavioural and psychosocial factors are likely key contributors.",
+   "quote": "suggesting that neurological damage alone is insufficient to explain its occurrence. Behavioural and psychosocial factors are therefore likely key contributors.",
+   "block": 100,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c35 B:c53"
+  },
+  {
+   "id": "c71",
+   "kind": "recommendation",
+   "statement": "The authors recommend larger longitudinal cohorts investigating a broad range of biological, (neuro)psychological and social factors with neuroimaging data to understand mechanisms of pica in SCD and to develop targeted interventions.",
+   "quote": "larger longitudinal cohorts, investigating a comprehensive range of these biological, (neuro)psychological and social factors, with concomitant neuroimaging data, are needed",
+   "block": 103,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c39 B:c58"
+  },
+  {
+   "id": "c72",
+   "kind": "recommendation",
+   "statement": "The authors suggest that possible complications in sickle cell disease make it important to identify pica in good time and to better understand its mechanisms and the best treatment approaches.",
+   "quote": "These considerations underscore the importance of timely identifying pica behaviour and better understanding of underlying mechanisms and best therapeutic approaches.",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c73",
+   "kind": "limitation",
+   "statement": "The authors state that the overall evidence is limited by the small number of studies, most of which were of low quality.",
+   "quote": "the overall evidence remains limited due to the small number of studies, most of which were of low quality",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c36 B:c54"
+  },
+  {
+   "id": "c74",
+   "kind": "limitation",
+   "statement": "The authors state that correlates of pica could only be summarised narratively, not pooled, because of the small number of studies, differing measures and lack of detailed data.",
+   "quote": "associations between pica and potential correlates could only be synthesized narratively",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c36 B:c54"
+  },
+  {
+   "id": "c75",
+   "kind": "limitation",
+   "statement": "The authors state that publication bias was not assessed directly, because they consider funnel plots unsuitable for pooled prevalence, and that included abstracts may rely on preliminary findings.",
+   "quote": "Notably, we did not assess publication bias directly, as funnel plots are not suitable for meta‐analyses of pooled prevalence rates",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c37 B:c55"
+  },
+  {
+   "id": "c76",
+   "kind": "limitation",
+   "statement": "The authors state that the Sudanese study may have raised the pooled prevalence, so the true prevalence of pica in sickle cell disease in Western countries is possibly lower.",
+   "quote": "It is therefore possible that the true prevalence of pica in Western countries is lower.",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c38 B:c56"
+  },
+  {
+   "id": "c77",
+   "kind": "limitation",
+   "statement": "The authors state that the finding that clay/dirt is the most frequently consumed substance may be skewed by the Sudanese study and might not reflect patterns in Western settings.",
+   "quote": "the conclusion that clay/dirt is the most frequently consumed substance may be skewed by this regional effect and might not accurately reflect pica patterns in Western settings",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c38 B:c56"
+  },
+  {
+   "id": "c78",
+   "kind": "limitation",
+   "statement": "The authors state that most included studies were from the United States, which limits how far the findings apply to other regions such as Europe.",
+   "quote": "Most included studies were conducted in the United States, limiting the generalizability of our findings to other regions such as Europe.",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c38 B:c56"
+  },
+  {
+   "id": "c79",
+   "kind": "limitation",
+   "statement": "The authors state that none of the included studies used a validated diagnostic tool for pica and that heterogeneity in study populations and data collection was high, so prevalence estimates may not fully reflect reality.",
+   "quote": "High heterogeneity in study populations and data collection was observed.",
+   "block": 101,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c37 B:c57"
+  },
+  {
+   "id": "c80",
+   "kind": "cited",
+   "statement": "Pica in the general population is estimated to be around 2% at the age of 36 months in healthy children.",
+   "quote": "The prevalence of pica in the general population is estimated to be around 2% at the age of 36 months in healthy children",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c40 B:c59",
+   "cites": "2 Papini N. M., Bulik C. M., Chawner S. J. R. A., and Micali N., Prevalence and Recurrence of Pica Behaviors in Early Childhood Within the ALSPAC Birth Cohort, International Journal of Eating Disorders. (2024) 57, no. 2, 400–409"
+  },
+  {
+   "id": "c81",
+   "kind": "cited",
+   "statement": "Studies in children with sickle cell disease report widely varying pica prevalence, between 9% and 66%.",
+   "quote": "studies in children with sickle cell disease (SCD) report widely varying prevalence rates of between 9% [...] and 66%",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "A:c41 B:c60",
+   "cites": "3 Neikirk K. et al., Associations Between Sickle Cell Disease, Pica and Enuresis, Blood. (2023) 142, no. S1; 4 Ahmed F. E., Gaboli H. O., and Attalla B. I., Pica Among Sudanese Children with Sickle Cell Anemia, 2015"
+  },
+  {
+   "id": "c82",
+   "kind": "cited",
+   "statement": "A retrospective study by Neikirk et al., excluded from this review because it included children as young as 1 year, found associations with pica in sickle cell disease only for high fast-food consumption and neurodevelopmental disorders.",
+   "quote": "They only found associations between high fast‐food consumption and neurodevelopmental disorders and pica",
+   "block": 102,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "sickle-cell"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Neikirk K. et al., Associations Between Sickle Cell Disease, Pica and Enuresis, Blood. (2023) 142, no. S1"
+  },
+  {
+   "id": "c83",
+   "kind": "cited",
+   "statement": "A study among healthy adolescents in Sudan reported that 30.7% exhibited pica behaviour.",
+   "quote": "a study among healthy adolescents in Sudan reporting that 30.7% exhibited pica behaviour",
+   "block": 95,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Ahmed M. A. et al., Prevalence and Associated Factors of Symptoms of Pica Among Adolescent Schoolchildren in Northern Sudan, Journal of Eating Disorders. (2023) 11, no. 1"
+  },
+  {
+   "id": "c84",
+   "kind": "cited",
+   "statement": "The highest global prevalence of pica among pregnant women has also been reported in Africa.",
+   "quote": "with the highest global prevalence of pica among pregnant women also reported in Africa",
+   "block": 95,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Fawcett E. J. et al., A meta-analysis of the Worldwide Prevalence of Pica During Pregnancy and the Postpartum Period, International Journal of Gynaecology & Obstetrics. (2016) 133, no. 3, 277-283"
+  },
+  {
+   "id": "c85",
+   "kind": "cited",
+   "statement": "In other populations, such as blood donors, pregnant individuals and kidney patients, pica is consistently linked to anaemia and iron or zinc deficiency.",
+   "quote": "while pica in other study populations (e.g., blood donors, pregnant individuals, kidney patients) is consistently linked to anaemia and iron/zinc deficiencies",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Refs 15-18: Poy M. S. et al. (2012); Orozco-Gonzalez C. N. et al. (2019); Liu H. et al. (2021); Cavdar A. O. et al. (1983)"
+  }
+ ]
+}

@@ -1,0 +1,1569 @@
+{
+ "paper": {
+  "pmcid": "PMC8710696",
+  "pmid": "34966704",
+  "doi": "10.3389/fped.2021.780680",
+  "title": "Feeding Problems Including Avoidant Restrictive Food Intake Disorder in Young Children With Autism Spectrum Disorder in a Multiethnic Population",
+  "year": "2021",
+  "journal": "Front Pediatr",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "Grants from the R&D Committee at Angered Hospital/SV Hospital group, Western Gotaland County Council, and the Kempe-Carlgrenska Foundation, Sweden; open access funding by the University of Gothenburg",
+  "conflicts": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+  "terms_used": "Avoidant/Restrictive Food Intake Disorder (ARFID) by DSM-5 criteria with operationalizations of A1-A4 developed for this study; \"feeding problems\" divided into \"feeding difficulties\" and \"feeding disorders\"; Pediatric Feeding Disorder (PFD) criteria; ASD by DSM-5",
+  "topics": [
+   "arfid",
+   "autism",
+   "intellectual-disability",
+   "iron-deficiency"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "Table 2 shows the A2 (nutritional deficiency) criterion marked 1 for 10 of 13 children with ARFID, while the text says three children (23%) had been diagnosed with iron deficiency in need of treatment (A2) and three children have \"Iron deficiency\" in the laboratory data column.",
+    "blocks": [
+     49,
+     51,
+     54,
+     55,
+     63,
+     65
+    ]
+   },
+   {
+    "note": "Discussion says weight loss or failure to achieve appropriate weight gain is criterion A2; the Methods, Results and Table 2 use A1 for weight loss/growth and A2 for nutritional deficiency.",
+    "blocks": [
+     87,
+     49,
+     66
+    ]
+   },
+   {
+    "note": "Table 1 percentages do not match the counts: 9 females is given as 19.1% (9/46 = 19.6%) and 5 preterm births as 10.1% (5/46 = 10.9%).",
+    "blocks": [
+     33,
+     36
+    ]
+   },
+   {
+    "note": "The text says only 1 of 12 children with other feeding disorders had 'a BMI ≤ 2'; for the ARFID group the threshold is given as BMI ≤ −2 SD.",
+    "blocks": [
+     69,
+     49
+    ]
+   },
+   {
+    "note": "Sleeping regulatory problems and later feeding disorder: Table 3 gives a risk ratio interval of 1.05 to 2.85, which excludes 1, next to a p-value of 0.063 from Fisher's exact test.",
+    "blocks": [
+     78,
+     84
+    ]
+   },
+   {
+    "note": "The study is described as a prospective longitudinal study in the abstract, while the Methods say retrospective analyses of the collected data were performed.",
+    "blocks": [
+     6,
+     14
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Preschool children with DSM-5 autism spectrum disorder in a multiethnic, low-resource area of Gothenburg",
+   "n": "46",
+   "age": "born 2010-2016; mean age at ASD diagnosis 38 months (range 22 to 59, SD 9)",
+   "sex": "9 girls, 37 boys",
+   "country": "Sweden",
+   "setting": "multidisciplinary neuropsychiatric team, Gothenburg area with low average income",
+   "how_identified": "DSM-5 ASD diagnosis by multidisciplinary team; feeding classification by retrospective record review at ASD diagnosis and 2 years later"
+  },
+  {
+   "id": "g2",
+   "label": "Children with ASD with feeding problems (difficulties or disorders)",
+   "n": "35",
+   "age": "not stated separately",
+   "sex": "7 female, 28 male (Table 1)",
+   "country": "Sweden",
+   "setting": "same cohort",
+   "how_identified": "record review: parental concern or feeding disorder definition"
+  },
+  {
+   "id": "g3",
+   "label": "Children with ASD and no feeding problems",
+   "n": "11",
+   "age": "not stated separately",
+   "sex": "2 female, 9 male (Table 1)",
+   "country": "Sweden",
+   "setting": "same cohort",
+   "how_identified": "record review: no concern regarding feeding"
+  },
+  {
+   "id": "g4",
+   "label": "Children with ASD who met DSM-5 ARFID criteria",
+   "n": "13",
+   "age": "not stated",
+   "sex": "4 girls, 9 boys",
+   "country": "Sweden",
+   "setting": "same cohort",
+   "how_identified": "DSM-5 criteria with operationalizations of A1-A4; at least one of A1-A3 plus B-D required; judged on record review"
+  },
+  {
+   "id": "g5",
+   "label": "Children with ASD and other feeding disorders (not meeting ARFID criteria)",
+   "n": "12",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "Sweden",
+   "setting": "same cohort",
+   "how_identified": "feeding disorder definition but ARFID criteria not met"
+  },
+  {
+   "id": "g6",
+   "label": "Children with ASD and a feeding disorder (ARFID or other)",
+   "n": "25",
+   "age": "not stated",
+   "sex": "6 girls, 19 boys",
+   "country": "Sweden",
+   "setting": "same cohort",
+   "how_identified": "feeding disorder definition; all met proposed Pediatric Feeding Disorder criteria"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Of the 46 preschool children with ASD, 25 (54%) had ASD level 1 and 21 (46%) had ASD level 2.",
+   "quote": "Regarding ASD severity level, 25 children (54%) had ASD level 1, and 21 (46%) had ASD level 2.",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ASD level 1",
+     "value": "54%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "25/46"
+    },
+    {
+     "measure": "ASD level 2",
+     "value": "46%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "21/46"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Of the 46 preschool children with ASD, 28 (61%) had intellectual disability (IQ/DQ <70), 12 (26%) borderline and 6 (13%) average intellectual functioning.",
+   "quote": "Six children (13%) had average intellectual functioning (Intelligence Quotient (IQ)/Developmental Quotient (DQ) ≥85), 12 (26%) borderline intellectual functioning (IQ/DQ 70–84), and 28 (61%) had intellectual disability (IQ/DQ <70).",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "intellectual disability (IQ/DQ <70)",
+     "value": "61%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "28/46"
+    },
+    {
+     "measure": "borderline intellectual functioning",
+     "value": "26%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "12/46"
+    },
+    {
+     "measure": "average intellectual functioning",
+     "value": "13%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "6/46"
+    }
+   ],
+   "topics": [
+    "autism",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "from": "A:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "All 46 preschool children with ASD also had other coexisting neurodevelopmental conditions, such as sleeping problems, early ADHD symptoms, language disorders and/or epilepsy.",
+   "quote": "All 46 children also had other coexisting neurodevelopmental conditions, such as sleeping problems, early ADHD symptoms, language disorders, and/or epilepsy.",
+   "block": 15,
+   "more_blocks": [
+    46
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "other coexisting neurodevelopmental conditions",
+     "value": "100.0%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "46/46"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c1"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Feeding problems were found in 35 (76%) of 46 preschool children with ASD; for 11 (24%) there was no concern about feeding.",
+   "quote": "For 11 (24%) of the children, there was no concern regarding feeding. Feeding problems were found in 35 (76%) of the 46 children.",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "feeding problems",
+     "value": "76%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "35/46"
+    },
+    {
+     "measure": "no feeding concern",
+     "value": "24%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "11/46"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c1"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Of 46 preschool children with ASD, 25 (54%) met the study's definition of a feeding disorder and 10 (22%) had feeding difficulties not requiring treatment efforts from health care.",
+   "quote": "Feeding difficulties (some selectivity, mealtime behavior problems, or other problems not requiring treatment efforts from health care) were found in 10 (22%) children. In 25 children (54%), six girls and 19 boys, the feeding problems met the used definition of a feeding disorder.",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "feeding disorder",
+     "value": "54%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "25/46"
+    },
+    {
+     "measure": "feeding difficulties",
+     "value": "22%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "10/46"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "ARFID criteria were met in 13 (28%) of 46 preschool children with ASD, and 12 (26%) had other feeding disorders.",
+   "quote": "ARFID criteria were met in 13 (28%) and 12 (26%) children had other feeding disorders.",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ARFID",
+     "value": "28%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "13/46"
+    },
+    {
+     "measure": "other feeding disorders",
+     "value": "26%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "12/46"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "All 25 children with ASD and a feeding disorder met the proposed criteria for Pediatric Feeding Disorder (PFD).",
+   "quote": "All 25 children with feeding disorders met the proposed criteria for PFD",
+   "block": 70,
+   "more_blocks": [
+    25
+   ],
+   "groups": [
+    "g6"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "met proposed PFD criteria",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "group": "g6",
+     "count": "25/25"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "By PFD domain, none of the 25 children had medical dysfunction, 14 (12 of them with ARFID) had nutritional dysfunction, six needed texture modification, and 96% met at least one psychosocial dysfunction criterion.",
+   "quote": "In 14 children, of whom 12 were children with ARFID, one or more criteria for nutritional dysfunction (A.2) were met. In the domain feeding skill dysfunction, six children needed texture modification of liquid or food (A.3a). Most children (96%) met at least one criterion for psychosocial dysfunction (A.4).",
+   "block": 70,
+   "more_blocks": [
+    25
+   ],
+   "groups": [
+    "g6"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "medical dysfunction (A.1)",
+     "value": "none",
+     "ci": null,
+     "p": null,
+     "group": "g6"
+    },
+    {
+     "measure": "nutritional dysfunction (A.2)",
+     "value": "14",
+     "ci": null,
+     "p": null,
+     "group": "g6",
+     "count": "14/25"
+    },
+    {
+     "measure": "texture modification needed (A.3a)",
+     "value": "six",
+     "ci": null,
+     "p": null,
+     "group": "g6",
+     "count": "6/25"
+    },
+    {
+     "measure": "psychosocial dysfunction (A.4)",
+     "value": "96%",
+     "ci": null,
+     "p": null,
+     "group": "g6"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "In nine of the 13 children with ASD and ARFID, feeding problems had started in the first year, and in seven of them in the first six months.",
+   "quote": "In nine children with ARFID, feeding problems had started during the child's first year, and in seven of them already during the first six months.",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "feeding problem onset in the first year",
+     "value": "nine",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "9/13"
+    },
+    {
+     "measure": "feeding problem onset in the first six months",
+     "value": "seven",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "7/13"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c6"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "All 13 children with ASD and ARFID had an apparent lack of interest in eating or food and also avoidance based on sensory characteristics of food.",
+   "quote": "All 13 children with ARFID had an apparent lack of interest in eating or in food and also avoidance based on sensory characteristics of food.",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "lack of interest plus sensory-based avoidance",
+     "value": "All 13",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "13/13"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Of the 13 children with ASD and ARFID, 10 (77%) had a BMI of −2 SD or lower at ASD diagnosis (criterion A1).",
+   "quote": "At the time of ASD diagnosis, 10 children (77%) had a BMI ≤ −2 SD (A1).",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "BMI ≤ −2 SD (A1)",
+     "value": "77%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "time": "at ASD diagnosis",
+     "count": "10/13"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": true,
+   "from": "A:c7 B:c7"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Of the 13 children with ASD and ARFID, three (23%) had been diagnosed with iron deficiency in need of treatment (criterion A2).",
+   "quote": "Three children (23%) had been diagnosed with iron deficiency in need of treatment (A2).",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "iron deficiency in need of treatment (A2)",
+     "value": "23%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "3/13"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c7"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "Of the 13 children with ASD and ARFID, 11 (85%) had met a dietician and nine (69%) had been prescribed oral nutritional supplements (criterion A3).",
+   "quote": "Eleven children (85%) had met a dietician, and nine of them (69%) had been prescribed oral nutritional supplements (A3).",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "met a dietician",
+     "value": "85%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "11/13"
+    },
+    {
+     "measure": "prescribed oral nutritional supplements (A3)",
+     "value": "69%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "9/13"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c7"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "In 11 (85%) of the 13 children with ASD and ARFID, feeding behavior had marked interference with the child's psychosocial function (criterion A4).",
+   "quote": "In 11 children (85%), the feeding behavior had marked interference on the child's psychosocial function (A4).",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "marked psychosocial interference (A4)",
+     "value": "85%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "11/13"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c7"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Five of the 13 children with ASD and ARFID also had one or more medical conditions related to feeding, such as food allergy, adenoid hypertrophy, oral motor difficulties or operated cleft palate; the severity of the feeding disorder exceeded what could be expected from the condition.",
+   "quote": "Five children with ARFID also had one or more known coexisting medical conditions related to feeding",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "coexisting medical conditions related to feeding",
+     "value": "Five",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "5/13"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c8"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Two years after ASD diagnosis, ARFID had remitted in four of 13 children; ARFID criteria were still met in 69%.",
+   "quote": "Remission of ARFID was found in four of the 13 children at follow-up two years after ASD diagnosis.",
+   "block": 67,
+   "more_blocks": [
+    86
+   ],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "remission of ARFID",
+     "value": "four",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "time": "two years after ASD diagnosis",
+     "count": "4/13"
+    },
+    {
+     "measure": "ARFID criteria still met",
+     "value": "69%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "time": "two years after ASD diagnosis"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c9"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Of the four children whose ARFID had remitted at two years, three still had some feeding difficulties and one had none.",
+   "quote": "In three of them, some feeding difficulties still existed but not meeting the criteria for ARFID, and in one child, no feeding difficulties were found (Figure 3).",
+   "block": 67,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "some feeding difficulties remaining",
+     "value": "three",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "time": "two years after ASD diagnosis",
+     "count": "3/4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c9"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Of the 12 children with ASD and other feeding disorders, nine no longer met criteria for a feeding disorder two years after ASD diagnosis; six of these nine still had some feeding difficulties.",
+   "quote": "At follow-up two years after the first ASD diagnosis, nine children did not meet the criteria for a feeding disorder anymore.",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "no longer met criteria for a feeding disorder",
+     "value": "nine",
+     "ci": null,
+     "p": null,
+     "group": "g5",
+     "time": "two years after ASD diagnosis",
+     "count": "9/12"
+    },
+    {
+     "measure": "some feeding difficulties remaining",
+     "value": "six",
+     "ci": null,
+     "p": null,
+     "group": "g5",
+     "time": "two years after ASD diagnosis",
+     "count": "6/9"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c10"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Of the 12 children with ASD and other feeding disorders, four had feeding problems starting in the first year, seven had a related medical condition, one was treated for iron deficiency, and none had been prescribed oral nutritional supplements.",
+   "quote": "Seven children had one or more known medical conditions related to the feeding disorder, including multiple food allergies, tonsil, or/and adenoid hypertrophy.",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "feeding problem onset in the first year",
+     "value": "four",
+     "ci": null,
+     "p": null,
+     "group": "g5",
+     "count": "4/12"
+    },
+    {
+     "measure": "medical condition related to the feeding disorder",
+     "value": "Seven",
+     "ci": null,
+     "p": null,
+     "group": "g5",
+     "count": "7/12"
+    },
+    {
+     "measure": "treated for iron deficiency",
+     "value": "One",
+     "ci": null,
+     "p": null,
+     "group": "g5",
+     "count": "1/12"
+    },
+    {
+     "measure": "prescribed oral nutritional supplements",
+     "value": "none",
+     "ci": null,
+     "p": null,
+     "group": "g5",
+     "count": "0/12"
+    }
+   ],
+   "topics": [
+    "autism",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c10"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "Children with ASD and ARFID had lower BMI at ASD diagnosis than children with ASD and other feeding disorders; no test of the difference is reported.",
+   "quote": "Children with ARFID had lower BMI at the age of ASD diagnosis compared to those with other feeding disorders.",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": "children with other feeding disorders",
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": true,
+   "from": "A:c11"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "Most children with ASD and ARFID needed nutritional supplements for long periods.",
+   "quote": "Most children with ARFID needed nutritional supplements for long periods.",
+   "block": 86,
+   "more_blocks": [
+    49
+   ],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c11"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "Among children with ASD, mean birth weight was lower in those with feeding problems (3,142 g, SD 604) than in those without (3,835 g, SD 427) (p < 0.001).",
+   "quote": "Mean birth weight for children with feeding problems was lower (M = 3,142 g, range = 1,690–4,280 g, SD = 604), vs. (M = 3,835 g, range = 3,150–4, 790 g, SD = 427) (t = 4.22(23.8), p <0.001).",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without feeding problems",
+   "result": [
+    {
+     "measure": "mean birth weight",
+     "value": "3,142 g",
+     "ci": null,
+     "p": "<0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "mean birth weight",
+     "value": "3,835 g",
+     "ci": null,
+     "p": "<0.001",
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": true,
+   "from": "A:c12 B:c11"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "Children with ASD with and without feeding problems did not differ significantly in preterm birth (p = 0.317), birth complications (p = 0.441), neonatal medical conditions (p = 1), cognitive level (p = 0.767) or gender (p = 1).",
+   "quote": "The prevalence of birth complications (p = 0.441) and medical conditions during the neonatal period (p = 1) were comparable for the two groups (Table 1). The cognitive level did not differ between children with and without feeding problems (p = 0.767).",
+   "block": 27,
+   "more_blocks": [
+    35,
+    36,
+    38,
+    40,
+    32
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without feeding problems",
+   "result": [
+    {
+     "measure": "preterm birth, difference",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.317"
+    },
+    {
+     "measure": "birth complications, difference",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.441"
+    },
+    {
+     "measure": "neonatal medical conditions, difference",
+     "value": "not stated",
+     "ci": null,
+     "p": "1"
+    },
+    {
+     "measure": "cognitive level, difference",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.767"
+    },
+    {
+     "measure": "gender, difference",
+     "value": "not stated",
+     "ci": null,
+     "p": "1"
+    }
+   ],
+   "topics": [
+    "autism",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c12"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "ASD level 2 was more common in children with feeding problems (20 of 35, 57%) than in children without (1 of 11, 9%) (p = 0.006).",
+   "quote": "ASD level 2 was significantly more common in children with feeding problems (p = 0.006).",
+   "block": 27,
+   "more_blocks": [
+    45,
+    29
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without feeding problems",
+   "result": [
+    {
+     "measure": "ASD level 2",
+     "value": "57.1%",
+     "ci": null,
+     "p": "0.006",
+     "group": "g2",
+     "count": "20/35"
+    },
+    {
+     "measure": "ASD level 2",
+     "value": "9.1%",
+     "ci": null,
+     "p": "0.006",
+     "group": "g3",
+     "count": "1/11"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c13"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "Among children with ASD, mean total scores on the ESSENCE-Q neurodevelopmental screener were higher in those with feeding problems (13.9) than in those without (11.5) (p = 0.024; Cohen's d 0.81, 95% CI 0.1-1.5).",
+   "quote": "The average total scores for those with and without feeding problems were 13.9 (range = 9–22, SD = 3.1) and 11.5 (range = 7–16, SD = 2.7) (t = 2.3, p = 0.024, Cohen's d = 0.81, 95% CI 0.1–1.5).",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without feeding problems",
+   "result": [
+    {
+     "measure": "ESSENCE-Q mean total score",
+     "value": "13.9",
+     "ci": null,
+     "p": "0.024",
+     "group": "g2"
+    },
+    {
+     "measure": "ESSENCE-Q mean total score",
+     "value": "11.5",
+     "ci": null,
+     "p": "0.024",
+     "group": "g3"
+    },
+    {
+     "measure": "Cohen's d",
+     "value": "0.81",
+     "ci": "0.1–1.5",
+     "p": "0.024"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c14"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "On the ESSENCE-Q, children with ASD and feeding problems more often had problems with sensory reactions than children with ASD and no feeding problems (p = 0.032).",
+   "quote": "According to ESSENCE-Q-results, children with feeding problems more often had problems with sensory reactions (p = 0.032).",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without feeding problems",
+   "result": [
+    {
+     "measure": "problems with sensory reactions (ESSENCE-Q)",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.032"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c15"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "Persisting regulatory problems with eating, sleeping and/or crying after three months of age were present in 22 (48%) of 46 children with ASD.",
+   "quote": "Of the 46 children in the study group, 22 (48%) had persisting RPs after three months of age, and the onset age of RPs was very early.",
+   "block": 71,
+   "more_blocks": [
+    19,
+    75
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "persisting regulatory problems",
+     "value": "48%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "22/46"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c16"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "In children with ASD, persisting regulatory problems in infancy were associated with a higher risk of later feeding disorder (risk ratio 2.32; 95% CI 1.26-4.26).",
+   "quote": "RP presence significantly increased the risk of later feeding disorder (RR = 2.32; 95% CI 1.26–4.26).",
+   "block": 71,
+   "more_blocks": [
+    75
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children with feeding difficulties or no feeding problems",
+   "result": [
+    {
+     "measure": "risk ratio, any regulatory problem",
+     "value": "2.32",
+     "ci": "1.26–4.26",
+     "p": "0.004",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c16"
+  },
+  {
+   "id": "c29",
+   "kind": "finding",
+   "statement": "In children with ASD, persisting eating-related regulatory problems were associated with a higher risk of later feeding disorder (risk ratio 2.11; 95% CI 1.32-3.38).",
+   "quote": "Particularly RPs concerning eating (little appetite, swallowing problems, vomiting, and/or problems with mealtime routines) significantly increased the risk for later feeding disorder (RR = 2.11; 95% CI 1.32–3.38)",
+   "block": 71,
+   "more_blocks": [
+    77
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children with feeding difficulties or no feeding problems",
+   "result": [
+    {
+     "measure": "risk ratio, eating-related regulatory problems",
+     "value": "2.11",
+     "ci": "1.32–3.38",
+     "p": "0.009",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c17"
+  },
+  {
+   "id": "c30",
+   "kind": "finding",
+   "statement": "In children with ASD, the p-values for a link with later feeding disorder were 0.063 for sleeping regulatory problems (risk ratio 1.73; 95% CI 1.05-2.85) and 0.325 for excessive crying (1.42; 0.86-2.37), above the study's 5% significance level.",
+   "quote": "Sleeping | 16 (34.8) | 12 (48.0) | 4 (19.0) | 1.73 (1.05, 2.85) | 0.063",
+   "block": 78,
+   "more_blocks": [
+    79,
+    84,
+    73
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children with feeding difficulties or no feeding problems",
+   "result": [
+    {
+     "measure": "risk ratio, sleeping regulatory problems",
+     "value": "1.73",
+     "ci": "1.05, 2.85",
+     "p": "0.063",
+     "group": "g1"
+    },
+    {
+     "measure": "risk ratio, excessive crying",
+     "value": "1.42",
+     "ci": "0.86, 2.37",
+     "p": "0.325",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c18"
+  },
+  {
+   "id": "c31",
+   "kind": "finding",
+   "statement": "In children with ASD, age at onset of regulatory problems did not differ significantly between those with and without a later feeding disorder (p = 0.285).",
+   "quote": "Age of RP onset |  |  |  |  | 0.285b",
+   "block": 80,
+   "more_blocks": [
+    73,
+    84
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children with feeding difficulties or no feeding problems",
+   "result": [
+    {
+     "measure": "age of regulatory problem onset, difference",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.285",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c18"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say their results, together with earlier research and clinicians' experience, indicate that ARFID is a common coexisting problem in children with ASD.",
+   "quote": "our results indicate that ARFID is a common coexisting problem in children with ASD.",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c19"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors say the 28% ARFID prevalence in preschool children with ASD is higher than reported in a general population of 4-7-year-old children (1.3%) and in school-aged children (0.3-5.5%).",
+   "quote": "Our ARFID prevalence (28%) is higher than reported in a general population of 4–7-year old children (1.3%) (53) and school-aged children (0.3–5.5%) (49, 50, 52).",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "published general-population estimates",
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c19"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors suggest that persisting regulatory problems might be prodromal signs for ASD, and that eating-related ones may be early signals predicting later coexisting feeding disorders in ASD.",
+   "quote": "We suggest that persisting RPs, in general, might be prodromal signs for ASD, and especially eating-related RPs may be early signals predicting later coexisting feeding disorders in ASD.",
+   "block": 90,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c20"
+  },
+  {
+   "id": "c35",
+   "kind": "interpretation",
+   "statement": "The authors say their findings support the use of the recently proposed broad Pediatric Feeding Disorder criteria, which all children with a feeding disorder met.",
+   "quote": "Findings from this study also provide support for the use of the recently proposed broad criteria for PFD (37).",
+   "block": 89,
+   "more_blocks": [],
+   "groups": [
+    "g6"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c21"
+  },
+  {
+   "id": "c36",
+   "kind": "interpretation",
+   "statement": "The authors say the remission in children with feeding problems other than ARFID may have several individual explanations, and that for some children the problems might have been transient, as in the general child population.",
+   "quote": "The remission we found in children with feeding problems other than ARFID may have several individual explanations.",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c23"
+  },
+  {
+   "id": "c37",
+   "kind": "interpretation",
+   "statement": "The authors propose that treatment efforts for the individual child's needs and the family's needs, not just for core ASD symptoms, are essential, but note that the same remission was not found in children with ARFID.",
+   "quote": "treatment efforts in the multiprofessional team not just for core symptoms in ASD but for the individual child's needs (other neurodevelopmental and behavioral problems, medical conditions) and the family's needs are essential. However, the same remission was not found in children with ARFID.",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c23"
+  },
+  {
+   "id": "c38",
+   "kind": "interpretation",
+   "statement": "The authors say their study raises the question of whether interference with psychosocial functioning related to feeding can be defined in young children with ASD and other coexisting conditions, which may be even more difficult in a low-resource area.",
+   "quote": "Our study raises the question of whether it is possible to define interference with psychosocial functioning related to feeding in young children with ASD and other coexisting medical and/or neurodevelopmental conditions.",
+   "block": 87,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c22"
+  },
+  {
+   "id": "c39",
+   "kind": "interpretation",
+   "statement": "The authors found that, thanks to caregivers' creative solutions and collaboration with preschool staff, some children clinically at great risk of fitting ARFID criteria still had sufficient nutritional intake and did not meet them.",
+   "quote": "thanks to caregivers' creative solutions and collaboration with preschool staff, some children clinically at great risk of fitting ARFID criteria still had a sufficient nutritional intake not meeting the ARFID criteria.",
+   "block": 87,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c22"
+  },
+  {
+   "id": "c40",
+   "kind": "interpretation",
+   "statement": "The authors say operationalizations of DSM-5 ARFID criteria A1-A4 had to be developed for this study, and that they interpreted the criteria relatively strictly: meeting only A4 (psychosocial interference) was not enough for a diagnosis.",
+   "quote": "In order to make the present study possible, operationalizations for the DSM-5 ARFID criteria A1-A4 were developed.",
+   "block": 87,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c27"
+  },
+  {
+   "id": "c41",
+   "kind": "recommendation",
+   "statement": "The authors recommend that children with persisting regulatory problems, unusual sensory reactions, early feeding problems, early social communication deficits or other early neurodevelopmental symptoms be followed up and broadly assessed.",
+   "quote": "Children with persisting RPs, unusual sensory reactions, early feeding problems, early social communications deficits, or any other early neurodevelopmental symptom (ESSENCE) need to be followed up and broadly assessed.",
+   "block": 91,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c23"
+  },
+  {
+   "id": "c42",
+   "kind": "recommendation",
+   "statement": "The authors recommend that different professionals work closely together, for example to consider early symptoms of ASD in an infant with feeding problems.",
+   "quote": "Different professionals need to work closely together to promote important assessments and treatment efforts, such as considering early symptoms of ASD in an infant with feeding problems",
+   "block": 91,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c43",
+   "kind": "recommendation",
+   "statement": "The authors suggest that persisting regulatory problems and early unusual sensory reactions, especially regarding taste and smell, should alert the clinician to consider ASD and feeding problems.",
+   "quote": "Persisting RPs, but also early unusual sensory reactions, especially regarding taste and smell, should alert the clinician to consider ASD and feeding problems (8, 66).",
+   "block": 90,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c24"
+  },
+  {
+   "id": "c44",
+   "kind": "recommendation",
+   "statement": "The authors suggest that agreed definitions and threshold levels for diagnostic criteria are essential for research on ARFID, and for prevalence estimates in particular.",
+   "quote": "For research on AFRID in general and prevalence estimates in particular, agreed definitions and threshold levels for meeting diagnostic criteria are essential.",
+   "block": 87,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c25"
+  },
+  {
+   "id": "c45",
+   "kind": "recommendation",
+   "statement": "The authors suggest that more clarity is needed on categorizations and diagnostic classifications of feeding problems in research and clinical practice.",
+   "quote": "more clarity is needed regarding categorizations and diagnostic classifications of feeding problems in research and clinical practice.",
+   "block": 89,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c25"
+  },
+  {
+   "id": "c46",
+   "kind": "recommendation",
+   "statement": "The authors suggest future research to understand the factors involved in feeding problems and their persistence.",
+   "quote": "There is a need for future research to understand the covariates and factors involved in feeding problems and the persistence of these.",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c47",
+   "kind": "limitation",
+   "statement": "The study group from a multiethnic low-resource area was small and might not be representative for all children with ASD.",
+   "quote": "Although our study group from a multiethnic low-resource area was small and might not be representative for all children with ASD",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c26"
+  },
+  {
+   "id": "c48",
+   "kind": "cited",
+   "statement": "Problems with eating and feeding are cited as occurring in 50-90% of children with ASD.",
+   "quote": "Problems with eating and feeding in children with Autism Spectrum Disorder (ASD) have been reported to occur in 50–90% of cases (1, 2).",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "Refs 1, 2: Sharp WG et al. J Autism Dev Disord 2013;43:2159-73; Ledford JR, Gast DL. Focus Autism Other Dev Disabl 2006;21:153-66",
+   "from": "A:c30 B:c31"
+  },
+  {
+   "id": "c49",
+   "kind": "cited",
+   "statement": "Farag et al. is cited as finding ARFID more frequent among younger children (4-9 years) and in children with comorbid ASD.",
+   "quote": "In a recent study by Farag et al. (44), it was found that ARFID was more frequent among younger children (4–9 years) and in children with comorbid ASD.",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "Ref 44: Farag F, Sims A, Strudwick K, et al. Avoidant/restrictive food intake disorder and autism spectrum disorder: clinical implications for assessment and management. Dev Med Child Neurol 2021",
+   "from": "A:c31 B:c28"
+  },
+  {
+   "id": "c50",
+   "kind": "cited",
+   "statement": "A study of a large autism cohort is cited as estimating an ARFID prevalence of 21% based on parent questionnaires.",
+   "quote": "Another current study also highlights the high comorbidity of ARFID in ASD with an estimated ARFID prevalence of 21% based on parent questionnaires from a large autism cohort (64).",
+   "block": 88,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "Ref 64: Koomar T, Thomas TR, Pottschmidt NR, Lutter M, Michaelson JJ. Estimating the prevalence and genetic risk mechanisms of ARFID in a large autism cohort. Front Psychiatry 2021;12:668297",
+   "from": "A:c32 B:c29"
+  },
+  {
+   "id": "c51",
+   "kind": "cited",
+   "statement": "Population-based studies using self- or parent-reports are cited as giving ARFID prevalence of 0.3 to 5.5% in the general child population, with one outlier reporting 15.5%.",
+   "quote": "There have been a few population-based studies, based on self- or parent-reports, presenting heterogeneous results, ranging from 0.3 to 5.5% (49–53) with one outlier reporting 15.5% (51).",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Refs 49-53: Kurz et al. 2015; Schmidt et al. 2018; Gonçalves et al. 2019 (outlier, ref 51); Chen et al. 2019; Dinkler et al. 2022 (ref 53)",
+   "from": "A:c33 B:c30"
+  },
+  {
+   "id": "c52",
+   "kind": "cited",
+   "statement": "A study of preschool children with ASD is cited as showing that feeding problems remitted over time in most children, while a small subgroup had chronic feeding problems into school age.",
+   "quote": "a recent study of the developmental progression of feeding problems in preschool children with ASD showed that feeding problems remitted over time in most children, while a small subgroup showed chronic feeding problems into school age (63).",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "Ref 63: Peverill S, Smith IM, Duku E, et al. Developmental trajectories of feeding problems in children with autism spectrum disorder. J Pediatr Psychol 2019;44:988-98",
+   "from": "A:c34"
+  }
+ ]
+}

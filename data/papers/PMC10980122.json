@@ -1,0 +1,1481 @@
+{
+ "paper": {
+  "pmcid": "PMC10980122",
+  "pmid": "38558975",
+  "doi": "10.1101/2024.03.10.24304003",
+  "title": "Co-existing mental and somatic conditions in Swedish children with the avoidant restrictive food intake disorder phenotype",
+  "year": "2024",
+  "journal": "medRxiv",
+  "coverage": "full-text",
+  "version": "preprint",
+  "related": [],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "Endocrine Society (REGMS program), Else Kroner-Fresenius Foundation, German National Academic Scholarship Foundation, NIMH grants, Swedish Research Council, Lundbeck Foundation, Swedish Mental Health Foundation, Fredrik and Ingrid Thurings Foundation; Swedish Twin Registry funded through the Swedish Research Council. The funders had no role in the design/conduct of the study, data management/analysis, or manuscript preparation.",
+  "conflicts": "Henrik Larsson has received grants from Shire/Takeda; personal fees from Medici, Evolan, and Shire/Takeda outside the submitted work; and is Editor-in-Chief of JCPP Advances. Cynthia M. Bulik receives royalties from Pearson outside the submitted work. Lisa Dinkler has received personal fees from Baxter Medical AB and Fresenius Kabi AB outside the submitted work. All other authors did not report any biomedical or financial conflicts of interest.",
+  "terms_used": "ARFID phenotype (a composite of parent report and register data meeting DSM-5 ARFID criterion A and criterion C between age 6 and 12 years; criterion B data not available; criterion D not applied, so children were not excluded for co-occurring conditions); mental and somatic conditions from ICD-9/ICD-10 codes in the Swedish National Patient Register",
+  "topics": [
+   "arfid",
+   "autism",
+   "intellectual-disability",
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract gives a longer duration of hospitalizations in children with ARFID as IRR 5.5 (95% CI 1.7-17.6) without saying what it covers. In the Results, 5.50 (1.72-17.60) is for inpatient days due to mental diagnoses; for inpatient days due to any diagnosis the IRR is 2.88 (2.34-3.55).",
+    "blocks": [
+     6,
+     33
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Swedish twins in CATSS with register linkage, whole analysed sample",
+   "n": "30795",
+   "age": "followed from birth to 18th birthday (mean age at end of follow-up 15.35, SD 3.15); phenotype defined at age 6-12",
+   "sex": "not stated",
+   "country": "Sweden",
+   "setting": "population twin cohort (CATSS) linked to National Patient Register and Prescribed Drug Register",
+   "how_identified": "twin birth records; ARFID by parent report plus register data"
+  },
+  {
+   "id": "g2",
+   "label": "Children with the ARFID phenotype",
+   "n": "616",
+   "age": "phenotype assessed age 6 to 12",
+   "sex": "60.88% male (n=375)",
+   "country": "Sweden",
+   "setting": "Swedish twin cohort (CATSS) with register data",
+   "how_identified": "composite of parent report at age 9 or 12 plus patient and prescription register data, meeting DSM-5 ARFID criteria A and C; not a clinical diagnosis or interview"
+  },
+  {
+   "id": "g3",
+   "label": "Children without the ARFID phenotype (controls)",
+   "n": "30179",
+   "age": "followed from birth to 18th birthday",
+   "sex": "not stated",
+   "country": "Sweden",
+   "setting": "Swedish twin cohort (CATSS) with register data",
+   "how_identified": "did not meet the ARFID phenotype algorithm"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "In a Swedish twin cohort of 30,795 children, 616 (2.00%) met the study's ARFID phenotype, defined from parent reports and register data at age 6 to 12 years.",
+   "quote": "Our study included 30,795 individual twins born between 1992 and 2008 (response rate approximately 69%), of whom 616 (2.00%) presented with the ARFID phenotype (Table S1).",
+   "block": 14,
+   "more_blocks": [
+    16
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ARFID phenotype prevalence",
+     "value": "2.00%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "616/30,795"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Of the 616 children and adolescents meeting the ARFID phenotype criteria, 60.88% (375) were male.",
+   "quote": "Of children and adolescents meeting our ARFID phenotype criteria (n=616, 2.00% of the total sample), 60.88% (n=375) were male (Table S1).",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "male",
+     "value": "60.88%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "375/616"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Within the ARFID group, 87.18% had one or more registered diagnoses (excluding those used to define the phenotype), compared with 73.03% of children without ARFID.",
+   "quote": "Within the ARFID group, 87.18% of children had one or more registered diagnoses (excluding any diagnoses that were part of the ARFID phenotype), compared with 73.03% in children without ARFID.",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "prevalence, any registered diagnosis",
+     "value": "87.18%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, any registered diagnosis",
+     "value": "73.03%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "In children with the ARFID phenotype, the most common groups of diagnoses were respiratory (53.08%), mental (35.88%), perinatal (34.42%) and digestive (34.09%) conditions, followed by congenital (22.40%), endocrine/metabolic (17.69%) and circulatory (4.06%) conditions.",
+   "quote": "J: Respiratory conditions (53.08%); F: Mental conditions (35.88%); P: Perinatal conditions (34.42%); K: Digestive conditions (34.09%); Q: Congenital conditions (22.40%); E: Endocrine/metabolic conditions (17.69%); and I: Circulatory conditions (4.06%; Figure 2, Table S3).",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence, respiratory",
+     "value": "53.08%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, mental",
+     "value": "35.88%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, perinatal",
+     "value": "34.42%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, digestive",
+     "value": "34.09%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, congenital",
+     "value": "22.40%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, endocrine/metabolic",
+     "value": "17.69%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, circulatory",
+     "value": "4.06%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Mental conditions were the second most common ICD-chapter in children with the ARFID phenotype but only the fifth most common in children without it; about 36% against about 11% had a diagnosed mental condition.",
+   "quote": "≈36% of children with ARFID had a diagnosed mental condition (compared with ≈11% in controls)",
+   "block": 37,
+   "more_blocks": [
+    29
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "prevalence, any mental condition",
+     "value": "≈36%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, any mental condition",
+     "value": "≈11%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "In children with ARFID, the most common mental conditions were ADHD (17.5%), autism (13.8%) and intellectual disability (9.1%).",
+   "quote": "Within F: Mental conditions, the most common conditions in children with ARFID were ADHD (17.5%), autism (13.8%), and intellectual disability (9.1%).",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence, ADHD",
+     "value": "17.5%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, autism",
+     "value": "13.8%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, intellectual disability",
+     "value": "9.1%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "The most common somatic conditions in children with the ARFID phenotype were acute upper respiratory infections (30.36%), fetal growth retardation (28.73%), allergic conditions (27.06%), asthma (20.78%), acute lower respiratory infections (18.18%), chronic upper respiratory disorders (15.26%), neonatal jaundice (14.77%) and constipation (14.12%).",
+   "quote": "The most common somatic conditions in children with ARFID were: acute upper respiratory infections (30.36%), fetal growth retardation (28.73%), allergic conditions (27.06%), asthma (20.78%), acute lower respiratory infections (18.18%), chronic upper respiratory disorders (15.26%), neonatal jaundice (14.77%), and constipation (14.12%).",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence, acute upper respiratory infections",
+     "value": "30.36%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, fetal growth retardation",
+     "value": "28.73%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, allergic conditions",
+     "value": "27.06%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, asthma",
+     "value": "20.78%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, acute lower respiratory infections",
+     "value": "18.18%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, chronic upper respiratory disorders",
+     "value": "15.26%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, neonatal jaundice",
+     "value": "14.77%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "prevalence, constipation",
+     "value": "14.12%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Hazard ratios for all seven ICD-chapters were above 1 in ARFID versus children without ARFID, highest for mental conditions (HR 3.90, 95% CI 3.36-4.52), then endocrine/metabolic (HR 2.73, 95% CI 2.21-3.36) and digestive (HR 2.03, 95% CI 1.76-2.35) conditions.",
+   "quote": "Cox regressions yielded HRs>1 in ARFID vs. controls for all seven included ICD-chapters, with highest relative risk of mental conditions (HR=3.90 [CI95%=3.36–4.52]), followed by endocrine/metabolic (HR=2.73 [CI95%=2.21–3.36]) and digestive (HR=2.03 [CI95%=1.76–2.35]) conditions.",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "HR mental conditions",
+     "value": "3.90",
+     "ci": "3.36–4.52",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    },
+    {
+     "measure": "HR endocrine/metabolic conditions",
+     "value": "2.73",
+     "ci": "2.21–3.36",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    },
+    {
+     "measure": "HR digestive conditions",
+     "value": "2.03",
+     "ci": "1.76–2.35",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Children with ARFID had significantly elevated risk of 55 of 75 conditions within ICD-chapters (73.33%) compared with children without the ARFID phenotype.",
+   "quote": "Children with ARFID had significantly elevated risk of 55 of 75 conditions (73.33%) within ICD-chapters",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "conditions with significantly elevated risk",
+     "value": "73.33%",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "55/75",
+     "p_note": "FDR-adjusted threshold 0.0343"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c12"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Within ICD-chapters, the highest hazard ratios for ARFID against controls were for mixed specific/other/unspecified developmental disorders, nervous system malformations, dysphagia, intellectual disability, autism, cancer, motor development impairment, gastroesophageal reflux disease, cerebral palsy, epilepsy, upper gastrointestinal conditions, ADHD and tic disorders.",
+   "quote": "with highest HRs for mixed specific/other/unspecified developmental disorders (F83/F88/F89, e.g., developmental agnosia), nervous system malformations; dysphagia, intellectual disability, autism, cancer, motor development impairment, gastroesophageal reflux disease (GERD), cerebral palsy, epilepsy, upper gastrointestinal conditions, ADHD, and tic disorders",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "hazard ratios by condition",
+     "value": "figure only",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "The relative risk of an autism diagnosis was higher in children with the ARFID phenotype than in children without it (HR 9.7, 95% CI 7.5-12.5).",
+   "quote": "Relative risks of [...] disorders were substantially increased in ARFID [...] autism HR[CI95%]=9.7[7.5–12.5]",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "HR autism",
+     "value": "9.7",
+     "ci": "7.5–12.5",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c6"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "The relative risk of an intellectual disability diagnosis was higher in children with the ARFID phenotype than in children without it (HR 10.3, 95% CI 7.6-13.9).",
+   "quote": "Relative risks of [...] disorders were substantially increased in ARFID [...] intellectual disability 10.3[7.6–13.9]",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "HR intellectual disability",
+     "value": "10.3",
+     "ci": "7.6–13.9",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c7"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The relative risk of gastroesophageal reflux disease was higher in children with the ARFID phenotype than in children without it (HR 6.7, 95% CI 4.6-9.9).",
+   "quote": "Relative risks of [...] disorders were substantially increased in ARFID [...] gastroesophageal reflux disease 6.7[4.6–9.9]",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "HR gastroesophageal reflux disease",
+     "value": "6.7",
+     "ci": "4.6–9.9",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c8"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "The relative risk of epilepsy was higher in children with the ARFID phenotype than in children without it (HR 5.8, 95% CI 4.1-8.2).",
+   "quote": "Relative risks of [...] disorders were substantially increased in ARFID [...] epilepsy 5.8[4.1–8.2]",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "HR epilepsy",
+     "value": "5.8",
+     "ci": "4.1–8.2",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c9"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "The relative risk of pituitary conditions was higher in children with the ARFID phenotype than in children without it (HR 5.6, 95% CI 2.7-11.3).",
+   "quote": "Relative risks of [...] disorders were substantially increased in ARFID [...] pituitary conditions 5.6[2.7–11.3]",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "HR pituitary conditions",
+     "value": "5.6",
+     "ci": "2.7–11.3",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c10"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "The relative risk of chronic lower respiratory diseases was higher in children with the ARFID phenotype than in children without it (HR 4.9, 95% CI 2.4-10.1).",
+   "quote": "Relative risks of [...] disorders were substantially increased in ARFID [...] chronic lower respiratory diseases 4.9[2.4–10.1]",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "HR chronic lower respiratory diseases",
+     "value": "4.9",
+     "ci": "2.4–10.1",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c11"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "ARFID was not associated with significantly increased risk of 20 of 75 conditions within ICD-chapters, including irritable bowel syndrome, obsessive-compulsive disorder, diabetes and obesity.",
+   "quote": "In contrast, ARFID was not associated with significantly increased risk of 20 of 75 conditions within ICD-chapters, including irritable bowel syndrome (IBS), obsessive-compulsive disorder (OCD), diabetes, and obesity (Figure 3).",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "conditions without significantly increased risk",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "20/75",
+     "p_note": "FDR-adjusted threshold 0.0343"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c12"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Risk of grouped allergic conditions was larger in ARFID than in children without ARFID, while risk of grouped autoimmune conditions was not significantly increased.",
+   "quote": "While the risk of allergic conditions was larger in ARFID than controls, the risk of autoimmune conditions was not significantly increased (Figure 3).",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "HR, grouped allergic conditions",
+     "value": "figure only",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "HR, grouped autoimmune conditions",
+     "value": "figure only",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c13"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Cumulative incidence rose more steeply with age in ARFID than in children without ARFID for all ICD-chapter-level conditions, most steeply for mental conditions between age 7 and 11 years.",
+   "quote": "Inverted Kaplan-Meier curves in Figure 4 illustrate steeper increase in cumulative incidence with increasing age in ARFID vs. controls for all ICD-chapter-level conditions; primarily for mental conditions (steepest increase in ARFID relative to controls between age 7 and 11 years)",
+   "block": 31,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "cumulative incidence by age",
+     "value": "figure only",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "Cumulative incidence also diverged substantially between children with and without the ARFID phenotype for several individual conditions, including ADHD, autism, intellectual disability, asthma, gastroesophageal reflux disease and epilepsy.",
+   "quote": "cumulative incidence diverged substantially in ARFID vs. controls for several individual conditions, including ADHD, autism, intellectual disability, asthma, GERD, and epilepsy (Figure S1)",
+   "block": 31,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "cumulative incidence by age",
+     "value": "figure only",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "Kaplan-Meier curves overlapped, indicating comparable absolute risks, for grouped autoimmune conditions and for individual conditions such as diabetes, OCD, IBS and febrile seizures.",
+   "quote": "However, for grouped autoimmune conditions (Figure 4) and other individual conditions such as diabetes, OCD, IBS, and febrile seizures (Figure S1, Table S5), Kaplan-Meier curves were overlapping indicating comparable absolute risks with increasing age in children with ARFID and controls.",
+   "block": 31,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "cumulative incidence by age",
+     "value": "figure only",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c14"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "Children with the ARFID phenotype had a significantly higher number of distinct diagnoses per person than children without it (mean 6.27 against 2.78).",
+   "quote": "Children with ARFID presented with a significantly higher number of distinct diagnoses per person (M=6.27 [SE=0.28]) compared with controls (M=2.78 [SE=0.02]; Figure 5, Table S6).",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "distinct diagnoses per person, mean (SE)",
+     "value": "6.27 (0.28)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "distinct diagnoses per person, mean (SE)",
+     "value": "2.78 (0.02)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c15"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "The incidence rate of distinct mental diagnoses was almost fivefold higher in children with ARFID than controls (IRR 4.65, 95% CI 3.99-5.42).",
+   "quote": "incidence rate of number of distinct mental diagnoses was almost fivefold higher in ARFID than controls (IRR=4.65 [CI95%=3.99–5.42])",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "IRR distinct mental diagnoses",
+     "value": "4.65",
+     "ci": "3.99–5.42",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 A:c18 B:c16"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "The incidence rate of distinct somatic diagnoses was twice as high in children with ARFID as in controls (IRR 1.98, 95% CI 1.79-2.19).",
+   "quote": "incidence rate of distinct somatic diagnoses was twice as high in ARFID (IRR=1.98 [CI95%=1.79–2.19])",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [
+    {
+     "measure": "IRR distinct somatic diagnoses",
+     "value": "1.98",
+     "ci": "1.79–2.19",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c17"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "Children with ARFID had more inpatient days per person (mean 26.61, SE 2.73) than children without ARFID (mean 9.18, SE 0.13); IRR 2.88 (95% CI 2.34-3.55).",
+   "quote": "children with ARFID were hospitalized for substantially more days per person (M=26.61 [SE=2.73]) than controls (M=9.18 [SE=0.13]; IRR=2.88 [CI95%=2.34–3.55]).",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "inpatient days per person, mean (SE)",
+     "value": "26.61 (2.73)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "inpatient days per person, mean (SE)",
+     "value": "9.18 (0.13)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "IRR inpatient days, any diagnosis",
+     "value": "2.88",
+     "ci": "2.34–3.55",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c18"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "The increase in inpatient days was largest for mental diagnoses (IRR 5.50, 95% CI 1.72-17.60), although most inpatient days overall were due to somatic diagnoses.",
+   "quote": "Although, overall, the majority of inpatient days was due to somatic diagnoses, risk increase of inpatient days in the ARFID group was most substantial for mental diagnoses leading to hospitalization (IRR=5.50 [CI95%=1.72–17.60]",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "IRR inpatient days, mental diagnoses",
+     "value": "5.50",
+     "ci": "1.72–17.60",
+     "p": "not stated",
+     "p_note": "p not in text; adjusted for sex and birth year"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 A:c18 B:c19"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "Sex-stratified differences in hazard ratios (ARFID vs controls) for short stature, motor development, congenital conditions, chronic upper respiratory conditions (higher in girls) and anxiety disorders (higher in boys) did not survive false discovery rate adjustment.",
+   "quote": "Sex-stratified Cox regressions yielded differences in HRs (ARFID vs. controls) that did not survive FDR-adjustment for the following conditions: short stature, motor development, congenital conditions (chapter Q), and chronic upper respiratory conditions, for which girls had higher relative risk than boys, whereas the risk was higher in boys than girls for anxiety disorders (Table S8).",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "girls against boys",
+   "result": [
+    {
+     "measure": "difference in HR between girls and boys",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "p_note": "not significant after FDR adjustment"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c20"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "No effects of sex were detected on the number of distinct diagnoses or on the number of inpatient days in children with ARFID versus controls.",
+   "quote": "Furthermore, we did not detect any effects of sex on the number of distinct diagnoses (Table S9) or the number of inpatient days (Table S10).",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "girls against boys",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c41"
+  },
+  {
+   "id": "c29",
+   "kind": "finding",
+   "statement": "ARFID was associated with an increased relative risk of being diagnosed with a mental condition at a younger age (6 to under 12 years vs 12 to under 18 years).",
+   "quote": "ARFID was associated with an increased relative risk of being diagnosed with a mental condition (chapter F) at a younger age (6 to <12 years vs. 12 to <18 years; Table S11).",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "diagnosis at 12 to under 18 years; children without the ARFID phenotype (controls)",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c21"
+  },
+  {
+   "id": "c30",
+   "kind": "finding",
+   "statement": "Before FDR adjustment, autism, ADHD and endocrine/metabolic conditions tended to be diagnosed earlier in children with ARFID than in controls, while some dermatological conditions (dermatitis, eczema) tended to be diagnosed later.",
+   "quote": "Moreover, prior to FDR-adjustment, autism, ADHD, and endocrine/metabolic conditions (chapter E) tended to be diagnosed earlier in children with ARFID than in controls (HR 6 to <12 years > HR 12 to <18 years), whereas some dermatological conditions (dermatitis, eczema) tended to be diagnosed later in children with ARFID compared with controls",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype",
+   "result": [
+    {
+     "measure": "difference in HR between age groups",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "p_note": "not significant after FDR adjustment"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c22"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors conclude that children with the ARFID phenotype have elevated risk of co-existing somatic and particularly mental conditions and greater treatment needs than controls, and say the findings suggest heterogeneous and complex clinical presentations.",
+   "quote": "We demonstrate that the ARFID phenotype is associated with higher prevalence and increased risk of multiple comorbidities such as a variety of neurodevelopmental, gastrointestinal, endocrine/metabolic, and neurological disorders. Children with ARFID presented with greater treatment needs than controls.",
+   "block": 46,
+   "more_blocks": [
+    36
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children without the ARFID phenotype (controls)",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c23"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say the relatively lower prevalence of neurodevelopmental conditions here than in smaller clinical studies may be explained by their general-population sample with overall less symptom severity.",
+   "quote": "The relatively lower NDC prevalence in ARFID here may be explained by our general population sample with overall less symptom severity.",
+   "block": 37,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c24"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors say that the combined allergic conditions they found at increased risk in ARFID could contribute to food sensitivities and/or fear of negative consequences of eating.",
+   "quote": "We also observed increased risk of combined allergic conditions in ARFID, including respiratory, gastrointestinal, and dermatological allergic conditions, which could contribute to food sensitivities and/or fear of negative consequences of eating.",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors say digestive symptoms, sensory aversion, fear of aversive gastrointestinal consequences and food avoidance can reinforce and perpetuate each other, thereby contributing to diagnostic overshadowing.",
+   "quote": "Digestive symptoms, sensory aversion, fear of aversive gastrointestinal consequences, and food avoidance can reinforce and perpetuate each other, thereby contributing to diagnostic overshadowing.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c28"
+  },
+  {
+   "id": "c35",
+   "kind": "interpretation",
+   "statement": "The authors say the lack of association between the ARFID phenotype and grouped autoimmune conditions might arise from the follow-up ending before age 18, since the twins may not yet have passed the age of risk for autoimmune conditions.",
+   "quote": "the lack of association between the ARFID phenotype and grouped autoimmune conditions might evolve from demographic sample characteristics like the upper age boundary of follow-up in this study (<18 years; mean age of follow-up 15.3 years).",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c25"
+  },
+  {
+   "id": "c36",
+   "kind": "interpretation",
+   "statement": "The authors say the absence of a significantly increased OCD risk may indicate that the association is weaker than they had hypothesized, although previous evidence is scarce.",
+   "quote": "We did not find a significantly increased risk of OCD in children ARFID, which may indicate that the association is weaker than we had hypothesized, although previous evidence is scarce.",
+   "block": 41,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c26"
+  },
+  {
+   "id": "c37",
+   "kind": "interpretation",
+   "statement": "The authors note that an earlier general population study found significantly more OCD symptoms in its ARFID group, with a small effect size and greater statistical power because it used a parent-reported continuous measure rather than clinical diagnoses.",
+   "quote": "significantly more OCD symptoms were reported for the ARFID group. However, the effect size was small and the statistical power was greater due to the use of a parent-reported continuous measure (rather than clinical diagnoses in the current study).",
+   "block": 41,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22"
+  },
+  {
+   "id": "c38",
+   "kind": "interpretation",
+   "statement": "The authors say the increased risk of cancer in ARFID should be interpreted with caution (n=13 in ARFID, n=79 in controls) because of limited statistical power, and that they cannot exclude that adverse effects of cancer treatment may have mimicked ARFID symptoms in some children.",
+   "quote": "Our finding of increased risk of cancer in ARFID (overall low prevalence: n=13 in ARFID, n=79 in controls) needs to be interpreted with caution, given limited statistical power [...] we cannot exclude that for some children, adverse effects of cancer treatment (e.g., appetite loss and associated weight loss) may have mimicked ARFID symptoms.",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c27"
+  },
+  {
+   "id": "c39",
+   "kind": "recommendation",
+   "statement": "The authors suggest that the findings underscore the importance of raising awareness and competence among providers from multiple specialties to improve detection, diagnosis and treatment of ARFID.",
+   "quote": "which underscore the critical importance of raising awareness and competence in providers from multiple specialties (e.g., internal medicine, endocrinology, gastroenterology, oncology, general pediatrics, general practice, psychiatry) to improve detection, diagnosis, and treatment of ARFID",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c29"
+  },
+  {
+   "id": "c40",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future studies assess the impact of treating ARFID as time varying or not, using larger samples.",
+   "quote": "Future studies should assess the impact of treating ARFID as time varying or not (using larger sample sizes).",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c30"
+  },
+  {
+   "id": "c41",
+   "kind": "recommendation",
+   "statement": "The authors suggest that even larger data sets and longer follow-up periods will be needed for well-powered analyses.",
+   "quote": "Even larger data sets and longer follow-up periods will be needed to obtain well-powered analyses.",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c30"
+  },
+  {
+   "id": "c42",
+   "kind": "recommendation",
+   "statement": "The authors suggest that ARFID and its co-existing conditions require attention in the medical practice of multiple specialties in order to develop multimodal diagnostic and treatment guidelines.",
+   "quote": "ARFID and its co-existing conditions require attention in the medical practice of multiple specialties [...] in order to develop multimodal diagnostic and treatment guidelines that improve treatment options for children and adolescents with ARFID",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c43",
+   "kind": "limitation",
+   "statement": "The study was observational and describes co-occurrence; ARFID was not treated as a time-varying exposure and co-occurring conditions could have been diagnosed before or after the onset of ARFID symptoms, which was unknown.",
+   "quote": "ARFID was not treated as a time varying exposure and co-occurring conditions could have been diagnosed before or after the actual onset of ARFID symptoms, which was unknown to us.",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c31"
+  },
+  {
+   "id": "c44",
+   "kind": "limitation",
+   "statement": "The authors could not clearly discern whether certain medical conditions should be considered a cause, comorbidity or consequence of ARFID.",
+   "quote": "we could not clearly discern whether certain medical conditions should be considered cause, comorbidity, or consequence of ARFID",
+   "block": 40,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24"
+  },
+  {
+   "id": "c45",
+   "kind": "limitation",
+   "statement": "The authors could not infer whether certain conditions might have accounted for avoidant/restrictive eating or impaired nutrition and weight development, so they cannot rule out that the broader pediatric feeding disorder phenotype would have fitted some of the children better.",
+   "quote": "we could not infer whether certain conditions might potentially have accounted for avoidant/restrictive eating or impairment of nutrition and weight development. Therefore, we cannot rule out that the more inclusive pediatric feeding disorder phenotype would have better matched some children identified with ARFID here.",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c32"
+  },
+  {
+   "id": "c46",
+   "kind": "limitation",
+   "statement": "The ARFID phenotype mainly reflects cases with a sensory-based avoidance component, which the authors say might have biased results towards higher co-occurrence of neurodevelopmental conditions.",
+   "quote": "our ARFID phenotype reflects mainly cases that include a sensory-based avoidance component [...] and might have biased our results towards higher co-occurrence of NDCs",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c33"
+  },
+  {
+   "id": "c47",
+   "kind": "limitation",
+   "statement": "Diagnoses came from the National Patient Register, which does not contain diagnoses given in primary health care, and other conditions might not have come to medical attention.",
+   "quote": "we relied on NPR as the source of diagnostic information; however, NPR does not contain diagnoses given in primary health care. Other conditions might not have come to medical attention (no NPR diagnosis).",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c34"
+  },
+  {
+   "id": "c48",
+   "kind": "limitation",
+   "statement": "Some analyses for low-prevalence conditions (e.g., OCD) and the sex- and age-group-specific analyses remained underpowered despite a sample over 30,000.",
+   "quote": "some analyses for conditions with low prevalence in our sample (e.g., OCD) as well as sex-/age group-specific analyses remained underpowered.",
+   "block": 45,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c35"
+  },
+  {
+   "id": "c49",
+   "kind": "limitation",
+   "statement": "Because fewer than 5 children in the ARFID group had the condition, the authors could not examine associations between ARFID and PANS/PANDAS.",
+   "quote": "due to a prevalence of n<5 in the ARFID group (Table S2), we could not examine associations between ARFID and autoimmune pediatric acute-onset neuropsychiatric syndrome following group A streptococcus infection (PANS/PANDAS)",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c36"
+  },
+  {
+   "id": "c50",
+   "kind": "limitation",
+   "statement": "Data to assess DSM-5 ARFID criterion B (eating disturbance not explained by lack of available food or culturally sanctioned practices) were not available.",
+   "quote": "Data to assess DSM-5 ARFID Criterion B (eating disturbance not explained by lack of available food or associated culturally sanctioned practices) were not available.",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c37"
+  },
+  {
+   "id": "c51",
+   "kind": "limitation",
+   "statement": "Children were not excluded from the ARFID phenotype for co-occurring mental or somatic conditions that could explain the restrictive eating (DSM-5 criterion D), because it is difficult in epidemiological studies to tell cause, comorbidity and consequence apart.",
+   "quote": "it is difficult to evaluate whether specific co-occurring conditions are cause, comorbidity, or consequence of avoidant/restrictive eating. Thus, we did not exclude ARFID based on co-occurring mental or somatic conditions that could potentially explain avoidant/restrictive eating (DSM-5 ARFID criterion D).",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c37"
+  },
+  {
+   "id": "c52",
+   "kind": "limitation",
+   "statement": "The available level of detail of the register codes did not allow the authors to specify food allergies.",
+   "quote": "The available level of detail of NPR diagnostic codes did not allow us to specify food allergies, which have been shown to be common in ARFID.",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c30"
+  },
+  {
+   "id": "c53",
+   "kind": "cited",
+   "statement": "ARFID has an estimated prevalence of 1-5% and a more even sex ratio than other eating disorders.",
+   "quote": "Avoidant restrictive food intake disorder (ARFID) is a feeding and eating disorder with an estimated prevalence of 1–5% and a more even sex ratio than other eating disorders.",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "refs 1-2: Dinkler L et al. JAMA Psychiatry 2023;80(3):260-9; Katzman DK et al. JAMA Pediatr 2021;175(12):e213861",
+   "from": "B:c38"
+  },
+  {
+   "id": "c54",
+   "kind": "cited",
+   "statement": "Elevated depressive (7-33%) and anxiety (9-72%) symptoms are commonly reported among youth with ARFID.",
+   "quote": "Commonly reported among youth with ARFID are elevated depressive (7–33%) and anxiety (9–72%) symptoms",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "refs 9-10: Sanchez-Cerezo J et al. Eur Eat Disord Rev 2023;31(2):226-46; Kambanis PE et al. Int J Eat Disord 2020;53(2):256-65",
+   "from": "B:c39"
+  },
+  {
+   "id": "c55",
+   "kind": "cited",
+   "statement": "Frequent co-occurrence of ARFID and neurodevelopmental conditions has been documented, particularly autism (8-55% in ARFID) and ADHD (3-39% in ARFID).",
+   "quote": "particularly autism (8–55% in ARFID) and attention deficit hyperactivity disorder (ADHD; 3–39% in ARFID), has been documented",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "refs 9, 13: Sanchez-Cerezo J et al. Eur Eat Disord Rev 2023;31(2):226-46; Dinkler L et al. JCPP Advances 2022;2(3):e12094",
+   "from": "B:c40"
+  }
+ ]
+}

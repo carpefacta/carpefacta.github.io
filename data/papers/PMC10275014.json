@@ -1,0 +1,1371 @@
+{
+ "paper": {
+  "pmcid": "PMC10275014",
+  "pmid": "37333309",
+  "doi": "10.1101/2023.06.04.23290951",
+  "title": "Prevalence and Recurrence of Pica Behaviors in Early Childhood: Findings from the ALSPAC Birth Cohort",
+  "year": "2023",
+  "journal": "medRxiv",
+  "coverage": "full-text",
+  "version": "preprint",
+  "related": [
+   "Published version: Prevalence and recurrence of pica behaviors in early childhood within the ALSPAC birth cohort, Int J Eat Disord 2024 (doi 10.1002/eat.24111, PMC10922868), not named in the preprint itself"
+  ],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "UK Medical Research Council and Wellcome (217065/Z/19/Z) and the University of Bristol provide core support for ALSPAC; this work was funded by the Medical Research Foundation (MRF-058-0015-F-CHAW) and Medical Research Council (MR/N022572/1); one author is supported by NIMH, Swedish Research Council and Lundbeck Foundation grants.",
+  "conflicts": "One author reports past grant and Scientific Advisory Board roles with Shire, a Lundbeckfonden grant, royalties from Pearson, and a Stakeholder Advisory Board role with Equip Health Inc.; nothing is stated for the other authors.",
+  "terms_used": "pica behaviors (maternal report of the child eating coal, dirt or other non-nutritious substances, one item); pica as a DSM-5 feeding and eating disorder is described in the Introduction but no diagnosis was derived; developmental delay (DD) = below the 10th percentile of the Denver Developmental Screening Test at 30 months; autism from clinical and education records (criteria not stated)",
+  "topics": [
+   "pica",
+   "autism",
+   "other-eating-disorder",
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract lists the pica waves as 36, 54, 66, 77 and 115 months; the Introduction and Methods say 36, 54, 65, 77 and 115 months. The BMI regression is described as run at months 36, 54 and 66 in the Methods and at 36, 54 and 65 months in the Results.",
+    "blocks": [
+     5,
+     12,
+     16,
+     20,
+     28
+    ]
+   },
+   {
+    "note": "Pica at 115 months: the longitudinal section says 24 participants (0.24%); Table 1 gives 25/7,650 (0.33%) and the prevalence text says 0.33%.",
+    "blocks": [
+     26,
+     45,
+     22
+    ]
+   },
+   {
+    "note": "Female prevalence at 115 months is 0.18% in the sex results text but 0.16% in Table 1 and in the Discussion; the chi-square for sex at 115 months is 6.01 in the text and 6.45 in Table 3.",
+    "blocks": [
+     23,
+     47,
+     31,
+     61
+    ]
+   },
+   {
+    "note": "Pica cases at 36 months by autism: the Discussion says 175 cases (97%) were in children without autism and 6 in autistic children; Table 1 gives 218 cases without autism and 8 with autism.",
+    "blocks": [
+     33,
+     48,
+     49
+    ]
+   },
+   {
+    "note": "Food fussiness: the Discussion says pica was associated with undereating, overeating and food fussiness at 36 and 54 months; the Results and Table 3 show food fussiness not significant at 36 months and, at 54 months, an odds ratio below 1 (0.45, printed with p=-0.01).",
+    "blocks": [
+     35,
+     27,
+     63
+    ]
+   },
+   {
+    "note": "Discussion gives pica prevalence in children with DD at 36 months as 3.6%; Table 1 gives 3.53%.",
+    "blocks": [
+     34,
+     50
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "ALSPAC children with sex at birth and maternal pica data in at least two of five waves",
+   "n": "10,109 (caregivers)",
+   "age": "36 to 115 months at the five waves",
+   "sex": "not stated overall; Table 1 denominators at 36 months 5,097 male and 4,784 female",
+   "country": "United Kingdom (Avon)",
+   "setting": "population-based birth cohort, children born April 1991 to December 1992",
+   "how_identified": "parent report: maternal questionnaire item on eating coal, dirt or other non-nutritious substances at 36, 54, 65, 77 and 115 months"
+  },
+  {
+   "id": "g2",
+   "label": "Children with maternally reported pica behavior at any of the five waves",
+   "n": "312",
+   "age": "36 to 115 months",
+   "sex": "not stated",
+   "country": "United Kingdom (Avon)",
+   "setting": "ALSPAC birth cohort",
+   "how_identified": "parent report, one questionnaire item; not a DSM-5 diagnosis"
+  },
+  {
+   "id": "g3",
+   "label": "ALSPAC children with autism",
+   "n": "64 at 36 months (Table 1)",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "United Kingdom (Avon)",
+   "setting": "ALSPAC birth cohort",
+   "how_identified": "autism diagnosis derived from clinical and educational records in a previous ALSPAC study (criteria not stated)"
+  },
+  {
+   "id": "g4",
+   "label": "ALSPAC children with developmental delay (DD)",
+   "n": "794 at 36 months (Table 1)",
+   "age": "assessed at 30 months",
+   "sex": "not stated",
+   "country": "United Kingdom (Avon)",
+   "setting": "ALSPAC birth cohort",
+   "how_identified": "below the 10th percentile of the total score on an adapted Denver Developmental Screening Test (DDST-II) completed by the mother at 30 months"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Mother-reported pica was most frequent at 36 months (226 children, 2.29%, 95% CI 2.0-2.6%) and fell across childhood: 0.78% at 54 months, 0.62% at 65, 0.55% at 77 and 0.33% at 115 months.",
+   "quote": "Pica frequency was the highest at 36 months (N=226; 2.29%) and decreased in prevalence across childhood, including 54 (0.78%), 65 (0.62%), 77 (0.55%), and 115 months (0.33%).",
+   "block": 22,
+   "more_blocks": [
+    45
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pica prevalence",
+     "value": "2.29%",
+     "ci": "2.0%-2.6%",
+     "p": null,
+     "time": "36 months",
+     "count": "226/9,881"
+    },
+    {
+     "measure": "pica prevalence",
+     "value": "0.78%",
+     "ci": "0.6-1.0%",
+     "p": null,
+     "time": "54 months",
+     "count": "74/9,497"
+    },
+    {
+     "measure": "pica prevalence",
+     "value": "0.62%",
+     "ci": "0.5-0.8%",
+     "p": null,
+     "time": "65 months",
+     "count": "54/8,758"
+    },
+    {
+     "measure": "pica prevalence",
+     "value": "0.55%",
+     "ci": "0.4-0.7%",
+     "p": null,
+     "time": "77 months",
+     "count": "46/8,361"
+    },
+    {
+     "measure": "pica prevalence",
+     "value": "0.33%",
+     "ci": "0.2-0.5%",
+     "p": null,
+     "time": "115 months",
+     "count": "25/7,650"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "A total of 312 parents reported pica behavior in their child at any wave; 19.55% of these (61 children) reported pica at two or more waves.",
+   "quote": "A total of 312 parents reported pica behaviors in their child. Of these, 19.55% reported pica at least at two waves (n=61) (Table 2).",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pica reported at any wave",
+     "value": "312",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "pica reported at two or more waves",
+     "value": "19.55%",
+     "ci": null,
+     "p": null,
+     "count": "61/312",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Among the 312 children with reported pica, 251 had it at one wave, 41 at two waves, 12 at three waves and 8 at four or more waves.",
+   "quote": "Frequencies | 251 | 41 | 12 | 8",
+   "block": 56,
+   "more_blocks": [
+    26,
+    55
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "1 wave",
+     "value": "251",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "2 waves",
+     "value": "41",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "3 waves",
+     "value": "12",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "4 or more waves",
+     "value": "8",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c3"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Nine of the 61 children with pica reported at two or more waves (14.75%) had it reported at 36 months and again at 115 months but not at 54, 65 or 77 months; the authors describe this as pica that persisted over 6.5 years and fluctuated.",
+   "quote": "Nine individuals reported pica at 36 months and again at 115 months but did not report pica behaviors at 54, 65, or 77 months.",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pica at 36 and 115 months only",
+     "value": "14.75%",
+     "ci": null,
+     "p": null,
+     "count": "9/61",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c4"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "No association between pica and sex at birth was found at 36, 54, 65 or 77 months.",
+   "quote": "No associations in pica behaviors were observed between male or female sex at 36, 54, 65, or 77 months.",
+   "block": 23,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "males against females",
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c5"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "At 115 months mother-reported pica was more prevalent in males than females (0.49% versus 0.18% in the text, p = .01).",
+   "quote": "There was a significant relationship between pica and child sex at birth at 115 months; the prevalence of pica was greater in males than females (0.49% vs. 0.18%), X2 (1, N = 6,330) = 6.01, p = .01).",
+   "block": 23,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "females",
+   "result": [
+    {
+     "measure": "pica prevalence, males",
+     "value": "0.49%",
+     "ci": null,
+     "p": ".01",
+     "time": "115 months"
+    },
+    {
+     "measure": "pica prevalence, females",
+     "value": "0.18%",
+     "ci": null,
+     "p": ".01",
+     "time": "115 months"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c6"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Pica was significantly associated with autism at all five waves, being more prevalent in autistic children (p < .001).",
+   "quote": "A significant association was found between pica and autism at all five waves with pica being more prevalent in autistic children (p < .001) (see Table 1).",
+   "block": 24,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g3"
+   ],
+   "comparison": "children without autism",
+   "result": [
+    {
+     "measure": "association of pica with autism, Fisher's exact test",
+     "value": "not stated",
+     "ci": null,
+     "p": "< .001",
+     "time": "each of five waves"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c7"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Pica prevalence in children with and without autism was 12.5% versus 2.22% at 36 months, 11.11% versus 0.70% at 54 months, 10.17% versus 0.55% at 65 months, 13.6% versus 0.46% at 77 months, and 10.71% versus 0.25% at 115 months.",
+   "quote": "Autism Present | 8/64 (12.5%) | 7/63 (11.11%) | 6/59 (10.17%) | 8/59 (13.6%) | 6/56 (10.71%)",
+   "block": 48,
+   "more_blocks": [
+    44,
+    49
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "children without autism",
+   "result": [
+    {
+     "measure": "pica prevalence, autism",
+     "value": "12.5%",
+     "ci": null,
+     "p": null,
+     "time": "36 months",
+     "group": "g3",
+     "count": "8/64"
+    },
+    {
+     "measure": "pica prevalence, autism",
+     "value": "11.11%",
+     "ci": null,
+     "p": null,
+     "time": "54 months",
+     "group": "g3",
+     "count": "7/63"
+    },
+    {
+     "measure": "pica prevalence, autism",
+     "value": "10.17%",
+     "ci": null,
+     "p": null,
+     "time": "65 months",
+     "group": "g3",
+     "count": "6/59"
+    },
+    {
+     "measure": "pica prevalence, autism",
+     "value": "13.6%",
+     "ci": null,
+     "p": null,
+     "time": "77 months",
+     "group": "g3",
+     "count": "8/59"
+    },
+    {
+     "measure": "pica prevalence, autism",
+     "value": "10.71%",
+     "ci": null,
+     "p": null,
+     "time": "115 months",
+     "group": "g3",
+     "count": "6/56"
+    },
+    {
+     "measure": "pica prevalence, no autism",
+     "value": "2.22%",
+     "ci": null,
+     "p": null,
+     "time": "36 months",
+     "count": "218/9802"
+    },
+    {
+     "measure": "pica prevalence, no autism",
+     "value": "0.70%",
+     "ci": null,
+     "p": null,
+     "time": "54 months",
+     "count": "66/9,418"
+    },
+    {
+     "measure": "pica prevalence, no autism",
+     "value": "0.55%",
+     "ci": null,
+     "p": null,
+     "time": "65 months",
+     "count": "48/8,684"
+    },
+    {
+     "measure": "pica prevalence, no autism",
+     "value": "0.46%",
+     "ci": null,
+     "p": null,
+     "time": "77 months",
+     "count": "38/8,290"
+    },
+    {
+     "measure": "pica prevalence, no autism",
+     "value": "0.25%",
+     "ci": null,
+     "p": null,
+     "time": "115 months",
+     "count": "19/7,584"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c8"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Pica was significantly associated with developmental delay at all five waves (p = .01 at 36 months, p < .001 at 54, p = .04 at 65, p < .001 at 77 and p = .006 at 115); children with developmental delay were more likely to have pica than those without.",
+   "quote": "There was a significant relationship between pica and DD, with individuals who had DD more likely to experience pica than those without DD at 36 months, X2 (1, N = 7,992) = 6.83, p = .01, and 54 months, X2 (1, N = 7,755) = 16.00, p < .001.",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g4"
+   ],
+   "comparison": "children without DD",
+   "result": [
+    {
+     "measure": "association of pica with developmental delay, chi-square",
+     "value": "6.83",
+     "ci": null,
+     "p": ".01",
+     "time": "36 months"
+    },
+    {
+     "measure": "association of pica with developmental delay, chi-square",
+     "value": "16.00",
+     "ci": null,
+     "p": "< .001",
+     "time": "54 months"
+    },
+    {
+     "measure": "association of pica with developmental delay, Fisher's exact test",
+     "value": "not stated",
+     "ci": null,
+     "p": ".04",
+     "time": "65 months"
+    },
+    {
+     "measure": "association of pica with developmental delay, Fisher's exact test",
+     "value": "not stated",
+     "ci": null,
+     "p": "< .001",
+     "time": "77 months"
+    },
+    {
+     "measure": "association of pica with developmental delay, Fisher's exact test",
+     "value": "not stated",
+     "ci": null,
+     "p": ".006",
+     "time": "115 months"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c9"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Pica prevalence in children with and without developmental delay was 3.53% versus 2.08% at 36 months, 1.81% versus 0.55% at 54, 1.16% versus 0.41% at 65, 1.60% versus 0.38% at 77, and 0.98% versus 0.21% at 115 months.",
+   "quote": "DD Present | 28/794 (3.53%) | 14/775 (1.81%) | 9/773 (1.16%) | 11/695 (1.60%) | 6/615 (0.98%)",
+   "block": 50,
+   "more_blocks": [
+    44,
+    51
+   ],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "children without DD",
+   "result": [
+    {
+     "measure": "pica prevalence, developmental delay",
+     "value": "3.53%",
+     "ci": null,
+     "p": null,
+     "time": "36 months",
+     "group": "g4",
+     "count": "28/794"
+    },
+    {
+     "measure": "pica prevalence, developmental delay",
+     "value": "1.81%",
+     "ci": null,
+     "p": null,
+     "time": "54 months",
+     "group": "g4",
+     "count": "14/775"
+    },
+    {
+     "measure": "pica prevalence, developmental delay",
+     "value": "1.16%",
+     "ci": null,
+     "p": null,
+     "time": "65 months",
+     "group": "g4",
+     "count": "9/773"
+    },
+    {
+     "measure": "pica prevalence, developmental delay",
+     "value": "1.60%",
+     "ci": null,
+     "p": null,
+     "time": "77 months",
+     "group": "g4",
+     "count": "11/695"
+    },
+    {
+     "measure": "pica prevalence, developmental delay",
+     "value": "0.98%",
+     "ci": null,
+     "p": null,
+     "time": "115 months",
+     "group": "g4",
+     "count": "6/615"
+    },
+    {
+     "measure": "pica prevalence, no developmental delay",
+     "value": "2.08%",
+     "ci": null,
+     "p": null,
+     "time": "36 months",
+     "count": "150/7,198"
+    },
+    {
+     "measure": "pica prevalence, no developmental delay",
+     "value": "0.55%",
+     "ci": null,
+     "p": null,
+     "time": "54 months",
+     "count": "39/6,980"
+    },
+    {
+     "measure": "pica prevalence, no developmental delay",
+     "value": "0.41%",
+     "ci": null,
+     "p": null,
+     "time": "65 months",
+     "count": "27/6,510"
+    },
+    {
+     "measure": "pica prevalence, no developmental delay",
+     "value": "0.38%",
+     "ci": null,
+     "p": null,
+     "time": "77 months",
+     "count": "24/6,254"
+    },
+    {
+     "measure": "pica prevalence, no developmental delay",
+     "value": "0.21%",
+     "ci": null,
+     "p": null,
+     "time": "115 months",
+     "count": "12/5,662"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c10"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "In logistic regression controlling for sex, undereating and overeating were significantly associated with pica at 36 months, and undereating, overeating and food fussiness at 54 months; none was significant at 65 months. For food fussiness at 54 months the odds ratio was below 1 (0.45).",
+   "quote": "Of thesebehaviours, undereating and overeating were significantly associated with pica at 36 months. All three behaviours (food fussiness, overeating, and undereating) were significantly associated with pica at 54 months. None of the three eating behaviors were significantly associated with pica at 65 months.",
+   "block": 27,
+   "more_blocks": [
+    63
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children without the eating behavior",
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c11"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Odds ratios for pica with mother-reported undereating were 2.04 (95% CI 1.50-2.78) at 36 months, 2.07 (1.24-3.47) at 54 and 1.21 (0.63-2.34) at 65 months.",
+   "quote": "Undereating | 2.04 (1.50-2.78)+p < .001 | 2.07 (1.24-3.47)+p=0.01",
+   "block": 64,
+   "more_blocks": [
+    59,
+    60
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children without the eating behavior",
+   "result": [
+    {
+     "measure": "OR, undereating and pica",
+     "value": "2.04",
+     "ci": "1.50-2.78",
+     "p": "< .001",
+     "time": "36 months"
+    },
+    {
+     "measure": "OR, undereating and pica",
+     "value": "2.07",
+     "ci": "1.24-3.47",
+     "p": "0.01",
+     "time": "54 months"
+    },
+    {
+     "measure": "OR, undereating and pica",
+     "value": "1.21",
+     "ci": "0.63-2.34",
+     "p": "0.57",
+     "time": "65 months"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c12"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "Odds ratios for pica with mother-reported overeating were 1.48 (95% CI 1.08-2.04) at 36 months, 1.74 (1.02-2.96) at 54 and 1.65 (0.86-3.15) at 65 months.",
+   "quote": "Overeating | 1.48 (1.08-2.04)+p=0.01 | 1.74 (1.02-2.96)*p=0.04 | 1.65 (0.86-3.15)p=0.13",
+   "block": 65,
+   "more_blocks": [
+    59,
+    60
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children without the eating behavior",
+   "result": [
+    {
+     "measure": "OR, overeating and pica",
+     "value": "1.48",
+     "ci": "1.08-2.04",
+     "p": "0.01",
+     "time": "36 months"
+    },
+    {
+     "measure": "OR, overeating and pica",
+     "value": "1.74",
+     "ci": "1.02-2.96",
+     "p": "0.04",
+     "time": "54 months"
+    },
+    {
+     "measure": "OR, overeating and pica",
+     "value": "1.65",
+     "ci": "0.86-3.15",
+     "p": "0.13",
+     "time": "65 months"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c12"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Odds ratios for pica with mother-reported food fussiness were 1.14 (95% CI 0.76-1.70) at 36 months, 0.45 (0.25-0.83) at 54 and 1.62 (0.72-3.64) at 65 months; only the 54-month result, below one, was marked significant.",
+   "quote": "Food Fussiness | 1.14 (0.76-1.70)p=0.53 | 0.45 (0.25-0.83)+p=−0.01 | 1.62 (0.72-3.64)p=0.25",
+   "block": 63,
+   "more_blocks": [
+    59,
+    60
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children without the eating behavior",
+   "result": [
+    {
+     "measure": "OR, food fussiness and pica",
+     "value": "1.14",
+     "ci": "0.76-1.70",
+     "p": "0.53",
+     "time": "36 months"
+    },
+    {
+     "measure": "OR, food fussiness and pica",
+     "value": "0.45",
+     "ci": "0.25-0.83",
+     "p": "-0.01 (as printed)",
+     "time": "54 months"
+    },
+    {
+     "measure": "OR, food fussiness and pica",
+     "value": "1.62",
+     "ci": "0.72-3.64",
+     "p": "0.25",
+     "time": "65 months"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c12"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "At 77 months overeating, undereating and food fussiness were not significantly related to pica; at 115 months overeating (p = .04) and undereating (p < .001) were significantly associated with pica, and food fussiness was not (p = 0.5).",
+   "quote": "Chi-square goodness of fit tests indicated overeating, undereating, and food fussiness were not significantly related to pica at 77 months. Both overeating X2 (1, N = 5,824) = 4.24, p = .04, and undereating p < .001 were significantly associated with pica at 115 months",
+   "block": 27,
+   "more_blocks": [
+    60,
+    63,
+    64,
+    65
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children without the eating behavior",
+   "result": [
+    {
+     "measure": "chi-square, food fussiness",
+     "value": "2.47",
+     "ci": null,
+     "p": "0.12",
+     "time": "77 months"
+    },
+    {
+     "measure": "chi-square, undereating",
+     "value": "0.00",
+     "ci": null,
+     "p": "0.99",
+     "time": "77 months"
+    },
+    {
+     "measure": "chi-square, overeating",
+     "value": "1.60",
+     "ci": null,
+     "p": "0.21",
+     "time": "77 months"
+    },
+    {
+     "measure": "chi-square, food fussiness",
+     "value": "0.50",
+     "ci": null,
+     "p": "0.5",
+     "time": "115 months"
+    },
+    {
+     "measure": "undereating",
+     "value": "12.74",
+     "ci": null,
+     "p": "< .001",
+     "time": "115 months"
+    },
+    {
+     "measure": "chi-square, overeating",
+     "value": "4.24",
+     "ci": null,
+     "p": "0.04",
+     "time": "115 months"
+    }
+   ],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c13"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "No significant association between pica and child BMI was found in linear regression at 36, 54 and 65 months, nor in t-tests at 77 months (p = 0.47) or 115 months (p = 0.22).",
+   "quote": "Results from linear regression models at 36, 54, and 65 months indicated no statistically significant association between pica and child BMI.",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children without pica",
+   "result": [
+    {
+     "measure": "BMI z-score, pica",
+     "value": ".1389",
+     "ci": null,
+     "p": "0.47",
+     "time": "77 months",
+     "count": "n=35"
+    },
+    {
+     "measure": "BMI z-score, no pica",
+     "value": ".1242",
+     "ci": null,
+     "p": "0.47",
+     "time": "77 months",
+     "count": "n=6,378"
+    },
+    {
+     "measure": "BMI z-score, pica",
+     "value": "-.1659",
+     "ci": null,
+     "p": "0.22",
+     "time": "115 months",
+     "count": "n=11"
+    },
+    {
+     "measure": "BMI z-score, no pica",
+     "value": "-.0015",
+     "ci": null,
+     "p": "0.22",
+     "time": "115 months",
+     "count": "n=3,827"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": true,
+   "from": "A:c10 B:c14"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "The Discussion says that at 36 months 97% of pica cases (175 cases) occurred in children without an autism diagnosis, compared with 6 cases in autistic children.",
+   "quote": "97% of cases occurred in children without an autism diagnosis (175 cases) compared to 6 cases within autistic children",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "pica cases without an autism diagnosis",
+     "value": "97%",
+     "ci": null,
+     "p": null,
+     "time": "36 months",
+     "count": "175"
+    },
+    {
+     "measure": "pica cases in autistic children",
+     "value": "6",
+     "ci": null,
+     "p": null,
+     "time": "36 months"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c15"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The authors say pica can occur outside of autism and developmental disabilities and is not solely a sub-feature of autism.",
+   "quote": "pica can occur outside of autism and developmental disabilities, and that pica is not solely a sub-feature of autism",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c16"
+  },
+  {
+   "id": "c19",
+   "kind": "interpretation",
+   "statement": "The authors say pica is an uncommon behavior in childhood.",
+   "quote": "Pica is an uncommon behavior in childhood",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c17"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors say that for the majority of children pica is a transient behavior, but that for a subset (19.5%) it persists across development.",
+   "quote": "For the majority of children, it is a transient behavior; nonetheless, for a significant subset (19.5%), it persists across development.",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c18"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors say there was no consistent association between sex at birth and pica at most waves, and that the difference at 115 months was small.",
+   "quote": "The present study observed no evidence for a consistent significant association between sex at birth and pica behaviors at the majority of waves.",
+   "block": 31,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "males against females",
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c15"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors say that the eating behaviors they found associated with pica (undereating, overeating and food fussiness) could potentially be a marker of early disordered eating.",
+   "quote": "Identifying these eating behaviors could potentially be a marker of early disordered eating.",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c19"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors say the prevalence of pica in ALSPAC is lower than that reported in adults (5.5%) and broadly similar to another child sample (3.5% in population controls), and that the adult figure may be explained by differences in pica measurement.",
+   "quote": "The prevalence of pica within the ALSPAC cohort is lower than that reported in adults (5.5% of adults; Hartmann et al., 2022), but broadly similar to that reported in other samples of children (3.5%; in the population-based control group; Fields et al., 2021).",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "adults and children in other studies",
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c20"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "An earlier study did not find elevated pica in preschool-aged children with developmental delay; the authors say the difference from their own result is likely explained by different definitions of developmental delay.",
+   "quote": "This difference is likely explained by differing operational definitions of DD in the present study and the one provided by Fields and colleagues, who used a score of <11 on the Social Communication Questionnaire (SCQ)",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "an earlier study (Fields et al., 2021)",
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c14"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The authors say their findings show that children of all sizes, shapes and weights may exhibit pica behaviors alongside broader eating difficulties.",
+   "quote": "These findings show that children of all sizes, shapes, and weights may exhibit pica behaviors alongside broader eating difficulties",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c26",
+   "kind": "recommendation",
+   "statement": "The authors suggest that children with developmental delay or autism may benefit from pica screening and diagnosis between ages 36 and 115 months.",
+   "quote": "children with DD or autism may benefit from pica screening and diagnosis between ages 36-115 months",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c21"
+  },
+  {
+   "id": "c27",
+   "kind": "recommendation",
+   "statement": "The authors suggest that clinicians recognize and screen for pica in early childhood regardless of child BMI, and that providers could screen for pica in children with autism and developmental delay.",
+   "quote": "This study provides critical information for clinicians to recognize and screen for pica in early childhood regardless of child BMI. Furthermore, providers could screen for pica behaviors in children with autism and DD",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g3",
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c22"
+  },
+  {
+   "id": "c28",
+   "kind": "recommendation",
+   "statement": "The authors suggest improved pica screening in early childhood (36-54 months), and name the Pica, ARFID, and Rumination Disorder Interview (PARDI) as one option in clinical settings.",
+   "quote": "Our results support improved pica screening practices in early childhood (36-54 months) [...] One option for screening pica in clinical settings would be the Pica, ARFID, and Rumination Disorder Interview",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c29",
+   "kind": "recommendation",
+   "statement": "The authors recommend that future population studies consider collecting continuous-level data on pica behaviors, and suggest developing pica measures with several items.",
+   "quote": "Future studies using population-level data should consider collecting continuous-level data on pica behaviors to better quantify frequency.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c23"
+  },
+  {
+   "id": "c30",
+   "kind": "recommendation",
+   "statement": "The authors recommend longitudinal studies of pica from early childhood into adulthood, including when sex differences emerge.",
+   "quote": "More comprehensive longitudinal studies are needed to understand pica behaviors from early childhood into adulthood.",
+   "block": 36,
+   "more_blocks": [
+    32
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c23"
+  },
+  {
+   "id": "c31",
+   "kind": "limitation",
+   "statement": "The authors state that the pica item has only four broad frequency options, so the severity and true frequency of pica could not be assessed.",
+   "quote": "We could not account for the severity of pica behaviors, given the lack of true frequency assessment for pica behaviors.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c24"
+  },
+  {
+   "id": "c32",
+   "kind": "limitation",
+   "statement": "The authors state that the analyses were exploratory, with no adjustment for multiple comparisons, so some observed differences might have arisen by chance.",
+   "quote": "Finally, as this was an exploratory study, we did not correct for multiple comparisons, and some of the observed differences might have arisen by chance.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c25"
+  },
+  {
+   "id": "c33",
+   "kind": "limitation",
+   "statement": "The authors state it is unclear whether pica naturally decreased with age or whether caregivers spent less time observing eating as the children grew older and more independent.",
+   "quote": "It is unclear if this is because pica prevalence naturally decreased with age or if the caregivers spent less time observing children’s eating behaviors as the children grew older and became more independent.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c26"
+  },
+  {
+   "id": "c34",
+   "kind": "limitation",
+   "statement": "The authors state that findings from childhood may not translate well to pica in later developmental periods and adulthood.",
+   "quote": "What is observed in this study examining pica in childhood may not translate well into pica observed in later developmental periods and adulthood.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c27"
+  },
+  {
+   "id": "c35",
+   "kind": "cited",
+   "statement": "In an earlier study, 3.5% of population-based controls aged 30 to 68 months reported pica behavior.",
+   "quote": "Fields and colleagues (2021) assessed pica in children 30 to 68 months of age and found 3.5% of population-based controls reported pica behavior.",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c28",
+   "cites": "Fields V. L., Soke G. N., Reynolds A., Tian L. H., Wiggins L., Maenner M., ... & Schieve L. A. (2021). Pica, autism, and other disabilities. Pediatrics, 147(2)."
+  },
+  {
+   "id": "c36",
+   "kind": "cited",
+   "statement": "Roughly 0.3% to 25% of children with intellectual disabilities and 14% to 36% of children with autism have shown pica behavior.",
+   "quote": "Roughly 0.3-25% of children with IDs demonstrated pica behavior, while 14-36% of children with autism have shown pica behavior",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "B:c29",
+   "cites": "Ali Z. (2001), Journal of Intellectual and Developmental Disability, 26(3), 205-215; Fields et al. (2021), Pediatrics, 147(2); LoVullo S. V., & Matson J. L. (2009), Research in Developmental Disabilities, 30(6), 1288-1296"
+  },
+  {
+   "id": "c37",
+   "kind": "cited",
+   "statement": "Pica behaviors have been reported in 28% of children with autism and intellectual disability.",
+   "quote": "Pica behaviors have been reported in 28% of children with autism and ID (Fields et al., 2021).",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c22",
+   "cites": "Fields VL, Soke GN, Reynolds A, et al. (2021). Pica, autism, and other disabilities. Pediatrics, 147(2)"
+  },
+  {
+   "id": "c38",
+   "kind": "cited",
+   "statement": "In an earlier ALSPAC study, children with autism were more likely than controls to report pica behaviors at 38 and 54 months.",
+   "quote": "This work also reported that children with autism were more likely than controls to report pica behaviors at 38 and 54 months.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c30",
+   "cites": "Emond A., Emmett P., Steer C., & Golding J. (2010). Feeding symptoms, dietary patterns, and growth in young children with autism spectrum disorders. Pediatrics, 126(2), e337-e342."
+  },
+  {
+   "id": "c39",
+   "kind": "cited",
+   "statement": "In a population-based study of adults, 5.5% reported pica behavior on a scale that also counted subthreshold levels.",
+   "quote": "lower than that reported in adults (5.5% of adults; Hartmann et al., 2022)",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Hartmann A.S. et al. (2022). Prevalence of pica and rumination behaviors in adults and associations with eating disorder and general psychopathology: Findings from a population-based study. Epidemiological Psychiatric Science"
+  },
+  {
+   "id": "c40",
+   "kind": "cited",
+   "statement": "Children from lower socioeconomic backgrounds are more likely to develop pica.",
+   "quote": "children from lower socioeconomic backgrounds are more likely to develop pica",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Leung A. K., & Hon K. L. (2019). Pica: a common condition that is commonly missed-an update review. Current Pediatric Reviews, 15(3), 164-169"
+  }
+ ]
+}

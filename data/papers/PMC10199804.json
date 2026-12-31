@@ -1,0 +1,1290 @@
+{
+ "paper": {
+  "pmcid": "PMC10199804",
+  "pmid": "37220446",
+  "doi": "10.7759/cureus.37904",
+  "title": "The Association Between Pica and Iron-Deficiency Anemia: A Scoping Review",
+  "year": "2023",
+  "journal": "Cureus",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "review",
+  "subjects": "human",
+  "funding": "not stated",
+  "conflicts": "The authors have declared that no competing interests exist.",
+  "terms_used": "Pica (DSM-5 definition quoted: ingestion of non-nutritive substances, repeated for at least a month and developmentally inappropriate; included articles not checked against it); iron-deficiency anemia (IDA); geophagia, pagophagia, rhizophagy, amylophagia, desiderosmia, coprophagia, xylophagia named by substance",
+  "topics": [
+   "pica",
+   "iron-deficiency",
+   "pregnancy",
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract says treatment of iron deficiency led to the resolution of all symptoms in all 20 articles. The table and text describe several outcomes only as improved, diminished or reduced (coprophagia, gastric bypass, 16-year-old boy, jejunal perforation, pulmonary case), give no outcome in the table for the pulmonary and pregnancy articles, and describe treatments besides iron (lead chelators, banding of varices, psychiatric medication, surgery).",
+    "blocks": [
+     5,
+     44,
+     47,
+     50,
+     51,
+     56,
+     58,
+     60,
+     65,
+     71,
+     73
+    ]
+   },
+   {
+    "note": "The search and inclusion window is 2011 to 2021, but one included article (gastric bypass, Kushner and Retelny) is dated 2005.",
+    "blocks": [
+     17,
+     25,
+     51,
+     80
+    ]
+   },
+   {
+    "note": "The table titles and describes the pulmonary case as stone aspiration; the text describes a compulsive need to eat coins.",
+    "blocks": [
+     60,
+     73
+    ]
+   },
+   {
+    "note": "For the cardboard-eating patient, the table says there was a history of gastric bypass; the text says the patient presented with a need for gastric bypass because of a cardboard and paper bezoar.",
+    "blocks": [
+     52,
+     71
+    ]
+   },
+   {
+    "note": "The renal section describes two renal presentations and then refers to 'these three patients'.",
+    "blocks": [
+     38,
+     75
+    ]
+   },
+   {
+    "note": "The abstract speaks of pica with iron-deficiency anemia in adults; the included articles also cover a 23-month-old, a 16-year-old and other pediatric patients.",
+    "blocks": [
+     3,
+     44,
+     54,
+     56,
+     60
+    ]
+   },
+   {
+    "note": "The table says the trichotillomania case resolved after lead chelators and iron medications; the text mentions only iron supplementation.",
+    "blocks": [
+     44,
+     69
+    ]
+   },
+   {
+    "note": "Table 1 lists Reviews among the publication types searched; the exclusion criteria exclude systematic reviews, and the text describes the included articles as case studies or clinical studies.",
+    "blocks": [
+     13,
+     23,
+     26
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "All included articles on people with both pica and iron-deficiency anemia",
+   "n": "20 articles; patient numbers not stated",
+   "age": "not stated overall; includes a 23-month-old, a 16-year-old, other pediatric patients and adults",
+   "sex": "not stated overall",
+   "country": "not stated",
+   "setting": "published case reports and studies",
+   "how_identified": "search of PubMed, ProQuest and BASE for pica AND iron-deficiency anemia; screened by a single reviewer, no quality appraisal"
+  },
+  {
+   "id": "g2",
+   "label": "Included articles with neurological presentations",
+   "n": "6 articles",
+   "age": "not stated",
+   "sex": "not stated overall",
+   "country": "not stated",
+   "setting": "published case reports and studies",
+   "how_identified": "search of PubMed, ProQuest and BASE for pica AND iron-deficiency anemia; screened by a single reviewer, no quality appraisal"
+  },
+  {
+   "id": "g3",
+   "label": "Included articles with gastrointestinal presentations",
+   "n": "9 articles",
+   "age": "not stated",
+   "sex": "not stated overall",
+   "country": "not stated",
+   "setting": "published case reports and studies",
+   "how_identified": "search of PubMed, ProQuest and BASE for pica AND iron-deficiency anemia; screened by a single reviewer, no quality appraisal"
+  },
+  {
+   "id": "g4",
+   "label": "Included article with a pulmonary presentation",
+   "n": "1 article (one pediatric patient)",
+   "age": "pediatric",
+   "sex": "not stated overall",
+   "country": "not stated",
+   "setting": "published case reports and studies",
+   "how_identified": "search of PubMed, ProQuest and BASE for pica AND iron-deficiency anemia; screened by a single reviewer, no quality appraisal"
+  },
+  {
+   "id": "g5",
+   "label": "Included articles with renal presentations",
+   "n": "2 articles",
+   "age": "not stated",
+   "sex": "not stated overall",
+   "country": "not stated",
+   "setting": "published case reports and studies",
+   "how_identified": "search of PubMed, ProQuest and BASE for pica AND iron-deficiency anemia; screened by a single reviewer, no quality appraisal"
+  },
+  {
+   "id": "g6",
+   "label": "Included articles with other organ system presentations",
+   "n": "2 articles (two patients)",
+   "age": "not stated",
+   "sex": "not stated overall",
+   "country": "not stated",
+   "setting": "published case reports and studies",
+   "how_identified": "search of PubMed, ProQuest and BASE for pica AND iron-deficiency anemia; screened by a single reviewer, no quality appraisal"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "The scoping review included 20 articles: six with neurological presentations, nine gastrointestinal, two renal, one pulmonary and two with other organ system presentations.",
+   "quote": "A total of 20 articles were included in the review, of which six articles had neurological presentations, nine articles had gastrointestinal presentations, two had renal presentations, one had a pulmonary presentation, and two had other organ system presentations.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "articles included",
+     "value": "20",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    },
+    {
+     "measure": "articles with this presentation",
+     "value": "6",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "articles with this presentation",
+     "value": "9",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "articles with this presentation",
+     "value": "1",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g4"
+    },
+    {
+     "measure": "articles with this presentation",
+     "value": "2",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g5"
+    },
+    {
+     "measure": "articles with this presentation",
+     "value": "2",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g6"
+    }
+   ],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The searches returned 516 results in ProQuest (four articles met the criteria), 260 in PubMed (14 met the criteria) and 104 in BASE (two matched).",
+   "quote": "In PubMed, there were 260 results with the aforementioned keywords, in which 14 articles met the selection criteria.",
+   "block": 33,
+   "more_blocks": [
+    32,
+    34
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "search results, ProQuest",
+     "value": "516",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "search results, PubMed",
+     "value": "260",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "search results, BASE",
+     "value": "104",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "articles included, ProQuest",
+     "value": "4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "articles included, PubMed",
+     "value": "14",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "articles included, BASE",
+     "value": "2",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "No relevant gray literature articles meeting the criteria were found in the sites CogPrints, MedNar, MetaLib and OpenGrey.",
+   "quote": "No relevant gray literature articles that met the criteria were discovered.",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c3"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "The abstract states that, regardless of other clinical presentations, identifying pica symptoms allowed treatment for iron deficiency and led to the resolution of all symptoms in all 20 articles.",
+   "quote": "the identification of pica symptoms allowed treatment for iron deficiency and led to the resolution of all symptoms in all 20 articles.",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "The review states that all patients in the six articles with neurological presentations resolved all symptoms of pica with treatment of iron deficiency.",
+   "quote": "All patients who presented with neurological symptoms resolved all symptoms of pica with the treatment of iron deficiency.",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c4"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "The review states that the patients it describes with gastrointestinal presentations all had improved symptoms of pica after iron treatment and supplemental medications.",
+   "quote": "All the patients described in these cases had improved symptoms of pica after iron treatment and supplemental medications.",
+   "block": 71,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "The review states that symptoms of pica resolved after iron treatment in the patients with renal presentations (kidney stones with craving for ice and salt; low potassium and phosphate with clay ingestion).",
+   "quote": "In these three patients, symptoms of pica resolved after iron treatment.",
+   "block": 75,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c6"
+  },
+  {
+   "id": "c8",
+   "kind": "case",
+   "statement": "A pediatric patient had foreign body aspiration because of pica (stone in the table, coins in the text), which led to the discovery of iron-deficiency anemia; iron treatment was started after surgical intervention and pica symptoms improved.",
+   "quote": "A pediatric patient presents with stone aspiration because of pica leading to the discovery of IDA.",
+   "block": 60,
+   "more_blocks": [
+    73
+   ],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c7 B:c18"
+  },
+  {
+   "id": "c9",
+   "kind": "case",
+   "statement": "One patient with recurrent mothball ingestion, paradichlorobenzene central nervous system toxicity and concomitant iron deficiency was treated with iron replacement and oral iron and returned to her usual state of health in several months.",
+   "quote": "She was treated with iron-replacement therapy and oral iron supplements and returned to her usual state of health in several months [11].",
+   "block": 69,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c9"
+  },
+  {
+   "id": "c10",
+   "kind": "case",
+   "statement": "A 23-month-old with pica, iron-deficiency anemia and lead poisoning presented with trichotillomania; the table says this resolved after lead chelators and iron medications.",
+   "quote": "Pica and lead poisoning led to this patient's presentation, which resolved after lead chelators and iron medications were used.",
+   "block": 44,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c10"
+  },
+  {
+   "id": "c11",
+   "kind": "case",
+   "statement": "In all three cases of desiderosmia (desire to smell certain odors) that developed with iron deficiency, patients lost the desire to smell exhaust, gasoline or menthol after treatment with iron supplementation.",
+   "quote": "In all cases, patients lost the desire to smell exhaust, gasoline, or menthol after treatment.",
+   "block": 45,
+   "more_blocks": [
+    69
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c11"
+  },
+  {
+   "id": "c12",
+   "kind": "case",
+   "statement": "A patient with restless legs, iron-deficiency anemia and a desire for excess tofu no longer felt the restless leg sensation after two months of iron replacement.",
+   "quote": "After two months of iron-replacement therapy, the patient’s restless leg sensation was no longer felt.",
+   "block": 46,
+   "more_blocks": [
+    69
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c12"
+  },
+  {
+   "id": "c13",
+   "kind": "case",
+   "statement": "A patient with dementia, coprophagia and iron-deficiency anemia, on a therapeutic dose of psychiatric medications, had improved symptoms of coprophagia after iron treatment.",
+   "quote": "The patient on a therapeutic dose of psychiatric medications had improved symptoms of coprophagia after treatment with iron treatment.",
+   "block": 47,
+   "more_blocks": [
+    69
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c13"
+  },
+  {
+   "id": "c14",
+   "kind": "case",
+   "statement": "A patient with ice pica presented with hyponatremia and seizures; the table says treatment resolved the symptoms.",
+   "quote": "The patient with ice pica presents with symptoms of hyponatremia and seizures. Treatment resolved the symptoms.",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c14"
+  },
+  {
+   "id": "c15",
+   "kind": "case",
+   "statement": "A patient with primary biliary cholangitis, esophageal varices, iron-deficiency anemia and pica (craving for lemon) improved clinically after iron replacement, banding of varices and ursodeoxycholic acid.",
+   "quote": "The patient with PBC and esophageal varices causing IDA and pica presentations improved clinically after iron replacement, banding of varices, and ursodeoxycholic acid.",
+   "block": 50,
+   "more_blocks": [
+    71
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c16",
+   "kind": "case",
+   "statement": "Two patients who developed pica (craving for ice) after Roux-en-Y gastric bypass, with laboratory values associated with iron-deficiency anemia, had diminished pica with iron infusion and iron medication.",
+   "quote": "Patients presented with pica after RYGBP in which iron infusion and iron medication caused diminished presentation of pica.",
+   "block": 51,
+   "more_blocks": [
+    71
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c15"
+  },
+  {
+   "id": "c17",
+   "kind": "case",
+   "statement": "The table reports that a patient with a history of gastric bypass had fewer cravings for eating cardboard after iron treatment, with reduced abdominal distension and pain, and complete resolution of pica within six months.",
+   "quote": "A patient with a history of gastric bypass has reduced cravings for eating cardboard after treatment with iron, leading to reduced abdominal distension and pain and complete resolution of pica within six months of treatment.",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c16"
+  },
+  {
+   "id": "c18",
+   "kind": "case",
+   "statement": "Patients with iron-deficiency anemia and a craving for eating uncooked rice (two women) presented with abdominal discomfort; the table says treatment resolved the symptoms.",
+   "quote": "Patients with a craving for eating uncooked rice presented with abdominal discomfort. Treatment resolved the symptoms.",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c19",
+   "kind": "case",
+   "statement": "A pediatric patient with Rapunzel syndrome had gastric bezoars, described in the table as caused by severe iron-deficiency anemia; the table says treatment resolved the symptoms.",
+   "quote": "The patient presents with gastric bezoars caused by severe iron-deficiency anemia. Treatment resolved the symptoms.",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c20",
+   "kind": "case",
+   "statement": "A patient presented with a craving for eating paper (xylophagia); the table says treatment resolved the symptoms.",
+   "quote": "A patient presented with the craving of eating paper. Treatment resolved the symptoms.",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c21",
+   "kind": "case",
+   "statement": "A 16-year-old boy who ate drywall presented with abdominal pain; labs showed iron deficiency, treatment improved anemia and pica, and celiac disease was identified because of the pica.",
+   "quote": "A 16-year-old boy eating drywall presented with abdominal pain. Labs showed iron deficiency, and treatment improved anemia and pica. Celiac disease was identified because of pica.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c17"
+  },
+  {
+   "id": "c22",
+   "kind": "case",
+   "statement": "A patient who reported eating excessive carrots and mint candies presented with fatigue, iron deficiency and carotenemia; treatment of iron-deficiency anemia resolved the compulsion and the carotenemia.",
+   "quote": "The patient reported eating excessive carrots and mint candies and presented with fatigue and iron deficiency. Treatment of IDA resolved the compulsion to eat carrots and cadies and resolved carotenemia.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c23",
+   "kind": "case",
+   "statement": "A postpartum patient with anemia had a jejunal perforation that led to the discovery of a bezoar (cotton threads, associated with pica); treatment of iron-deficiency anemia reduced the symptoms.",
+   "quote": "A postpartum patient presented with jejunal perforation leading to the discovery of bezoar. Labs indicated anemia. Treatment of IDA reduced the symptoms.",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c24",
+   "kind": "case",
+   "statement": "A patient with sodium chloride (salt) pica had recurrent nephrolithiasis; the table says treatment resolved further nephrolithiasis.",
+   "quote": "An investigation led to the discovery of pica leading to increased salt intake, thus kidney stones. Treatment resolved further nephrolithiasis.",
+   "block": 62,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c19"
+  },
+  {
+   "id": "c25",
+   "kind": "case",
+   "statement": "A patient who ingested clay presented with hypokalemia and hypophosphatemia; iron treatment resolved all electrolyte abnormalities.",
+   "quote": "A patient with clay ingestion presented with hypokalemia and hypophosphatemia in which iron treatment resolved all electrolyte abnormalities.",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c20"
+  },
+  {
+   "id": "c26",
+   "kind": "case",
+   "statement": "A patient at 37 weeks of gestation presented with esophagitis and gastritis secondary to laundry detergent consumption; the review says an iron infusion caused the resolution of her cravings.",
+   "quote": "In one case study by Epler et al., a 37-week gestational patient presented with esophagitis and gastritis secondary to laundry detergent consumption. In this patient, an iron infusion caused the resolution of her cravings [29].",
+   "block": 77,
+   "more_blocks": [],
+   "groups": [
+    "g6"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c21"
+  },
+  {
+   "id": "c27",
+   "kind": "case",
+   "statement": "A patient with no other comorbidities presented with raw rice consumption, which led to the discovery of iron-deficiency anemia; treatment resolved the symptoms.",
+   "quote": "In another case study, a patient with no other comorbidities presented with raw rice consumption leading to the discovery of IDA. Treatment resolved the symptoms [30].",
+   "block": 77,
+   "more_blocks": [],
+   "groups": [
+    "g6"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c22"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors describe the body of evidence as different presentations of pica with weak pathological understanding.",
+   "quote": "Overall, the body of evidence is comprised of different presentations of pica with weak pathological understanding.",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c8"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors say their findings indicate a paucity of research on the pathophysiology of pica appearing as a presenting symptom.",
+   "quote": "Our findings indicate a paucity of research focusing on the pathophysiology of pica appearing as a presenting symptom.",
+   "block": 80,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c23"
+  },
+  {
+   "id": "c30",
+   "kind": "interpretation",
+   "statement": "The authors say that because pica is often considered an associated symptom rather than a presenting symptom, it is difficult for clinicians to use it as a clinical marker of iron-deficiency anemia.",
+   "quote": "The nature of pica to often be considered an associated symptom rather than a presenting symptom makes it difficult for clinicians to use it as a clinical marker to indicate IDA.",
+   "block": 80,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c23"
+  },
+  {
+   "id": "c31",
+   "kind": "interpretation",
+   "statement": "The authors say that if further research can be done on the pathophysiology of pica as a warning sign of severe iron deficiency, the burden on patients and the system can be greatly reduced by preventing progression of disease severity.",
+   "quote": "If further research can be conducted on the pathophysiology of pica as a warning sign of severe iron deficiency, the burden on both the patient and the system can greatly be reduced by preventing the progression of disease severity.",
+   "block": 81,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c24"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors say treating iron-deficiency anemia is inexpensive compared with the medical costs of many of the more severe presenting symptoms in the review.",
+   "quote": "The treatment of IDA is inexpensive compared to the medical costs of many of the more severe presenting symptoms seen in this review.",
+   "block": 81,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c12"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors say the wide range of clinical presentations of pica as a symptom of iron-deficiency anemia poses a diagnostic challenge to physicians.",
+   "quote": "The wide range of clinical presentations of pica as a symptom of IDA in the population poses a challenge of diagnosis to physicians.",
+   "block": 85,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c25"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors say many physicians often do not ask specifically about signs of pica, and that by discussing pica more frequently patients can be treated much earlier and serious hospitalization prevented.",
+   "quote": "Many physicians often do not ask patients specifically about signs of pica by addressing abnormal eating habits. However, by discussing pica more frequently, patients can be treated much earlier and prevent serious hospitalization.",
+   "block": 85,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c25"
+  },
+  {
+   "id": "c35",
+   "kind": "interpretation",
+   "statement": "The authors say many of the case reports show that many non-developed areas of the world are affected more, most likely due to challenges in access to healthcare, differences in public health efforts, and possibly social stigma.",
+   "quote": "Many of these case reports show that many non-developed areas of the world are affected greater, most likely due to challenges in access to healthcare, differences in public health efforts, and possibly social stigma.",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c26"
+  },
+  {
+   "id": "c36",
+   "kind": "recommendation",
+   "statement": "The authors suggest that physicians discuss abnormal eating habits during visits; they describe pica as a common manifestation of iron-deficiency anemia.",
+   "quote": "The goal of this article is to encourage physicians to discuss abnormal eating habits during visits to highlight that pica is a common manifestation of IDA.",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c27"
+  },
+  {
+   "id": "c37",
+   "kind": "recommendation",
+   "statement": "The authors suggest further research on cultural and regional differences between pica presentations.",
+   "quote": "Further research is encouraged to evaluate the cultural and regional differences between pica presentations.",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c28"
+  },
+  {
+   "id": "c38",
+   "kind": "recommendation",
+   "statement": "The authors suggest a future systematic review or original study to understand the pathological causes of pica.",
+   "quote": "help identify the gaps in the literature to hopefully guide a future systematic review or original study to understand the pathological causes of pica",
+   "block": 86,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c16"
+  },
+  {
+   "id": "c39",
+   "kind": "limitation",
+   "statement": "Only three databases were searched, to make the review feasible.",
+   "quote": "To make this review more feasible to conduct, only three sources of databases were searched.",
+   "block": 83,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c29"
+  },
+  {
+   "id": "c40",
+   "kind": "limitation",
+   "statement": "Studies in which iron treatment did not resolve iron deficiency were not included, so other treatments and clinical decisions may not have been discussed.",
+   "quote": "Further, studies that did not result in the resolution of iron deficiency with iron treatment were not included.",
+   "block": 83,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c30"
+  },
+  {
+   "id": "c41",
+   "kind": "limitation",
+   "statement": "Because presentations ranged from mud to glass, there was a lack of scientific guidelines on what exactly constitutes pica.",
+   "quote": "due to the presentations ranging from mud to glass, there was a lack of scientific guidelines on what exactly constitutes pica.",
+   "block": 83,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c31"
+  },
+  {
+   "id": "c42",
+   "kind": "cited",
+   "statement": "A meta-analysis of 83 studies (6,407 individuals with pica and 10,277 controls) is cited as reporting that pica was associated with 2.35 times greater odds of anemia and with lower zinc concentrations.",
+   "quote": "In a meta-analysis by Miao et al. [5] which looked at 83 studies with 6,407 individuals with pica and 10,277 controls in total, it was reported that pica had an association of 2.35 times greater odds of anemia and lower zinc concentrations.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "5 A meta-analysis of pica and micronutrient status. Am J Hum Biol. Miao D, Young SL, Golden CD. 2015",
+   "from": "A:c20 B:c36"
+  },
+  {
+   "id": "c43",
+   "kind": "cited",
+   "statement": "Miao et al. are cited for a reported frequency of 11% of iron-deficient patients with pica symptoms.",
+   "quote": "According to Miao et al. [5], there is a reported frequency of 11% of iron-deficient patients with pica symptoms.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "5 A meta-analysis of pica and micronutrient status. Am J Hum Biol. Miao D, Young SL, Golden CD. 2015",
+   "from": "A:c21 B:c35"
+  },
+  {
+   "id": "c44",
+   "kind": "cited",
+   "statement": "In a study by Barton et al., ice is cited as the most common pica item (87.3% of 103 patients).",
+   "quote": "In a study by Barton et al. [4], ice was the most common pica item (87.3% out of 103 patients reported).",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "4. Barton JC, Barton JC, Bertoli LF. Pica associated with iron deficiency or depletion: clinical and laboratory correlates in 262 non-pregnant adult outpatients. BMC Blood Disord. 2010",
+   "from": "A:c22 B:c33"
+  },
+  {
+   "id": "c45",
+   "kind": "cited",
+   "statement": "In the study by Barton et al., all patients with pica are cited as reporting that their pica resolved within three weeks after their first IV iron infusion.",
+   "quote": "All patients in this study with pica reported that their pica resolved within three weeks after administration of their first IV iron infusion.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "4. Barton JC, Barton JC, Bertoli LF. Pica associated with iron deficiency or depletion: clinical and laboratory correlates in 262 non-pregnant adult outpatients. BMC Blood Disord. 2010",
+   "from": "A:c22 B:c34"
+  },
+  {
+   "id": "c46",
+   "kind": "cited",
+   "statement": "Pagophagia is cited as appearing common in the USA, affecting 25% of iron-deficient patients, while geophagia is more common in the rest of the world.",
+   "quote": "Pagophagia appears to be common in the United States of America (USA), affecting 25% of iron-deficient patients, while geophagia is more common in the rest of the world [1].",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "1. Borgna-Pignatti C, Zanella S. Pica as a manifestation of iron deficiency. Expert Rev Hematol. 2016",
+   "from": "A:c23 B:c32"
+  },
+  {
+   "id": "c47",
+   "kind": "cited",
+   "statement": "Auerbach and Adamson are cited for the disappearance of symptoms in 22 of 23 patients with pagophagia or iron-deficiency anemia, and for near-instantaneous elimination of pagophagia during IV iron infusions.",
+   "quote": "Auerbach and Adamson reported incidents of near-instantaneous elimination of pagophagia during IV infusions of iron. The correlation between serum iron levels and symptoms of pagophagia was best demonstrated by the disappearance of symptoms in 22 out of 23 patients with the symptoms of pagophagia or IDA [9].",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "9 How we diagnose and treat iron deficiency anemia. Am J Hematol. Auerbach M, Adamson JW. 2016",
+   "from": "new"
+  },
+  {
+   "id": "c48",
+   "kind": "cited",
+   "statement": "In many of the case studies, patients are cited as being able to stop craving non-nutrients by days 5-8 of starting iron therapy.",
+   "quote": "In many of the case studies discussed in this scoping review, the patients were able to stop the craving for non-nutrients with iron treatment by days 5-8 of initiating iron therapy [8].",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "8 Pica? Check a hemoglobin. Iron deficiency anemia? Ask about pica. CJEM. Nemeth J, Hwang P. 2021",
+   "from": "B:c39"
+  },
+  {
+   "id": "c49",
+   "kind": "cited",
+   "statement": "Some authors are cited as suggesting pica may induce iron deficiency by replacing dietary iron sources or inhibiting iron absorption.",
+   "quote": "Some authors have suggested that pica may be inducing iron deficiency by replacing dietary iron sources or inhibiting the absorption of iron [6].",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "6 Inhibition of intestinal iron absorption by laundry starch. Gastroenterology. Thomas FB, Falko JM, Zuckerman K. 1976",
+   "from": "B:c37"
+  },
+  {
+   "id": "c50",
+   "kind": "cited",
+   "statement": "Seim et al. are cited as suggesting that geophagia substances do not bind to bioavailable iron and are not responsible for reduced iron absorption.",
+   "quote": "in another study by Seim et al. [7], there is a suggestion that geophagia substances do not bind to bioavailable iron and are not responsible for reduced iron absorption.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "7 A novel in vivo model for assessing the impact of geophagic earth on iron status. Nutrients. Seim GL, Tako E, Ahn C, Glahn RP, Young SL. 2016",
+   "from": "A:c25"
+  },
+  {
+   "id": "c51",
+   "kind": "cited",
+   "statement": "Young et al. are cited as finding a statistically significant correlation between geophagia and anemia, though the geophagia did not seem aimed at correcting it.",
+   "quote": "Young et al. [3] found a statistically significant correlation between geophagia and anemia, but the geophagia did not seem to be aimed at correcting it.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "3. Young SL, Khalfan SS, Farag TH, et al. Association of pica with anemia and gastrointestinal distress among pregnant women in Zanzibar, Tanzania. Am J Trop Med Hyg. 2010",
+   "from": "A:c24 B:c38"
+  },
+  {
+   "id": "c52",
+   "kind": "cited",
+   "statement": "Young et al. are cited as excluding the nutrient-deficiency hypothesis for geophagy, because the ages at which calcium and zinc are most needed did not correlate with the prevalence of geophagy.",
+   "quote": "they excluded this hypothesis by proving that there was no correlation between the age when calcium and zinc were most needed and the prevalence of geophagy",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "3 Association of pica with anemia and gastrointestinal distress among pregnant women in Zanzibar, Tanzania. Am J Trop Med Hyg. Young SL, Khalfan SS, Farag TH. 2010",
+   "from": "A:c24"
+  },
+  {
+   "id": "c53",
+   "kind": "cited",
+   "statement": "One study is cited as indicating that iron-deficiency anemia can lead to the development of pica in some patients but not others, without an explanation for the difference.",
+   "quote": "In one study, results indicated that IDA can lead to the development of pica in some patients but not others, but there was no understanding of the dichotomy [3].",
+   "block": 79,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "3 Association of pica with anemia and gastrointestinal distress among pregnant women in Zanzibar, Tanzania. Am J Trop Med Hyg. Young SL, Khalfan SS, Farag TH. 2010",
+   "from": "new"
+  },
+  {
+   "id": "c54",
+   "kind": "cited",
+   "statement": "The paper cites Young et al. for there being no definite conclusion on the cause of pica.",
+   "quote": "However, there is no definite conclusion on the cause of pica in patients [3].",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "3. Young SL, Khalfan SS, Farag TH, et al. Association of pica with anemia and gastrointestinal distress among pregnant women in Zanzibar, Tanzania. Am J Trop Med Hyg. 2010",
+   "from": "B:c40"
+  },
+  {
+   "id": "c55",
+   "kind": "cited",
+   "statement": "Pica is cited as more common than expected but often overlooked by physicians or underreported by patients.",
+   "quote": "Pica is more common than expected but is often overlooked by physicians or underreported by patients [31].",
+   "block": 79,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "31. Leung AK, Hon KL. Pica: a common condition that is commonly missed - an update review. Curr Pediatr Rev. 2019",
+   "from": "B:c41"
+  }
+ ]
+}

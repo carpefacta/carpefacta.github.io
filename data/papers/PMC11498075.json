@@ -1,0 +1,791 @@
+{
+ "paper": {
+  "pmcid": "PMC11498075",
+  "pmid": "39445255",
+  "doi": "10.7759/cureus.69972",
+  "title": "Pediatric Crohn's Disease With Avoidant and Restrictive Food Intake Disorder (ARFID) Resulting in Failure to Thrive: A Case Report",
+  "year": 2024,
+  "journal": "Cureus",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "topics": [
+   "arfid",
+   "crohns"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The text says lab work revealed low serum iron. Table 1 gives serum iron as 45 μg/dL with a reference range of 28-147 μg/dL, which is within range. Iron saturation (9%) is below its range in the table.",
+    "blocks": [
+     13,
+     25,
+     26
+    ]
+   }
+  ],
+  "study_type": "case-report",
+  "subjects": "human",
+  "funding": "No financial support was received from any organization for the submitted work.",
+  "conflicts": "All authors declared no financial relationships at present or within the previous three years with organizations that might have an interest in the work, and no other relationships or activities that could appear to have influenced it.",
+  "terms_used": "avoidant and restrictive food intake disorder (ARFID), criteria not stated and how it was diagnosed in the patient not described; ileocolonic Crohn's disease with scattered colonic involvement, diagnosed after colonoscopy and biopsy; failure to thrive (FTT)",
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "One female child with Crohn's disease, ARFID and failure to thrive",
+   "n": "1",
+   "age": "11 years (first seen at 10)",
+   "sex": "female",
+   "country": "United States",
+   "setting": "outpatient office, then evaluation at a children's hospital",
+   "how_identified": "clinician diagnosis; Crohn's disease by colonoscopy and biopsy; how ARFID was diagnosed not stated"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "case",
+   "statement": "An 11-year-old female, first seen at age 10, was described by her parents as always having been a picky eater. Over the prior six months she ate only a few bites of even her favorite foods, and she described a sensation of fullness and an inability to finish meals.",
+   "quote": "Her parents report that she was always a picky eater as a child; however, over the prior six months, she would only eat a few bites of even her favorite foods and would refuse the rest.",
+   "block": 8,
+   "more_blocks": [
+    7
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "case",
+   "statement": "She developed anxiety related to food and would worry about mealtimes as soon as she woke up in the morning.",
+   "quote": "The episodes of feeding were now associated with the development of anxiety related to food. She would worry about mealtimes as soon as she woke up in the morning.",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "case",
+   "statement": "At follow-up she had hard stools, painful defecation and blood in the stool for one week. Examination showed hemorrhoids and perianal skin tags.",
+   "quote": "Physical examination demonstrated evidence of hemorrhoids, along with perianal skin tags",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "case",
+   "statement": "She continued to have a poor appetite with an aversion to certain foods, had refused the recommended lab work and the psychiatry appointment, and reported being too tired to attend school.",
+   "quote": "She continued to have a poor appetite with an aversion to certain foods. She had refused to undergo the recommended lab work, as well as the psychiatry appointment.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "case",
+   "statement": "She was unable to complete feeding therapy and developed anxiety about the idea of therapy, so the sessions were temporarily discontinued.",
+   "quote": "She attempted feeding therapy, which she was unable to complete, and has since developed anxiety symptoms surrounding the idea of therapy; thus, those sessions were temporarily discontinued.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "case",
+   "statement": "Her weight had dropped to 25.11 kilograms (55.36 pounds) before the hospital evaluation.",
+   "quote": "At this point, her weight had dropped to 25.11 kilograms (55.36 pounds)",
+   "block": 11,
+   "more_blocks": [
+    13
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Weight",
+     "value": "25.11 kg",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": true,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c7",
+   "kind": "case",
+   "statement": "Inflammatory markers were high: ESR 64 mm/hr, CRP 38 mg/L and calprotectin 1400 mcg/g. Stool occult blood was positive.",
+   "quote": "Lab work (Table 1) was significant for a high erythrocyte sedimentation rate (ESR), C-reactive protein (CRP), and calprotectin.",
+   "block": 13,
+   "more_blocks": [
+    18,
+    19,
+    20,
+    27
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ESR",
+     "value": "64 mm/hr",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "CRP",
+     "value": "38 mg/L",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Calprotectin",
+     "value": "1400 mcg/g",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Stool occult blood",
+     "value": "positive",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "case",
+   "statement": "Albumin (3.4 g/dL) and vitamin D (28.4 ng/mL) were low.",
+   "quote": "It also revealed low levels of albumin, vitamin D, serum iron, and iron saturation.",
+   "block": 13,
+   "more_blocks": [
+    17,
+    22
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Albumin",
+     "value": "3.4 g/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Vitamin D, 25-hydroxy",
+     "value": "28.4 ng/mL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c9",
+   "kind": "case",
+   "statement": "The text reports low serum iron and low iron saturation. In the table, iron saturation was 9% (reference 15-55%), serum iron was 45 μg/dL (reference 28-147) and hemoglobin was 12.5 g/dL, within its reference range of 11.7-15.7.",
+   "quote": "It also revealed low levels of albumin, vitamin D, serum iron, and iron saturation.",
+   "block": 13,
+   "more_blocks": [
+    25,
+    26,
+    31,
+    35
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Iron saturation",
+     "value": "9%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Serum iron",
+     "value": "45 μg/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Hemoglobin",
+     "value": "12.5 g/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Red cell distribution width",
+     "value": "18.4%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "crohns",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "A:c4 A:c5 B:c4"
+  },
+  {
+   "id": "c10",
+   "kind": "case",
+   "statement": "In the laboratory table, glucose was 46 mg/dL and potassium 3.4 mmol/L, both below their reference ranges. The text does not comment on these values.",
+   "quote": "Glucose | 46 mg/dL | 70-99 mg/dL",
+   "block": 48,
+   "more_blocks": [
+    39
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Glucose",
+     "value": "46 mg/dL",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "Potassium",
+     "value": "3.4 mmol/L",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "B:c4"
+  },
+  {
+   "id": "c11",
+   "kind": "case",
+   "statement": "Esophagogastroduodenoscopy was overall unremarkable.",
+   "quote": "She underwent an esophagogastroduodenoscopy, which was overall unremarkable.",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c12",
+   "kind": "case",
+   "statement": "Colonoscopy showed perianal skin tags, moderately erythematous mucosa in the rectum, shallow aphthous ulcerations from the rectum to the transverse colon, and severely erythematous, eroded, friable, inflamed, nodular and pseudopolypoid mucosa from the ascending colon to the cecum.",
+   "quote": "A diffuse area of severely erythematous, eroded, friable (with spontaneous bleeding), inflamed, nodular, and pseudopolypoid mucosa was found from the ascending colon",
+   "block": 53,
+   "more_blocks": [
+    49,
+    51
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c13",
+   "kind": "case",
+   "statement": "Biopsies showed severe active chronic colitis with chronic granulomatous inflammation and ulceration. She was diagnosed with ileocolonic Crohn's disease with scattered colonic involvement.",
+   "quote": "Biopsies showed severe active chronic colitis with chronic granulomatous inflammation and ulceration. She was diagnosed with ileocolonic Crohn's disease with scattered colonic involvement.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c6"
+  },
+  {
+   "id": "c14",
+   "kind": "case",
+   "statement": "She was started on methotrexate and infliximab, but methotrexate was discontinued because she developed headaches and severe nausea and vomiting.",
+   "quote": "she developed headaches and severe nausea and vomiting with the methotrexate, and thus it was discontinued.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c7"
+  },
+  {
+   "id": "c15",
+   "kind": "case",
+   "statement": "Over the following six months on infliximab she responded well clinically, with adequate weight gain, and had regained almost all the weight she lost. Fecal calprotectin was in the normal range.",
+   "quote": "She remained on infliximab for the following six months and has clinically responded well with adequate weight gain.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Fecal calprotectin",
+     "value": "in the normal range",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "after about six months on infliximab"
+    }
+   ],
+   "topics": [
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c7"
+  },
+  {
+   "id": "c16",
+   "kind": "case",
+   "statement": "After about six months of infliximab she was still mainly on a liquid diet, though she had started to incorporate solids.",
+   "quote": "She is mainly on a liquid diet; however, she has started to incorporate solids and has regained almost all the weight that she lost.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c7"
+  },
+  {
+   "id": "c17",
+   "kind": "interpretation",
+   "statement": "The authors say the case highlights the multifactorial nature of failure to thrive and the diagnostic challenge it can pose, with both organic and psychological symptoms in this patient.",
+   "quote": "This case highlights the multifactorial nature of FTT and the diagnostic challenge it can pose for clinicians.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c8"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The authors say Crohn's disease often leads to symptoms, including gastrointestinal discomfort and weight loss, that can often mirror an eating disorder.",
+   "quote": "Crohn's disease often leads to symptoms, including gastrointestinal discomfort and weight loss, that can often mirror an eating disorder.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c10"
+  },
+  {
+   "id": "c19",
+   "kind": "interpretation",
+   "statement": "This report suggests that behavioral and psychological aspects, such as aversion to eating and reluctance to try different foods, may align with symptoms of Crohn's disease in children.",
+   "quote": "behavioral and psychological aspects, such as aversion to eating and reluctance to experiment with different foods, may align with symptoms of Crohn's disease in children.",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors say the patient's lifelong picky eating could have been an insidious sign that an underlying disease process was taking place.",
+   "quote": "she was always a picky eater growing up, which could have been the insidious signs that an underlying disease process was taking place.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c10"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors say the late development of failure to thrive can be puzzling and can lead to the theory that an acquired behavioral or psychiatric issue is the primary diagnosis.",
+   "quote": "This contrast and the late development of FTT can be puzzling to the clinician and lead to the development of a theory that an acquired behavioral or psychiatric issue is the primary diagnosis.",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "B:c10"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors say it remains a challenge to identify whether ARFID results from the underlying inflammatory bowel disease (IBD) or whether the IBD led to the symptoms of ARFID.",
+   "quote": "It remains a challenge to identify if ARFID is the result of the underlying IBD or if the IBD led to the symptoms of ARFID.",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c9"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors say the patient's response to treatment, including improved eating habits and weight gain, may highlight the effectiveness of a multidisciplinary approach to care.",
+   "quote": "The patient's response to treatment, including the improvement in her eating habits and weight gain, may highlight the effectiveness of a multidisciplinary approach to care.",
+   "block": 60,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c11"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors say management by an interprofessional team has been difficult, given the multifactorial nature of the patient's weight loss.",
+   "quote": "Management by an interprofessional healthcare team has been difficult, given the multifactorial nature of the patient's weight loss.",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "B:c14"
+  },
+  {
+   "id": "c25",
+   "kind": "recommendation",
+   "statement": "The authors suggest considering IBD in patients with ARFID, especially when there are gastrointestinal symptoms such as blood in the stool, or weight loss.",
+   "quote": "This case emphasizes the importance of considering IBD in patients with ARFID, especially when accompanied by gastrointestinal symptoms such as blood in the stool or weight loss.",
+   "block": 60,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c12"
+  },
+  {
+   "id": "c26",
+   "kind": "recommendation",
+   "statement": "The authors recommend considering a workup that includes both organic and inorganic causes. They say abdominal discomfort is often attributed to a psychiatric disorder in patients not yet diagnosed with Crohn's disease who mainly have symptoms such as depression and anxiety.",
+   "quote": "Therefore, it is important for the clinician to consider a workup that includes both organic and inorganic causes.",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c12"
+  },
+  {
+   "id": "c27",
+   "kind": "recommendation",
+   "statement": "The authors suggest early recognition and treatment of both Crohn's disease and ARFID, which they call essential to prevent long-term complications and improve quality of life for affected children.",
+   "quote": "Early recognition and treatment of both Crohn's disease and ARFID are essential to prevent long-term complications and improve the quality of life for affected children.",
+   "block": 61,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "from": "B:c13"
+  },
+  {
+   "id": "c28",
+   "kind": "recommendation",
+   "statement": "The authors suggest further research to understand the relationship between IBD and eating disorders.",
+   "quote": "This case also highlights the need for further research to understand the relationship between IBD and eating disorders",
+   "block": 61,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c13"
+  },
+  {
+   "id": "c29",
+   "kind": "cited",
+   "statement": "A study of 161 patients with IBD found a significant positive correlation with ARFID.",
+   "quote": "A study on 161 patients with IBD demonstrated a significant positive correlation with ARFID",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "cites": "4. Yelencich E, Truong E, Widaman AM, et al. Avoidant restrictive food intake disorder prevalent among patients with inflammatory bowel disease. Clin Gastroenterol Hepatol 2022;20:1282-1289",
+   "from": "A:c16 B:c16"
+  },
+  {
+   "id": "c30",
+   "kind": "cited",
+   "statement": "Certain studies have shown that individuals with active IBD and concomitant ARFID are significantly more likely to be at risk for malnutrition.",
+   "quote": "Certain studies have shown that individuals with active IBD and concomitant ARFID are significantly more likely to be at risk for malnutrition",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "cites": "4. Yelencich E, Truong E, Widaman AM, et al. Avoidant restrictive food intake disorder prevalent among patients with inflammatory bowel disease. Clin Gastroenterol Hepatol 2022;20:1282-1289",
+   "from": "A:c17 B:c15"
+  },
+  {
+   "id": "c31",
+   "kind": "cited",
+   "statement": "ARFID can exacerbate the nutritional deficiencies and growth delays associated with Crohn's disease.",
+   "quote": "ARFID can exacerbate the nutritional deficiencies and growth delays associated with Crohn's disease, further complicating the clinical picture",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "crohns"
+   ],
+   "sensitive": false,
+   "cites": "5. Atluru A, Xu J, McAdams C. Failure to thrive: Crohn's disease presenting as avoidant/restrictive food intake disorder (ARFID) in a young child. JAACAP Connect 2017;4:5-10; 6. Gabel K, Couturier J, Grant C, Johnson-Ramgeet N. Delayed diagnosis of Crohn's disease in an adolescent: psychiatric implications. J Can Acad Child Adolesc Psychiatry 2010;19:209-211",
+   "from": "B:c8"
+  },
+  {
+   "id": "c32",
+   "kind": "cited",
+   "statement": "Estimates of the prevalence of ARFID range from 0.3% to 15.5%.",
+   "quote": "Studies on the prevalence of ARFID have been estimated to range from 0.3% to 15.5%",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "7. Sanchez-Cerezo J, Nagularaj L, Gledhill J, Nicholls D. What do we know about the epidemiology of avoidant/restrictive food intake disorder in children and adolescents? A systematic review of the literature. Eur Eat Disord Rev 2023;31:226-246",
+   "from": "A:c18"
+  },
+  {
+   "id": "c33",
+   "kind": "cited",
+   "statement": "The incidence of IBD in children is estimated to be 7 per 10,000 children.",
+   "quote": "the incidence of IBD in children is estimated to be 7 per 10,000 children",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "ibd-not-separated"
+   ],
+   "sensitive": false,
+   "cites": "7. Sanchez-Cerezo J, Nagularaj L, Gledhill J, Nicholls D. What do we know about the epidemiology of avoidant/restrictive food intake disorder in children and adolescents? A systematic review of the literature. Eur Eat Disord Rev 2023;31:226-246",
+   "from": "A:c18"
+  },
+  {
+   "id": "c34",
+   "kind": "cited",
+   "statement": "Psychological factors, including low self-esteem and depression, have been found to be associated with Crohn's disease.",
+   "quote": "psychological factors, including low self-esteem and depression, have been found to be associated with Crohn's disease",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "crohns"
+   ],
+   "sensitive": false,
+   "cites": "8. Maunder RG. Evidence that stress contributes to inflammatory bowel disease: evaluation, synthesis, and future directions. Inflamm Bowel Dis 2005;11:600-608",
+   "from": "new"
+  }
+ ]
+}

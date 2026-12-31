@@ -1,0 +1,1497 @@
+{
+ "paper": {
+  "pmcid": "PMC5086050",
+  "pmid": "27800160",
+  "doi": "10.1186/s40337-016-0110-6",
+  "title": "Adult picky eaters with symptoms of avoidant/restrictive food intake disorder: comparable distress and comorbidity but different eating behaviors compared to those with disordered eating symptoms",
+  "year": "2016",
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "Predoctoral research grants awarded to the first author by the University of Pennsylvania Department of Psychology.",
+  "conflicts": "The authors declare that they have no competing interests to declare.",
+  "terms_used": "Avoidant/Restrictive Food Intake Disorder (ARFID), DSM-5 criterion A symptoms assessed by an author-developed self-report questionnaire adapted from the SCID-5 (no diagnostic interview); 'ARFID symptoms secondary to picky eating'; 'eating disordered attitudes' = EAT-26 score of 20 or more; picky eating = self-report single item",
+  "topics": [
+   "arfid",
+   "other-eating-disorder"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract and conclusions say participants with ARFID symptoms reported higher internalizing distress and OCD symptoms than picky eaters without ARFID; the results text gives only trend-level differences (p = .054 and p = .053), and Table 5 gives the two groups a shared letter on both measures.",
+    "blocks": [
+     6,
+     7,
+     77,
+     82,
+     84,
+     86
+    ]
+   },
+   {
+    "note": "The results text says typical eaters scored significantly lower than every other group on internalizing distress and OCD symptoms (p < .001); Table 5 gives typical eaters and picky eaters a shared letter on both measures, meaning not significantly different, and the discussion says picky eating without ARFID symptoms does not appear to be associated with significant comorbidity.",
+    "blocks": [
+     77,
+     81,
+     82,
+     86,
+     108
+    ]
+   },
+   {
+    "note": "Table 5 prints a DASS-21 mean of 10.11 for the eating disordered attitudes group, lower than the 10.87 printed for picky eaters; the results text says picky eaters scored lower than the eating disordered attitudes group (p < .02).",
+    "blocks": [
+     77,
+     82,
+     83
+    ]
+   },
+   {
+    "note": "The results text says participants with ARFID symptoms scored significantly higher than picky eaters on sensory sensitivity (p = .02); the discussion says sensory sensitivity did not differentiate picky eaters with ARFID symptoms from less severe picky eaters.",
+    "blocks": [
+     88,
+     109
+    ]
+   },
+   {
+    "note": "Sample sizes differ. MTurk is N = 332 in the methods and 325 in the abstract and Tables 1 and 2. The ARFID group is 45 in Table 3 and 46 in Tables 5 to 7. Picky eaters are 133, 128 and 132, and typical eaters 189 and 181, in different tables. The Table 6 total is 413 against a full sample of 406 in Table 1.",
+    "blocks": [
+     16,
+     5,
+     24,
+     53,
+     61,
+     62,
+     64,
+     81,
+     82,
+     84,
+     92,
+     93,
+     95,
+     96
+    ]
+   },
+   {
+    "note": "Table 4 heads the MTurk column n = 105, but its percentages match a base of 107 (for example 77 people shown as 72.0%).",
+    "blocks": [
+     68,
+     70,
+     65
+    ]
+   },
+   {
+    "note": "Table 2 percentages for MTurk education do not match its total of 325: 41 people are shown as 13.6% and 73 people as 26.1%.",
+    "blocks": [
+     41,
+     42,
+     53
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Full online sample (MTurk plus picky-eater support group)",
+   "n": "406",
+   "age": "MTurk mean 33.92 (SD 10.54); support group mean 40.42 (SD 13.31)",
+   "sex": "MTurk 50.5% female; support group 71.3% female",
+   "country": "MTurk participants all living in the United States; support group country not stated",
+   "setting": "online survey, community-dwelling internet-using adults",
+   "how_identified": "questionnaire: self-reported picky eating, author-developed ARFID symptom questionnaire, EAT-26 cut-off of 20"
+  },
+  {
+   "id": "g2",
+   "label": "Amazon Mechanical Turk sample",
+   "n": "325",
+   "age": "mean 33.92 (SD 10.54)",
+   "sex": "50.5% female",
+   "country": "United States",
+   "setting": "online survey",
+   "how_identified": "questionnaire; recruited from a paid-survey website"
+  },
+  {
+   "id": "g3",
+   "label": "Online support group for adult picky eaters (Picky Eating Adults Support)",
+   "n": "81",
+   "age": "mean 40.42 (SD 13.31)",
+   "sex": "71.3% female",
+   "country": "not stated",
+   "setting": "online survey, recruited via message board posts; entry into a raffle offered",
+   "how_identified": "questionnaire; all were self-identified picky eaters"
+  },
+  {
+   "id": "g4",
+   "label": "Typical eaters (no picky eating, EAT-26 below 20)",
+   "n": "189 (181 in Table 6)",
+   "age": "not stated",
+   "sex": "45.0% female",
+   "country": "not stated",
+   "setting": "online survey",
+   "how_identified": "questionnaire cut-off"
+  },
+  {
+   "id": "g5",
+   "label": "Picky eaters without ARFID symptoms (EAT-26 below 20)",
+   "n": "128-133 (varies by table)",
+   "age": "not stated",
+   "sex": "54.9% female (Table 3, n = 133)",
+   "country": "not stated",
+   "setting": "online survey",
+   "how_identified": "questionnaire: self-described picky eater, no significant ARFID symptom"
+  },
+  {
+   "id": "g6",
+   "label": "Participants with eating disordered attitudes (EAT-26 of 20 or higher, no significant ARFID symptoms)",
+   "n": "38",
+   "age": "not stated",
+   "sex": "76.3% female",
+   "country": "not stated",
+   "setting": "online survey",
+   "how_identified": "questionnaire cut-off (EAT-26 of 20 or more); not a diagnosis"
+  },
+  {
+   "id": "g7",
+   "label": "Picky eaters with ARFID symptoms (self-report, EAT-26 below 20)",
+   "n": "46 (45 in Table 3)",
+   "age": "not stated",
+   "sex": "75.6% female (Table 3, n = 45)",
+   "country": "not stated",
+   "setting": "online survey",
+   "how_identified": "questionnaire: at least one DSM-5 criterion-A ARFID symptom endorsed to 'a significant' degree; not diagnostic interview"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "In the MTurk sample, 33% of participants (n = 107) agreed with the statement 'I am a picky eater'.",
+   "quote": "33 % of participants (n = 107) agreed with the statement “I am a picky eater.”",
+   "block": 65,
+   "more_blocks": [
+    24
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "self-identified picky eaters",
+     "value": "33%",
+     "group": "g2",
+     "count": "107/325",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Significant ARFID symptoms were self-reported by 3.1% of the MTurk sample (9.3% of MTurk picky eaters) and by 44.4% of the support-group sample, all of whom were picky eaters.",
+   "quote": "3.1 % of the MTurk sample (9.3 % of MTurk picky eaters) endorsed the presence of significant ARFID symptoms. Unsurprisingly, the support-group picky eaters were more likely than MTurk picky eaters to endorse symptoms of ARFID: 44.4 % of this sample",
+   "block": 107,
+   "more_blocks": [
+    23
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "MTurk sample vs support-group sample",
+   "result": [
+    {
+     "measure": "significant ARFID symptoms endorsed",
+     "value": "3.1%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant ARFID symptoms endorsed, among MTurk picky eaters",
+     "value": "9.3%",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant ARFID symptoms endorsed",
+     "value": "44.4%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Self-identified picky eaters in the MTurk sample endorsed significantly fewer ARFID symptoms than the support group (mean significant symptoms 0.12, SD 0.47 vs 0.82, SD 1.02).",
+   "quote": "Compared to the support group, picky eaters in the MTurk sample endorsed significantly fewer symptoms of ARFID. Mean significant symptom endorsement in the picky MTurk sample was 0.12 (0.47) compared to 0.82 (1.02)",
+   "block": 66,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "support group",
+   "result": [
+    {
+     "measure": "mean number of significant ARFID symptoms, MTurk picky eaters",
+     "value": "0.12 (SD 0.47)",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "mean number of significant ARFID symptoms",
+     "value": "0.82 (SD 1.02)",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "effect size",
+     "value": "d = 2.06",
+     "ci": "not stated",
+     "p": "< .001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Among support-group picky eaters, 31.6% reported significant social interference, 20.3% significant family interference and 15.2% significant dependence on nutritional supplements from picky eating; 1.3% reported significant weight loss. Among MTurk picky eaters each of these was reported by 5.6% or fewer.",
+   "quote": "Social interference | 82.2 (88) | 15.0 (16) | 0.9 (1) | 15.2 (12) | 53.2 (42) | 31.6 (25)",
+   "block": 74,
+   "more_blocks": [
+    68,
+    70,
+    71,
+    72,
+    73,
+    75
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "MTurk picky eaters (n = 105)",
+   "result": [
+    {
+     "measure": "significant weight loss, MTurk picky eaters",
+     "value": "2.8%",
+     "count": "3",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant weight loss",
+     "value": "1.3%",
+     "group": "g3",
+     "count": "1/79",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant nutritional deficiencies, MTurk picky eaters",
+     "value": "0.9%",
+     "count": "1",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant nutritional deficiencies",
+     "value": "5.1%",
+     "group": "g3",
+     "count": "4/79",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant dependence on nutritional supplements, MTurk picky eaters",
+     "value": "5.6%",
+     "count": "6",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant dependence on nutritional supplements",
+     "value": "15.2%",
+     "group": "g3",
+     "count": "12/79",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant occupational interference, MTurk picky eaters",
+     "value": "0%",
+     "count": "0",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant occupational interference",
+     "value": "8.9%",
+     "group": "g3",
+     "count": "7/79",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant social interference, MTurk picky eaters",
+     "value": "0.9%",
+     "count": "1",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant social interference",
+     "value": "31.6%",
+     "group": "g3",
+     "count": "25/79",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant family interference, MTurk picky eaters",
+     "value": "1.9%",
+     "count": "2",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "significant family interference",
+     "value": "20.3%",
+     "group": "g3",
+     "count": "16/79",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c5"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Support-group members were older than MTurk participants (mean 40.4 vs 33.9 years).",
+   "quote": "Support group members were older than MTurk participants (MMTurk = 33.9 (10.54), MPEAS = 40.4 (13.3), t(106.3) = 4.09, p < .001, d = 0.54) and a higher proportion of the support group sample was female (50.5 % vs. 71.3 %, χ 2(1) = 11.89, p = .001, r = .17).",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "MTurk sample",
+   "result": [
+    {
+     "measure": "mean age, years",
+     "value": "33.9 (SD 10.54)",
+     "group": "g2",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "mean age, years",
+     "value": "40.4 (SD 13.3)",
+     "group": "g3",
+     "ci": "not stated",
+     "p": "< .001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "A higher proportion of the support-group sample than of the MTurk sample was female (71.3% vs 50.5%).",
+   "quote": "Support group members were older than MTurk participants (MMTurk = 33.9 (10.54), MPEAS = 40.4 (13.3), t(106.3) = 4.09, p < .001, d = 0.54) and a higher proportion of the support group sample was female (50.5 % vs. 71.3 %, χ 2(1) = 11.89, p = .001, r = .17).",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "MTurk sample",
+   "result": [
+    {
+     "measure": "female",
+     "value": "50.5%",
+     "group": "g2",
+     "ci": "not stated",
+     "p": ".001"
+    },
+    {
+     "measure": "female",
+     "value": "71.3%",
+     "group": "g3",
+     "ci": "not stated",
+     "p": ".001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c3"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Both samples were more than 70% White, and a significantly higher proportion of the support-group sample than of the MTurk sample was White.",
+   "quote": "Both samples were more than 70 % White. A significantly higher proportion of the PEAS sample was White vs. other racial groups, compared to the MTurk sample: χ 2(1) = 7.07, p = .01, r = .13",
+   "block": 56,
+   "more_blocks": [
+    52
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "MTurk sample",
+   "result": [
+    {
+     "measure": "White",
+     "value": "78.2%",
+     "group": "g2",
+     "count": "254/325",
+     "ci": "not stated",
+     "p": ".01"
+    },
+    {
+     "measure": "White",
+     "value": "91.4%",
+     "group": "g3",
+     "count": "74/81",
+     "ci": "not stated",
+     "p": ".01"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "The proportion of women was higher in the ARFID symptom (75.6%) and disordered eating attitude (76.3%) categories than among typical eaters (45.0%) and picky eaters (54.9%).",
+   "quote": "The proportion of women vs. men was higher in both the ARFID and disordered eating attitude categories; men and women were more equally represented in both the typical and picky eater categories (Table 3).",
+   "block": 57,
+   "more_blocks": [
+    61,
+    62,
+    63,
+    64
+   ],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "female, full sample",
+     "value": "45.0%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "female, full sample",
+     "value": "54.9%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "female, full sample",
+     "value": "76.3%",
+     "group": "g6",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "female, full sample",
+     "value": "75.6%",
+     "group": "g7",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c4"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "On the Eating Disorder Diagnostic Scale, participants with eating disordered attitudes scored higher than all other groups. Picky eaters did not differ from typical eaters or from participants with ARFID, while participants with ARFID scored higher than typical eaters.",
+   "quote": "had significantly higher scores on a separate measure, the self-report version of the Eating Disorder Diagnostic Scale, compared to all other groups (p < .001). [...] participants with ARFID scored higher on this measure compared to typical eaters (p < .03).",
+   "block": 76,
+   "more_blocks": [
+    81,
+    82,
+    83,
+    84,
+    85
+   ],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "other groups",
+   "result": [
+    {
+     "measure": "Eating Disorder Diagnostic Scale, mean (SD)",
+     "value": "2.49 (1.94)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Eating Disorder Diagnostic Scale, mean (SD)",
+     "value": "2.66 (1.83)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Eating Disorder Diagnostic Scale, mean (SD)",
+     "value": "5.03 (1.31)",
+     "group": "g6",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Eating Disorder Diagnostic Scale, mean (SD)",
+     "value": "3.42 (1.92)",
+     "group": "g7",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Eating Disorder Diagnostic Scale, mean (SD), one-way ANOVA across the four groups",
+     "value": "F = 21.19, eta squared = .14",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "disordered attitudes group compared with all other groups",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "ARFID symptoms group compared with typical eaters",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .03"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c8"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "On a measure of general internalizing distress (DASS-21), participants with ARFID symptoms and those with eating disordered attitudes did not differ from each other. Picky eaters scored lower than the eating disordered attitudes group and, at a trend level only, lower than participants with ARFID symptoms (p = .054).",
+   "quote": "Picky eaters reported lower scores than participants eating disordered attitudes (p < .02), and, at a trend level, than participants with ARFID (p = .054 for internalizing distress and p = .053 for OCD symptoms). Participants with ARFID and those with eating disordered attitudes did not differ from each other on either measure.",
+   "block": 77,
+   "more_blocks": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86
+   ],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "between the four eating behavior groups",
+   "result": [
+    {
+     "measure": "DASS-21, mean (SD)",
+     "value": "9.96 (10.86)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "DASS-21, mean (SD)",
+     "value": "10.87 (9.84)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "DASS-21, mean (SD)",
+     "value": "10.11 (12.83)",
+     "group": "g6",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "DASS-21, mean (SD)",
+     "value": "16.50 (12.92)",
+     "group": "g7",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "DASS-21, mean (SD), one-way ANOVA across the four groups",
+     "value": "F = 12.02, eta squared = .08",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "picky eaters compared with ARFID symptoms group",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": ".054",
+     "p_note": "trend level"
+    },
+    {
+     "measure": "picky eaters compared with eating disordered attitudes group",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .02"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c7"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "On a measure of obsessive compulsive disorder symptoms (OCI-R), participants with ARFID symptoms and those with eating disordered attitudes did not differ from each other. Picky eaters scored lower than the eating disordered attitudes group and, at a trend level only, lower than participants with ARFID symptoms (p = .053).",
+   "quote": "Picky eaters reported lower scores than participants eating disordered attitudes (p < .02), and, at a trend level, than participants with ARFID (p = .054 for internalizing distress and p = .053 for OCD symptoms). Participants with ARFID and those with eating disordered attitudes did not differ from each other on either measure.",
+   "block": 77,
+   "more_blocks": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86
+   ],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "between the four eating behavior groups",
+   "result": [
+    {
+     "measure": "OCI-R, mean (SD)",
+     "value": "9.61 (10.01)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "OCI-R, mean (SD)",
+     "value": "11.37 (10.82)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "OCI-R, mean (SD)",
+     "value": "20.16 (15.58)",
+     "group": "g6",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "OCI-R, mean (SD)",
+     "value": "16.20 (10.03)",
+     "group": "g7",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "OCI-R, mean (SD), one-way ANOVA across the four groups",
+     "value": "F = 12.53, eta squared = .09",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "picky eaters compared with ARFID symptoms group",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": ".053",
+     "p_note": "trend level"
+    },
+    {
+     "measure": "picky eaters compared with eating disordered attitudes group",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .02"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c7"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "The results text says typical eaters scored significantly lower than every other group on both internalizing distress and obsessive compulsive disorder symptoms.",
+   "quote": "Typical eaters scored significantly lower on each measure than any other group (p < .001).",
+   "block": 77,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "between the four eating behavior groups",
+   "result": [
+    {
+     "measure": "typical eaters compared with each other group, both measures",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .001",
+     "p_note": "Table 5 marks typical and picky eaters as not significantly different"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 A:c9"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "On eating-related quality of life impairment, picky eaters scored higher than typical eaters and lower than participants with ARFID or eating disordered attitudes; the ARFID and eating disordered attitudes groups did not differ from one another.",
+   "quote": "picky eaters scored significantly higher than typical eaters and significantly lower than participants with ARFID or eating disordered attitudes (p < .001), and participants with ARFID symptoms and eating disordered attitudes did not differ from one another",
+   "block": 78,
+   "more_blocks": [
+    81,
+    82,
+    83,
+    84,
+    85
+   ],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "between the four eating behavior groups",
+   "result": [
+    {
+     "measure": "eating-related quality of life impairment, mean (SD)",
+     "value": "0.24 (0.36)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "eating-related quality of life impairment, mean (SD)",
+     "value": "0.41 (0.50)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "eating-related quality of life impairment, mean (SD)",
+     "value": "0.98 (0.61)",
+     "group": "g6",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "eating-related quality of life impairment, mean (SD)",
+     "value": "1.08 (0.73)",
+     "group": "g7",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "eating-related quality of life impairment, mean (SD), one-way ANOVA across the four groups",
+     "value": "F = 53.49, eta squared = .29",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "picky eaters compared with typical eaters",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": ".004"
+    },
+    {
+     "measure": "picky eaters compared with ARFID symptoms and eating disordered attitudes groups",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c6"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "On food neophobia, typical eaters scored lowest, picky eaters scored higher than typical eaters and than participants with eating disordered attitudes, and participants with ARFID symptoms scored higher than every other group.",
+   "quote": "Participants reporting ARFID symptoms had significantly higher scores than any other eating group.",
+   "block": 87,
+   "more_blocks": [
+    92,
+    93,
+    94,
+    95,
+    96
+   ],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "other eating behavior groups",
+   "result": [
+    {
+     "measure": "Food Neophobia Scale, mean (SD)",
+     "value": "12.59 (8.39)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Food Neophobia Scale, mean (SD)",
+     "value": "31.81 (11.76)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Food Neophobia Scale, mean (SD)",
+     "value": "18.26 (11.76)",
+     "group": "g6",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Food Neophobia Scale, mean (SD)",
+     "value": "43.37 (8.73)",
+     "group": "g7",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Food Neophobia Scale, mean (SD), one-way ANOVA across the four groups",
+     "value": "F = 169.37, eta squared = .56",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "post-hoc differences other than typical eaters compared with disordered attitudes",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "typical eaters compared with disordered attitudes group",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .05"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c9"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "On the Inflexibility Index (eating inflexibility), typical eaters scored lowest, picky eaters scored higher than typical eaters and than participants with eating disordered attitudes, and participants with ARFID symptoms scored higher than every other group.",
+   "quote": "Identical patterns of results emerged for food neophobia and inflexible eating behaviors; typical eaters had significantly lower scores on both variables than any other eating group",
+   "block": 87,
+   "more_blocks": [
+    92,
+    93,
+    94,
+    95,
+    96
+   ],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "other eating behavior groups",
+   "result": [
+    {
+     "measure": "Inflexibility Index, mean (SD)",
+     "value": "13.07 (8.50)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Inflexibility Index, mean (SD)",
+     "value": "30.70 (13.92)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Inflexibility Index, mean (SD)",
+     "value": "19.27 (9.48)",
+     "group": "g6",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Inflexibility Index, mean (SD)",
+     "value": "42.98 (11.51)",
+     "group": "g7",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "Inflexibility Index, mean (SD), one-way ANOVA across the four groups",
+     "value": "F = 122.32, eta squared = .48",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "post-hoc differences other than typical eaters compared with disordered attitudes",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "typical eaters compared with disordered attitudes group",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .01"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c9"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "On self-reported sensory sensitivity, typical eaters scored lower than the other three groups. Participants with ARFID symptoms scored higher than picky eaters, but neither differed significantly from the disordered eating attitudes group.",
+   "quote": "Participants in the ARFID group scored significantly higher than picky eaters (p = .02), but neither group differed significantly from the disordered eating attitude group, whose mean score was between that of picky eaters and ARFID participants.",
+   "block": 88,
+   "more_blocks": [
+    92,
+    93,
+    94,
+    95,
+    96
+   ],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "other eating behavior groups",
+   "result": [
+    {
+     "measure": "sensory sensitivity, mean (SD)",
+     "value": "2.32 (0.81)",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "sensory sensitivity, mean (SD)",
+     "value": "2.82 (0.89)",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "sensory sensitivity, mean (SD)",
+     "value": "3.11 (0.74)",
+     "group": "g6",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "sensory sensitivity, mean (SD)",
+     "value": "3.26 (0.84)",
+     "group": "g7",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "sensory sensitivity, mean (SD), one-way ANOVA across the four groups",
+     "value": "F = 15.91, eta squared = .15",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "ARFID symptoms group compared with picky eaters",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": ".02"
+    },
+    {
+     "measure": "typical eaters compared with each other group",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "< .001"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c10"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "The proportion eating from a range of 20 or fewer foods was higher in participants with ARFID symptoms (73.91%) than in picky eaters (42.86%), and higher in picky eaters than in participants with disordered eating attitudes (23.68%); it was 9.0% in typical eaters.",
+   "quote": "A significantly higher proportion of ARFID participants compared to picky eaters reported eating from a range of 20 or fewer foods: χ 2(1) = 14.24, ϕ = .28, p < .001. The proportion of picky eaters who reported eating from a narrow range of foods was significantly higher than the proportion of participants with disordered eating attitudes",
+   "block": 98,
+   "more_blocks": [
+    101,
+    102,
+    103,
+    104
+   ],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "picky eaters and participants with eating disordered attitudes",
+   "result": [
+    {
+     "measure": "eating from a range of 20 or fewer foods",
+     "value": "9.0%",
+     "group": "g4",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "eating from a range of 20 or fewer foods",
+     "value": "42.86%",
+     "group": "g5",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "eating from a range of 20 or fewer foods",
+     "value": "23.68%",
+     "group": "g6",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "eating from a range of 20 or fewer foods",
+     "value": "73.91%",
+     "group": "g7",
+     "ci": "not stated",
+     "p": "not stated"
+    },
+    {
+     "measure": "difference across the four groups",
+     "value": "Cramer's V = .50",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "ARFID symptoms group compared with picky eaters",
+     "value": "phi = .28",
+     "ci": "not stated",
+     "p": "< .001"
+    },
+    {
+     "measure": "picky eaters compared with disordered attitudes group",
+     "value": "phi = .16",
+     "ci": "not stated",
+     "p": ".03"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c11"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The authors conclude that picky eating and symptoms of ARFID can exist independently of restricting disordered eating attitudes or behaviors in internet-using adults.",
+   "quote": "we found that picky eating and symptoms of ARFID can exist independently of restricting disordered eating attitudes or behaviors in internet-using adults",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c12 B:c16"
+  },
+  {
+   "id": "c19",
+   "kind": "interpretation",
+   "statement": "The authors say participants with ARFID symptoms endorsed eating-related quality of life impairment, internalizing distress and OCD symptoms at levels comparable to adults endorsing elevated disordered eating attitudes, which they call an established clinical analogue population.",
+   "quote": "Participants with ARFID endorsed comparable levels of eating-related quality of life impairment, internalizing distress, and OCD symptomatology to an established clinical analogue population, adults endorsing elevated disordered eating attitudes",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g6",
+    "g7"
+   ],
+   "comparison": "adults with eating disordered attitudes",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c13"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors say that, among internet-using adults, picky eating does not appear to be associated with elevated symptoms of psychopathology unless it is severe enough to lead to ARFID symptoms, although picky eaters reported more impaired eating-related quality of life than typical eaters.",
+   "quote": "among internet using adults, picky eating does not appear to be associated with elevated symptoms of psychopathology unless it is severe enough to lead to symptoms of ARFID",
+   "block": 108,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5",
+    "g7"
+   ],
+   "comparison": "typical eaters",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c14"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors say food neophobia, rigid eating behaviors and eating from a range of 20 or fewer foods differentiated picky eaters from typical eaters and from those with disordered eating attitudes, and picky eaters with ARFID symptoms from those without. They describe these as potential markers of picky eating severity that may be useful in assessing picky eating and ARFID.",
+   "quote": "Three other features of picky eating, rigid eating behaviors, food neophobia, and eating from a range of 20 or fewer foods, clearly differentiated picky eaters from typical eaters and those reporting eating disordered attitudes, and picky eaters with ARFID symptoms from those without.",
+   "block": 109,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "typical eaters, disordered attitudes group, picky eaters without ARFID",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c15"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "Contrary to the authors' hypothesis, self-reported sensory sensitivity did not strongly differentiate picky eaters with or without ARFID from participants with disordered eating, nor picky eaters with ARFID symptoms from less severe picky eaters.",
+   "quote": "Contrary to our hypothesis, based on previous findings in child and adult picky eaters [...] degree of self-reported sensory sensitivity did not strongly differentiate picky eaters with or without ARFID from participants with disordered eating",
+   "block": 109,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "participants with disordered eating attitudes; less severe picky eaters",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c15"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors conclude that ARFID symptoms are relatively common among internet-using adult picky eaters and very common in adult picky eaters who seek support on the internet.",
+   "quote": "Our findings demonstrate that ARFID symptoms are relatively common among internet-using adult picky eaters, and very common in adult picky eaters who seek support on the internet.",
+   "block": 113,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors say the ARFID symptom checklist's ability to identify a group with significant comorbidity, impairment and distinctive eating behaviors supports its usefulness as a screening instrument for ARFID, although it has not been used outside the development sample.",
+   "quote": "Although this instrument has not yet been used outside of the development sample, its ability to identify a group reporting significant comorbidity and impairment, and distinctive eating behaviors, supports its usefulness as a screening instrument for ARFID.",
+   "block": 114,
+   "more_blocks": [],
+   "groups": [
+    "g7"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21"
+  },
+  {
+   "id": "c25",
+   "kind": "recommendation",
+   "statement": "The authors recommend that their findings be replicated and extended using additional methods, including behavioral observation, diagnostic interviewing and psychophysiological testing.",
+   "quote": "Our findings suggest promising directions for future research, but should be replicated and extended using additional methodologies, including behavioral observation, diagnostic interviewing, and psychophysiological testing.",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c17"
+  },
+  {
+   "id": "c26",
+   "kind": "recommendation",
+   "statement": "The authors suggest there is a clear need for developmentally appropriate treatments for adults whose picky eating leads to significant impairment.",
+   "quote": "There is a clear need for developmentally appropriate treatments for adults whose picky eating leads to significant impairment.",
+   "block": 113,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c17"
+  },
+  {
+   "id": "c27",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future research should explore the prevalence of the three types of ARFID feeding disturbance (picky eating, limited appetite or interest in food, and fear of negative consequences) in adults and how far they co-occur.",
+   "quote": "Future research should explore the prevalence of these three types of feeding disturbance in the adult population, and the degree to which they co-occur in the same individuals.",
+   "block": 112,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24"
+  },
+  {
+   "id": "c28",
+   "kind": "limitation",
+   "statement": "The study relied on self-report.",
+   "quote": "A major limitation of this study was that it relied on self-report.",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c18"
+  },
+  {
+   "id": "c29",
+   "kind": "limitation",
+   "statement": "The study relied on author-developed questionnaires where validated ones were not available, including the one for ARFID symptoms, whose reliability and validity need further evidence from independent samples.",
+   "quote": "we relied on author-developed questionnaires when previously validated questionnaires were not available to assess the constructs of interest (e.g., the presence of ARFID symptoms secondary to picky eating). Further evidence for the reliability and validity of this instrument from independent samples is needed",
+   "block": 110,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 A:c22 B:c18 B:c17"
+  },
+  {
+   "id": "c30",
+   "kind": "limitation",
+   "statement": "The study used two demographically different samples. Because of low power in the MTurk sample and the lack of typical eaters in the support-group sample, the major findings could not be replicated within either sample alone; the authors say the findings should be interpreted with caution.",
+   "quote": "Because of low power in the MTurk sample (just 3.1 % of participants endorsed ARFID symptoms in this sample) and because of the lack of typical eaters in the PEAS sample, it was not possible to replicate our major findings within either sample independently.",
+   "block": 111,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c19"
+  },
+  {
+   "id": "c31",
+   "kind": "limitation",
+   "statement": "The findings apply only to the picky eating presentation of ARFID. The study did not include ARFID symptoms due to limited appetite or interest in food, or avoidance of eating because of fear of negative consequences.",
+   "quote": "Our findings on symptom correlates and features of ARFID symptoms only apply to the picky eating presentation of ARFID",
+   "block": 112,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c20"
+  },
+  {
+   "id": "c32",
+   "kind": "cited",
+   "statement": "In retrospective chart reviews up to 2014, 12-22% of adolescents referred to eating disorder clinics met criteria for ARFID rather than for a restricting eating disorder associated with weight and shape concerns.",
+   "quote": "In a series of retrospective chart reviews up to 2014, 12–22 % of adolescents referred to eating disorder clinics meet criteria for ARFID rather than for a restricting eating disorder associated with weight and shape concerns and body image disturbance",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c21",
+   "cites": "23. Monge MC et al. Use of psychopharmacologic medications in adolescents with restrictive eating disorders: analysis of data from the National Eating Disorder Quality Improvement Collaborative. J Adolesc Health 2015; 24. Nicely TA et al. Prevalence and characteristics of avoidant/restrictive food intake disorder in a cohort of young patients in day treatment for eating disorders. J Eat Disord 2014"
+  },
+  {
+   "id": "c33",
+   "kind": "cited",
+   "statement": "In the 2006 National Eating Disorder QI Collaborative study, adolescents with ARFID who presented underweight were less likely than those with restricting eating disorders to achieve weight recovery, and more likely to drop out of family-based therapy and medical management.",
+   "quote": "In the 2006 National Eating Disorder QI Collaborative study, adolescents with ARFID who presented underweight were less likely than those with restricting eating disorders to achieve weight recovery, and more likely to drop out of family-based therapy and medical management",
+   "block": 113,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29",
+   "cites": "13. Forman SF et al. Predictors of outcome at 1 year in adolescents with DSM-5 restrictive eating disorders: report of the national eating disorders quality improvement collaborative. J Adolesc Health 2014"
+  },
+  {
+   "id": "c34",
+   "kind": "cited",
+   "statement": "In one online survey, adult picky eaters reported higher rates of eating-related quality of life impairment and eating-specific social anxiety than typically-eating peers.",
+   "quote": "in one online survey, adult picky eaters reported higher rates of eating-related quality of life impairment and eating-specific social anxiety compared to typically-eating peers",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "34. Wildes JE, Zucker NL, Marcus MD. Picky eating in adults: results of a web-based survey. Int J Eat Disord 2012"
+  }
+ ]
+}

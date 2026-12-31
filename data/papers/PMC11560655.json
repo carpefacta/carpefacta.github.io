@@ -1,0 +1,1606 @@
+{
+ "paper": {
+  "pmcid": "PMC11560655",
+  "pmid": "39115175",
+  "doi": "10.1002/eat.24274",
+  "title": "Assessing Avoidant/Restrictive Food Intake Disorder (ARFID) Symptoms Using the Nine Item ARFID Screen in >9000 Swedish Adults With and Without Eating Disorders",
+  "year": "2024",
+  "journal": "Int J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "EDGI-SE was funded by the Swedish Research Council; authors were supported by NIMH, Swedish Research Council, Lundbeck Foundation, Swedish Society for Medical Research, Swedish Mental Health Foundation and Fredrik and Ingrid Thurings Foundation. The funders had no role in the design/conduct of the study, data management/analysis, or manuscript preparation.",
+  "conflicts": "Cynthia M. Bulik receives royalties from Pearson outside the submitted work. Lisa Dinkler has received personal fees from Baxter Medical AB and Fresenius Kabi AB outside the submitted work. All other authors did not report any biomedical or financial conflicts of interest.",
+  "terms_used": "ARFID (DSM-5, named but not diagnosed in this sample); anorexia nervosa (AN), bulimia nervosa (BN), binge-eating disorder (BED), other specified feeding or eating disorder (OSFED); current eating disorder status assigned by an EDE-Q 6.0 algorithm (Berg et al. 2012), lifetime status by the ED100K self-report questionnaire based on SCID-Module H; no ARFID diagnosis made",
+  "topics": [
+   "arfid",
+   "other-eating-disorder"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The Methods say eligible participants were aged 16 years and older; Table 2 gives an age range of 15-79.",
+    "blocks": [
+     12,
+     46
+    ]
+   },
+   {
+    "note": "The abstract says all NIAS subscales had small to moderate correlations with all EDE-Q subscales (rs = 0.26-0.40). The Results text says all correlations were of medium effect size (approximately r = 0.30 or greater). Table 5 lists several correlations of 0.26 to 0.29.",
+    "blocks": [
+     5,
+     23,
+     124,
+     125,
+     126,
+     127
+    ]
+   },
+   {
+    "note": "The abstract gives rs = 0.26-0.40 for subscales with subscales. In Table 5 the subscale-with-subscale values run from 0.26 to 0.31; the 0.40 is NIAS total with EDE-Q total.",
+    "blocks": [
+     5,
+     124,
+     125,
+     126,
+     127
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "All EDGI-SE participants with EDE-Q and NIAS data",
+   "n": "9148",
+   "age": "mean 32.1 (SD 11.0), median 30, range 15-79",
+   "sex": "2.9% male (n = 267), 97.1% female",
+   "country": "Sweden",
+   "setting": "Eating Disorders Genetics Initiative Sweden (EDGI-SE), online surveys; recruited through previous studies, public outreach, a national quality register and a market research company",
+   "how_identified": "self-report: current eating disorder by EDE-Q 6.0 algorithm; lifetime status by ED100K questionnaire"
+  },
+  {
+   "id": "g2",
+   "label": "Current anorexia nervosa (EDE-Q algorithm)",
+   "n": "484",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "Sweden",
+   "setting": "EDGI-SE",
+   "how_identified": "EDE-Q 6.0 algorithm (Berg et al. 2012)"
+  },
+  {
+   "id": "g3",
+   "label": "Current bulimia nervosa (EDE-Q algorithm)",
+   "n": "699",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "Sweden",
+   "setting": "EDGI-SE",
+   "how_identified": "EDE-Q 6.0 algorithm (Berg et al. 2012)"
+  },
+  {
+   "id": "g4",
+   "label": "Current binge-eating disorder (EDE-Q algorithm)",
+   "n": "643",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "Sweden",
+   "setting": "EDGI-SE",
+   "how_identified": "EDE-Q 6.0 algorithm (Berg et al. 2012)"
+  },
+  {
+   "id": "g5",
+   "label": "Current OSFED (EDE-Q algorithm)",
+   "n": "4523",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "Sweden",
+   "setting": "EDGI-SE",
+   "how_identified": "EDE-Q 6.0 algorithm: no current AN, BN or BED and not meeting never-ED criteria"
+  },
+  {
+   "id": "g6",
+   "label": "Previous eating disorder, none current",
+   "n": "2004",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "Sweden",
+   "setting": "EDGI-SE",
+   "how_identified": "ED100K lifetime case with no current eating disorder by EDE-Q algorithm"
+  },
+  {
+   "id": "g7",
+   "label": "No lifetime eating disorder (never ED)",
+   "n": "795",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "Sweden",
+   "setting": "EDGI-SE",
+   "how_identified": "ED100K lifetime control with no current eating disorder by EDE-Q algorithm"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Of 9148 participants in a Swedish eating disorder genetics study (2.9% male), 69.4% had a current eating disorder according to the EDE-Q, most commonly OSFED (49.4%).",
+   "quote": "Our sample comprised N = 9148 participants (2.9% male) with EDE-Q data necessary for eating disorder group assignment and at least one complete NIAS subscale score. [...] The majority (n = 6349; 69.4%) had a current eating disorder; the most common current eating disorder was OSFED (49.4%).",
+   "block": 19,
+   "more_blocks": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "any current eating disorder",
+     "value": "69.4%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "6349/9148"
+    },
+    {
+     "measure": "current status by EDE-Q algorithm: AN",
+     "value": "5.3%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "484/9148"
+    },
+    {
+     "measure": "current status by EDE-Q algorithm: BN",
+     "value": "7.6%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "699/9148"
+    },
+    {
+     "measure": "current status by EDE-Q algorithm: BED",
+     "value": "7.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "643/9148"
+    },
+    {
+     "measure": "current status by EDE-Q algorithm: OSFED",
+     "value": "49.4%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "4523/9148"
+    },
+    {
+     "measure": "current status by EDE-Q algorithm: previous eating disorder",
+     "value": "21.9%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "2004/9148"
+    },
+    {
+     "measure": "current status by EDE-Q algorithm: never eating disorder",
+     "value": "8.7%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "795/9148"
+    }
+   ],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "More than half of the sample (61.2%) had anorexia nervosa at some point in their lifetime, according to the self-report ED100K questionnaire.",
+   "quote": "More than half of the sample (61.2%) had AN at some point in their lifetime.",
+   "block": 19,
+   "more_blocks": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Lifetime AN",
+     "value": "61.2%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "5601/9148"
+    },
+    {
+     "measure": "Lifetime BN",
+     "value": "24.1%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "2208/9148"
+    },
+    {
+     "measure": "Lifetime BED",
+     "value": "9.1%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "833/9148"
+    },
+    {
+     "measure": "Lifetime atypical AN",
+     "value": "14.1%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "1287/9148"
+    },
+    {
+     "measure": "Lifetime atypical BN",
+     "value": "7.9%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "720/9148"
+    },
+    {
+     "measure": "Lifetime atypical BED",
+     "value": "4.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "369/9148"
+    }
+   ],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Participants with current anorexia nervosa had the greatest proportion (57.0%) scoring above a clinical cutoff on at least one NIAS subscale.",
+   "quote": "Participants with current anorexia nervosa demonstrated the highest mean NIAS scores and had the greatest proportion (57.0%) of individuals scoring above a clinical cutoff on at least one of the NIAS subscales.",
+   "block": 5,
+   "more_blocks": [
+    96,
+    20
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "other current eating disorder groups, previous eating disorder and never eating disorder",
+   "result": [
+    {
+     "measure": "any NIAS subscale above cutoff",
+     "value": "57.0%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g2",
+     "count": "276/484",
+     "p_note": "omnibus chi-squared across groups"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "The share scoring above the cutoff on at least one NIAS subscale was 30.3% in current bulimia nervosa, 23.4% in current OSFED, 16.6% in current binge-eating disorder, 9.7% in previous eating disorder and 1.0% in people with no lifetime eating disorder (20.3% overall).",
+   "quote": "Any NIAS subscale score above cutoff | 1858 (20.3%) | 276 (57.0%) | 212 (30.3%) | 107 (16.6%) | 1060 (23.4%) | 195 (9.7%) | 8 (1.0%) | <0.001",
+   "block": 96,
+   "more_blocks": [
+    95,
+    100
+   ],
+   "groups": [
+    "g1",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "between eating disorder groups",
+   "result": [
+    {
+     "measure": "any NIAS subscale above cutoff",
+     "value": "20.3%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g1",
+     "count": "1858/9148",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "any NIAS subscale above cutoff",
+     "value": "30.3%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g3",
+     "count": "212/699",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "any NIAS subscale above cutoff",
+     "value": "16.6%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g4",
+     "count": "107/643",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "any NIAS subscale above cutoff",
+     "value": "23.4%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g5",
+     "count": "1060/4523",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "any NIAS subscale above cutoff",
+     "value": "9.7%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g6",
+     "count": "195/2004",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "any NIAS subscale above cutoff",
+     "value": "1.0%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g7",
+     "count": "8/795",
+     "p_note": "omnibus chi-squared across groups"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "On the NIAS Picky Eating subscale, 10.6% of the whole sample scored above the cutoff: 26.9% in current anorexia nervosa, 18.7% in current bulimia nervosa, 11.4% in current binge-eating disorder, 12.3% in current OSFED, 3.6% in previous and 0.8% in never eating disorder.",
+   "quote": "NIAS picky eating score ≥10 | 971 (10.6%) | 130 (26.9%) | 131 (18.7%) | 73 (11.4%) | 558 (12.3%) | 73 (3.6%) | 6 (0.8%) | <0.001",
+   "block": 97,
+   "more_blocks": [
+    95,
+    100,
+    25
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "between eating disorder groups",
+   "result": [
+    {
+     "measure": "NIAS picky eating score >=10",
+     "value": "10.6%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g1",
+     "count": "971/9148",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS picky eating score >=10",
+     "value": "26.9%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g2",
+     "count": "130/484",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS picky eating score >=10",
+     "value": "18.7%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g3",
+     "count": "131/699",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS picky eating score >=10",
+     "value": "11.4%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g4",
+     "count": "73/643",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS picky eating score >=10",
+     "value": "12.3%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g5",
+     "count": "558/4523",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS picky eating score >=10",
+     "value": "3.6%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g6",
+     "count": "73/2004",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS picky eating score >=10",
+     "value": "0.8%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g7",
+     "count": "6/795",
+     "p_note": "omnibus chi-squared across groups"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c4"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "On the NIAS Appetite subscale, 12.3% of the whole sample scored above the cutoff: 44.4% in current anorexia nervosa, 11.7% in current bulimia nervosa, 5.3% in current binge-eating disorder, 14.7% in current OSFED, 6.4% in previous and 0.3% in never eating disorder.",
+   "quote": "NIAS appetite score ≥9 | 1128 (12.3%) | 215 (44.4%) | 82 (11.7%) | 34 (5.3%) | 666 (14.7%) | 129 (6.4%) | 2 (0.3%) | <0.001",
+   "block": 98,
+   "more_blocks": [
+    95,
+    100,
+    25
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "between eating disorder groups",
+   "result": [
+    {
+     "measure": "NIAS appetite score >=9",
+     "value": "12.3%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g1",
+     "count": "1128/9148",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS appetite score >=9",
+     "value": "44.4%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g2",
+     "count": "215/484",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS appetite score >=9",
+     "value": "11.7%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g3",
+     "count": "82/699",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS appetite score >=9",
+     "value": "5.3%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g4",
+     "count": "34/643",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS appetite score >=9",
+     "value": "14.7%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g5",
+     "count": "666/4523",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS appetite score >=9",
+     "value": "6.4%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g6",
+     "count": "129/2004",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS appetite score >=9",
+     "value": "0.3%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g7",
+     "count": "2/795",
+     "p_note": "omnibus chi-squared across groups"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "On the NIAS Fear subscale, 4.6% of the whole sample scored above the cutoff: 14.9% in current anorexia nervosa, 8.4% in current bulimia nervosa, 3.4% in current binge-eating disorder, 5.1% in current OSFED, 1.8% in previous and 0.0% in never eating disorder.",
+   "quote": "NIAS fear score ≥10 | 421 (4.6%) | 72 (14.9%) | 59 (8.4%) | 22 (3.4%) | 232 (5.1%) | 36 (1.8%) | 0 (0.0%) | <0.001",
+   "block": 99,
+   "more_blocks": [
+    95,
+    100,
+    25
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "between eating disorder groups",
+   "result": [
+    {
+     "measure": "NIAS fear score >=10",
+     "value": "4.6%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g1",
+     "count": "421/9148",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS fear score >=10",
+     "value": "14.9%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g2",
+     "count": "72/484",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS fear score >=10",
+     "value": "8.4%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g3",
+     "count": "59/699",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS fear score >=10",
+     "value": "3.4%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g4",
+     "count": "22/643",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS fear score >=10",
+     "value": "5.1%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g5",
+     "count": "232/4523",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS fear score >=10",
+     "value": "1.8%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g6",
+     "count": "36/2004",
+     "p_note": "omnibus chi-squared across groups"
+    },
+    {
+     "measure": "NIAS fear score >=10",
+     "value": "0.0%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g7",
+     "count": "0/795",
+     "p_note": "omnibus chi-squared across groups"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Participants with current AN or current OSFED were most likely to score above the cutoff on the NIAS Appetite subscale, whereas those with current BN or current BED were most likely to score above the cutoff on the Picky Eating subscale.",
+   "quote": "participants with current AN or current OSFED were most likely to score above the clinical cutoff on the NIAS Appetite subscale, whereas participants with current BN or current BED were most likely to score above the clinical cutoff on the NIAS Picky Eating subscale",
+   "block": 20,
+   "more_blocks": [
+    97,
+    98
+   ],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "other NIAS subscales",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Current anorexia nervosa had the highest average NIAS total score (mean 18.5, SD 9.3), followed by bulimia nervosa (11.4), OSFED (10.2) and binge-eating disorder (7.8), with a significant difference between groups; the mean was 6.6 in previous and 3.0 in never eating disorder.",
+   "quote": "The current AN group demonstrated the highest average NIAS total score, followed by BN, OSFED, and BED and there was a significant difference between eating disorder groups on NIAS total and subscale scores.",
+   "block": 21,
+   "more_blocks": [
+    102,
+    103,
+    116
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "between eating disorder groups",
+   "result": [
+    {
+     "measure": "NIAS total score, mean (SD)",
+     "value": "9.1 (8.5)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g1",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS total score, mean (SD)",
+     "value": "18.5 (9.3)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g2",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS total score, mean (SD)",
+     "value": "11.4 (8.9)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g3",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS total score, mean (SD)",
+     "value": "7.8 (7.2)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g4",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS total score, mean (SD)",
+     "value": "10.2 (8.6)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g5",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS total score, mean (SD)",
+     "value": "6.6 (6.5)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g6",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS total score, mean (SD)",
+     "value": "3.0 (3.5)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g7",
+     "p_note": "omnibus linear model across groups"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c2"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Mean NIAS subscale scores differed between eating disorder groups, with current anorexia nervosa highest and never eating disorder lowest on Picky Eating (6.6 against 1.8), Appetite (7.6 against 0.7) and Fear (4.3 against 0.4).",
+   "quote": "there was a significant difference between eating disorder groups on NIAS total and subscale scores",
+   "block": 21,
+   "more_blocks": [
+    102,
+    104,
+    105,
+    106,
+    116
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7"
+   ],
+   "comparison": "between eating disorder groups",
+   "result": [
+    {
+     "measure": "NIAS picky eating score, mean (SD)",
+     "value": "3.9 (3.8)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g1",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS picky eating score, mean (SD)",
+     "value": "6.6 (4.4)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g2",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS picky eating score, mean (SD)",
+     "value": "4.9 (4.4)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g3",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS picky eating score, mean (SD)",
+     "value": "4.0 (3.9)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g4",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS picky eating score, mean (SD)",
+     "value": "4.2 (3.9)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g5",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS picky eating score, mean (SD)",
+     "value": "2.8 (3.0)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g6",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS picky eating score, mean (SD)",
+     "value": "1.8 (2.2)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g7",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS appetite score, mean (SD)",
+     "value": "3.3 (3.8)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g1",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS appetite score, mean (SD)",
+     "value": "7.6 (4.2)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g2",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS appetite score, mean (SD)",
+     "value": "3.3 (3.6)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g3",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS appetite score, mean (SD)",
+     "value": "2.2 (3.1)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g4",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS appetite score, mean (SD)",
+     "value": "3.8 (4.0)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g5",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS appetite score, mean (SD)",
+     "value": "2.4 (3.1)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g6",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS appetite score, mean (SD)",
+     "value": "0.7 (1.5)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g7",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS fear score, mean (SD)",
+     "value": "2.0 (3.3)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g1",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS fear score, mean (SD)",
+     "value": "4.3 (4.4)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g2",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS fear score, mean (SD)",
+     "value": "3.2 (4.0)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g3",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS fear score, mean (SD)",
+     "value": "1.6 (2.9)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g4",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS fear score, mean (SD)",
+     "value": "2.2 (3.3)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g5",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS fear score, mean (SD)",
+     "value": "1.3 (2.5)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g6",
+     "p_note": "omnibus linear model across groups"
+    },
+    {
+     "measure": "NIAS fear score, mean (SD)",
+     "value": "0.4 (1.2)",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g7",
+     "p_note": "omnibus linear model across groups"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Current anorexia nervosa scored significantly higher than bulimia nervosa, binge-eating disorder and OSFED on the NIAS total and Appetite subscale, with large effect sizes.",
+   "quote": "The AN group demonstrated significantly higher scores than the BN, BED, and OSFED groups on the NIAS total and Appetite subscale scores with large effect sizes (see Table S1).",
+   "block": 21,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "pairwise, Bonferroni-adjusted",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c6"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Current anorexia nervosa scored significantly higher on the Picky Eating and Fear subscales than binge-eating disorder and OSFED, with medium to large effect sizes, and higher than bulimia nervosa on those subscales with small effect sizes.",
+   "quote": "The AN group demonstrated significantly higher scores on the Picky Eating and Fear subscales than the BED and OSFED groups with medium to large effect sizes. Although the AN group had significantly higher scores than the BN group on the Picky Eating and Fear subscales, the effect sizes for these pairwise comparisons were small.",
+   "block": 21,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5"
+   ],
+   "comparison": "pairwise",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c7"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The bulimia nervosa group scored significantly higher than the binge-eating disorder group on the Fear subscale with a medium effect size; all other pairwise comparisons between the current eating disorder groups on NIAS total and subscale scores had small effect sizes.",
+   "quote": "The BN group demonstrated significantly higher scores than the BED group on the Fear subscale with a medium effect size. All other pairwise comparisons between threshold eating disorder groups on NIAS total and subscale scores were of small effect sizes.",
+   "block": 21,
+   "more_blocks": [],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "pairwise",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c8"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Individuals with previous eating disorders scored lower on the NIAS total score and all or some subscales than individuals with current AN (large effect sizes), BN (medium), OSFED (small) and BED (small).",
+   "quote": "Individuals with previous eating disorders scored lower on the NIAS total score and all or some subscales than Individuals with AN (large effect sizes), BN (medium), OSFED (small), and BED (small; see Tables 4 and S1).",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g6"
+   ],
+   "comparison": "previous ED compared with each current ED group",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c11"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Individuals with current AN, BN and OSFED scored significantly higher than individuals with no lifetime eating disorder on the NIAS total and all subscales, with medium to large effect sizes; the binge-eating disorder group also scored significantly higher but with medium effect sizes only.",
+   "quote": "Individuals with AN, BN, and OSFED demonstrated significantly higher scores on the NIAS total score and all subscale scores compared to individuals with no lifetime eating disorder with medium to large effect sizes. Individuals with BED demonstrated significantly higher scores [...] but effect sizes were medium only.",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4",
+    "g5",
+    "g7"
+   ],
+   "comparison": "no lifetime eating disorder",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c9 B:c10"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Differences between individuals with previous eating disorders and individuals with no lifetime eating disorder were significant, with small effect sizes, for NIAS total and all subscale scores; the previous eating disorder group had the higher means.",
+   "quote": "Differences between individuals with previous eating disorders and individuals with no lifetime eating disorder were significant and associated with small effect sizes for NIAS total and all subscale scores.",
+   "block": 22,
+   "more_blocks": [
+    103,
+    104,
+    105,
+    106
+   ],
+   "groups": [
+    "g6",
+    "g7"
+   ],
+   "comparison": "no lifetime eating disorder",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c12"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "All NIAS subscales showed small to moderate correlations with all EDE-Q subscales (rs = 0.26-0.40, as given in the abstract).",
+   "quote": "All subscales of the NIAS showed small to moderate correlations with all subscales of the EDE-Q (rs = 0.26–0.40).",
+   "block": 5,
+   "more_blocks": [
+    117,
+    125,
+    126,
+    127
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "correlation of NIAS subscales with EDE-Q subscales, range",
+     "value": "0.26–0.40",
+     "ci": "not stated",
+     "p": "<0.001"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c13"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "NIAS total score and EDE-Q total score were correlated at 0.40 across the complete sample.",
+   "quote": "NIAS total | 0.40 | 0.37 | 0.38 | 0.36 | 0.36 | 1.00",
+   "block": 124,
+   "more_blocks": [
+    23,
+    117,
+    118
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "correlation, NIAS total with EDE-Q total",
+     "value": "0.40",
+     "ci": "not stated",
+     "p": "<0.001"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c13"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "In the whole sample, \"I am a picky eater\" was the highest-scoring Picky Eating item, and \"I have to push myself to eat regular meals throughout the day, or to eat a large enough amount of food at meals\" was the highest-rated Appetite item.",
+   "quote": "“I am a picky eater” was the item with the highest mean score across the overall sample. “I have to push myself to eat regular meals throughout the day, or to eat a large enough amount of food at meals” was the highest rated item on the Appetite subscale.",
+   "block": 21,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c14"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "On the Fear subscale, \"I restrict myself to certain foods because I am afraid that other foods will cause GI (gastrointestinal) discomfort, choking, or vomiting\" had the highest mean rating (0.8, SD 1.4, in the whole sample).",
+   "quote": "On the Fear subscale, “I restrict myself to certain foods because I am afraid that other foods will cause GI (gastrointestinal) discomfort, choking, or vomiting” had the highest mean rating of all subscale items.",
+   "block": 21,
+   "more_blocks": [
+    102,
+    114
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "other Fear subscale items",
+   "result": [
+    {
+     "measure": "item score, mean (SD)",
+     "value": "0.8 (1.4)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors conclude that people with eating disorders other than ARFID have elevated NIAS scores, suggesting that the NIAS is inadequate on its own for differentiating ARFID from shape/weight-motivated eating disorders.",
+   "quote": "Our results substantiate that individuals with eating disorders other than ARFID demonstrate elevated scores on the NIAS, suggesting that this tool is inadequate on its own for differentiating ARFID from shape/weight-motivated eating disorders.",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c15"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors say that people with current anorexia nervosa being most likely to score above NIAS cutoffs potentially highlights multiple reasons why they may endorse dietary restriction beyond shape and weight concerns.",
+   "quote": "In particular, individuals with current AN were most likely to score above clinical cutoffs on the NIAS, potentially highlighting the multiple reasons for which individuals with current AN may endorse dietary restriction beyond shape and weight concerns.",
+   "block": 24,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c16"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors say the Fear of aversive consequences subscale might be the most ARFID-specific NIAS subscale because only 4.6% of the sample scored above its cutoff, but that it captures only the part of ARFID related to fear of aversive consequences.",
+   "quote": "The most ARFID-specific subscale of the NIAS might be the Fear of aversive consequences subscale, as only 4.6% of our sample scored above the clinical cutoff on this subscale, compared to 12.3% on Appetite and 10.6% on Picky Eating. However, this subscale only captures the portion of individuals with ARFID whose presentation is related to fear of aversive consequences.",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c17"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors propose that lack of specificity in the wording of NIAS items may explain why the NIAS does not seem to capture ARFID-specific symptoms only.",
+   "quote": "Lack of specificity in wording of NIAS items may explain why the NIAS does not seem to capture ARFID-specific symptoms only.",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c18"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The authors propose that fear of choking and fear of vomiting might be the most specific to ARFID, but say the NIAS items do not distinguish different types of fear of aversive consequences.",
+   "quote": "Therefore, fear of choking and fear of vomiting might be the most specific to ARFID. However, different types of fear of aversive consequences are not distinguishable in the NIAS items.",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c26",
+   "kind": "interpretation",
+   "statement": "The authors say it is possible that people diagnosed with non-fatphobic anorexia nervosa in at least some cases actually have ARFID, but that findings on implicit body-related attitudes suggest these diagnoses need further empirical clarification.",
+   "quote": "It is possible that individuals diagnosed with non-fatphobic AN in at least some cases actually have ARFID, but findings related to implicit body-related attitudes suggest further empirical clarification of these diagnoses is needed",
+   "block": 24,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c18"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "The authors say that ARFID-related motivations for restriction among people with anorexia nervosa, seen in this and earlier studies, likely make it even more difficult to tell ARFID and non-fatphobic anorexia nervosa apart.",
+   "quote": "Endorsement of ARFID-related motivations for restriction (as indicated by elevated NIAS scores) among individuals with AN demonstrated by this study and previous studies likely make diagnostic differentiation between ARFID and non-fatphobic AN even more difficult",
+   "block": 24,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say their findings support literature suggesting there may be more symptom overlap between ARFID and other eating disorders than described in DSM-5.",
+   "quote": "Our findings also support a growing body of literature suggesting that there may be more symptom overlap between ARFID and other eating disorders than described within the Diagnostic and Statistical Manual for Mental Disorders, Fifth Edition (DSM-5; American Psychiatric Association 2013).",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c19"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors say symptom overlap may lead to misdiagnosis in either direction: body image concerns may be de-emphasized if a person with anorexia nervosa is diagnosed with ARFID, and treatment may place too much emphasis on shape and weight concerns if a person with ARFID is diagnosed with a traditional eating disorder.",
+   "quote": "if an individual with AN is inappropriately diagnosed with ARFID, body image concerns may be de-emphasized during treatment [...] individuals with ARFID [...] may be inappropriately diagnosed with a traditional eating disorder and treatment may place too much emphasis on addressing shape and weight concerns",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c30",
+   "kind": "recommendation",
+   "statement": "The authors suggest that another measure of eating pathology such as the EDE-Q is essential alongside the NIAS to rule out other eating pathology when identifying people with ARFID.",
+   "quote": "To reliably identify people with ARFID using the NIAS, another measure of eating pathology such as the EDE-Q is essential to rule out the presence of other eating pathology and avoid identifying individuals with other eating disorders as having ARFID.",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c20"
+  },
+  {
+   "id": "c31",
+   "kind": "recommendation",
+   "statement": "The authors suggest that care be taken to comprehensively assess primary and additional motivations for dietary restriction in people presenting with low-weight anorexia nervosa.",
+   "quote": "Care should be taken to comprehensively assess primary and additional motivations for dietary restriction among individuals presenting with low-weight AN",
+   "block": 24,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c21"
+  },
+  {
+   "id": "c32",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future research continue to explicate the symptom overlap and diagnostic crossover between ARFID and other eating disorder diagnoses.",
+   "quote": "Future research should continue to explicate the symptom overlap and diagnostic crossover between ARFID and other eating disorder diagnoses",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c22"
+  },
+  {
+   "id": "c33",
+   "kind": "recommendation",
+   "statement": "The authors suggest that use of the Pica ARFID and Rumination Disorder Interview (PARDI), which may better capture diagnostic nuance for differentiating ARFID from other eating disorders, may facilitate future research.",
+   "quote": "use of the Pica ARFID and Rumination Disorder Interview (PARDI; Cooper-Vince et al. 2022), which may better capture diagnostic nuance for differentiating ARFID from other eating disorders, may facilitate this future work",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c22"
+  },
+  {
+   "id": "c34",
+   "kind": "recommendation",
+   "statement": "The authors suggest that adaptations to existing treatment approaches for ARFID and other eating disorders may be necessary for people whose drivers of eating pathology may cross existing diagnostic borders.",
+   "quote": "Adaptations to extant treatment approaches for ARFID and other eating disorders may be necessary to comprehensively treat individuals whose drivers of eating pathology may cross-existing diagnostic borders.",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c35",
+   "kind": "limitation",
+   "statement": "The study did not recruit people with ARFID or use extensive ARFID diagnostic instruments, so the authors could not tell what proportion met DSM-5 criteria for ARFID or compare NIAS scores of people with ARFID with those of other current eating disorders.",
+   "quote": "Our study was limited by not recruiting individuals with ARFID or including more extensive ARFID diagnostic instruments in the assessment.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c23"
+  },
+  {
+   "id": "c36",
+   "kind": "limitation",
+   "statement": "Because no diagnostic assessment of ARFID was done, the authors could not give sensitivity, specificity or predictive values of the NIAS in this sample.",
+   "quote": "because no diagnostic assessment of ARFID was completed, we are unable to characterize specific metrics of classification performance (i.e., sensitivity, specificity, positive and negative predictive values) of the NIAS in the present sample.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c24"
+  },
+  {
+   "id": "c37",
+   "kind": "limitation",
+   "statement": "Only self-report measures (NIAS, EDE-Q, ED100K) were used, which the authors say are likely limited by participant insight, demand characteristics and recall biases.",
+   "quote": "We also only used self-report measures of ARFID symptoms (the NIAS) and other eating disorder symptoms (the EDE-Q, ED100K), which are likely limited by participant insight, demand characteristics, and recall biases.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c25"
+  },
+  {
+   "id": "c38",
+   "kind": "limitation",
+   "statement": "The small number of male participants (n = 267) precluded examination of sex differences in NIAS scores by eating disorder group.",
+   "quote": "the sample size of male participants (n = 267) precluded examination of sex differences in NIAS scores by eating disorder group",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c26"
+  },
+  {
+   "id": "c39",
+   "kind": "cited",
+   "statement": "Smaller clinical studies reported that the NIAS alone was insufficient to distinguish accurately between individuals with ARFID and individuals with other eating disorders.",
+   "quote": "These studies found that the NIAS alone was insufficient to distinguish accurately between individuals with ARFID and individuals with other eating disorders",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "cites": "Billman Miller et al. 2024; Burton Murray et al. 2021",
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c27"
+  },
+  {
+   "id": "c40",
+   "kind": "cited",
+   "statement": "In a cohort of patients in day treatment for eating disorders, 21% of patients with ARFID also experienced concerns related to their shape and/or weight.",
+   "quote": "In a cohort of patients in day treatment for eating disorders, Nicely et al. (2014) reported that 21% of patients with ARFID also experienced concerns related to their shape and/or weight",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "cites": "Nicely TA, Lane-Loney S, Masciulli E, Hollenbeak CS, Ornstein RM. 2014. Prevalence and Characteristics of Avoidant/Restrictive Food Intake Disorder in a Cohort of Young Patients in day Treatment for Eating Disorders. Journal of Eating Disorders 2(1):21",
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c28"
+  },
+  {
+   "id": "c41",
+   "kind": "cited",
+   "statement": "Research suggests that fear of aversive consequences is the least common ARFID presentation.",
+   "quote": "research suggests that fear of aversive consequences is the least common ARFID presentation",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [],
+   "cites": "Eddy et al. 2015; Fisher et al. 2014; Kurz et al. 2015",
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c29"
+  }
+ ]
+}

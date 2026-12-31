@@ -1,0 +1,965 @@
+{
+ "paper": {
+  "pmcid": "PMC11891627",
+  "pmid": "39679744",
+  "doi": "10.1002/eat.24349",
+  "title": "A US-Based Consensus on Diagnostic Overlap and Distinction for Pediatric Feeding Disorder and Avoidant/Restrictive Food Intake Disorder",
+  "year": "2025",
+  "journal": "Int J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "consensus",
+  "subjects": "none",
+  "funding": "Marcus Foundation (travel stipend for authors who attended the August 2023 consensus meeting was covered by Marcus Foundation funding).",
+  "conflicts": "Authors that attended the August 2023 consensus meeting had the option to accept a travel stipend covered by Marcus Foundation funding.",
+  "terms_used": "Avoidant/restrictive food intake disorder (ARFID) as in DSM-5 (APA 2013); pediatric feeding disorder (PFD) as defined by the 2019 consensus (Goday et al.) based on the WHO ICF; DSM-IV feeding disorder of infancy or early childhood named as predecessor",
+  "topics": [
+   "arfid",
+   "older-feeding-diagnosis",
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract says community-based participatory research 'is recommended' to advance both diagnoses; the discussion says such research 'may also be an area for future work'.",
+    "blocks": [
+     7,
+     56
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Consensus panel of US-based experts (ARFID and PFD communities)",
+   "n": "14 (12 present at the meeting)",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "United States",
+   "setting": "consensus meeting hosted by Feeding Matters' Research Initiatives Task Force, August 2023",
+   "how_identified": "invited because they were authors on the ARFID workgroup or PFD consensus papers or held community roles at Feeding Matters; 19 invited, 14 agreed"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Invitations to join the consensus panel were sent to 19 potential participants and 14 (74%) agreed.",
+   "quote": "invitations were sent to 19 potential participants; 14 (74%) agreed to participate",
+   "block": 15,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "invited people who agreed to take part",
+     "value": "74%",
+     "group": "g1",
+     "count": "14/19",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The final panel had four psychologists from the ARFID community, seven multidisciplinary members from the pediatric feeding disorder (PFD) community, two Feeding Matters facilitators and community representatives, and one Zero-to-Three community representative.",
+   "quote": "The final panel included four psychologists from the ARFID community and seven multidisciplinary members from the PFD community [...] two Feeding Matters' Task Force facilitators and community representatives, plus a Zero‐to‐Three (a national nonprofit organization focused on early child development) community representative",
+   "block": 15,
+   "more_blocks": [
+    6
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "The consensus process had three stages (prework, the meeting, and post-work and writing) and produced 10 consensus statements. Twelve participants were at the meeting and 14 took part in the work before and after it.",
+   "quote": "The consensus process followed three stages: prework, the meeting, and post‐work/writing. Twelve participants were present for the meeting, with 14 involved in pre‐ and post‐work/writing.",
+   "block": 5,
+   "more_blocks": [
+    6
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c1"
+  },
+  {
+   "id": "c4",
+   "kind": "interpretation",
+   "statement": "The authors say ARFID and PFD contain inherent areas of overlap in their diagnostic criteria, including almost verbatim criteria on nutritional consequences and a shared emphasis on possible psychosocial impairment associated with restricted food intake.",
+   "quote": "These include almost verbatim criteria regarding nutritional consequences associated with feeding/eating dysfunction and shared emphasis on possible psychosocial impairment associated with restricted food intake.",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "B:c2"
+  },
+  {
+   "id": "c5",
+   "kind": "interpretation",
+   "statement": "The panel agreed that ARFID is the only feeding and eating disorder in its section of the DSM-5 that explicitly mentions feeding (consensus statement 1).",
+   "quote": "Statement 1: ARFID is the only feeding and eating disorder that explicitly mentions feeding in this section of disorders in the DSM‐5",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "interpretation",
+   "statement": "The panel agreed that 'feeding' is a term often applied to infants and younger children, reflecting the parent-child dyad, while 'eating' more closely aligns with an individual's relationship with food, mature eating skills and movement toward greater independence in later childhood and adolescence.",
+   "quote": "feeding is a term often applied to infants and younger children to reflect the importance and age‐appropriate nature of the parent–child dyad in delivering and promoting food intake; eating more closely aligns with an individual's relationship with food",
+   "block": 18,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "interpretation",
+   "statement": "The panel agreed that there is a clear diagnostic overlap between PFD and ARFID, but that both definitions would benefit from further clarity on how to navigate it (consensus statement 2).",
+   "quote": "There is a clear diagnostic overlap between PFD and ARFID, but both definitions would benefit from further clarity regarding how to navigate this overlap.",
+   "block": 19,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c8",
+   "kind": "interpretation",
+   "statement": "The authors say a limitation of the 2022 text revision of the DSM-5 criteria for ARFID is that it does not acknowledge ARFID's connection with PFD.",
+   "quote": "a limitation of the 2022 text revision of the DSM‐5 criteria for ARFID is the failure to acknowledge ARFID's connection with PFD",
+   "block": 20,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7"
+  },
+  {
+   "id": "c9",
+   "kind": "interpretation",
+   "statement": "The panel agreed that PFD and ARFID can influence one another, that criteria can be met for both conditions, or that they can exist in isolation (consensus statement 3).",
+   "quote": "The relationship between PFD and ARFID is such that they can influence one another, criteria can be met for both conditions, or they can exist in isolation.",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c6"
+  },
+  {
+   "id": "c10",
+   "kind": "interpretation",
+   "statement": "The panel describes PFD in isolation as often involving medically complex infants and young children. The dysfunction can be directly attributed to a concurrent medical condition, which fits PFD but potentially excludes ARFID if medical management may also resolve the feeding problem.",
+   "quote": "This dysfunction, however, can be directly attributed to a concurrent medical condition, thus consistent with a diagnosis of PFD but potentially excluding a diagnosis of ARFID",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9"
+  },
+  {
+   "id": "c11",
+   "kind": "interpretation",
+   "statement": "The panel describes how PFD may transition into ARFID: some medically complex children may develop conditioned food aversion when unpleasant consequences are repeatedly paired with eating over several years, and resolving the medical concerns may then not improve oral intake.",
+   "quote": "some medically complex children, however, may develop conditioned food aversion when unpleasant consequences are repeatedly paired with eating over several years",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c7"
+  },
+  {
+   "id": "c12",
+   "kind": "interpretation",
+   "statement": "The panel describes that ARFID may emerge in infancy or early childhood with an etiology unrelated to feeding skill development and may hold the potential to impair further feeding skill development by limiting exposure to food textures or mealtime experiences. In such cases the panel agreed criteria for both PFD and ARFID could be met.",
+   "quote": "Altered feeding experiences associated with ARFID subsequently hold the potential to impair further feeding skill development if the avoidance/restriction limits exposure to food textures",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c8"
+  },
+  {
+   "id": "c13",
+   "kind": "interpretation",
+   "statement": "The panel says ARFID can occur in isolation, for example when sensory-based food avoidance or lack of interest in eating emerges early in life but is not so severe as to interfere with feeding milestones, and the child does not have the skill deficits or medical complications of PFD. Such patients would meet the criteria for ARFID alone.",
+   "quote": "Symptoms of ARFID such as sensory‐based food avoidance or lack of interest in eating or food may emerge in infancy or very early childhood, but not be so severe as to interfere with the achievement of feeding milestones. [...] Such patients would meet the criteria for ARFID alone.",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c9"
+  },
+  {
+   "id": "c14",
+   "kind": "interpretation",
+   "statement": "The panel says food-related traumas such as choking, or new onset of appetite loss, can occur at any age, and that older children, adolescents and adults with ARFID at eating disorder programs frequently describe a triggering event after an extended period of typical eating.",
+   "quote": "food‐related traumas (e.g., choking) or new onset of appetite loss can occur at any age throughout the lifespan, and descriptions of older children, adolescents, and adults accessing care at eating disorder programs frequently include a triggering event resulting in ARFID onset following an extended period of typical eating",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c9"
+  },
+  {
+   "id": "c15",
+   "kind": "interpretation",
+   "statement": "The panel agreed that a multidisciplinary lens is beneficial for evaluating and treating both PFD and ARFID, and that the involvement and relative contribution of disciplines differ by treatment setting (consensus statement 4).",
+   "quote": "A multidisciplinary lens is beneficial for evaluating and treating both PFD and ARFID; however, the involvement and relative contribution of disciplines differ by treatment setting.",
+   "block": 23,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c10"
+  },
+  {
+   "id": "c16",
+   "kind": "interpretation",
+   "statement": "The panel agreed that onset of ARFID in isolation is typically later in life than onset of PFD in isolation.",
+   "quote": "For ARFID in isolation, experts on the panel agreed that onset is typically later in life than with PFD in isolation.",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14"
+  },
+  {
+   "id": "c17",
+   "kind": "interpretation",
+   "statement": "Panel members representing ARFID agreed that feeding skill screening would enhance routine care, particularly among children with complicated medical histories, but that uniform assessments such as swallow studies are unnecessary for all ARFID cases.",
+   "quote": "Feeding skill screening was also agreed to enhance routine care (particularly among children with complicated medical histories); however, conducting uniform assessments (e.g., swallow studies) is unnecessary for all ARFID cases.",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c13"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The panel emphasized that the ability to eat or drink independently generally should occur by middle childhood, at which point a transition from ARFID to PFD (via a skill-based dysfunction) is a less common outcome; independent feeding skills may take longer in children with medical or developmental complexity.",
+   "quote": "The panel emphasized that the ability to eat/drink independently generally should occur by middle childhood. At this point, the transition from ARFID to PFD (based on a skill‐based dysfunction contributing to avoiding/restricting food) is a less common outcome.",
+   "block": 43,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c15"
+  },
+  {
+   "id": "c19",
+   "kind": "interpretation",
+   "statement": "The panel agreed that PFD that transitions into ARFID likely involves a different etiological pathway than ARFID in isolation, and that both pathways involve a negative association with food (consensus statement 7).",
+   "quote": "PFD that transitions into ARFID likely involves a different etiological pathway than ARFID in isolation. [...] Both pathways involve a negative association with food.",
+   "block": 44,
+   "more_blocks": [
+    47
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c16"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The panel states that ARFID in isolation most typically occurs in older children, adolescents or adults with age-appropriate, intact feeding skills, and that food avoidance or restriction may be caused by selective and neophobic eating, poor appetite or lack of hedonic motivation to eat, or fear of aversive consequences of eating.",
+   "quote": "ARFID in isolation most typically occurs in older children, adolescents, or adults with age‐appropriate, intact feeding skills, and food avoidance or restrictions may be caused by selective and neophobic eating",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c17"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The panel agreed that both ARFID and unresolved PFD may be present in adulthood, but only ARFID may emerge in adulthood (consensus statement 8).",
+   "quote": "both ARFID and unresolved PFD may be present in adulthood, but only ARFID may emerge in adulthood.",
+   "block": 48,
+   "more_blocks": [
+    49,
+    50
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c18"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The panel agreed that ongoing dysfunction associated with PFD may present in adulthood, a possibility particularly salient among people with severe medical and developmental conditions.",
+   "quote": "The panel agreed that ongoing dysfunction associated with PFD may present in adulthood, a possibility particularly salient among individuals with severe medical and developmental conditions",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors note that most current pediatric ARFID research from the eating disorders community involves older children and adolescents, many with a relatively long history of untreated symptoms, and say this emphasizes a need for further research on PFD and ARFID in younger cohorts.",
+   "quote": "most current ARFID pediatric research from the eating disorders community is with older children and adolescents, many of whom present for eating disorder care with a relatively long history of untreated symptoms",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c19"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The panel agreed that the proposed ARFID phenotypes (sensory sensitivity, fear of aversive consequences, lack of interest in eating or food) apply throughout the lifespan, but that the presentation of symptoms may vary by age and developmental status (consensus statement 9).",
+   "quote": "The proposed phenotypes of ARFID (i.e., sensory sensitivity, fear of aversive consequences, lack of interest in eating or food) apply throughout the lifespan; however, the presentation of symptoms may vary by age and developmental status.",
+   "block": 51,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c20"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The panel agreed that the symptom presentation of ARFID likely differs between younger and older children and adolescents, given differences in developmental status and potentially different underlying mechanisms.",
+   "quote": "The panel agreed that the symptom presentation likely differs between younger and older children and adolescents given inherent differences in developmental status and potentially different underlying mechanisms.",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c26",
+   "kind": "interpretation",
+   "statement": "The panel emphasized learning as a contributor to the development, maintenance or remediation of ARFID across the lifespan, while the eating disorder panelists emphasized a greater role of cognition.",
+   "quote": "Learning (respondent and operant) was emphasized as a contributor to the development, maintenance, and/or remediation of ARFID across the lifespan; however, a greater role of cognition in the pathology and remediation was emphasized by the eating disorder panelists.",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c21"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "The authors say the key takeaway was the clear benefit of continued dialogue and collaboration between the feeding and eating disorders communities, which they describe as having largely operated in silos.",
+   "quote": "A key takeaway from the consensus‐building process is the clear benefit of continued dialogue and collaboration across the feeding and eating disorders communities.",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c27"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say that people with PFD and ARFID may present as normal weight and/or overweight, so growth charts alone cannot be relied on to reflect successful feeding.",
+   "quote": "those with PFD and ARFID may also present as normal and/or overweight, and one cannot rely on growth charts alone as a reflection of successful feeding",
+   "block": 60,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c24"
+  },
+  {
+   "id": "c29",
+   "kind": "recommendation",
+   "statement": "The authors recommend that the DSM-5 provide guidance about what distinguishes a feeding disorder from an eating disorder (consensus statement 1).",
+   "quote": "the manual should provide guidance about what distinguishes a feeding disorder from an eating disorder",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c30",
+   "kind": "recommendation",
+   "statement": "The authors recommend that future versions of both diagnoses reference each other in a structured manner, which they say will reduce confusion, improve the precision of research and may yield insights into mechanisms.",
+   "quote": "The panel agreed that future iterations of both diagnoses should reference each other in a structured manner. This will reduce confusion, improve the precision of research studying both conditions, and may yield insights into underlying mechanisms and etiologies",
+   "block": 21,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c31",
+   "kind": "recommendation",
+   "statement": "The authors recommend that, when ARFID becomes the main focus of intervention in a child with PFD, the other PFD domains continue to be monitored, and that both diagnoses be applied to children whose feeding skills are incomplete and whose medical situations are changeable.",
+   "quote": "When ARFID becomes the primary intervention focus, the panel emphasized the need for continued monitoring of other PFD domains and that both diagnoses be applied to children whose development of feeding skills is incomplete and whose medical situations are also changeable.",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c32",
+   "kind": "recommendation",
+   "statement": "The authors recommend involving the feeding skill domain if ARFID developed as a complication of PFD and the patient did not achieve critical feeding milestones.",
+   "quote": "Involvement from the feeding skill domain would certainly be recommended if ARFID developed as a complication of PFD and the patient did not achieve critical feeding milestones",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14"
+  },
+  {
+   "id": "c33",
+   "kind": "recommendation",
+   "statement": "The authors recommend that medical screening and feeding skill assessment be part of assessment protocols for both ARFID and PFD providers when determining the best diagnostic fit (consensus statement 5).",
+   "quote": "In determining the best diagnostic fit, medical screening and feeding skill assessment should be part of assessment protocols for both ARFID and PFD providers.",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c12"
+  },
+  {
+   "id": "c34",
+   "kind": "recommendation",
+   "statement": "The authors recommend medical screening in older children with ARFID, as emphasized by panel members representing ARFID, because of the risk of medical consequences of avoidant or restrictive eating such as low weight and malnutrition.",
+   "quote": "Medical screening in older children with ARFID due to the risk for medical consequences of avoidant/restrictive eating, such as low weight and malnutrition",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c35",
+   "kind": "recommendation",
+   "statement": "The authors recommend, in a table, steps for assessing the feeding skill domain, including determining an age-appropriate diet and mealtime behaviors, obtaining a detailed history of feeding skill development, assessing structural implications, using a parent or family report tool, and determining the functionality of feeding, eating and swallowing behaviors.",
+   "quote": "Obtaining a detailed history of feeding skill development from infancy to present day",
+   "block": 34,
+   "more_blocks": [
+    33,
+    35,
+    36,
+    37
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c16"
+  },
+  {
+   "id": "c36",
+   "kind": "recommendation",
+   "statement": "The authors recommend that the feeding development period, from birth through infancy and the toddler period into early and middle childhood, be considered when determining diagnosis and planning treatment for both ARFID and PFD (consensus statement 6).",
+   "quote": "The feeding development period (birth through infancy and toddler period into early and middle childhood) needs to be considered when determining diagnosis and planning treatment for both ARFID and PFD.",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c14"
+  },
+  {
+   "id": "c37",
+   "kind": "recommendation",
+   "statement": "The authors recommend that the PFD and ARFID fields partner to refine and share terminology, identify common outcome measures and keep open communication to inform future research (consensus statement 10).",
+   "quote": "it is vital that both fields partner to refine and share terminology, identify common outcome measures, and continue to pursue open communication to inform future research options.",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c22"
+  },
+  {
+   "id": "c38",
+   "kind": "recommendation",
+   "statement": "The authors suggest that community-based participatory research on experiences of diagnostic navigation and treatment may be an area for future work.",
+   "quote": "Community‐based participatory research regarding experiences with diagnostic navigation and treatment may also be an area for future work",
+   "block": 56,
+   "more_blocks": [
+    7
+   ],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c25"
+  },
+  {
+   "id": "c39",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future diagnostic refinement consider building an acknowledging link between ARFID and PFD.",
+   "quote": "Future diagnostic refinement should also consider building an acknowledging link between the two conditions",
+   "block": 62,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c25"
+  },
+  {
+   "id": "c40",
+   "kind": "recommendation",
+   "statement": "The authors suggest that a logical next step is to include a global perspective and to invite other disciplines involved in the assessment and treatment of ARFID.",
+   "quote": "a logical next step for future planning is to include a global perspective and to invite other disciplines involved in the assessment and treatment of ARFID",
+   "block": 62,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c25"
+  },
+  {
+   "id": "c41",
+   "kind": "limitation",
+   "statement": "The panel included only US-based experts, because PFD is recognized as an ICD-10 diagnosis only in the United States, although ARFID was recently added to ICD-11 and both conditions are likely relevant outside the US.",
+   "quote": "our group focused exclusively on US‐based experts because PFD is only recognized as an ICD‐10 diagnosis in the United States",
+   "block": 61,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c26"
+  },
+  {
+   "id": "c42",
+   "kind": "limitation",
+   "statement": "Representation from the eating disorders community was exclusively psychologists, whereas the PFD community was represented by a multidisciplinary group.",
+   "quote": "representation from the eating disorders community exclusively involved psychologists, while recruitment from the PFD community involved a multidisciplinary group of experts",
+   "block": 61,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c27"
+  },
+  {
+   "id": "c43",
+   "kind": "limitation",
+   "statement": "The authors note that children with PFD who 'age out' of pediatric classification with unresolved PFD came up in the discussion of age, and they encourage the field to consider the topic further.",
+   "quote": "in the discussion of age, the cases of children with PFD that “age out” of pediatric classification with unresolved PFD arose. We encourage the field to consider this worthy topic further.",
+   "block": 61,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c28"
+  },
+  {
+   "id": "c44",
+   "kind": "cited",
+   "statement": "For infants and young children with PFD that transitions into ARFID, the treatment literature most often cites behavioral intervention and parent training as the central strategies for expanding the diet.",
+   "quote": "The literature supporting treatments for infants and young children with PFD that transition into ARFID most often cites behavioral intervention and parent training as the central strategies for expanding the diet",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c21",
+   "cites": "Sharp WG et al. 2017. A Systematic Review and Meta-Analysis of Intensive Multidisciplinary Intervention for Pediatric Feeding Disorders. Journal of Pediatrics 181: 116-124"
+  },
+  {
+   "id": "c45",
+   "kind": "cited",
+   "statement": "Cognitive behavioral therapy and family-based treatment are more frequently referenced as promising ARFID treatments in older children and adolescents.",
+   "quote": "are more frequently referenced as promising ARFID treatments in older children and adolescents",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c21",
+   "cites": "Dumont E et al. 2019. Int J Eat Disord 52(4): 447-458; Thomas JJ et al. 2020. Int J Eat Disord 53(10): 1636-1646; Lock J et al. 2019. Int J Eat Disord 52(6): 746-751"
+  },
+  {
+   "id": "c46",
+   "kind": "cited",
+   "statement": "Pediatric feeding disorder impacts one in 37 children under the age of 5.",
+   "quote": "PFD impacts one in 37 children under the age of 5",
+   "block": 60,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c23",
+   "cites": "Kovacic K, Rein LE, Szabo A, Kommareddy S, Bhagavatula P, Goday PS. 2021. Pediatric Feeding Disorder: A Nationwide Prevalence Study. Journal of Pediatrics 228: 126-131."
+  },
+  {
+   "id": "c47",
+   "kind": "cited",
+   "statement": "ARFID affects 0.3%-15.5% of children and adolescents.",
+   "quote": "ARFID affects 0.3%–15.5% of children and adolescents",
+   "block": 60,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c33 B:c23",
+   "cites": "Sanchez-Cerezo J, Neale J, Hudson L, Lynn RM, Julius N, Nicholls D. 2023. 731 A National Surveillance Study of ARFID in the UK and Ireland. Archives of Disease in Childhood 108, Suppl 2: A372."
+  },
+  {
+   "id": "c48",
+   "kind": "cited",
+   "statement": "More than half of individuals with ARFID meet criteria for a co-occurring psychiatric disorder, most commonly an anxiety disorder.",
+   "quote": "more than half of individuals with ARFID meet criteria for a co‐occurring psychiatric disorder, most commonly an anxiety disorder",
+   "block": 25,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c34 B:c11",
+   "cites": "Kambanis PE, Kuhnle MC, Wons OB, et al. 2020. Prevalence and Correlates of Psychiatric Comorbidities in Children and Adolescents With Full and Subthreshold Avoidant/Restrictive Food Intake Disorder. International Journal of Eating Disorders 53(2): 256-265."
+  },
+  {
+   "id": "c49",
+   "kind": "cited",
+   "statement": "ARFID was intended to replace and extend the DSM-IV diagnosis of feeding disorder in infancy and early childhood.",
+   "quote": "ARFID was intended to replace and extend the DSM‐IV diagnosis of feeding disorder in infancy and early childhood",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "APA. 1994. Diagnostic and Statistical Manual of Mental Disorders, 4th Edition"
+  },
+  {
+   "id": "c50",
+   "kind": "cited",
+   "statement": "Pediatric feeding disorder is defined as a disturbance in oral intake of nutrients lasting at least 2 weeks that is not age-appropriate.",
+   "quote": "PFD is defined as a disturbance in oral intake of nutrients lasting at least 2 weeks, that is not age‐appropriate",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new",
+   "cites": "Goday PS et al. 2019. Pediatric Feeding Disorder: Consensus Definition and Conceptual Framework. J Pediatr Gastroenterol Nutr 68(1): 124-129"
+  }
+ ]
+}

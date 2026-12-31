@@ -1,0 +1,978 @@
+{
+ "paper": {
+  "pmcid": "PMC10315026",
+  "pmid": "37393263",
+  "doi": "10.1186/s40337-023-00822-y",
+  "title": "Low bone mineral density is found in low weight female youth with avoidant/restrictive food intake disorder and associated with higher PYY levels",
+  "year": 2023,
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "topics": [
+   "arfid"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The results and the Fig. 2 legend give n = 10 low-weight females with ARFID \"who also had PYY data\". Table 1 gives PYY values for n = 11 in the ARFID group. The difference is not explained.",
+    "blocks": [
+     50,
+     51,
+     43
+    ]
+   }
+  ],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "R01 MH108595, R01 MH103402, K24 MH120568, T32 DK007028, K23MH125143, 1 UL1 TR002541-01, P30DK040561 (parent studies described as National Institutes of Health funded)",
+  "conflicts": "Three authors receive royalties from Cambridge University Press for books on ARFID. One author has served on the scientific advisory board of, and has or had a financial interest in, OXT Therapeutics and received funding for an investigator-initiated study from Tonix Pharmaceuticals. One author has been a consultant for Abbvie and Sanofi and on the scientific advisory board of Abbvie and Ipsen. All other co-authors have no conflicts of interest.",
+  "terms_used": "avoidant/restrictive food intake disorder (ARFID), DSM-5, confirmed by semi-structured interview (KSADS-PL, EDA-5, PARDI or EDE 17.0); low weight defined as 90% or less of expected body weight; anorexia nervosa (AN) mentioned for comparison",
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Low-weight females with ARFID (90% or less of expected body weight)",
+   "n": "14",
+   "age": "10-23 years; mean 16.41 (SEM 0.96)",
+   "sex": "female",
+   "country": "not stated",
+   "setting": "participants drawn from NIH-funded studies, seen at Massachusetts General Hospital research centers",
+   "how_identified": "clinical interview: ARFID confirmed by KSADS-PL, EDA-5, PARDI or EDE"
+  },
+  {
+   "id": "g2",
+   "label": "Healthy female controls (HC)",
+   "n": "20",
+   "age": "10-23 years; mean 16.29 (SEM 0.78)",
+   "sex": "female",
+   "country": "not stated",
+   "setting": "participants drawn from NIH-funded studies, seen at Massachusetts General Hospital research centers",
+   "how_identified": "screened volunteers: BMI between the 10th and 90th percentiles, no pubertal delay, regular menstrual periods if 2 or more years post-menarche"
+  },
+  {
+   "id": "g3",
+   "label": "Low-weight females with ARFID who also had PYY data",
+   "n": "10",
+   "age": "not stated",
+   "sex": "female",
+   "country": "not stated",
+   "setting": "participants drawn from NIH-funded studies, seen at Massachusetts General Hospital research centers",
+   "how_identified": "as for g1"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Low-weight females with ARFID and healthy controls were similar in age (16.41 ± 0.96 versus 16.29 ± 0.78 years, p = 0.954). Tanner stage, the share who were premenarchal, estrogen exposure and height were not significantly different.",
+   "quote": "Low-weight females with ARFID and HC were 16.41 ± 0.96 and 16.29 ± 0.78 years old, respectively (p = 0.954), with no significant difference in Tanner staging for breasts or pubic hair",
+   "block": 23,
+   "more_blocks": [
+    25,
+    26,
+    32,
+    33,
+    34,
+    35,
+    37
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy female controls",
+   "result": [
+    {
+     "measure": "Age, years, mean ± SEM",
+     "value": "16.41 ± 0.96",
+     "ci": null,
+     "p": "0.954",
+     "group": "g1"
+    },
+    {
+     "measure": "Age, years, mean ± SEM",
+     "value": "16.29 ± 0.78",
+     "ci": null,
+     "p": "0.954",
+     "group": "g2"
+    },
+    {
+     "measure": "Premenarchal",
+     "value": "42.86%",
+     "ci": null,
+     "p": "0.252",
+     "group": "g1",
+     "count": "6/14"
+    },
+    {
+     "measure": "Premenarchal",
+     "value": "20.00%",
+     "ci": null,
+     "p": "0.252",
+     "group": "g2",
+     "count": "4/20"
+    },
+    {
+     "measure": "Estrogen exposure in past 9 months, months, mean ± SEM",
+     "value": "4.79 ± 1.20",
+     "ci": null,
+     "p": "0.183",
+     "group": "g1"
+    },
+    {
+     "measure": "Estrogen exposure in past 9 months, months, mean ± SEM",
+     "value": "6.75 ± 3.64",
+     "ci": null,
+     "p": "0.183",
+     "group": "g2"
+    },
+    {
+     "measure": "Tanner stage (breasts), mean ± SEM",
+     "value": "3.71 ± 0.30",
+     "ci": null,
+     "p": "0.436",
+     "group": "g1"
+    },
+    {
+     "measure": "Tanner stage (breasts), mean ± SEM",
+     "value": "4.05 ± 0.28",
+     "ci": null,
+     "p": "0.436",
+     "group": "g2"
+    },
+    {
+     "measure": "Tanner stage (pubic hair), mean ± SEM",
+     "value": "3.64 ± 0.32",
+     "ci": null,
+     "p": "0.358",
+     "group": "g1"
+    },
+    {
+     "measure": "Tanner stage (pubic hair), mean ± SEM",
+     "value": "4.05 ± 0.28",
+     "ci": null,
+     "p": "0.358",
+     "group": "g2"
+    },
+    {
+     "measure": "Height, cm, mean ± SEM",
+     "value": "157.36 ± 2.19",
+     "ci": null,
+     "p": "0.163",
+     "group": "g1"
+    },
+    {
+     "measure": "Height, cm, mean ± SEM",
+     "value": "161.72 ± 2.04",
+     "ci": null,
+     "p": "0.163",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c8"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "As the study definitions required, females with ARFID had lower weight and BMI than healthy controls (BMI 16.27 ± 0.27 versus 21.45 ± 0.61 kg/m2, p < 0.001).",
+   "quote": "Per protocol definitions, subjects with ARFID had lower BMI and BMI percentiles than HC.",
+   "block": 23,
+   "more_blocks": [
+    36,
+    38,
+    39
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy female controls",
+   "result": [
+    {
+     "measure": "BMI, kg/m2, mean ± SEM",
+     "value": "16.27 ± 0.27",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g1"
+    },
+    {
+     "measure": "BMI, kg/m2, mean ± SEM",
+     "value": "21.45 ± 0.61",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "Weight, kg, mean ± SEM",
+     "value": "40.54 ± 1.63",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g1"
+    },
+    {
+     "measure": "Weight, kg, mean ± SEM",
+     "value": "56.60 ± 2.44",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "BMI z-score, mean ± SEM",
+     "value": "-1.71 ± 0.25 (n = 11)",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g1"
+    },
+    {
+     "measure": "BMI z-score, mean ± SEM",
+     "value": "0.29 ± 0.17 (n = 16)",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c1 B:c8"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Total fat mass was lower in females with ARFID than in healthy controls (11.14 ± 0.59 versus 16.01 ± 1.42 kg, p = 0.010), as was percent body fat (p < 0.001). Total lean mass was not significantly different (28.83 ± 1.18 versus 33.90 ± 2.98 kg, p = 0.211).",
+   "quote": "Total fat mass (kg) | 11.14 ± 0.59 | 16.01 ± 1.42 | 0.010*",
+   "block": 40,
+   "more_blocks": [
+    41,
+    42
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy female controls",
+   "result": [
+    {
+     "measure": "Total fat mass, kg, mean ± SEM",
+     "value": "11.14 ± 0.59",
+     "ci": null,
+     "p": "0.010",
+     "group": "g1"
+    },
+    {
+     "measure": "Total fat mass, kg, mean ± SEM",
+     "value": "16.01 ± 1.42",
+     "ci": null,
+     "p": "0.010",
+     "group": "g2"
+    },
+    {
+     "measure": "Percent body fat, mean ± SEM",
+     "value": "26.40 ± 0.69",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g1"
+    },
+    {
+     "measure": "Percent body fat, mean ± SEM",
+     "value": "31.67 ± 1.10",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "Total lean mass, kg, mean ± SEM",
+     "value": "28.83 ± 1.18",
+     "ci": null,
+     "p": "0.211",
+     "group": "g1"
+    },
+    {
+     "measure": "Total lean mass, kg, mean ± SEM",
+     "value": "33.90 ± 2.98",
+     "ci": null,
+     "p": "0.211",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c1 B:c8"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Medical comorbidities or medications potentially detrimental to bone density were not prevalent in the ARFID group. Four subjects (28%) had asthma without a history of chronic glucocorticoid use.",
+   "quote": "Medical comorbidities and/or medications potentially detrimental to bone density were not prevalent among subjects with ARFID. Four subjects (28%) had asthma without a history of chronic glucocorticoid use (inhaled or systemic).",
+   "block": 23,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Asthma without chronic glucocorticoid use",
+     "value": "28%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "4/14"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c9"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "In the ARFID group, two subjects (14%) were taking vitamin D supplements, two (14%) calcium supplements and four (28%) multivitamins.",
+   "quote": "two subjects (14%) were taking vitamin D supplements, two (14%) were on calcium supplements (with no known deficiencies) and four (28%) on multivitamins.",
+   "block": 23,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Vitamin D supplements",
+     "value": "14%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "2/14"
+    },
+    {
+     "measure": "Calcium supplements",
+     "value": "14%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "2/14"
+    },
+    {
+     "measure": "Multivitamins",
+     "value": "28%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "4/14"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c9"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Total body bone mineral density (BMD) Z-scores were significantly lower in low-weight females with ARFID than in healthy controls (-1.41 ± 0.28 versus -0.50 ± 0.25, p = 0.021).",
+   "quote": "Total body BMD Z-scores were significantly lower in ARFID vs. HC (− 1.41 ± 0.28 vs − 0.50 ± 0.25 respectively, p = 0.021)",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy female controls",
+   "result": [
+    {
+     "measure": "Total body BMD Z-score, mean ± SEM",
+     "value": "-1.41 ± 0.28",
+     "ci": null,
+     "p": "0.021",
+     "group": "g1"
+    },
+    {
+     "measure": "Total body BMD Z-score, mean ± SEM",
+     "value": "-0.50 ± 0.25",
+     "ci": null,
+     "p": "0.021",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c1"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Total body less head BMD Z-scores trended lower in ARFID than in healthy controls (-1.67 ± 0.40 versus -0.74 ± 0.27), but this was not statistically significant (p = 0.055).",
+   "quote": "total body less head BMD Z-scores trended lower in ARFID versus HC (− 1.67 ± 0.40 vs − 0.74 ± 0.27 respectively, p = 0.055)",
+   "block": 48,
+   "more_blocks": [
+    55,
+    21
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy female controls",
+   "result": [
+    {
+     "measure": "Total body less head BMD Z-score, mean ± SEM",
+     "value": "-1.67 ± 0.40",
+     "ci": null,
+     "p": "0.055",
+     "group": "g1"
+    },
+    {
+     "measure": "Total body less head BMD Z-score, mean ± SEM",
+     "value": "-0.74 ± 0.27",
+     "ci": null,
+     "p": "0.055",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c2"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Lumbar spine BMD Z-scores were numerically lower in ARFID than in healthy controls (-0.95 ± 0.35 versus -0.67 ± 0.23), but this did not reach statistical significance (p = 0.489).",
+   "quote": "Lumbar BMD Z-scores were numerically lower in ARFID vs. HC; however, this did not reach statistical significance (− 0.95 ± 0.35 vs. − 0.67 ± 0.23 respectively, p = 0.489).",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy female controls",
+   "result": [
+    {
+     "measure": "Lumbar spine BMD Z-score, mean ± SEM",
+     "value": "-0.95 ± 0.35",
+     "ci": null,
+     "p": "0.489",
+     "group": "g1"
+    },
+    {
+     "measure": "Lumbar spine BMD Z-score, mean ± SEM",
+     "value": "-0.67 ± 0.23",
+     "ci": null,
+     "p": "0.489",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "BMD measured in g/cm2, without conversion to Z-scores, was not significantly different between ARFID and healthy controls for total body (0.93 versus 1.00, p = 0.105), total body less head (0.81 versus 0.88, p = 0.091) or lumbar spine (0.84 versus 0.87, p = 0.570).",
+   "quote": "Total body BMD (g/cm2) | 0.93 ± 0.03 | 1.00 ± 0.03 | 0.105",
+   "block": 44,
+   "more_blocks": [
+    45,
+    46
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy female controls",
+   "result": [
+    {
+     "measure": "Total body BMD, g/cm2, mean ± SEM",
+     "value": "0.93 ± 0.03",
+     "ci": null,
+     "p": "0.105",
+     "group": "g1"
+    },
+    {
+     "measure": "Total body BMD, g/cm2, mean ± SEM",
+     "value": "1.00 ± 0.03",
+     "ci": null,
+     "p": "0.105",
+     "group": "g2"
+    },
+    {
+     "measure": "Total body less head BMD, g/cm2, mean ± SEM",
+     "value": "0.81 ± 0.09",
+     "ci": null,
+     "p": "0.091",
+     "group": "g1"
+    },
+    {
+     "measure": "Total body less head BMD, g/cm2, mean ± SEM",
+     "value": "0.88 ± 0.03",
+     "ci": null,
+     "p": "0.091",
+     "group": "g2"
+    },
+    {
+     "measure": "Lumbar spine BMD, g/cm2, mean ± SEM",
+     "value": "0.84 ± 0.03 (n = 13)",
+     "ci": null,
+     "p": "0.570",
+     "group": "g1"
+    },
+    {
+     "measure": "Lumbar spine BMD, g/cm2, mean ± SEM",
+     "value": "0.87 ± 0.04 (n = 18)",
+     "ci": null,
+     "p": "0.570",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c4"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Mean fasting peptide YY (PYY) levels trended higher in low-weight females with ARFID than in healthy controls (98.18 ± 13.55 versus 71.40 ± 5.61 pg/ml), but the difference was not statistically significant (p = 0.055).",
+   "quote": "PYY (pg/ml) | 98.18 ± 13.55 (n = 11) | 71.40 ± 5.61 (n = 15) | 0.055",
+   "block": 43,
+   "more_blocks": [
+    5,
+    54
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy female controls",
+   "result": [
+    {
+     "measure": "Fasting total PYY, pg/ml, mean ± SEM",
+     "value": "98.18 ± 13.55 (n = 11)",
+     "ci": null,
+     "p": "0.055",
+     "group": "g1"
+    },
+    {
+     "measure": "Fasting total PYY, pg/ml, mean ± SEM",
+     "value": "71.40 ± 5.61 (n = 15)",
+     "ci": null,
+     "p": "0.055",
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Among low-weight females with ARFID who also had PYY data (n = 10), higher PYY levels were associated with lower age-adjusted lumbar spine BMD (β = -0.481, p = 0.032).",
+   "quote": "Among low weight females with ARFID who also had PYY data (n = 10), PYY levels were negatively correlated with age-adjusted lumbar BMD (β = -0.481, p = 0.032) on multivariate analysis",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "PYY and lumbar spine BMD, β",
+     "value": "-0.481",
+     "ci": null,
+     "p": "0.032",
+     "group": "g3",
+     "p_note": "adjusted for age"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c6"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Among low-weight females with ARFID, no correlation was found between PYY levels and total body BMD (p = 0.55) or total body less head BMD (p = 0.72).",
+   "quote": "We did not find correlations between PYY levels and total body BMD or total body less head BMD (p = 0.55 and p = 0.72 respectively).",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "PYY and total body BMD",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.55",
+     "group": "g3"
+    },
+    {
+     "measure": "PYY and total body less head BMD",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.72",
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c7"
+  },
+  {
+   "id": "c13",
+   "kind": "interpretation",
+   "statement": "The authors say the lower total body BMD Z-scores suggest that bone health may be compromised in ARFID.",
+   "quote": "We found lower total body BMD Z-scores in those with ARFID, suggesting that bone health may be compromised in this disorder.",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "healthy female controls",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c10"
+  },
+  {
+   "id": "c14",
+   "kind": "interpretation",
+   "statement": "The authors say the lumbar spine is mostly trabecular bone, and that their findings suggest higher PYY levels in ARFID might have a deleterious impact preferentially at trabecular sites. They say larger studies are needed to confirm this.",
+   "quote": "our findings suggest that higher PYY levels in ARFID might have a deleterious impact preferentially at trabecular sites.",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c11"
+  },
+  {
+   "id": "c15",
+   "kind": "interpretation",
+   "statement": "The authors suggest that low BMD in ARFID, as in anorexia nervosa, may be multifactorial, with contributing factors that potentially overlap with and also differ from those in anorexia nervosa.",
+   "quote": "these data suggest that low BMD in ARFID, as in AN, may be multifactorial with potentially overlapping [17] and also distinctive contributing factors from AN.",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c12"
+  },
+  {
+   "id": "c16",
+   "kind": "interpretation",
+   "statement": "The authors say higher PYY levels may promote multifactorial bone loss in low-weight females with ARFID. They also say larger studies are needed to investigate whether high PYY drives bone loss.",
+   "quote": "Higher levels of PYY may promote multifactorial bone loss in low weight females with ARFID.",
+   "block": 57,
+   "more_blocks": [
+    6
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c13"
+  },
+  {
+   "id": "c17",
+   "kind": "interpretation",
+   "statement": "The authors note that PYY levels in low-weight females with ARFID did not significantly differ from healthy controls, although suppressed levels of hormones that signal satiety would typically be expected at lower weight.",
+   "quote": "PYY levels in subjects with ARFID did not significantly differ from HC despite lower weight in ARFID, where one would typically expect suppressed levels of hormones that signal satiety.",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "healthy female controls",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The authors say this line of research may lead to further investigation of bone health in ARFID, potentially leading to guidelines for bone health screening in young patients with ARFID.",
+   "quote": "this line of research may lead to further investigation of bone health in ARFID, potentially leading to establishment of guidelines for screening for bone health in young patients with ARFID.",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13"
+  },
+  {
+   "id": "c19",
+   "kind": "recommendation",
+   "statement": "The authors recommend further investigation to improve understanding of bone health in individuals with ARFID and to guide monitoring and treatment.",
+   "quote": "Further investigation is warranted to improve our understanding of bone health in individuals with ARFID and to guide monitoring and treatment.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c14"
+  },
+  {
+   "id": "c20",
+   "kind": "recommendation",
+   "statement": "The authors suggest larger studies, potentially including males and individuals across the weight spectrum, and future work with additional bone sites, more advanced imaging of bone microstructure and markers of bone turnover.",
+   "quote": "larger studies are needed, potentially with broader inclusion criteria for ARFID (e.g. including males and individuals across the weight spectrum).",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c14"
+  },
+  {
+   "id": "c21",
+   "kind": "limitation",
+   "statement": "The authors state that because of the cross-sectional design, causality cannot be assumed.",
+   "quote": "Given its cross-sectional design, causality cannot be assumed.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c15"
+  },
+  {
+   "id": "c22",
+   "kind": "limitation",
+   "statement": "The authors state that the small sample may have left the study underpowered to identify significant differences between groups, such as for lumbar spine BMD and certain clinical characteristics.",
+   "quote": "Our sample size was small and may have underpowered our capability to identify statistically significant differences across groups, such as for lumbar spine BMD and certain clinical characteristics.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c16"
+  },
+  {
+   "id": "c23",
+   "kind": "limitation",
+   "statement": "Not all subjects had PYY levels assessed and not all had lumbar BMD data.",
+   "quote": "not all subjects had PYY levels assessed and not all had lumbar BMD data.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c16"
+  },
+  {
+   "id": "c24",
+   "kind": "limitation",
+   "statement": "Serum calcium, phosphorus, alkaline phosphatase and 25-hydroxy vitamin D levels were not available for most of the subjects.",
+   "quote": "serum calcium, phosphorus, alkaline phosphatase and 25-hydroxy vitamin D levels were not available for most of the subjects.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c17"
+  },
+  {
+   "id": "c25",
+   "kind": "limitation",
+   "statement": "The study examined only whole body and lumbar spine BMD. The authors say a broader approach would include additional sites, such as the total hip and femoral neck.",
+   "quote": "we examined only whole body and lumbar spine BMD. A broader approach would be to include additional sites, such as the total hip and femoral neck",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c17"
+  },
+  {
+   "id": "c26",
+   "kind": "limitation",
+   "statement": "Total body less head BMD Z-scores were not available for 3 ARFID and 4 healthy control participants aged 21 years or older, because the calculator used covers only those aged 20 or younger.",
+   "quote": "total body less head BMD Z-scores are not available for 3 ARFID and 4 HC participants, who were ≥ 21 years old.",
+   "block": 21,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c18"
+  },
+  {
+   "id": "c27",
+   "kind": "cited",
+   "statement": "The same group previously reported that fasting and postprandial PYY levels in low-weight females with ARFID did not differ from healthy controls or from females with anorexia nervosa of similar low weight.",
+   "quote": "We recently reported that fasting and postprandial levels of PYY in low-weight females with ARFID did not differ from HC or females with AN of similar low weight.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "17. Becker KR, Mancuso C, Dreier MJ, et al. Psychoneuroendocrinology 2021;129:105243",
+   "from": "A:c17 B:c21"
+  },
+  {
+   "id": "c28",
+   "kind": "cited",
+   "statement": "An earlier study of 134 young males and females (118 with anorexia nervosa, 16 with ARFID) did not show significant differences in BMD between the groups.",
+   "quote": "An earlier study of 134 young males and females (comparing 118 with AN versus 16 with ARFID) did not show significant differences in BMD between the groups",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "10. Alberts Z, Fewtrell M, Nicholls DE, et al. Bone 2020;134:115307",
+   "from": "A:c18 B:c19"
+  },
+  {
+   "id": "c29",
+   "kind": "cited",
+   "statement": "One earlier study showed lower BMD in low-weight adult males with ARFID than in healthy controls.",
+   "quote": "One showed lower BMD in low-weight adult males with ARFID versus healthy controls",
+   "block": 9,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "9. Schorr M, Drabkin A, Rothman MS, et al. Clin Endocrinol 2019;90:789-797",
+   "from": "A:c19 B:c20"
+  },
+  {
+   "id": "c30",
+   "kind": "cited",
+   "statement": "The same group previously reported that low-weight adolescent females with ARFID have low leptin levels and lower IGF-1 Z-scores than healthy controls, which the authors say could contribute to bone loss.",
+   "quote": "low-weight adolescent females with ARFID have low leptin levels and lower IGF-1 Z-scores than HC [31], which could contribute to bone loss.",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "31. Aulinas A, Marengi DA, Galbiati F, et al. Int J Eat Disord 2020;53:631-636",
+   "from": "new"
+  }
+ ]
+}

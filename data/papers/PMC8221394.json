@@ -1,0 +1,1732 @@
+{
+ "paper": {
+  "pmcid": "PMC8221394",
+  "pmid": "34177659",
+  "doi": "10.3389/fpsyt.2021.668297",
+  "title": "Estimating the Prevalence and Genetic Risk Mechanisms of ARFID in a Large Autism Cohort",
+  "year": "2021",
+  "journal": "Front Psychiatry",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "National Institutes of Health (MH105527 and DC014489 to JM); Simons Foundation (SFARI 516716); Department of Psychiatry at the University of Iowa; NIH Predoctoral Training Grant T32GM008629 (TT); NASA Iowa Space Grant Consortium (TK)",
+  "conflicts": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+  "terms_used": "ARFID (Avoidant Restrictive Food Intake Disorder), described by reference to DSM-5/DSM-V; \"high risk for ARFID\" is a model-predicted category from survey items (the ARFID Score), not a diagnosis; reported ARFID diagnoses were parent-reported, criteria not stated",
+  "topics": [
+   "arfid",
+   "autism",
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "Balanced accuracy of the parent ARFID Score model: Abstract and Results give 0.87 (87%); the Discussion gives 0.85.",
+    "blocks": [
+     3,
+     24,
+     51
+    ]
+   },
+   {
+    "note": "Polygenic risk score link to autism: the Abstract says PRS \"affirmed genetic links to autism as well as neuroticism and metabolic syndrome\"; the Results report the autism association in parents as nominal only (rho = 0.058, FDR p = 0.094), with significance only for metabolic syndrome and neuroticism.",
+    "blocks": [
+     3,
+     36
+    ]
+   },
+   {
+    "note": "Gene name near the genome-wide significant SNP is written ZWIM6 in the Results text and ZSWIM6 in Table 2 and elsewhere.",
+    "blocks": [
+     41,
+     44,
+     50
+    ]
+   },
+   {
+    "note": "Restrictive and repetitive behaviors are said to have the strongest association with the ARFID Score among core autism symptom measures (rho 0.30) and, in the Discussion, stronger associations than adaptive behaviors; internalizing problems on the adaptive behavior scale have the same printed value (rho 0.30).",
+    "blocks": [
+     34,
+     35,
+     52
+    ]
+   },
+   {
+    "note": "The Results call the Picky Factor negatively associated with the educational attainment score in both probands and parents, but the parents' value is FDR p = 0.057, above the 0.05 used for other results called significant.",
+    "blocks": [
+     36
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Autistic probands in the SPARK cohort with Research Match survey data",
+   "n": "5,157",
+   "age": "mean 11.1 years (SD 5.87)",
+   "sex": "81% male",
+   "country": "United States",
+   "setting": "SPARK nationwide autism cohort, many enrolled via clinical sites; surveys answered by a parent",
+   "how_identified": "autism diagnosis by parent/caregiver or self-report through online surveys; ARFID risk by NIAS-based model and parent-reported ARFID diagnosis"
+  },
+  {
+   "id": "g2",
+   "label": "Parents (adults without autism) in the SPARK cohort",
+   "n": "4,985",
+   "age": "mean 41.63 years (SD 8.24)",
+   "sex": "16% male (88.6% of primary parents biological mothers)",
+   "country": "United States",
+   "setting": "SPARK Research Match survey respondents",
+   "how_identified": "self-report surveys; ARFID risk by NIAS-based model and self-reported ARFID diagnosis"
+  },
+  {
+   "id": "g3",
+   "label": "Respondents who reported an ARFID diagnosis (used to train the risk model)",
+   "n": "53 probands and 35 parents",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "United States",
+   "setting": "SPARK",
+   "how_identified": "parent-reported diagnosis, no clinical verification stated"
+  },
+  {
+   "id": "g4",
+   "label": "Probands of European ancestry with genotype data",
+   "n": "3,142",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "United States",
+   "setting": "SPARK",
+   "how_identified": "SNP genotyping"
+  },
+  {
+   "id": "g5",
+   "label": "Parents of European ancestry with genotype data",
+   "n": "2,205",
+   "age": "not stated",
+   "sex": "not stated",
+   "country": "United States",
+   "setting": "SPARK",
+   "how_identified": "SNP genotyping"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "The analysed sample had 5,157 autistic probands (mean age 11.1 years, 81% male, 17% with cognitive impairment) and 4,985 parents without autism (mean age 41.63 years, 16% male).",
+   "quote": "5,157 probands and 4,985 adults without autism were used for analyses (Table 3).",
+   "block": 60,
+   "more_blocks": [
+    63,
+    64,
+    65,
+    72
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean age (SD), years",
+     "value": "11.1 (5.87)",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "male",
+     "value": "81%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "cognitive impairment",
+     "value": "17%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "mean age (SD), years",
+     "value": "41.63 (8.24)",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "male",
+     "value": "16%",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "A survey-based prediction model placed 21% of autistic probands and 17% of their parents at high risk for ARFID; this is a predicted risk, not a diagnosis.",
+   "quote": "Under this heuristic, 17% of parents and 21% of probands were predicted as being at high-risk for ARFID.",
+   "block": 24,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "predicted high risk for ARFID",
+     "value": "21%",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "predicted high risk for ARFID",
+     "value": "17%",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "The ARFID risk model, trained on 53 probands and 35 parents with a self- or parent-reported ARFID diagnosis, had a balanced accuracy of 0.80 for probands and 0.87 for parents.",
+   "quote": "with a balanced accuracy of 0.87 for parents and 0.80 for probands",
+   "block": 24,
+   "more_blocks": [
+    51,
+    56
+   ],
+   "groups": [
+    "g1",
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "balanced accuracy",
+     "value": "0.80",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "balanced accuracy (Results)",
+     "value": "0.87",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Models using the NIAS plus other survey questions predicted reported ARFID diagnosis better than a predictor using only age and sex, and better than the NIAS questions alone.",
+   "quote": "performed better than a naïve predictor using only age and sex, as well as the NIAS questions alone",
+   "block": 24,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "predictor using age and sex; NIAS questions alone",
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "In both autistic probands and parents, the NIAS showed the same three factors (picky eating, low appetite and fear) found earlier in a typically developing population, with very similar loadings.",
+   "quote": "Within the autism-enriched sample of SPARK, we identified the same three factors in both probands and parents.",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "probands versus parents",
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "In both autistic probands and parents, all nine NIAS items were significantly associated with a reported ARFID diagnosis, with the fear items least associated.",
+   "quote": "In both probands and parents, all nine items were significantly (p < 0.05, see Figure 1) associated with an endorsed ARFID diagnosis",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "NIAS items vs reported ARFID diagnosis",
+     "value": "figure only",
+     "ci": null,
+     "p": "< 0.05",
+     "p_note": "threshold only"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "The three picky-eating questions of the NIAS were the most enriched in autistic probands at high risk for ARFID (location shift 95% CI range 0.90-1.49 SD).",
+   "quote": "In probands, three questions underlying the Picky Factor were the most enriched in high-risk individuals (Wilcox test location shift 95% CI range: 0.90–1.49 SD)",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "high-risk versus low-risk individuals",
+   "result": [
+    {
+     "measure": "location shift, Picky Factor items",
+     "value": "not stated",
+     "ci": "0.90–1.49 SD",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "In parents at high risk for ARFID, the low-appetite questions of the NIAS generally ranked higher (location shift 95% CI range 0.28-0.91 SD).",
+   "quote": "the questions underlying the Appetite Factor generally ranked higher in parents (Wilcox test location shift 95% CI range: 0.28–0.91 SD).",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "high-risk versus low-risk individuals",
+   "result": [
+    {
+     "measure": "location shift, Appetite Factor items",
+     "value": "not stated",
+     "ci": "0.28–0.91 SD",
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Anxiety at the idea of eating a disliked food most distinguished people at high from low predicted risk for ARFID (location shift 95% CI range 1.66-1.73 SD for autistic probands, 0.70-0.77 SD for parents).",
+   "quote": "Anxiety over eating (“The idea of eating a food [parent/proband] does not like fills [her/him/me] with anxiety.”), most distinguished parents and probands identified as high risk from those at low risk for ARFID",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "high-risk versus low-risk individuals",
+   "result": [
+    {
+     "measure": "location shift, anxiety over eating",
+     "value": "not stated",
+     "ci": "1.66–1.73 SD",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "location shift, anxiety over eating",
+     "value": "not stated",
+     "ci": "0.70–0.77 SD",
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c6"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Inflexible eating behaviors were generally more enriched in high-risk autistic probands than in high-risk parents, particularly not eating a usually liked food if it is not presented in a certain way.",
+   "quote": "Inflexible behaviors were generally more enriched in high-risk probands compared to parents.",
+   "block": 28,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "high-risk parents",
+   "result": [
+    {
+     "measure": "inflexible eating items",
+     "value": "figure only",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c6"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Sensory sensitivities were more broadly enriched in parents at high risk for ARFID than in high-risk autistic probands.",
+   "quote": "Sensory sensitives were found to be more broadly enriched in parents at high risk for ARFID than probands.",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "high-risk probands",
+   "result": [
+    {
+     "measure": "sensory sensitivity items",
+     "value": "figure only",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c7"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "Among sensory items, sensitivity to taste was most pronounced in autistic probands at high risk for ARFID (location shift 95% CI range 0.64-0.88 SD).",
+   "quote": "In probands, sensitivity to taste was most pronounced in high-risk individuals (Wilcox test location shift 95% CI range: 0.64–0.88 SD).",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "high-risk versus low-risk individuals",
+   "result": [
+    {
+     "measure": "location shift, taste sensitivity",
+     "value": "not stated",
+     "ci": "0.64–0.88 SD",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c7 A:c7"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "In autistic probands at high risk for ARFID, food sensitivities and bowel movement problems were weakly enriched (location shift 95% CI range 0.09-0.49 SD), and choking and vomiting issues were among the weakest (0.03-0.05 SD).",
+   "quote": "Food sensitivities and problems with bowel movements were weakly enriched in high-risk probands (Wilcox test location shift 95% CI range: 0.09–0.49 SD).",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "high-risk versus low-risk individuals",
+   "result": [
+    {
+     "measure": "location shift, food sensitivities and bowel problems",
+     "value": "not stated",
+     "ci": "0.09–0.49 SD",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "location shift, choking and vomiting",
+     "value": "not stated",
+     "ci": "0.03–0.05 SD",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c8"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "General gastrointestinal distress showed substantial enrichment in high-risk parents (location shift 95% CI range 0.47-0.61 SD).",
+   "quote": "general GI distress showed substantial enrichment in high-risk parents (Wilcox test location shift 95% CI range: 0.47–0.61 SD).",
+   "block": 30,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "high-risk versus low-risk individuals",
+   "result": [
+    {
+     "measure": "location shift, general GI distress",
+     "value": "not stated",
+     "ci": "0.47–0.61 SD",
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c8"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Among core autism symptom measures in autistic probands, restrictive and repetitive behaviors (RBS-R) had the strongest and broadest association with the ARFID Score (Spearman rho 0.30, 95% CI 0.28-0.32).",
+   "quote": "restrictive and repetitive behaviors (RBS-R) had the strongest and broadest association, particularly with the ARFID Score (RBS-R total score ρ = 0.30, 95% CI: 0.28–0.32)",
+   "block": 34,
+   "more_blocks": [
+    32
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Spearman rho, RBS-R total vs ARFID Score",
+     "value": "0.30",
+     "ci": "0.28–0.32",
+     "p": "< 0.05",
+     "group": "g1",
+     "p_note": "FDR, threshold only"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c9"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "In autistic probands, communication ability (SCQ) had a modest association with the ARFID Score (rho 0.18, 95% CI 0.16-0.20) and none that was significant with the NIAS Appetite Factor (0.02, 95% CI −0.01 to 0.04).",
+   "quote": "Communication ability (SCQ) had more modest association with the ARFID Score (SCQ summary ρ = 0.18, 95% CI: 0.16–0.20)",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rho, SCQ summary vs ARFID Score",
+     "value": "0.18",
+     "ci": "0.16–0.20",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "rho, SCQ summary vs Picky Factor",
+     "value": "0.15",
+     "ci": "0.12–0.17",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "rho, SCQ summary vs Fear Factor",
+     "value": "0.11",
+     "ci": "0.09–0.13",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "rho, SCQ summary vs Appetite Factor",
+     "value": "0.02",
+     "ci": "−0.01 to 0.04",
+     "p": "not significant",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c10"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "In autistic probands, developmental coordination (DCDQ) had generally weaker correlations, the strongest with the NIAS Fear Factor (rho 0.12, 95% CI 0.09-0.15) and the ARFID Score (0.10, 95% CI 0.07-0.13).",
+   "quote": "Developmental Coordination (DCDQ) had generally weaker correlations, the strongest of which were with the Fear Factor (DCDQ total ρ = 0.12, 95% CI: 0.09–0.15) and ARFID Score (DCDQ total ρ = 0.10, 95% CI: 0.07–0.13).",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rho, DCDQ total vs Fear Factor",
+     "value": "0.12",
+     "ci": "0.09–0.15",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "rho, DCDQ total vs ARFID Score",
+     "value": "0.10",
+     "ci": "0.07–0.13",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c11"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Among adaptive behavior measures (VABS) in autistic probands, internalizing problems had the strongest associations, including with the ARFID Score (rho 0.30, 95% CI 0.26-0.33) and the NIAS Fear Factor (0.21, 95% CI 0.17-0.24).",
+   "quote": "The strongest associations across all domains were with internalizing problems, (ARFID Score ρ = 0.30, 95% CI: 0.26–0.33, Fear Factor ρ = 0.21, 95% CI: 0.17–0.24, Picky Factor ρ = 0.17, 95% CI: 0.13–0.21, Appetite Factor ρ = 0.11, 95% CI: 0.07–0.15).",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rho, internalizing problems vs ARFID Score",
+     "value": "0.30",
+     "ci": "0.26–0.33",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "rho, internalizing problems vs Fear Factor",
+     "value": "0.21",
+     "ci": "0.17–0.24",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "rho, internalizing problems vs Picky Factor",
+     "value": "0.17",
+     "ci": "0.13–0.21",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "rho, internalizing problems vs Appetite Factor",
+     "value": "0.11",
+     "ci": "0.07–0.15",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c12"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "In autistic probands, all adaptive skills on the VABS except writing were significantly associated with at least one NIAS factor or with ARFID risk.",
+   "quote": "All of the adaptive skills assayed by the VABS—save for writing—were significantly associated with at least one NIAS factor or with ARFID risk.",
+   "block": 35,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "VABS adaptive skills",
+     "value": "figure only",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c13"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "In autistic probands, the NIAS Appetite Factor had notably fewer and weaker associations with autism symptom and adaptive behavior measures than the other NIAS factors.",
+   "quote": "Compared to the other NIAS factors, the Appetite Factor was found to have notably fewer—and weaker—associations (Figure 2).",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "Picky and Fear Factors",
+   "result": [
+    {
+     "measure": "Appetite Factor associations",
+     "value": "figure only",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c13"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "In parents, the ARFID Score was significantly, positively associated with polygenic risk scores for metabolic syndrome (rho 0.070, FDR p = 0.03) and neuroticism (rho 0.072, FDR p = 0.03).",
+   "quote": "The ARFID Score of parents had significant positive association with PRS for metabolic syndrome (ρ = 0.070, FDR p = 0.03) and neuroticism (ρ = 0.072, FDR p = 0.03), and a nominal positive association with autism (ρ = 0.058, FDR p = 0.094).",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rho, ARFID Score vs metabolic syndrome PRS",
+     "value": "0.070",
+     "ci": null,
+     "p": "0.03",
+     "group": "g5",
+     "p_note": "FDR"
+    },
+    {
+     "measure": "rho, ARFID Score vs neuroticism PRS",
+     "value": "0.072",
+     "ci": null,
+     "p": "0.03",
+     "group": "g5",
+     "p_note": "FDR"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c14"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "In parents, the positive association of the ARFID Score with the polygenic risk score for autism was only nominal (rho 0.058, FDR p = 0.094).",
+   "quote": "a nominal positive association with autism (ρ = 0.058, FDR p = 0.094).",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rho, ARFID Score vs autism PRS",
+     "value": "0.058",
+     "ci": null,
+     "p": "0.094",
+     "group": "g5",
+     "p_note": "FDR, nominal"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c14"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "In autistic probands, the NIAS Appetite Factor was negatively correlated with polygenic risk scores for BMI (rho −0.067, FDR p = 0.022) and basal metabolic rate (rho −0.066, FDR p = 0.022).",
+   "quote": "The Appetite Factor had significant negative correlations with BMI (ρ = −0.067, FDR p = 0.022) and basal metabolic rate (ρ = −0.066, FDR p = 0.022) in probands",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rho, Appetite Factor vs BMI PRS",
+     "value": "−0.067",
+     "ci": null,
+     "p": "0.022",
+     "group": "g4",
+     "p_note": "FDR"
+    },
+    {
+     "measure": "rho, Appetite Factor vs basal metabolic rate PRS",
+     "value": "−0.066",
+     "ci": null,
+     "p": "0.022",
+     "group": "g4",
+     "p_note": "FDR"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": true,
+   "from": "A:c16 B:c15",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "In parents, the NIAS Fear Factor had only nominal positive correlations with polygenic risk scores for basal metabolic rate (rho 0.052, FDR p = 0.194) and anorexia (rho 0.055, FDR p = 0.138).",
+   "quote": "while the Fear Factor was nominally positively correlated with basal metabolic rate (ρ = 0.052, FDR p = 0.194) and anorexia (ρ = 0.055, FDR p = 0.138) in parents.",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rho, Fear Factor vs basal metabolic rate PRS",
+     "value": "0.052",
+     "ci": null,
+     "p": "0.194",
+     "group": "g5",
+     "p_note": "FDR, nominal"
+    },
+    {
+     "measure": "rho, Fear Factor vs anorexia PRS",
+     "value": "0.055",
+     "ci": null,
+     "p": "0.138",
+     "group": "g5",
+     "p_note": "FDR, nominal"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c15"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "The NIAS Picky Factor was negatively associated with the polygenic risk score for educational attainment in autistic probands (rho −0.059, FDR p = 0.045) and in parents (rho −0.062, FDR p = 0.057).",
+   "quote": "The Picky Factor was found to be negatively associated with PRS for educational attainment in both probands (ρ = −0.059, FDR p = 0.045) and parents (ρ = −0.062, FDR p = 0.057)",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rho, Picky Factor vs educational attainment PRS",
+     "value": "−0.059",
+     "ci": null,
+     "p": "0.045",
+     "group": "g4",
+     "p_note": "FDR"
+    },
+    {
+     "measure": "rho, Picky Factor vs educational attainment PRS",
+     "value": "−0.062",
+     "ci": null,
+     "p": "0.057",
+     "group": "g5",
+     "p_note": "FDR"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c16"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "In autistic probands only, the NIAS Picky Factor was positively correlated with polygenic risk scores for birth weight (rho 0.075, FDR p = 0.007) and, nominally, major depression (rho 0.046, FDR p = 0.194).",
+   "quote": "positively correlated with PRS for birth weight (ρ = 0.075, FDR p = 0.007) and nominally with major depression (ρ = 0.046, FDR p = 0.194) in probands alone.",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rho, Picky Factor vs birth weight PRS",
+     "value": "0.075",
+     "ci": null,
+     "p": "0.007",
+     "group": "g4",
+     "p_note": "FDR"
+    },
+    {
+     "measure": "rho, Picky Factor vs major depression PRS",
+     "value": "0.046",
+     "ci": null,
+     "p": "0.194",
+     "group": "g4",
+     "p_note": "FDR, nominal"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c16"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "In autistic probands, the ARFID Score had a significant SNP-based heritability of 0.45 (95% CI 0.13-0.76).",
+   "quote": "the proband ARFID Score was estimated to have significant SNP h2 of 0.45 (95% CI: 0.13–0.76)",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "SNP-based heritability (h2), ARFID Score",
+     "value": "0.45",
+     "ci": "0.13–0.76",
+     "p": null,
+     "group": "g4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c17"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "In parents, the SNP-based heritability estimate for the ARFID Score was 0.25, with a confidence interval that includes zero (95% CI −0.19 to 0.69).",
+   "quote": "The ARFID score for parents had a SNP h2 of 0.25 (95% CI: −0.19 to 0.69).",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "SNP-based heritability (h2), ARFID Score",
+     "value": "0.25",
+     "ci": "−0.19 to 0.69",
+     "p": null,
+     "group": "g5"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c17"
+  },
+  {
+   "id": "c29",
+   "kind": "finding",
+   "statement": "In probands and parents combined, the ARFID Score had little to no excess pedigree heritability beyond SNP-based heritability.",
+   "quote": "In the combined cohort, the h2 estimate for the ARFID score had little-to-no excess pedigree heritability (Figure 4B).",
+   "block": 40,
+   "more_blocks": [
+    39
+   ],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "excess pedigree heritability, ARFID Score",
+     "value": "figure only",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c18"
+  },
+  {
+   "id": "c30",
+   "kind": "finding",
+   "statement": "The minimal detectable SNP-based heritability at 80% power was 0.28 in the autistic probands and 0.40 in the parents.",
+   "quote": "The size of each sub-cohort was too small detect narrow-sense (SNP-based) heritabilities of modest effect sizes, with a minimal detectable heritability (at 80% power) of 0.28 in the probands, and 0.40 in the parents",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "minimal detectable heritability at 80% power",
+     "value": "0.28",
+     "ci": null,
+     "p": null,
+     "group": "g4"
+    },
+    {
+     "measure": "minimal detectable heritability at 80% power",
+     "value": "0.40",
+     "ci": null,
+     "p": null,
+     "group": "g5"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c17"
+  },
+  {
+   "id": "c31",
+   "kind": "finding",
+   "statement": "In a genome-wide association study of the ARFID Score in autistic probands, one SNP on chromosome 5 (rs13177031, p = 1.6 × 10−8), nearest the gene ZSWIM6, reached genome-wide significance.",
+   "quote": "One SNP on chromosome 5, rs13177031 (p = 1.6 × 10−8), reached genome wide significance",
+   "block": 41,
+   "more_blocks": [
+    44
+   ],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rs13177031, beta (SE 0.03)",
+     "value": "0.17",
+     "ci": null,
+     "p": "1.6e-08",
+     "group": "g4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c19"
+  },
+  {
+   "id": "c32",
+   "kind": "finding",
+   "statement": "The next strongest signals for the ARFID Score in autistic probands were rs73984121 near ULK2 and ALDH3A1 (p = 5.0 × 10−7) and rs78495856 in THSD7A (p = 4.9 × 10−7); neither reached genome-wide significance.",
+   "quote": "A locus on chromosome 17 with the lead SNP rs73984121 (p = 5.0 × 10−7) is near ULK2 (105 kb upstream of SNP) and ALDH3A1 (17 kb downstream of SNP).",
+   "block": 41,
+   "more_blocks": [
+    45,
+    46,
+    39,
+    49
+   ],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "rs73984121, beta (SE 0.08)",
+     "value": "0.41",
+     "ci": null,
+     "p": "5.0e-07",
+     "group": "g4"
+    },
+    {
+     "measure": "rs78495856, beta (SE 0.06)",
+     "value": "0.32",
+     "ci": null,
+     "p": "4.9e-07",
+     "group": "g4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c19"
+  },
+  {
+   "id": "c33",
+   "kind": "finding",
+   "statement": "In a follow-up analysis of 162 independent lead SNPs, most would not be detectable as genome-wide significant for the ARFID Score without a cohort of approximately 10,000.",
+   "quote": "Indeed, in a follow-up analysis that used the effect size and allele frequency of 162 independent lead SNPs from the GWAS, most would not be detectable as genome-wide significant without a cohort size of approximately 10,000",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c20"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors say the 21% estimate in autistic probands is at the upper end of earlier estimates from clinical samples, suggesting under-diagnosis of ARFID and potentially lack of awareness among caretakers and clinicians.",
+   "quote": "This estimate, 21% (at a balanced accuracy 80%), is at the upper end of previous estimates from studies based on clinical samples, suggesting under-diagnosis and potentially lack of awareness among caretakers and clinicians.",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "previous estimates from clinical samples",
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c21"
+  },
+  {
+   "id": "c35",
+   "kind": "interpretation",
+   "statement": "The authors say that up to 17% of parents of autistic children being at heightened risk for ARFID suggests a lifelong risk for disordered eating.",
+   "quote": "our estimates indicate that up to 17% (at a balanced accuracy 87%) of parents of autistic children are also at heightened risk for ARFID, suggesting a lifelong risk for disordered eating.",
+   "block": 3,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c22"
+  },
+  {
+   "id": "c36",
+   "kind": "interpretation",
+   "statement": "The authors say their estimates are notably higher than one general-population estimate in children (3.5%), but in line with an estimated 22.5% among children in treatment for eating disorders.",
+   "quote": "These estimates are notably higher than one estimate of ARIFD rates in the general population of children at 3.5% (14), but are in line with an estimated ARFID prevalence of 22.5% among children undergoing treatment for eating disorders (16).",
+   "block": 51,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "published estimates",
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "B:c21"
+  },
+  {
+   "id": "c37",
+   "kind": "interpretation",
+   "statement": "The authors say their data indicate that restricted and repetitive behaviors and sensory sensitivities play a larger role in ARFID, at least in autism, in contrast to earlier work where fears of choking, vomiting or GI issues were the predominant drivers.",
+   "quote": "our data indicate that RRBs and sensory sensitivities play a larger role, at least in autism.",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c23"
+  },
+  {
+   "id": "c38",
+   "kind": "interpretation",
+   "statement": "The authors say this raises the prospect that therapies targeted at restricted and repetitive behaviors or anxiety/fear may alleviate the factors underlying ARFID in some individuals with autism.",
+   "quote": "This raises the prospect that therapies targeted at RRBs or anxiety/fear may alleviate the factors underlying ARFID in some individuals with autism.",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c24"
+  },
+  {
+   "id": "c39",
+   "kind": "interpretation",
+   "statement": "The authors say the weaker link of low appetite with core autism symptoms suggests less potential for treating ARFID with behavioral therapies when low appetite is the driving factor.",
+   "quote": "This suggests a weaker interaction of low appetite with core autism symptoms, and consequently, less potential for inroads to treating ARFID via behavioral therapies when low appetite is the driving factor.",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c24"
+  },
+  {
+   "id": "c40",
+   "kind": "interpretation",
+   "statement": "The authors say sensory sensitivities, though over-represented at high ARFID risk, were less pronounced in autism probands than in parents, perhaps because of a higher baseline of sensory sensitivity in autism.",
+   "quote": "This difference was less pronounced in autism probands than parents, perhaps due to the higher baseline amount of sensory sensitivity in individuals with autism.",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c29"
+  },
+  {
+   "id": "c41",
+   "kind": "interpretation",
+   "statement": "The authors say common genetic variation likely plays a significant role in ARFID, especially in those with autism.",
+   "quote": "This indicates that common genetic variation likely plays a significant role in ARFID, especially in those with autism.",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c25"
+  },
+  {
+   "id": "c42",
+   "kind": "interpretation",
+   "statement": "The authors say the little excess pedigree heritability suggests that common genetic variation dominates environmental factors for ARFID risk.",
+   "quote": "We identified little excess pedigree heritability for the ARFID Score, suggesting that common genetic variation dominates environmental factors for ARFID risk.",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c27 B:c25"
+  },
+  {
+   "id": "c43",
+   "kind": "interpretation",
+   "statement": "The authors say their genetic analyses implicated both neurodevelopment and metabolism in ARFID.",
+   "quote": "The GWAS and PRS analyses implicated both neurodevelopment and metabolism as significant factors involved in ARFID.",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c26"
+  },
+  {
+   "id": "c44",
+   "kind": "interpretation",
+   "statement": "The authors say the NIAS Appetite and Fear Factors were more associated with metabolism, while the Picky Factor showed more associations with neurodevelopment.",
+   "quote": "Further dissection of the ARFID score phenotype by the PRS associations of the NIAS factors showed the Appetite and Fear Factors to be more associated with metabolism, while the Picky Factor showed more associations with neurodevelopment (Figure 3).",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c26"
+  },
+  {
+   "id": "c45",
+   "kind": "interpretation",
+   "statement": "The authors describe ZSWIM6, a known neurodevelopment gene, as the first putative genetic association with ARFID.",
+   "quote": "identified ZSWIM6, a known neurodevelopment gene, as the first putative genetic association with ARFID.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c26"
+  },
+  {
+   "id": "c46",
+   "kind": "recommendation",
+   "statement": "The authors suggest that patterns of behavior associated with ARFID risk in autism, whether or not they involve eating, may be useful hallmarks for clinicians as they consider diagnoses.",
+   "quote": "patterns of behavior associated with this risk—whether they involve eating or not—may be useful hallmarks for clinicians as they consider diagnoses.",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c30"
+  },
+  {
+   "id": "c47",
+   "kind": "recommendation",
+   "statement": "The authors suggest that sample sizes of 10,000 and more would begin to yield returns in ARFID gene discovery, and say future work will focus on expanding the sample.",
+   "quote": "it allowed us to project that sample sizes of 10,000 and more would begin to yield returns, based on the effect sizes observed in our study.",
+   "block": 58,
+   "more_blocks": [
+    59
+   ],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c32"
+  },
+  {
+   "id": "c48",
+   "kind": "recommendation",
+   "statement": "The authors suggest that studying rare genetic variants is a logical next step in this cohort, given evidence of rare variant burden in eating disorders.",
+   "quote": "since previous studies have found evidence of rare variant burden in eating disorders (27–29), this is a logical next step in this cohort.",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c32"
+  },
+  {
+   "id": "c49",
+   "kind": "limitation",
+   "statement": "The data came from self- and parent-report surveys rather than clinical assessment, which limits resolution and specificity.",
+   "quote": "A primary limitation of nearly all studies in the SPARK cohort is the constraint of self- and parent-report surveys, rather than clinical assessment, to collect data.",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c27"
+  },
+  {
+   "id": "c50",
+   "kind": "limitation",
+   "statement": "The study was not well-situated to conclusively distinguish ARFID risk factors from those of other eating disorders.",
+   "quote": "it was not well-situated to conclusively distinguish ARFID risk factors from those of other eating disorders.",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c27"
+  },
+  {
+   "id": "c51",
+   "kind": "limitation",
+   "statement": "The NIAS, designed as an adult self-report instrument, was adapted for parent report because validated ARFID screening tools for children were lacking, so there may be error in the probands' scores.",
+   "quote": "the NIAS (21), while designed as an adult self-report instrument, was adapted for use as a parent-report measure in this study due to a lack of empirically validated screening tools for ARFID in children at the time this research was conducted.",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c33 B:c28"
+  },
+  {
+   "id": "c52",
+   "kind": "limitation",
+   "statement": "Parents have extensive control over their environment and may use it to minimize the effects of sub-clinical eating problems, which may bias self-perception.",
+   "quote": "Parents in particular have extensive control over their environment, and may do so in order to minimize the adverse effects caused by sub-clinical eating problems, resulting in a bias of self-perception.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c34 B:c29"
+  },
+  {
+   "id": "c53",
+   "kind": "limitation",
+   "statement": "Reported ARFID diagnoses may be affected by ascertainment bias, because it could not be determined whether they came from a small subset of clinical sites where practitioners might be more aware of ARFID.",
+   "quote": "There is also potential for ascertainment bias in reported ARFID diagnoses as a result of how some participants are recruited into SPARK.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c34 B:c29"
+  },
+  {
+   "id": "c54",
+   "kind": "limitation",
+   "statement": "Because 88.6% of primary parents were the biological mothers of probands, the signal detected in parents may be somewhat female-specific.",
+   "quote": "In the data release use in this study, 88.6% of such “primary” parents are the biological mothers of probands.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c35 B:c30"
+  },
+  {
+   "id": "c55",
+   "kind": "limitation",
+   "statement": "The male-skewed proband sample may lead to poor detection of patterns specific to autistic female probands.",
+   "quote": "the male-skewed proband subsample may lead to poor detection of patterns specific to female probands.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c35 B:c30"
+  },
+  {
+   "id": "c56",
+   "kind": "limitation",
+   "statement": "As a genome-wide investigation the study had low power: it could detect only substantial SNP-based heritability (0.28-0.40), and SNP-level associations were mostly below the detection threshold.",
+   "quote": "We found that the current cohort was only suitable to detect substantial narrow-sense heritability (SNP h2 = 0.28–0.40; Supplementary Figure 2A).",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c36 B:c31"
+  },
+  {
+   "id": "c57",
+   "kind": "cited",
+   "statement": "A meta-analysis is cited as finding children with autism 5 times more likely to have an eating concern than their typically developing peers.",
+   "quote": "a meta-analysis of prospective studies found that children with autism are 5 times more likely to have an eating concern than their typically developing (TD) peers (7)",
+   "block": 5,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "Ref 7: Sharp WG, Berry RC, McCracken C, et al. Feeding problems and nutrient intake in children with autism spectrum disorders: a meta-analysis and comprehensive review of the literature. J Autism Dev Disord 2013;43:2159-73",
+   "from": "A:c37 B:c33"
+  },
+  {
+   "id": "c58",
+   "kind": "cited",
+   "statement": "Among children and adolescents presenting for eating disorder evaluation or in treatment for eating/feeding problems, 5-22% (depending on the study) are cited as meeting diagnostic criteria for ARFID.",
+   "quote": "Of children/adolescents either presenting for eating disorder evaluation or currently in treatment for eating/feeding behavior problems, 5–22% (depending on the study) meet diagnostic criteria for ARFID (16).",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Ref 16: Nicely TA, Lane-Loney S, Masciulli E, Hollenbeak CS, Ornstein RM. Prevalence and characteristics of ARFID in a cohort of young patients in day treatment for eating disorders. J Eat Disord 2014;2:21",
+   "from": "A:c38 B:c34"
+  },
+  {
+   "id": "c59",
+   "kind": "cited",
+   "statement": "A self-report questionnaire study of primary school children in Switzerland is cited as estimating the general prevalence of ARFID at 3.5%.",
+   "quote": "a self-report questionnaire of primary school children in Switzerland estimated general prevalence of ARFID at 3.5% (14).",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Ref 14: Thomas JJ, Lawson EA, Micali N, et al. Avoidant/restrictive food intake disorder: a three-dimensional model of neurobiology with implications for etiology and treatment. Curr Psychiatry Rep 2017;19:54",
+   "from": "A:c39 B:c35"
+  },
+  {
+   "id": "c60",
+   "kind": "cited",
+   "statement": "A clinic study is cited as finding that 13% of its pediatric ARFID patients had autism.",
+   "quote": "with (16) finding that 13% of pediatric ARFID patients in their clinic had autism",
+   "block": 7,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "Ref 16: Nicely TA, Lane-Loney S, Masciulli E, Hollenbeak CS, Ornstein RM. J Eat Disord 2014;2:21",
+   "from": "A:c40 B:c34"
+  },
+  {
+   "id": "c61",
+   "kind": "cited",
+   "statement": "The SNP-based heritability of autism is cited as 0.12 (95% CI 0.10-0.14), from a cohort of 35,740 individuals.",
+   "quote": "autism's SNP-based heritability estimated at 0.12 (95% CI: 0.10–0.14) (26) based on a cohort of 35,740 individuals",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "autism",
+    "other"
+   ],
+   "sensitive": false,
+   "cites": "Ref 26: Grove J, Ripke S, Als TD, et al. Identification of common genetic risk variants for autism spectrum disorder. Nat Genet 2019;51:431-44",
+   "from": "A:c41 B:c36"
+  }
+ ]
+}

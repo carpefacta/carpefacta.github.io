@@ -1,0 +1,1840 @@
+{
+ "paper": {
+  "pmcid": "PMC11261741",
+  "pmid": "38977355",
+  "doi": "10.1136/bmjpo-2024-002595",
+  "title": "Physical health complications in children and young people with avoidant restrictive food intake disorder (ARFID): a systematic review and meta-analysis",
+  "year": "2024",
+  "journal": "BMJ Paediatr Open",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [
+   "PROSPERO CRD42022376866 (broader all-ages review registered; this paper presents children and young people only)"
+  ],
+  "study_type": "meta-analysis",
+  "subjects": "human",
+  "funding": "The authors have not declared a specific grant for this research from any funding agency in the public, commercial or not-for-profit sectors.",
+  "conflicts": "Competing interests: None declared.",
+  "terms_used": "avoidant restrictive food intake disorder (ARFID), first defined in DSM-5 in 2013 (diagnosis in the included studies 'before or at the time of publication'; criteria of individual studies not stated); anorexia nervosa (AN); children and young people (CYP) up to 25 years",
+  "topics": [
+   "arfid",
+   "other-eating-disorder",
+   "iron-deficiency"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "Study designs are given as 63 cross-sectional, 8 longitudinal, 9 research trials and 55 case studies/series, which add to 135, while 132 studies were included.",
+    "blocks": [
+     27,
+     6
+    ]
+   },
+   {
+    "note": "In the one study comparing bone density with healthy controls, total body less head is included under 'significantly lower' although its p value is 0.055.",
+    "blocks": [
+     43
+    ]
+   },
+   {
+    "note": "Studies of other physical complications are counted as 14 in the search summary and as 21 in the section on them.",
+    "blocks": [
+     27,
+     51
+    ]
+   },
+   {
+    "note": "The Discussion says removing one study (reference 8) in the heart rate sensitivity analysis hugely reduced heterogeneity without affecting the overall difference. The Results say removing that study increased the difference to 15.5 bpm and give no heterogeneity figure for it; heterogeneity fell to null when the two cross-sectional studies were removed.",
+    "blocks": [
+     39,
+     55
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "132 included studies of children and young people (25 years or younger) diagnosed with ARFID",
+   "n": "132 studies",
+   "age": "up to 25 years; 105 studies only 18 or younger, 15 only 5 or younger",
+   "sex": "not stated",
+   "country": "USA, Canada, Brazil, Japan, Indonesia, Australia, Turkey and Europe",
+   "setting": "mostly small clinical samples from eating disorder services; 5 community samples and 6 general paediatric clinical settings",
+   "how_identified": "diagnosed with ARFID before or at the time of publication (as reported by each study)"
+  },
+  {
+   "id": "g2",
+   "label": "6 studies comparing ARFID with healthy controls on BMI z-score or %median BMI",
+   "n": "846 (228 ARFID, 618 healthy controls)",
+   "age": "children up to 18 (one study 10-23 years)",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "clinical samples except one community sample",
+   "how_identified": "as reported by each study"
+  },
+  {
+   "id": "g3",
+   "label": "15 studies comparing ARFID with anorexia nervosa on BMI z-score or %median BMI",
+   "n": "1689 (597 ARFID, 1092 AN)",
+   "age": "11 studies of children up to 18, four up to 25",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "clinical samples except two",
+   "how_identified": "as reported by each study"
+  },
+  {
+   "id": "g4",
+   "label": "5 studies comparing heart rate in ARFID with anorexia nervosa",
+   "n": "685 (283 ARFID, 402 AN)",
+   "age": "one study included ages 10-22; others not stated",
+   "sex": "not stated",
+   "country": "not stated",
+   "setting": "clinical samples",
+   "how_identified": "as reported by each study"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Of 9058 studies found in the searches, 132 were included: 63 cross-sectional, 8 longitudinal, 9 research trials (baseline data only) and 55 case studies or series.",
+   "quote": "Of 9058 studies found in initial searches, we included 132 studies.",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "studies found",
+     "value": "9058",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "studies included",
+     "value": "132",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c1 A:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "The included studies of children and young people with ARFID reported on anthropometrics (128 studies), cardiovascular complications (27), nutritional deficiencies (34), puberty and menstruation (13), bone mineral density (12) and other complications (14).",
+   "quote": "We found studies reporting on the following: anthropometrics (n=128), cardiovascular complications (n=27), BMD (n=12), nutritional deficiencies (n=34), puberty and menstruation (n=13) and other complications that did not fit into the previous categories (n=14).",
+   "block": 27,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c2 A:c1"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Median Newcastle-Ottawa scores were 6 out of 9 for case-control and cohort studies and 6 out of 10 for cross-sectional studies; five of nine research trials had moderate risk of bias and four had high risk of bias.",
+   "quote": "We also found five out of the nine research trials had moderate risk of bias; the remaining four had high risk of bias.",
+   "block": 29,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "median Newcastle-Ottawa score, case-control",
+     "value": "6 out of 9",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "median Newcastle-Ottawa score, cohort",
+     "value": "6 out of 9",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "median Newcastle-Ottawa score, cross-sectional",
+     "value": "6 out of 10",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "research trials at moderate risk of bias",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "count": "5/9"
+    },
+    {
+     "measure": "research trials at high risk of bias",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "count": "4/9"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c3 A:c25"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Of 13 studies reporting the weight distribution of children and young people with ARFID, seven found the majority were underweight and six found the majority were within a healthy weight range.",
+   "quote": "Seven of the 13 studies reporting weight distribution of CYP with ARFID found the majority were living with underweight",
+   "block": 31,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "studies with majority underweight",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "count": "7/13"
+    },
+    {
+     "measure": "studies with majority in healthy weight range",
+     "value": "not stated",
+     "ci": null,
+     "p": null,
+     "count": "6/13"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c4 A:c2"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Pooling six studies, standardised BMI scores (BMI z-score or percent median BMI) were lower in children and young people with ARFID than in healthy controls (standardised mean difference -0.99; 95% CI -1.40 to -0.58; n=846), with high heterogeneity (I2 79.81%).",
+   "quote": "producing a large overall effect size for lower standardised BMI scores in ARFID (SMD: −0.99; 95% CI: −1.40 to –0.58; n=846)",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "healthy controls",
+   "result": [
+    {
+     "measure": "standardised mean difference, BMI z-score or %MBMI, ARFID vs healthy controls",
+     "value": "−0.99",
+     "ci": "−1.40 to –0.58",
+     "p": null
+    },
+    {
+     "measure": "I2",
+     "value": "79.81%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "B:c5 A:c3",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Removing the one community-sample study, the only one rated 'poor' quality, increased the difference in standardised BMI between ARFID and healthy controls (standardised mean difference -1.14; 95% CI -1.46 to -0.82; n=558) and reduced heterogeneity (I2 56.95%).",
+   "quote": "removal increased the effect size (SMD: −1.14; 95% CI: −1.46 to –0.82; n=558) and reduced the heterogeneity, I2: 56.95%.",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "healthy controls, sensitivity analysis",
+   "result": [
+    {
+     "measure": "standardised mean difference after removing one study",
+     "value": "−1.14",
+     "ci": "−1.46 to –0.82",
+     "p": null
+    },
+    {
+     "measure": "I2",
+     "value": "56.95%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c4 B:c6",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Pooling 15 studies, there was no overall difference in standardised BMI between ARFID and anorexia nervosa (standardised mean difference -0.00; 95% CI -0.31 to 0.31; n=1689), with high heterogeneity (I2 86.57%).",
+   "quote": "producing no overall difference in effect size (SMD: −0.00; 95% CI: −0.31, 0.31; n=1689; figure 3)",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [
+    {
+     "measure": "standardised mean difference, BMI z-score or %MBMI, ARFID vs anorexia nervosa",
+     "value": "−0.00",
+     "ci": "−0.31, 0.31",
+     "p": null
+    },
+    {
+     "measure": "I2",
+     "value": "86.57%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "A:c5 B:c7",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Removing six 'fair' quality studies from the ARFID versus anorexia nervosa comparison of standardised BMI left the difference not significant (standardised mean difference 0.18; 95% CI -0.19 to 0.54; n=1004; I2 82.85%).",
+   "quote": "increased the difference between ARFID and AN; however, SMD was still insignificant (SMD: 0.18; 95% CI: −0.19 to 0.54; n=1004) and heterogeneity was still high (I2: 82.85%).",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [
+    {
+     "measure": "standardised mean difference after removing fair-quality studies",
+     "value": "0.18",
+     "ci": "−0.19 to 0.54",
+     "p": null
+    },
+    {
+     "measure": "I2",
+     "value": "82.85%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "B:c8 A:c6",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "For the ARFID versus anorexia nervosa comparison of standardised BMI, the funnel plot was not perceived to be asymmetric, confirmed with Egger's test (p=0.64).",
+   "quote": "A funnel plot was not perceived to display asymmetry, confirmed with Egger’s test (p=0.64).",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Egger's test",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.64"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "B:c9 A:c5",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Meta-regression using available age and sex data found no significant associations with effect size in the ARFID versus anorexia nervosa comparison of standardised BMI (data not shown).",
+   "quote": "Meta-regression using available data on age and sex across studies found no significant associations with effect size (data not shown).",
+   "block": 34,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c10 A:c6"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Most longitudinal anthropometric data on ARFID came from 14 case studies, most of which reported rapid weight loss in the months before presentation.",
+   "quote": "Most of the longitudinal anthropometric data we found came from case studies (n=14), [...] most reporting rapid weight loss in the months before presentation.",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c11"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "One study found that individuals with ARFID had lower pre-diagnosis BMIs and lost significantly less weight during their illness than patients with anorexia nervosa (percent median BMI lost: 15% vs 21%; p=0.03).",
+   "quote": "One study found that individuals with ARFID had lower pre-diagnosis BMIs and lost significantly less weight during their illness than patients with AN (%MBMI lost: 15% vs 21%; p=0.03).",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [
+    {
+     "measure": "%MBMI lost, ARFID",
+     "value": "15%",
+     "ci": null,
+     "p": "p=0.03"
+    },
+    {
+     "measure": "%MBMI lost, anorexia nervosa",
+     "value": "21%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "A:c23 B:c11"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "One study reported that individuals with ARFID lost a mean of 9.6 kg (SD 9.1) before presentation for treatment.",
+   "quote": "another study reported individuals with ARFID lost a mean of 9.6±9.1 kg before presentation for treatment.",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean weight lost before presentation",
+     "value": "9.6±9.1 kg",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "new"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "In the only study that followed individuals with ARFID for multiple years, the percentage with severe acute malnutrition declined from 76% at 2 years of age to 52% at 11 years, and the percentage with severe chronic malnutrition declined from 51% to 25%.",
+   "quote": "The only study that followed individuals with ARFID for multiple years found that the percentage of them that had severe acute malnutrition (weight z-score ≤−2; from 76% at 2 years of age to 52% at 11 years of age) and those who had severe chronic malnutrition (height z-score ≤−2, 51% to 25%) declined over the years.",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "severe acute malnutrition",
+     "value": "76%",
+     "ci": null,
+     "p": null,
+     "time": "2 years of age"
+    },
+    {
+     "measure": "severe acute malnutrition",
+     "value": "52%",
+     "ci": null,
+     "p": null,
+     "time": "11 years of age"
+    },
+    {
+     "measure": "severe chronic malnutrition",
+     "value": "51% to 25%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c12 A:c22"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Five cross-sectional studies mentioned growth faltering or stunting in ARFID, with prevalence of growth delay ranging from 1.4% to 51%.",
+   "quote": "Five cross-sectional studies mentioned growth faltering or stunting in ARFID; the reported prevalence of growth delay across all five studies ranged from 1.4% to 51%.",
+   "block": 36,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "prevalence of growth delay across five studies",
+     "value": "1.4% to 51%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c13 A:c22"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "All non-case studies with heart rate or blood pressure data found mean values within the normal range for age in ARFID; several studies did report bradycardia in some individuals (3.92% to 52.6%), and around 2% had hypotension.",
+   "quote": "All non-case studies that contained data on HR or blood pressure (BP) in individuals with ARFID found the mean HR and BP to be within a normal range for age.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "bradycardia, range across studies",
+     "value": "3.92%–52.6%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "hypotension",
+     "value": "around 2%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c14 A:c9"
+  },
+  {
+   "id": "c17",
+   "kind": "case",
+   "statement": "Five case studies reported tachycardia in ARFID; most were in the context of electrolyte abnormalities or severe nutritional deficiencies.",
+   "quote": "Five case studies reported tachycardia in ARFID; most were reported in the context of electrolyte abnormalities or severe nutritional deficiencies.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c15"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "One study identified a subgroup within ARFID that had rapid weight loss and a shorter length of illness and also had a lower heart rate.",
+   "quote": "One study identified a subgroup within ARFID that had rapid weight loss and a shorter length of illness also had a lower HR.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "other individuals with ARFID",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c16"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "One study found that individuals with ARFID with acute and with chronic onset of symptoms had similar heart rates (76.2 vs 79.4 bpm, not significant) and blood pressures.",
+   "quote": "another study found individuals with ARFID who had acute compared with chronic ED symptom onset had similar HRs and BPs (acute: 76.2±15.5 beats per minute (bpm), chronic: 79.4±15.1 bpm, NS).",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "chronic symptom onset",
+   "result": [
+    {
+     "measure": "heart rate, acute onset (bpm)",
+     "value": "76.2±15.5",
+     "ci": null,
+     "p": "NS"
+    },
+    {
+     "measure": "heart rate, chronic onset (bpm)",
+     "value": "79.4±15.1",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c16 A:c11"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "In one study of ARFID, children under 12 had significantly higher heart rates (82.40 vs 76.15 bpm; p<0.05) and lower systolic blood pressure (109.72 vs 115.61; p<0.01) than those aged 12 or older.",
+   "quote": "CYP <12 years had significantly higher HRs (82.40±17.84 bpm vs 76.15±12.23 bpm; p<0.05) and lower systolic blood pressure (109.72±10.14 vs 115.61±8.31; p<0.01) than CYP ≥12 years.",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children and young people aged 12 or older",
+   "result": [
+    {
+     "measure": "heart rate, under 12 (bpm)",
+     "value": "82.40±17.84",
+     "ci": null,
+     "p": "p<0.05"
+    },
+    {
+     "measure": "heart rate, 12 or older (bpm)",
+     "value": "76.15±12.23",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "systolic blood pressure, under 12",
+     "value": "109.72±10.14",
+     "ci": null,
+     "p": "p<0.01"
+    },
+    {
+     "measure": "systolic blood pressure, 12 or older",
+     "value": "115.61±8.31",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c17 A:c11"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "In one study of ARFID, participants' weight status had no significant impact on their heart rate or blood pressure.",
+   "quote": "The weight status of the ARFID participants also had no significant impact on their HR or BP",
+   "block": 38,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c17 A:c11"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "All studies comparing ARFID with anorexia nervosa reported higher average heart rates, lower prevalence of bradycardia and higher blood pressure in ARFID, despite similar BMIs.",
+   "quote": "All studies comparing ARFID to AN, reported an average higher HRs, lower prevalence of bradycardia and higher BP in ARFID, despite similar BMIs.",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c18 A:c10"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "Pooling five studies, mean heart rate was higher in children and young people with ARFID than in those with anorexia nervosa (weighted mean difference 12.93 bpm; 95% CI 8.65 to 17.21; n=685), with high heterogeneity (I2 81.33%).",
+   "quote": "showing that mean HR was greater in ARFID (WMD: 12.93 bpm; 95% CI: 8.65 to 17.21; n=685; figure 4)",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [
+    {
+     "measure": "weighted mean difference in heart rate, ARFID vs anorexia nervosa",
+     "value": "12.93 bpm",
+     "ci": "8.65 to 17.21",
+     "p": null
+    },
+    {
+     "measure": "I2",
+     "value": "81.33%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c19"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "Removing the one study with participants over 18 increased the heart rate difference between ARFID and anorexia nervosa (weighted mean difference 15.5 bpm; 95% CI 12.87 to 18.19; n=623).",
+   "quote": "removal of which increased the difference in HR between ARFID and AN (WMD: 15.5 bpm; 95% CI: 12.87 to 18.19; n=623)",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [
+    {
+     "measure": "WMD heart rate after removing study with participants over 18",
+     "value": "15.5 bpm",
+     "ci": "12.87 to 18.19",
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c20 A:c8"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "Removing the two cross-sectional studies increased the heart rate difference between ARFID and anorexia nervosa to 16.20 bpm (95% CI 13.28 to 19.13; n=517) and reduced heterogeneity to null (I2 0.00).",
+   "quote": "which when removed increased the mean difference in HR between ARFID and AN to 16.20 bpm (95% CI: 13.28 to 19.13; n=517) and reduced the heterogeneity to null (I2: 0.00)",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [
+    {
+     "measure": "mean difference in heart rate after removing cross-sectional studies",
+     "value": "16.20 bpm",
+     "ci": "13.28 to 19.13",
+     "p": null
+    },
+    {
+     "measure": "I2",
+     "value": "0.00",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c21 A:c8"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "Removing the one study in which individuals with anorexia nervosa had a lower standardised BMI slightly reduced the heart rate difference between ARFID and anorexia nervosa (weighted mean difference 11.69; 95% CI 7.08 to 16.31; n=398; I2 75.91%).",
+   "quote": "removal of which slightly reduced the mean difference and heterogeneity (WMD: 11.69; 95% CI: 7.08 to 16.31; n=398; I2: 75.91%).",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [
+    {
+     "measure": "weighted mean difference after removing one study",
+     "value": "11.69",
+     "ci": "7.08 to 16.31",
+     "p": null
+    },
+    {
+     "measure": "I2",
+     "value": "75.91%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": true,
+   "from": "B:c22",
+   "sensitive_by": "builder"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "Meta-regression and subgroup analysis found no moderators of the heart rate difference between ARFID and anorexia nervosa (for example age, percentage female, type of study, year published).",
+   "quote": "Meta-regression and subgroup analysis found no moderators to this relationship (eg, age, percentage female, type of study, year published).",
+   "block": 39,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c22"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "One study found that the difference in heart rate between anorexia nervosa and ARFID was no longer significant after correcting for age.",
+   "quote": "one study found that the difference in HR between AN and ARFID was no longer significant after correcting for age.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c29",
+   "kind": "case",
+   "statement": "In case studies and series that gave bone mineral density z-scores, all individuals with ARFID except two had z-scores of -2 or lower (range: spine 0.4 to -4.1; hip -3.1 to -4.6).",
+   "quote": "had BMD z-scores ≤−2 (BMD z-score range: spine 0.4 to –4.1; hip −3.1 to –4.6).",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "spine BMD z-score range",
+     "value": "0.4 to –4.1",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "hip BMD z-score range",
+     "value": "−3.1 to –4.6",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c23 A:c12"
+  },
+  {
+   "id": "c30",
+   "kind": "case",
+   "statement": "Two cases of severe osteoporosis were reported in teenage boys with ARFID and healthy weight (hip bone mineral density z-scores -4.1 to -4.6).",
+   "quote": "two cases of severe osteoporosis were reported in teenage boys with healthy weight (hip BMD z-scores: −4.1 to −4.6).",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "hip BMD z-score",
+     "value": "−4.1 to −4.6",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c23 A:c13"
+  },
+  {
+   "id": "c31",
+   "kind": "finding",
+   "statement": "One cross-sectional study reported that 25% of individuals with ARFID had spine bone mineral density z-scores of -2 or lower and 77% had z-scores of -1 or lower.",
+   "quote": "one cross-sectional study reported that 25% of individuals with ARFID had BMD z-scores ≤−2 in their spine while 77% had BMD z-scores ≤−1.",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "spine BMD z-score ≤−2",
+     "value": "25%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "BMD z-score ≤−1",
+     "value": "77%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c24 A:c12"
+  },
+  {
+   "id": "c32",
+   "kind": "finding",
+   "statement": "One study found a mean bone mineral density z-score of -2.46 in individuals with ARFID, and another a mean bone mineral apparent density z-score of -1.44.",
+   "quote": "the mean BMD z-score in individuals with ARFID was −2.46. [...] the mean BMAD z-score in individuals with ARFID was −1.44.",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean BMD z-score (one study)",
+     "value": "−2.46",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "mean BMAD z-score (another study)",
+     "value": "−1.44",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c24 A:c12"
+  },
+  {
+   "id": "c33",
+   "kind": "finding",
+   "statement": "In one study of ARFID, lower BMI, lower BMI z-score, amenorrhea and delayed puberty were associated with low bone mineral density.",
+   "quote": "Lower BMI, lower BMI z-score, amenorrhea and delayed puberty were associated with low BMD.",
+   "block": 42,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c25 A:c13"
+  },
+  {
+   "id": "c34",
+   "kind": "finding",
+   "statement": "In the one study comparing bone mineral density with healthy controls, individuals with ARFID had lower z-scores for total body (-1.41 vs -0.5; p=0.021) and total body less head (-1.67 vs -0.74; p=0.055); the lumbar spine difference was not significant (-0.95 vs -0.67).",
+   "quote": "individuals with ARFID had significantly lower BMD z-scores in Total body (−1.41 vs −0.5; p=0.021) and total body less head (−1.67 vs −0.74; p=0.055); however, in the lumbar spine the difference not significant (−0.95 vs −0.67).",
+   "block": 43,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "healthy controls",
+   "result": [
+    {
+     "measure": "total body BMD z-score, ARFID",
+     "value": "−1.41",
+     "ci": null,
+     "p": "p=0.021"
+    },
+    {
+     "measure": "total body BMD z-score, healthy controls",
+     "value": "−0.5",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "total body less head BMD z-score, ARFID",
+     "value": "−1.67",
+     "ci": null,
+     "p": "p=0.055"
+    },
+    {
+     "measure": "total body less head BMD z-score, healthy controls",
+     "value": "−0.74",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "lumbar spine BMD z-score, ARFID",
+     "value": "−0.95",
+     "ci": null,
+     "p": "not significant"
+    },
+    {
+     "measure": "lumbar spine BMD z-score, healthy controls",
+     "value": "−0.67",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c26 A:c14"
+  },
+  {
+   "id": "c35",
+   "kind": "finding",
+   "statement": "Of two studies comparing bone mineral density in ARFID with anorexia nervosa, one found lower lumbar spine z-scores in ARFID (-2.00 vs -1.38; p<0.001) and the other found low scores in both (-1.88 and -1.43) with no significant difference.",
+   "quote": "One study found that individuals with ARFID had lower BMD z-scores in their lumbar spine than those with AN (−2.00 vs −1.38, ARFID vs AN, p<0.001). [...] there was no significant difference between the two.",
+   "block": 44,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [
+    {
+     "measure": "lumbar spine BMD z-score, ARFID (first study)",
+     "value": "−2.00",
+     "ci": null,
+     "p": "p<0.001"
+    },
+    {
+     "measure": "lumbar spine BMD z-score, anorexia nervosa (first study)",
+     "value": "−1.38",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "BMD z-score, ARFID (second study)",
+     "value": "−1.88±0.91",
+     "ci": null,
+     "p": "no significant difference"
+    },
+    {
+     "measure": "BMD z-score, anorexia nervosa (second study)",
+     "value": "−1.43±1.18",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c27"
+  },
+  {
+   "id": "c36",
+   "kind": "finding",
+   "statement": "All five studies with detailed dietary data reported a high prevalence of individuals with ARFID not eating the daily recommended intake of several micronutrients.",
+   "quote": "Five studies contained detailed data on the dietary nutritional content in ARFID; all of which reported a high prevalence of individuals with ARFID not eating the daily recommended intake (DRI) of several micronutrients.",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c28"
+  },
+  {
+   "id": "c37",
+   "kind": "finding",
+   "statement": "One study found that 67% of individuals with ARFID consumed less than 80% of the daily recommended intake of six or more micronutrients.",
+   "quote": "One study found that 67% of individuals with ARFID consumed <80% of the DRI of six or more micronutrients.",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "consumed <80% of recommended intake of six or more micronutrients",
+     "value": "67%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c16 B:c28"
+  },
+  {
+   "id": "c38",
+   "kind": "case",
+   "statement": "The searches identified 22 individuals with ARFID with severe micronutrient deficiencies that led to clinical disorders, including xerophthalmia (vitamin A), optic neuropathy (vitamin B12 and folate), Wernicke encephalopathy, severe osteoporosis, scurvy, pulmonary artery hypertension (vitamin C), rickets (vitamin D) and iron deficiency anaemia.",
+   "quote": "our searches identified 22 individuals with ARFID suffering from severe micronutritional deficiencies which led to clinical disorders",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "individuals with clinical disorders from severe micronutrient deficiency",
+     "value": "22",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "from": "B:c29 A:c17"
+  },
+  {
+   "id": "c39",
+   "kind": "finding",
+   "statement": "Compared with healthy controls, a higher percentage of individuals with ARFID did not meet the daily recommended intake, and they consumed a lower percentage of it, for almost all micronutrients tested.",
+   "quote": "In comparison to HC, a higher percentage of individuals with ARFID were not meeting the DRI and were consuming a lower percentage of the DRI in almost all micronutrients tested.",
+   "block": 47,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "healthy controls",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c30 A:c18"
+  },
+  {
+   "id": "c40",
+   "kind": "finding",
+   "statement": "In one study, individuals with ARFID consumed less of some micronutrients, such as vitamins C and A, than those with anorexia nervosa, but more of others, such as selenium and magnesium.",
+   "quote": "individuals with ARFID consumed less of some micronutrients, such as vitamin C and A, than those with AN but more of others, such as selenium and magnesium.",
+   "block": 47,
+   "more_blocks": [
+    45
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c30"
+  },
+  {
+   "id": "c41",
+   "kind": "finding",
+   "statement": "Amenorrhea (primary and secondary) prevalence was reported at around 10% in females with ARFID.",
+   "quote": "Amenorrhea (primary and secondary) prevalence was reported at around 10% in females with ARFID.",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "amenorrhea in females with ARFID",
+     "value": "around 10%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c31"
+  },
+  {
+   "id": "c42",
+   "kind": "finding",
+   "statement": "All studies comparing menstruation found that significantly more individuals with anorexia nervosa than with ARFID had menstrual problems, such as amenorrhea and irregular periods, despite similar BMIs.",
+   "quote": "all studies found significantly more individuals with AN experienced problems with their menstrual cycles, such as a higher prevalence of amenorrhea and more irregular periods, despite similar BMIs.",
+   "block": 49,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c31"
+  },
+  {
+   "id": "c43",
+   "kind": "finding",
+   "statement": "In one study, age at menarche was older in ARFID than in healthy controls (13.1 vs 12.7 years), but not statistically significantly, and was similar to that in anorexia nervosa (13.2 years).",
+   "quote": "One study reported that age at menarche in ARFID was older than in HC (13.1 and 12.7 years, respectively); however, this was not statistically significant.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "healthy controls and anorexia nervosa",
+   "result": [
+    {
+     "measure": "age at menarche, ARFID (years)",
+     "value": "13.1",
+     "ci": null,
+     "p": "not statistically significant"
+    },
+    {
+     "measure": "age at menarche, healthy controls (years)",
+     "value": "12.7",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "age at menarche, anorexia nervosa (years)",
+     "value": "13.2",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c32 A:c20"
+  },
+  {
+   "id": "c44",
+   "kind": "finding",
+   "statement": "Two of three studies, all drawing on the same participant pool, reported lower Tanner stages of breast and pubic hair development in ARFID than in anorexia nervosa and healthy controls, but the ARFID participants were significantly younger; the third study, with controls of similar age, found similar stages.",
+   "quote": "Two of the three studies reported that individuals with ARFID were at significantly lower Tanner stages in breast and pubic hair development than AN and HC. [...] However, the individuals with ARFID were significantly younger than the HC, and those with AN.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa and healthy controls",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c32"
+  },
+  {
+   "id": "c45",
+   "kind": "finding",
+   "statement": "The prevalence of electrolyte abnormalities in ARFID was reported to be between 23.1% and 73.7%; in one study 23.1% had hypokalaemia and 7.7% had hypophosphatemia.",
+   "quote": "The prevalence of electrolyte abnormalities in ARFID was reported to be between 23.1% and 73.7%",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "electrolyte abnormalities, range across studies",
+     "value": "23.1% to 73.7%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "hypokalaemia (one study)",
+     "value": "23.1%",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "hypophosphatemia (one study)",
+     "value": "7.7%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c33"
+  },
+  {
+   "id": "c46",
+   "kind": "finding",
+   "statement": "One study found significantly more individuals with ARFID than with anorexia nervosa had electrolyte abnormalities (23% vs 10%, p=0.03).",
+   "quote": "Another study found that significantly more individuals with ARFID had electrolyte abnormalities than those with AN (23% and 10% respectively, p=0.03).",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [
+    {
+     "measure": "electrolyte abnormalities, ARFID",
+     "value": "23%",
+     "ci": null,
+     "p": "p=0.03"
+    },
+    {
+     "measure": "electrolyte abnormalities, anorexia nervosa",
+     "value": "10%",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c34 A:c21"
+  },
+  {
+   "id": "c47",
+   "kind": "case",
+   "statement": "In one case, a 3-year-old boy with ARFID had hypokalaemia so severe that it led to rhabdomyolysis.",
+   "quote": "in one case of ARFID in a 3-year-old boy, his hypokalaemia was so severe it led to rhabdomyolysis.",
+   "block": 52,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c35"
+  },
+  {
+   "id": "c48",
+   "kind": "finding",
+   "statement": "One study found that 93 of 207 (44.9%) children and young people with ARFID had one or more medical symptoms associated with their eating disorder, from a list including lethargy, dizziness, syncope, dehydration, hypothermia and constipation.",
+   "quote": "One study found that 93 out of 207 (44.9%) CYP with ARFID had one or more of these medical symptoms associated with their ED.",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "one or more medical symptoms",
+     "value": "44.9%",
+     "ci": null,
+     "p": null,
+     "count": "93/207"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c36"
+  },
+  {
+   "id": "c49",
+   "kind": "finding",
+   "statement": "Some severe but rare conditions, such as Ogilvie's syndrome, hypoalbuminemia and superior mesenteric artery syndrome, were reported in ARFID, but their prevalence remains unknown.",
+   "quote": "some severe, but rare, conditions associated with ARFID, such as Ogilvie’s syndrome, hypoalbuminemia and superior mesenteric artery syndrome, were reported by included studies, but the prevalence rates remain unknown.",
+   "block": 53,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c36"
+  },
+  {
+   "id": "c50",
+   "kind": "interpretation",
+   "statement": "The authors say many studies reported individuals with ARFID at healthy weight or overweight, which they take to show ARFID is not exclusively a low-weight eating disorder.",
+   "quote": "We found many studies reporting individuals with ARFID at healthy weight or overweight, which is an important observation and highlights that ARFID is not an exclusively low-weight ED, and individuals can present across the weight spectrum.",
+   "block": 54,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c37"
+  },
+  {
+   "id": "c51",
+   "kind": "interpretation",
+   "statement": "The authors say micronutrient deficiencies, electrolyte abnormalities and low BMD did not necessarily discriminate by weight (though low BMD was associated with lower BMI), and some of the most severe cases were in individuals of healthy or overweight status.",
+   "quote": "all of which did not necessarily discriminate based on the patient’s weight (though low BMD was found to be associated with lower BMI status). Some of the most severe cases of micronutrient deficiencies and low BMD were reported in individuals of healthy or overweight status.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c38 A:c27"
+  },
+  {
+   "id": "c52",
+   "kind": "interpretation",
+   "statement": "The authors say they found little evidence for the impact of ARFID on growth and puberty.",
+   "quote": "We found little evidence for the impact of ARFID on growth and puberty",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c39"
+  },
+  {
+   "id": "c53",
+   "kind": "interpretation",
+   "statement": "The authors say the differences in Tanner stage and age at menarche between ARFID and the comparison groups were most likely due to the age difference.",
+   "quote": "Therefore, the differences in Tanner stage and age at menarche were most likely due to the age difference.",
+   "block": 50,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa and healthy controls",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c32"
+  },
+  {
+   "id": "c54",
+   "kind": "interpretation",
+   "statement": "The authors say that in sensitivity analysis removal of one study hugely reduced heart rate heterogeneity without affecting the overall difference, which they consider reassuring for the validity of the finding of higher heart rates in ARFID than AN.",
+   "quote": "in the HR analysis the removal of one study in sensitivity analysis hugely reduced heterogeneity without affecting overall WMD, which is reassuring for the validity of the findings of higher HRs in ARFID versus AN",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c40"
+  },
+  {
+   "id": "c55",
+   "kind": "interpretation",
+   "statement": "The authors hypothesise that heart rate differences between ARFID and anorexia nervosa, despite similar levels of underweight, may be moderated by the often more chronic nature of underweight in ARFID.",
+   "quote": "We hypothesise that differences in HR between ARFID and AN, despite similar levels of underweight, may be moderated by the often more chronic nature of underweight in ARFID.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c28 B:c41"
+  },
+  {
+   "id": "c56",
+   "kind": "interpretation",
+   "statement": "The authors say one possible explanation for the higher heart rate in ARFID than in anorexia nervosa is that children and young people with ARFID tend to be younger, though their meta-regression found no association between age or age difference and effect size.",
+   "quote": "One possible explanation for the greater HR in ARFID versus AN could be that CYP with ARFID tend to be younger than those with AN",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c29 B:c41"
+  },
+  {
+   "id": "c57",
+   "kind": "interpretation",
+   "statement": "The authors say their findings raise questions about the suitability of using anorexia nervosa exclusively as a model for physical health risk in ARFID.",
+   "quote": "our findings also raise questions about the suitability of using AN exclusively as a model for physical health risk in ARFID",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c42"
+  },
+  {
+   "id": "c58",
+   "kind": "recommendation",
+   "statement": "The authors recommend comprehensive physical health checks for every individual with ARFID, regardless of their weight status.",
+   "quote": "Our review has highlighted the need for comprehensive physical health checks for every individual with ARFID, regardless of their weight status.",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c30 B:c43"
+  },
+  {
+   "id": "c59",
+   "kind": "recommendation",
+   "statement": "The authors suggest that detailed dietetic and physical health assessments be considered for children and young people with ARFID, alongside and irrespective of weight and height measurements.",
+   "quote": "detailed dietetic assessments and physical health assessments should be considered when assessing CYP with ARFID, alongside and irrespective of weight and height measurements.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c44 A:c31"
+  },
+  {
+   "id": "c60",
+   "kind": "recommendation",
+   "statement": "The authors recommend monitoring growth and development in children and young people with ARFID, given the nutritional concerns.",
+   "quote": "though we would still advocate for monitoring growth and development in CYP with ARFID given the nutritional concerns and the known association between nutrition and growth.",
+   "block": 56,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c31 B:c44"
+  },
+  {
+   "id": "c61",
+   "kind": "recommendation",
+   "statement": "The authors suggest a more nuanced approach to assessing risk in children and young people with ARFID than the one currently used for anorexia nervosa.",
+   "quote": "Our review has also highlighted the need for a more nuanced approach when assessing for risk in CYP with ARFID compared with what is currently in use for AN.",
+   "block": 14,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "anorexia nervosa",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c45 A:c30"
+  },
+  {
+   "id": "c62",
+   "kind": "recommendation",
+   "statement": "The authors recommend multi-agency vigilance and attention to physical risk in ARFID.",
+   "quote": "ARFID carries the potential for significant and profound physical complications and so here we call for multi-agency vigilance and attention to physical risk.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c45"
+  },
+  {
+   "id": "c63",
+   "kind": "recommendation",
+   "statement": "The authors recommend more representative samples in ARFID research, such as population-based studies or those seen by general practitioners or paediatricians, rather than only specialist eating disorder teams.",
+   "quote": "we emphasise the need for more representative samples, such as population-based studies or at least those seen by General Practitioners or paediatricians, rather than just specialist ED teams.",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c46 A:c32"
+  },
+  {
+   "id": "c64",
+   "kind": "recommendation",
+   "statement": "The authors recommend making longitudinal studies of ARFID's long- and short-term risks a high priority.",
+   "quote": "Therefore, longitudinal studies should be a high priority to investigate ARFID’s long- and short-term risks.",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c46"
+  },
+  {
+   "id": "c65",
+   "kind": "recommendation",
+   "statement": "The authors recommend prospective, standardised approaches to measuring anthropometry and other recognised risk factors in ARFID.",
+   "quote": "This all calls for prospective, standardised approaches to measurement of anthropometry and other recognised risk factors",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c32 B:c46"
+  },
+  {
+   "id": "c66",
+   "kind": "limitation",
+   "statement": "The authors state that high heterogeneity in the three meta-analyses (I2 79.8%, 86.6% and 81.3%) is an important limitation for interpretation; most studies were retrospective, variables were not necessarily primary outcomes, and measurement approaches were likely not standardised.",
+   "quote": "high levels of heterogeneity in these analyses (I2: 79.8, 86.6%, and 81.3%, respectively) introduce complexity and are an important limitation for their interpretation",
+   "block": 55,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c47 A:c33"
+  },
+  {
+   "id": "c67",
+   "kind": "limitation",
+   "statement": "The authors state that most studies were small clinical samples rather than population-based, which may have accounted for the wide prevalence estimates; only five studies were of true community samples and six from general paediatric clinical settings.",
+   "quote": "a key limitation of our review is that most studies found were small, clinical samples rather than population-based, which may have accounted for the wide prevalence estimates for many physical health complications.",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c34 B:c48"
+  },
+  {
+   "id": "c68",
+   "kind": "limitation",
+   "statement": "The authors state that many included studies were cross-sectional, with few describing longitudinal changes in physical parameters, which matters for understanding impact on growth and development.",
+   "quote": "Many of the included studies were also cross-sectional, with few studies identified describing longitudinal changes in physical parameters.",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c49 A:c34"
+  },
+  {
+   "id": "c69",
+   "kind": "cited",
+   "statement": "ARFID onset is usually in childhood (under 12 years), with a prevalence between 3.2% and 15.5% in primary school-aged children and about 0.5% across all ages.",
+   "quote": "The onset of ARFID is usually in childhood (<12 years of age),2 with a prevalence between 3.2% and 15.5% in primary school-aged children and ~0.5% across all ages.",
+   "block": 16,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c35 B:c50",
+   "cites": "2 Bourne L, Bryant-Waugh R, Cook J, et al. Avoidant/restrictive food intake disorder: a systematic scoping review of the current literature. Psychiatry Res 2020;288:112961"
+  },
+  {
+   "id": "c70",
+   "kind": "cited",
+   "statement": "ARFID has been reported as the cause of death in a child.",
+   "quote": "ARFID has been reported as cause of death in a child.",
+   "block": 57,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c51",
+   "cites": "110 Mutch A. Alfie Nicholls: prevention of future deaths report. Courts and Tribunals Judiciary, 2024"
+  }
+ ]
+}

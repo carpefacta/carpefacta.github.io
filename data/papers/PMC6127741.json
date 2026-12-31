@@ -1,0 +1,2272 @@
+{
+ "paper": {
+  "pmcid": "PMC6127741",
+  "pmid": "30233458",
+  "doi": "10.3389/fpsyg.2018.01608",
+  "title": "Avoidant/Restrictive Food Intake Disorder: A Longitudinal Study of Malnutrition and Psychopathological Risk Factors From 2 to 11 Years of Age",
+  "year": "2018",
+  "journal": "Front Psychol",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "Grant from the Department of Pedagogy, Psychology, Philosophy, University of Cagliari, Cagliari, Italy.",
+  "conflicts": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+  "terms_used": "Infantile Anorexia (IA) by DC:0-3R criteria (Zero To Three, 2005); the authors say DSM-5 defines it as the first ARFID subtype, 'apparent lack of interest in eating or food'; the research team clarified after DSM-5 that the children met this subtype",
+  "topics": [
+   "arfid",
+   "older-feeding-diagnosis"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The text says mothers' scores on the SCL-90-R global indices and all nine subscales increased significantly at Assessment 4, and the abstract says mothers' symptoms worsened over time. In Table 5 the Global Severity Index is 1.8 at Assessment 1, 1.2 at Assessments 2 and 3, and 1.5 at Assessment 4, and Psychoticism is 1.7 at Assessment 1 and 1.5 at Assessment 4.",
+    "blocks": [
+     5,
+     97,
+     102,
+     113
+    ]
+   },
+   {
+    "note": "The text says mothers' EAT-40 scores increased significantly at Assessment 4, but Table 5 has empty cells for all EAT-40 scores at Assessment 4.",
+    "blocks": [
+     98,
+     115,
+     116,
+     117,
+     118
+    ]
+   },
+   {
+    "note": "Table 2 prints \"0 (80%)\" for no malnutrition in the chronic group at Assessment 3; the other three rows of that column already add up to all 80 children.",
+    "blocks": [
+     50,
+     51,
+     52,
+     53
+    ]
+   },
+   {
+    "note": "Table 4 labels the column for females at Assessment 4 with a mean age of 7.9 years; Table 1 gives 11.2 years.",
+    "blocks": [
+     31,
+     84
+    ]
+   },
+   {
+    "note": "The abstract and discussion present the greater severity in girls as a result at 11 years. The results text reports overall sex effects on four CBCL scales and no significant Sex by Time interaction, while the letters in Table 4 mark girls’ Assessment 4 scores as different from boys’ on several scales.",
+    "blocks": [
+     5,
+     93,
+     94,
+     96,
+     145
+    ]
+   },
+   {
+    "note": "Regression sample: the results describe the regression without naming a subgroup; the discussion says it was done in the children with persistent malnutrition up to 11 years. The printed F(4,80) does not fit all 113 children.",
+    "blocks": [
+     130,
+     146
+    ]
+   },
+   {
+    "note": "The abstract gives the mean age at the third assessment as 7 years; Table 1 gives a mean of 7.9 years.",
+    "blocks": [
+     4,
+     27
+    ]
+   },
+   {
+    "note": "The abstract says that at the last assessment mothers’ psychopathology and eating attitudes, malnutrition severity and child problems were significantly associated. In Table 6 malnutrition severity at Assessment 4 was significantly correlated with child problems and maternal depression, but not with maternal anxiety (0.19) or eating attitudes (0.18).",
+    "blocks": [
+     5,
+     125,
+     126,
+     127,
+     128
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Children diagnosed with Infantile Anorexia (IA, DC:0-3R) who completed all four assessments",
+   "n": "113",
+   "age": "mean 2.3 years (SD 0.4) at diagnosis; reassessed at 5.1, 7.9 and 11.2 years",
+   "sex": "58 boys, 55 girls",
+   "country": "Italy",
+   "setting": "pediatric hospital in Rome",
+   "how_identified": "clinician diagnosis of IA by DC:0-3R criteria, two independent clinicians (k = 0.93); structured interview with mother"
+  },
+  {
+   "id": "g2",
+   "label": "Mothers of the 113 children with IA",
+   "n": "113",
+   "age": "mean 31.3 years (SD 4.6)",
+   "sex": "female",
+   "country": "Italy",
+   "setting": "pediatric hospital in Rome",
+   "how_identified": "mothers of children diagnosed with IA"
+  },
+  {
+   "id": "g3",
+   "label": "Girls with IA (and their mothers), subgroup",
+   "n": "55",
+   "age": "mean 11.2 years at last assessment",
+   "sex": "female",
+   "country": "Italy",
+   "setting": "pediatric hospital in Rome",
+   "how_identified": "clinician diagnosis of IA by DC:0-3R criteria"
+  },
+  {
+   "id": "g4",
+   "label": "Boys with IA (and their mothers), subgroup",
+   "n": "58",
+   "age": "mean 11.2 years at last assessment",
+   "sex": "male",
+   "country": "Italy",
+   "setting": "pediatric hospital in Rome",
+   "how_identified": "clinician diagnosis of IA by DC:0-3R criteria"
+  },
+  {
+   "id": "g5",
+   "label": "Children with IA in the regression at 11 years (the discussion describes them as those with persistent malnutrition)",
+   "n": "not stated",
+   "age": "11 years",
+   "sex": "not stated",
+   "country": "Italy",
+   "setting": "pediatric hospital in Rome",
+   "how_identified": "clinician diagnosis of IA by DC:0-3R criteria; described as malnourished up to 11 years"
+  },
+  {
+   "id": "g6",
+   "label": "Children in g1 with chronic malnutrition at Assessment 1",
+   "n": "80",
+   "age": "mean about 2 years at Assessment 1",
+   "sex": "not stated",
+   "country": "Italy",
+   "setting": "pediatric hospital in Rome",
+   "how_identified": "weight for height and height for age against growth charts (Waterlow criteria)"
+  },
+  {
+   "id": "g7",
+   "label": "Children in g1 with acute malnutrition at Assessment 1",
+   "n": "21",
+   "age": "mean about 2 years at Assessment 1",
+   "sex": "not stated",
+   "country": "Italy",
+   "setting": "pediatric hospital in Rome",
+   "how_identified": "weight for height and height for age against growth charts (Waterlow criteria)"
+  },
+  {
+   "id": "g8",
+   "label": "Children in g1 with acute/chronic malnutrition at Assessment 1",
+   "n": "12",
+   "age": "mean about 2 years at Assessment 1",
+   "sex": "not stated",
+   "country": "Italy",
+   "setting": "pediatric hospital in Rome",
+   "how_identified": "weight for height and height for age against growth charts (Waterlow criteria)"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Of a larger sample of 241 children with IA, 128 were excluded because longitudinal data were missing; 113 children (58 boys, 55 girls) and their mothers completed all four assessments, at mean ages 2, 5, 7 and 11 years.",
+   "quote": "They were part of a larger sample of 241 children and their mothers, who had been diagnosed with IA, based on the DC: 0-3R’s criteria (Zero To Three, 2005). However, 128 participants were excluded from the data analyses of the present study because no longitudinal data were available",
+   "block": 22,
+   "more_blocks": [
+    4
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "All 113 children were full-term without medical problems with normal psychomotor development; 86% had been breastfed and 79.5% were firstborn. Mean maternal age was 31.3 years (SD 4.6), 90% of mothers were married, 88% had a secondary school diploma and 95% of families were of middle socioeconomic status.",
+   "quote": "All these children were full-term, without medical problems, and their psychomotor development was in the normal range; maternal mean age was 31.3 (SD = 4.6). Most of the children had been breastfed (86%) and were firstborn (79.5%).",
+   "block": 22,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Of the 113 children assessed at diagnosis, 70.8% had chronic, 18.6% acute and 10.6% acute/chronic malnutrition.",
+   "quote": "At the Assessment 1°, out of the sample of 113 children: 70.8% (50% boys, 50% girls) were suffering from “chronic,” 18.6% (62% boys, 38% girls) were suffering from “acute,” and 10.6% (42% boys, 58% girls) were suffering from “acute/chronic” malnutrition.",
+   "block": 46,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Type of malnutrition: chronic",
+     "value": "70.8%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 1"
+    },
+    {
+     "measure": "Type of malnutrition: acute",
+     "value": "18.6%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 1"
+    },
+    {
+     "measure": "Type of malnutrition: acute/chronic",
+     "value": "10.6%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c3"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "At diagnosis 90 children (80%) suffered from severe or moderate malnutrition.",
+   "quote": "specifically, 90 children (80%) suffered from severe or moderate malnutrition at the time of diagnosis",
+   "block": 143,
+   "more_blocks": [
+    22
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Severe or moderate malnutrition",
+     "value": "80%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 1",
+     "count": "90/113"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "At 11 years, 71 of the 113 children (63%) still had moderate to severe malnutrition, 11 (10%) had mild malnutrition and 31 (27%) no longer had malnutrition; the abstract sums this as 73% with ongoing mild to severe malnutrition.",
+   "quote": "A steady improvement in the severity of malnutrition over time emerged, however, at 11 years of age, 71 children (63%) still showed moderate to severe malnutrition, 11 children (10%) were mildly malnourished, and 31 children (27%) were no longer malnourished.",
+   "block": 143,
+   "more_blocks": [
+    5,
+    22
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Moderate to severe malnutrition",
+     "value": "63%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 4",
+     "count": "71/113"
+    },
+    {
+     "measure": "Mild malnutrition",
+     "value": "10%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 4",
+     "count": "11/113"
+    },
+    {
+     "measure": "No malnutrition",
+     "value": "27%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 4",
+     "count": "31/113"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c8"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "The degree of malnutrition decreased significantly over the four assessments: it was higher at Assessment 1 (median 2.82) than at Assessment 3 (2.49) or Assessment 4 (1.86), and higher at Assessment 2 (2.81) than at Assessments 3 and 4 (all p < 0.001).",
+   "quote": "a significant difference between the four assessments (χ2 = 107.80, p = 0.000) indicated that the degree of malnutrition was significantly higher at the Assessment 1° (Mdn = 2.82) than at either Assessment 3° (Mdn = 2.49) or Assessment 4° (Mdn = 1.86), z = -4.21, p < 0.001 and z = -6.31, p < 0.001, respectively.",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "earlier assessments of the same children",
+   "result": [
+    {
+     "measure": "Degree of malnutrition (0 to 3), median",
+     "value": "2.82",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 1"
+    },
+    {
+     "measure": "Degree of malnutrition (0 to 3), median",
+     "value": "2.81",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 2"
+    },
+    {
+     "measure": "Degree of malnutrition (0 to 3), median",
+     "value": "2.49",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 3"
+    },
+    {
+     "measure": "Degree of malnutrition (0 to 3), median",
+     "value": "1.86",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Friedman chi-square, four assessments",
+     "value": "107.80",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "Assessment 1 vs 3, z",
+     "value": "-4.21",
+     "ci": null,
+     "p": "< 0.001"
+    },
+    {
+     "measure": "Assessment 1 vs 4, z",
+     "value": "-6.31",
+     "ci": null,
+     "p": "< 0.001"
+    },
+    {
+     "measure": "Assessment 2 vs 3, z",
+     "value": "-4.21",
+     "ci": null,
+     "p": "< 0.001"
+    },
+    {
+     "measure": "Assessment 2 vs 4, z",
+     "value": "-4.7",
+     "ci": null,
+     "p": "< 0.001"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c4 A:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "In the chronic malnutrition group (n = 80) the degree of malnutrition fell significantly over the four assessments (median 2.84 at Assessment 1 to 1.76 at Assessment 4).",
+   "quote": "In the chronic group, the level of degree of malnutrition was significantly higher at the Assessment 1° (Mdn = 2.84) than at either Assessment 3° (Mdn = 2.52) or Assessment 4° (Mdn = 1.76)",
+   "block": 66,
+   "more_blocks": [
+    49
+   ],
+   "groups": [
+    "g6"
+   ],
+   "comparison": "earlier assessments of the same children",
+   "result": [
+    {
+     "measure": "Degree of malnutrition (0 to 3), median",
+     "value": "2.84",
+     "ci": null,
+     "p": null,
+     "group": "g6",
+     "time": "Assessment 1"
+    },
+    {
+     "measure": "Degree of malnutrition (0 to 3), median",
+     "value": "2.88",
+     "ci": null,
+     "p": null,
+     "group": "g6",
+     "time": "Assessment 2"
+    },
+    {
+     "measure": "Degree of malnutrition (0 to 3), median",
+     "value": "2.52",
+     "ci": null,
+     "p": null,
+     "group": "g6",
+     "time": "Assessment 3"
+    },
+    {
+     "measure": "Degree of malnutrition (0 to 3), median",
+     "value": "1.76",
+     "ci": null,
+     "p": null,
+     "group": "g6",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Friedman chi-square",
+     "value": "102.169",
+     "ci": null,
+     "p": "0.000"
+    },
+    {
+     "measure": "Assessment 1 vs 4, z",
+     "value": "-5.77",
+     "ci": null,
+     "p": "< 0.001"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "In the acute/chronic malnutrition group (n = 12), the degree of malnutrition was significantly higher at Assessment 1 (median 2.92) than at Assessment 4 (median 1.96, p < 0.05).",
+   "quote": "In the acute/chronic group, the level of degree of malnutrition was significantly higher at the Assessment 1° (Mdn = 2.92) than at Assessment 4° (Mdn = 1.96) z = -1.93, p < 0.05.",
+   "block": 66,
+   "more_blocks": [
+    59
+   ],
+   "groups": [
+    "g8"
+   ],
+   "comparison": "earlier assessments of the same children",
+   "result": [
+    {
+     "measure": "Degree of malnutrition (0 to 3), median",
+     "value": "2.92",
+     "ci": null,
+     "p": null,
+     "group": "g8",
+     "time": "Assessment 1"
+    },
+    {
+     "measure": "Degree of malnutrition (0 to 3), median",
+     "value": "1.96",
+     "ci": null,
+     "p": null,
+     "group": "g8",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Friedman chi-square",
+     "value": "8.350",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Assessment 1 vs 4, z",
+     "value": "-1.93",
+     "ci": null,
+     "p": "< 0.05"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "In the acute malnutrition group, no significant differences in the degree of malnutrition emerged over the four assessments.",
+   "quote": "No significant differences over time with respect to the degrees of malnutrition in the acute group emerged (Figure 2).",
+   "block": 66,
+   "more_blocks": [],
+   "groups": [
+    "g7"
+   ],
+   "comparison": "earlier assessments of the same children",
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c6 A:c6"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "At Assessment 4 the degree of malnutrition differed by type: it was greater in the acute group than in the chronic group (z = -2.57, p < 0.05), with no difference between the chronic and acute/chronic groups (p = 0.18) or between the acute and acute/chronic groups (p = 0.12).",
+   "quote": "a significant difference between the chronic group and the acute group (z = -2.57, p < 0.05), with the degree of malnutrition being greater for the acute group than for the chronic group.",
+   "block": 64,
+   "more_blocks": [],
+   "groups": [
+    "g6",
+    "g7",
+    "g8"
+   ],
+   "comparison": "chronic versus acute versus acute/chronic malnutrition groups",
+   "result": [
+    {
+     "measure": "Kruskal-Wallis chi-square, three types",
+     "value": "6.64",
+     "ci": null,
+     "p": "0.04",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Chronic vs acute, z",
+     "value": "-2.57",
+     "ci": null,
+     "p": "< 0.05",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Chronic vs acute/chronic",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.18",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Acute vs acute/chronic",
+     "value": "not stated",
+     "ci": null,
+     "p": "0.12",
+     "time": "Assessment 4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c7 A:c7"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "At the last assessment, malnutrition was still severe in 52% of the children who started with acute malnutrition, 25% of those with chronic and 25% of those with acute/chronic malnutrition; none of the acute group, 35% of the chronic group and 25% of the acute/chronic group had no malnutrition.",
+   "quote": "Severe | 16 (76%) | 15 (72%) | 13 (62%) | 11 (52%)",
+   "block": 55,
+   "more_blocks": [
+    48,
+    49,
+    50,
+    53,
+    54,
+    58,
+    59,
+    60,
+    63
+   ],
+   "groups": [
+    "g6",
+    "g7",
+    "g8"
+   ],
+   "comparison": "type of malnutrition at diagnosis",
+   "result": [
+    {
+     "measure": "Severe malnutrition",
+     "value": "25%",
+     "ci": null,
+     "p": null,
+     "group": "g6",
+     "time": "Assessment 4",
+     "count": "20/80"
+    },
+    {
+     "measure": "Severe malnutrition",
+     "value": "52%",
+     "ci": null,
+     "p": null,
+     "group": "g7",
+     "time": "Assessment 4",
+     "count": "11/21"
+    },
+    {
+     "measure": "Severe malnutrition",
+     "value": "25%",
+     "ci": null,
+     "p": null,
+     "group": "g8",
+     "time": "Assessment 4",
+     "count": "3/12"
+    },
+    {
+     "measure": "No malnutrition",
+     "value": "35%",
+     "ci": null,
+     "p": null,
+     "group": "g6",
+     "time": "Assessment 4",
+     "count": "28/80"
+    },
+    {
+     "measure": "No malnutrition",
+     "value": "0%",
+     "ci": null,
+     "p": null,
+     "group": "g7",
+     "time": "Assessment 4",
+     "count": "0/21"
+    },
+    {
+     "measure": "No malnutrition",
+     "value": "25%",
+     "ci": null,
+     "p": null,
+     "group": "g8",
+     "time": "Assessment 4",
+     "count": "3/12"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "On the mother-completed Child Behavior Checklist 1½–5, children's Internalizing and Externalizing scores increased significantly from Assessment 1 to Assessment 2 (internalizing mean 26.1 to 29.8; externalizing 20.3 to 22.3); no significant effects of sex or sex by time were found.",
+   "quote": "Analyses of the CBCL/1½–5 (Table 3) revealed a significant effect of Time on the Internalizing and Externalizing scales, where the children’s scores increased significantly at the Assessment 2°. No significant effects for Sex or its interactions with Time emerged.",
+   "block": 69,
+   "more_blocks": [
+    78,
+    79,
+    70,
+    71,
+    80
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "Assessment 1 of the same children",
+   "result": [
+    {
+     "measure": "CBCL/1½–5 Internalizing, mean (SD)",
+     "value": "26.1 (13.8)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 1"
+    },
+    {
+     "measure": "CBCL/1½–5 Internalizing, mean (SD)",
+     "value": "29.8 (13.3)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 2"
+    },
+    {
+     "measure": "Internalizing, effect of time, F(1,111)",
+     "value": "6.66",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Internalizing, η2",
+     "value": "0.05",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "CBCL/1½–5 Externalizing, mean (SD)",
+     "value": "20.3 (8.1)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 1"
+    },
+    {
+     "measure": "CBCL/1½–5 Externalizing, mean (SD)",
+     "value": "22.3 (8.1)",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "time": "Assessment 2"
+    },
+    {
+     "measure": "Externalizing, effect of time, F(1,111)",
+     "value": "5.47",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Externalizing, η2",
+     "value": "0.06",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c9 A:c8"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "On the preschool-version CBCL subscales, Somatic Complaints, Attention Problems and Anxious/Depressed rose significantly from the first to the second assessment, while Withdrawn/Depressed, Aggressive Behavior and Emotionally Reactive did not change significantly.",
+   "quote": "Somatic Complaints | 7.08 (4.1) | 8.4 (4.2) | 8.66∗∗ | 0.07 | > 6",
+   "block": 72,
+   "more_blocks": [
+    71,
+    73,
+    74,
+    75,
+    76,
+    77,
+    80
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "Assessment 1 of the same children",
+   "result": [
+    {
+     "measure": "Somatic Complaints, effect of time, F(1,111)",
+     "value": "8.66",
+     "ci": null,
+     "p": "< 0.01"
+    },
+    {
+     "measure": "Attention Problems, effect of time, F(1,111)",
+     "value": "8.72",
+     "ci": null,
+     "p": "< 0.01"
+    },
+    {
+     "measure": "Anxious/Depressed, effect of time, F(1,111)",
+     "value": "7.93",
+     "ci": null,
+     "p": "< 0.01"
+    },
+    {
+     "measure": "Withdrawn/Depressed, effect of time, F(1,111)",
+     "value": "2.92",
+     "ci": null,
+     "p": null,
+     "p_note": "not marked as significant in Table 3"
+    },
+    {
+     "measure": "Aggressive Behavior, effect of time, F(1,111)",
+     "value": "3.51",
+     "ci": null,
+     "p": null,
+     "p_note": "not marked as significant in Table 3"
+    },
+    {
+     "measure": "Emotionally Reactive, effect of time, F(1,111)",
+     "value": "3.57",
+     "ci": null,
+     "p": null,
+     "p_note": "not marked as significant in Table 3"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c9"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "On the mother-completed Child Behavior Checklist 6–18, children's Internalizing and Externalizing scores increased significantly from the third assessment (mean age 7.9 years) to the last (mean age 11.2 years).",
+   "quote": "Analyses of the CBCL/6–18 (Table 4) revealed a significant effect of Time on the Internalizing and Externalizing Scales, where the children’s scores increased significantly at the Assessment 4°.",
+   "block": 81,
+   "more_blocks": [
+    93,
+    94,
+    27,
+    95
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "Assessment 3 of the same children",
+   "result": [
+    {
+     "measure": "Internalizing, effect of time, F",
+     "value": "12.19",
+     "ci": null,
+     "p": "< .01"
+    },
+    {
+     "measure": "Externalizing, effect of time, F",
+     "value": "10.68",
+     "ci": null,
+     "p": "< .01"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c10"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "In Table 4, girls' Internalizing and Externalizing scores at the last assessment (28.6 and 37.2) are marked as significantly different from boys' scores at the same time (24.4 and 31.9) and from girls' and boys' scores at the third assessment.",
+   "quote": "Internalizing Scale | 21(9.5)a | 21(9.8)a | 24.4 (10.1)a | 28.6(12.7)b | 12.19∗∗ | > 11 | > 12",
+   "block": 93,
+   "more_blocks": [
+    94,
+    95,
+    82,
+    83,
+    84
+   ],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "boys; Assessment 3 of the same children",
+   "result": [
+    {
+     "measure": "Internalizing, mean (SD)",
+     "value": "21(9.5)",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "time": "Assessment 3"
+    },
+    {
+     "measure": "Internalizing, mean (SD)",
+     "value": "21(9.8)",
+     "ci": null,
+     "p": null,
+     "group": "g3",
+     "time": "Assessment 3"
+    },
+    {
+     "measure": "Internalizing, mean (SD)",
+     "value": "24.4 (10.1)",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Internalizing, mean (SD)",
+     "value": "28.6(12.7)",
+     "ci": null,
+     "p": "< 0.05",
+     "group": "g3",
+     "time": "Assessment 4",
+     "p_note": "for the difference from the other three means"
+    },
+    {
+     "measure": "Externalizing, mean (SD)",
+     "value": "27.4(12.8)",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "time": "Assessment 3"
+    },
+    {
+     "measure": "Externalizing, mean (SD)",
+     "value": "28.3(13.2)",
+     "ci": null,
+     "p": null,
+     "group": "g3",
+     "time": "Assessment 3"
+    },
+    {
+     "measure": "Externalizing, mean (SD)",
+     "value": "31.9 (13.4)",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Externalizing, mean (SD)",
+     "value": "37.2(16.4)",
+     "ci": null,
+     "p": "< 0.05",
+     "group": "g3",
+     "time": "Assessment 4",
+     "p_note": "for the difference from the other three means"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c10"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "On the mother-completed Child Behavior Checklist 6–18, girls had significantly higher scores than boys for Somatic Complaints (p < 0.001), Thought Problems, Attention Problems and Aggressive Behavior (each p < 0.05); no significant Sex by Time interactions emerged.",
+   "quote": "significant effect of Sex on: Somatic Complaints [F(1,111) = 18.04, p < 0.001, η2 = 0.08], [...] and Aggressive Behavior [F(1,111) = 3.05, p < 0.05, η2 = 0.03], where the girls had higher scores than the boys.",
+   "block": 96,
+   "more_blocks": [
+    81
+   ],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "boys",
+   "result": [
+    {
+     "measure": "Somatic Complaints, effect of sex, F(1,111)",
+     "value": "18.04",
+     "ci": null,
+     "p": "< 0.001"
+    },
+    {
+     "measure": "Somatic Complaints, effect of sex, η2",
+     "value": "0.08",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Thought Problems, effect of sex, F(1,111)",
+     "value": "3.5",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Thought Problems, effect of sex, η2",
+     "value": "0.03",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Attention Problems, effect of sex, F(1,111)",
+     "value": "3.83",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Attention Problems, effect of sex, η2",
+     "value": "0.04",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "Aggressive Behavior, effect of sex, F(1,111)",
+     "value": "3.05",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "Aggressive Behavior, effect of sex, η2",
+     "value": "0.03",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c11 A:c11"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "The authors say the majority of the mothers had clinically significant eating difficulties and psychopathology, mainly anxiety and depression.",
+   "quote": "we observed that the majority of mothers suffered from clinically significant eating difficulties and psychopathology, mainly anxiety, and depression",
+   "block": 144,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Mothers' self-reported SCL-90-R global indices (Global Severity Index, Positive Symptom Total, Positive Symptom Distress) showed a significant effect of time, with a significant increase reported at Assessment 4 (p < 0.01).",
+   "quote": "Analyses of the SCL-90R showed a significant effect of Time in the GSI [F(2.2,242) = 14.140, p < 0.001, η2 = 0.11] [...] where the mothers showed a significant increment at the Assessment 4° (p < 0.01).",
+   "block": 97,
+   "more_blocks": [
+    102,
+    103,
+    104
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "earlier assessments of the same mothers",
+   "result": [
+    {
+     "measure": "GSI, effect of time, F(2.2,242)",
+     "value": "14.140",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "GSI, effect of time, η2",
+     "value": "0.11",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "PST, effect of time, F(2.6,284.25)",
+     "value": "6.26",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "PST, effect of time, η2",
+     "value": "0.05",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "PSID, effect of time, F(2.7,301.4)",
+     "value": "8.5",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "PSID, effect of time, η2",
+     "value": "0.07",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "GSI, mean (SD)",
+     "value": "1.8 (1.1)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "Assessment 1"
+    },
+    {
+     "measure": "GSI, mean (SD)",
+     "value": "1.2 (0.6)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "Assessment 2"
+    },
+    {
+     "measure": "GSI, mean (SD)",
+     "value": "1.2 (0.6)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "Assessment 3"
+    },
+    {
+     "measure": "GSI, mean (SD)",
+     "value": "1.5 (0.6)",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "time": "Assessment 4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c12"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Mothers' self-reported scores on all nine SCL-90-R subscales, including depression and anxiety, showed a significant effect of time, with a significant increase reported at Assessment 4 (p < 0.01).",
+   "quote": "where the mothers’ scores increased significantly at the Assessment 4° (p < 0.01). Furthermore, analyses showed a significant effect of the child’s Sex × Time interaction on Hostility",
+   "block": 97,
+   "more_blocks": [
+    108,
+    109
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "earlier assessments of the same mothers",
+   "result": [
+    {
+     "measure": "Somatization, effect of time, F(2.6,288.38)",
+     "value": "5.18",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g2"
+    },
+    {
+     "measure": "Somatization, effect of time, η2",
+     "value": "0.11",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Interpersonal Sensitivity, effect of time, F(2.5,282)",
+     "value": "12.55",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "Interpersonal Sensitivity, effect of time, η2",
+     "value": "0.10",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Obsessive-compulsive, effect of time, F(2.6,383.05)",
+     "value": "8.14",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "Obsessive-compulsive, effect of time, η2",
+     "value": "0.07",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Depression, effect of time, F(2.5,280.8)",
+     "value": "17.4",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "Depression, effect of time, η2",
+     "value": "0.13",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Anxiety, effect of time, F(2.7,303.2)",
+     "value": "8.63",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "Anxiety, effect of time, η2",
+     "value": "0.07",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Hostility, effect of time, F(2.6,290.4)",
+     "value": "9.57",
+     "ci": null,
+     "p": "< 0.05",
+     "group": "g2"
+    },
+    {
+     "measure": "Hostility, effect of time, η2",
+     "value": "0.03",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Paranoid Ideation, effect of time, F(2.7,294.9)",
+     "value": "9.28",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "Paranoid Ideation, effect of time, η2",
+     "value": "0.08",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Psychoticism, effect of time, F(2.78,308.4)",
+     "value": "7.45",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "Psychoticism, effect of time, η2",
+     "value": "0.06",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "Phobic Anxiety, effect of time, F(2.69,298.5)",
+     "value": "5.8",
+     "ci": null,
+     "p": "< 0.001",
+     "group": "g2"
+    },
+    {
+     "measure": "Phobic Anxiety, effect of time, η2",
+     "value": "0.05",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c12"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "Mothers of girls scored significantly higher than mothers of boys on SCL-90-R Hostility at Assessment 4 (Sex by Time interaction F(2.6,290.4) = 3.01, p < 0.05; p < 0.01 at Assessment 4).",
+   "quote": "analyses showed a significant effect of the child’s Sex × Time interaction on Hostility [F(2.6,290.4) = 3.01, p < 0.05, η2 = 0.03], where the girls’ mothers had higher scores than the boys’ mothers. Specifically, the mothers of the girls showed significantly higher scores than the mothers of the boys at the Assessment 4° (p < 0.01).",
+   "block": 97,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3",
+    "g4"
+   ],
+   "comparison": "mothers of boys",
+   "result": [
+    {
+     "measure": "SCL-90-R Hostility, Sex by Time, F(2.6,290.4)",
+     "value": "3.01",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "SCL-90-R Hostility, Sex by Time, η2",
+     "value": "0.03",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "SCL-90-R Hostility, mothers of girls vs mothers of boys",
+     "value": "not stated",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c13 A:c14"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "Mothers' self-reported Eating Attitudes Test (EAT-40) total scores showed a significant effect of time, with an increase reported at Assessment 4 (p < 0.01).",
+   "quote": "Analyses of the EAT-40 showed a significant effect of Time [F(2.6,284.7) = 3.89, p < 0.05, η2 = 0.03], where the mothers’ scores increased significantly at the Assessment 4° (p < 0.01).",
+   "block": 98,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "earlier assessments of the same mothers",
+   "result": [
+    {
+     "measure": "EAT-40 total, effect of time, F(2.6,284.7)",
+     "value": "3.89",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "EAT-40 total, effect of time, η2",
+     "value": "0.03",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c14 A:c15"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "Mothers of girls had significantly higher Eating Attitudes Test (EAT-40) total scores than mothers of boys.",
+   "quote": "Analyses also revealed a significant effect of the child’s sex [F(2.6,290.4) = 3.01, p < 0.05, η2 = 0.03], showing that the girls’ mothers had significantly higher scores than the boys’ mothers.",
+   "block": 98,
+   "more_blocks": [],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "mothers of boys",
+   "result": [
+    {
+     "measure": "EAT-40 total, effect of child's sex, F(2.6,290.4)",
+     "value": "3.01",
+     "ci": null,
+     "p": "< 0.05"
+    },
+    {
+     "measure": "EAT-40 total, effect of child's sex, η2",
+     "value": "0.03",
+     "ci": null,
+     "p": null
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c14 A:c15"
+  },
+  {
+   "id": "c23",
+   "kind": "finding",
+   "statement": "On the EAT-40 Dieting subscale, mothers of girls scored higher than mothers of boys at Assessment 4 (Sex by Time interaction, p < 0.01).",
+   "quote": "analyses showed a significant effect of the child’s Sex × Time interaction on Dieting [F(2.6,290.3) = 4.97, p < 0.01, η2 = 0.02], where the girls’ mothers had significantly higher scores than the boys’ mothers.",
+   "block": 98,
+   "more_blocks": [],
+   "groups": [
+    "g3",
+    "g4"
+   ],
+   "comparison": "mothers of boys",
+   "result": [
+    {
+     "measure": "EAT-40 Dieting, Sex by Time, F(2.6,290.3)",
+     "value": "4.97",
+     "ci": null,
+     "p": "< 0.01"
+    },
+    {
+     "measure": "EAT-40 Dieting, Sex by Time, η2",
+     "value": "0.02",
+     "ci": null,
+     "p": null
+    },
+    {
+     "measure": "EAT-40 Dieting, mothers of girls vs mothers of boys",
+     "value": "not stated",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": true,
+   "from": "B:c15 A:c15"
+  },
+  {
+   "id": "c24",
+   "kind": "finding",
+   "statement": "Mothers' scores on the EAT-40 Bulimia/Food Preoccupation and Oral Control subscales showed a significant effect of time, with an increase reported at Assessment 4 (p < 0.05).",
+   "quote": "analyses showed a significant effect of Time on Bulimia/Food Preoccupation [F(2.52,274.3) = 4.05, p < 0.01, η2 = 0.04] and Oral Control [F(2.7,300.01) = 5.25, p < 0.01, η2 = 0.05], where the mothers’ scores increased significantly at the Assessment 4° (p < 0.05)",
+   "block": 98,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "earlier assessments of the same mothers",
+   "result": [
+    {
+     "measure": "EAT-40 Bulimia/Food Preoccupation, effect of time, F(2.52,274.3)",
+     "value": "4.05",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g2"
+    },
+    {
+     "measure": "EAT-40 Bulimia/Food Preoccupation, effect of time, η2",
+     "value": "0.04",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    },
+    {
+     "measure": "EAT-40 Oral Control, effect of time, F(2.7,300.01)",
+     "value": "5.25",
+     "ci": null,
+     "p": "< 0.01",
+     "group": "g2"
+    },
+    {
+     "measure": "EAT-40 Oral Control, effect of time, η2",
+     "value": "0.05",
+     "ci": null,
+     "p": null,
+     "group": "g2"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c15"
+  },
+  {
+   "id": "c25",
+   "kind": "finding",
+   "statement": "Mothers' psychopathological symptoms were significantly correlated with their children's emotional/behavioral problems at all four assessments (maternal depression r = 0.39, 0.27, 0.55 and 0.58).",
+   "quote": "Significant correlations between maternal psychopathological symptoms and the emotional/behavioral problems of their children emerged at all assessments.",
+   "block": 120,
+   "more_blocks": [
+    126,
+    127,
+    129
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Correlation (r), child CBCL total with maternal depression",
+     "value": "0.39",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 1",
+     "p_note": "after Bonferroni correction"
+    },
+    {
+     "measure": "Correlation (r), child CBCL total with maternal depression",
+     "value": "0.27",
+     "ci": null,
+     "p": "< 0.05",
+     "time": "Assessment 2",
+     "p_note": "after Bonferroni correction"
+    },
+    {
+     "measure": "Correlation (r), child CBCL total with maternal depression",
+     "value": "0.55",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 3",
+     "p_note": "after Bonferroni correction"
+    },
+    {
+     "measure": "Correlation (r), child CBCL total with maternal depression",
+     "value": "0.58",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4",
+     "p_note": "after Bonferroni correction"
+    },
+    {
+     "measure": "Correlation (r), child CBCL total with maternal anxiety",
+     "value": "0.40",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 1",
+     "p_note": "after Bonferroni correction"
+    },
+    {
+     "measure": "Correlation (r), child CBCL total with maternal anxiety",
+     "value": "0.17",
+     "ci": null,
+     "p": null,
+     "time": "Assessment 2",
+     "p_note": "not marked as significant"
+    },
+    {
+     "measure": "Correlation (r), child CBCL total with maternal anxiety",
+     "value": "0.65",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 3",
+     "p_note": "after Bonferroni correction"
+    },
+    {
+     "measure": "Correlation (r), child CBCL total with maternal anxiety",
+     "value": "0.62",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4",
+     "p_note": "after Bonferroni correction"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c16"
+  },
+  {
+   "id": "c26",
+   "kind": "finding",
+   "statement": "Mothers' disturbed eating attitudes (EAT-40) were significantly correlated with their children's emotional/behavioral problems at the third and fourth assessments (r = 0.57 and 0.47), but not at the first two.",
+   "quote": "5. EAT-TOT | 0.0 | 0.2 | 0.34∗∗ | 0.47∗∗ | – | 0.26∗ | 0.07 | 0.36∗∗ | 0.52∗∗ | – | 0.02 | 0.57∗∗ | 0.76∗∗ | 0.76∗∗ | – | 0.18 | 0.47∗∗",
+   "block": 128,
+   "more_blocks": [
+    122,
+    123,
+    129
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Correlation (r), child CBCL total with mothers' EAT-40 total",
+     "value": "0.2",
+     "ci": null,
+     "p": null,
+     "time": "Assessment 1",
+     "p_note": "not marked as significant"
+    },
+    {
+     "measure": "Correlation (r), child CBCL total with mothers' EAT-40 total",
+     "value": "0.07",
+     "ci": null,
+     "p": null,
+     "time": "Assessment 2",
+     "p_note": "not marked as significant"
+    },
+    {
+     "measure": "Correlation (r), child CBCL total with mothers' EAT-40 total",
+     "value": "0.57",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 3",
+     "p_note": "after Bonferroni correction"
+    },
+    {
+     "measure": "Correlation (r), child CBCL total with mothers' EAT-40 total",
+     "value": "0.47",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4",
+     "p_note": "after Bonferroni correction"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c27",
+   "kind": "finding",
+   "statement": "The children's severity of malnutrition correlated significantly with their emotional/behavioral problems only at Assessment 4 (r = 0.37, p < 0.01); at Assessments 1 to 3 the correlations were -0.20, 0.11 and 0.12 and not significant.",
+   "quote": "significant correlations between the children’s severity of malnutrition and emotional/behavioral problems emerged at the Assessment 4° (Table 6).",
+   "block": 120,
+   "more_blocks": [
+    125,
+    122,
+    129
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Correlation (r), severity of malnutrition with child CBCL total",
+     "value": "-0.20",
+     "ci": null,
+     "p": null,
+     "time": "Assessment 1",
+     "p_note": "not marked as significant"
+    },
+    {
+     "measure": "Correlation (r), severity of malnutrition with child CBCL total",
+     "value": "0.11",
+     "ci": null,
+     "p": null,
+     "time": "Assessment 2",
+     "p_note": "not marked as significant"
+    },
+    {
+     "measure": "Correlation (r), severity of malnutrition with child CBCL total",
+     "value": "0.12",
+     "ci": null,
+     "p": null,
+     "time": "Assessment 3",
+     "p_note": "not marked as significant"
+    },
+    {
+     "measure": "Correlation (r), severity of malnutrition with child CBCL total",
+     "value": "0.37",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4",
+     "p_note": "after Bonferroni correction"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c17 A:c17"
+  },
+  {
+   "id": "c28",
+   "kind": "finding",
+   "statement": "At the last assessment, the children's severity of malnutrition was significantly correlated with maternal depression (r = 0.23, p < 0.05), but not significantly with maternal anxiety (0.19) or eating attitudes (0.18).",
+   "quote": "3.SCL-DEP. | 0.03 | 0.39∗∗ | – |  |  | 0.11 | 0.27∗ | – |  |  | 0.13 | 0.55∗∗ | – |  |  | 0.23∗ | 0.58∗∗",
+   "block": 126,
+   "more_blocks": [
+    122,
+    123,
+    127,
+    128,
+    129
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "Correlation (r), severity of malnutrition with maternal depression",
+     "value": "0.23",
+     "ci": null,
+     "p": "< 0.05",
+     "time": "Assessment 4",
+     "p_note": "after Bonferroni correction"
+    },
+    {
+     "measure": "Correlation (r), severity of malnutrition with maternal anxiety",
+     "value": "0.19",
+     "ci": null,
+     "p": null,
+     "time": "Assessment 4",
+     "p_note": "not marked as significant"
+    },
+    {
+     "measure": "Correlation (r), severity of malnutrition with mothers' EAT-40 total",
+     "value": "0.18",
+     "ci": null,
+     "p": null,
+     "time": "Assessment 4",
+     "p_note": "not marked as significant"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c29",
+   "kind": "finding",
+   "statement": "In a regression at 11 years, mothers' anxiety and depression scores significantly predicted the children's emotional/behavioral problems and explained 42% of the variance; higher maternal scores were associated with more child problems. The discussion says this was in the children with persistent malnutrition.",
+   "quote": "maternal psychopathology significantly predicts children’s emotional/behavioral problems, explaining a large amount of variance (42%). Higher maternal anxiety and depression scores are associated with higher children’s emotional/behavioral problems.",
+   "block": 130,
+   "more_blocks": [
+    134,
+    135,
+    138,
+    141,
+    146
+   ],
+   "groups": [
+    "g5",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "R2, step 1",
+     "value": "0.42",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Maternal depression, β (step 1)",
+     "value": "0.29",
+     "ci": null,
+     "p": "< 0.05",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Maternal anxiety, β (step 1)",
+     "value": "0.42",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c18"
+  },
+  {
+   "id": "c30",
+   "kind": "finding",
+   "statement": "In a hierarchical regression at 11 years, mothers' dysfunctional eating attitudes explained an additional 4% of the variance in the children's emotional/behavioral problems.",
+   "quote": "maternal dysfunctional eating attitudes explain an additional 4% of the variance; higher scores indicate greater children’s emotional/behavioral problems",
+   "block": 130,
+   "more_blocks": [
+    136,
+    140,
+    141,
+    146
+   ],
+   "groups": [
+    "g5",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ΔR2, step 2",
+     "value": "0.04",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "EAT-40 total, β (step 2)",
+     "value": "0.23",
+     "ci": null,
+     "p": "< 0.05",
+     "time": "Assessment 4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c18"
+  },
+  {
+   "id": "c31",
+   "kind": "finding",
+   "statement": "In a hierarchical regression at 11 years, the children's severity of malnutrition explained an additional 5% of the variance in their emotional/behavioral problems beyond maternal symptoms and eating attitudes; the full model explained 51%.",
+   "quote": "the children’s severity of malnutrition explains an additional 5% of the variance. The proportion of variance accounted for by the full model was 51%, F(4,80) = 20.02; p < 0.001.",
+   "block": 130,
+   "more_blocks": [
+    137,
+    138,
+    140,
+    141,
+    146
+   ],
+   "groups": [
+    "g5",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ΔR2, step 3",
+     "value": "0.05",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Severity of malnutrition, β (step 3)",
+     "value": "0.23",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "R2, full model",
+     "value": "0.51",
+     "ci": null,
+     "p": "< 0.01",
+     "time": "Assessment 4"
+    },
+    {
+     "measure": "Full model, F(4,80)",
+     "value": "20.02",
+     "ci": null,
+     "p": "< 0.001",
+     "time": "Assessment 4"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c18"
+  },
+  {
+   "id": "c32",
+   "kind": "interpretation",
+   "statement": "The authors conclude that the developmental course of children originally diagnosed with IA who received limited psychosocial treatment is characterized by an enduring risk of malnutrition and increasing psychopathological symptoms in both children and mothers, up to pre-puberty.",
+   "quote": "the developmental course of children, originally diagnosed with IA and who received limited psychosocial treatment, is characterized by an enduring risk of malnutrition and increasing psychopathological symptoms in both, the children and their mothers, up to the sensitive period of pre-puberty.",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c19 A:c23"
+  },
+  {
+   "id": "c33",
+   "kind": "interpretation",
+   "statement": "The authors say the correlations between the children's and mothers' symptoms shed light on an ongoing circular pattern of disturbed eating behavior and emotional symptoms in both the children and their mothers.",
+   "quote": "The striking correlations between the children’s and mothers’ symptoms shed light on an ongoing circular pattern of disturbed eating behavior and emotional symptoms in both the children and their mothers.",
+   "block": 144,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c20 A:c20"
+  },
+  {
+   "id": "c34",
+   "kind": "interpretation",
+   "statement": "The authors say that, in the children with persistent malnutrition up to 11 years, maternal anxiety, depression and dysfunctional eating attitudes were the best predictor of the child's emotional/behavioral problems, followed by the child's severity of malnutrition.",
+   "quote": "maternal psychopathological symptoms of anxiety, depression, and dysfunctional eating attitudes are the best predictor of the child’s emotional/behavioral problems, followed by the child’s severity of malnutrition",
+   "block": 146,
+   "more_blocks": [],
+   "groups": [
+    "g5",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c21 A:c21"
+  },
+  {
+   "id": "c35",
+   "kind": "interpretation",
+   "statement": "The authors say maternal psychopathological symptoms may contribute to the onset, severity and persistence over time of this infantile eating disorder.",
+   "quote": "These findings further highlight the importance of evaluating maternal psychopathological symptoms which may contribute to the onset, severity, and persistence over time of this specific infantile eating disorder.",
+   "block": 146,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c21"
+  },
+  {
+   "id": "c36",
+   "kind": "interpretation",
+   "statement": "The authors state that the study shows the severity of the child's malnutrition plays a significant role in the development of emotional and behavioral symptoms, and that lack of energy may predispose these children to poor functioning at home and at school.",
+   "quote": "the study shows that the severity of the child’s malnutrition plays a significant role in the development of emotional and behavioral symptoms of the child. The lack of energy may predispose these children to poor functioning at home and at school.",
+   "block": 146,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g5"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c22 A:c22"
+  },
+  {
+   "id": "c37",
+   "kind": "interpretation",
+   "statement": "The authors say the risk variables found in the girls and their mothers near puberty are concerning, since puberty has been identified as a critical risk period for the emergence of eating disorders.",
+   "quote": "Overall, these risk variables that emerged in both the girls and their mothers are concerning, considering the developmental age of these girls, i.e., close to puberty, which has been identified as a critical risk period for the emergence of eating disorders",
+   "block": 145,
+   "more_blocks": [],
+   "groups": [
+    "g3",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c23 A:c24"
+  },
+  {
+   "id": "c38",
+   "kind": "interpretation",
+   "statement": "The authors raise the question whether these children will develop a fear of becoming fat and transition to the full picture of anorexia nervosa or other restrictive eating disorders during adolescence.",
+   "quote": "It raises the question whether these children will develop a fear of becoming fat and transition to the full picture of Anorexia Nervosa or other restrictive eating disorders, during the critical developmental period of adolescence",
+   "block": 147,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "B:c24 A:c24"
+  },
+  {
+   "id": "c39",
+   "kind": "interpretation",
+   "statement": "The authors say the mothers' dietary symptoms and body dissatisfaction raise concern about their influence as role models on their daughters.",
+   "quote": "the mothers’ dietary symptoms and body dissatisfaction raise concern about the influence of these mothers’ role model on their daughters",
+   "block": 148,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c40",
+   "kind": "recommendation",
+   "statement": "The authors suggest further longitudinal research, including extending this study into adolescence, to better understand how these children negotiate adolescence.",
+   "quote": "further longitudinal research is necessary to better understand how these children negotiate adolescence",
+   "block": 147,
+   "more_blocks": [
+    150
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c25"
+  },
+  {
+   "id": "c41",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future research measure the effects of malnutrition on the onset of puberty, and of mothers' eating concerns on the children's body image as they mature.",
+   "quote": "In future research, it will be important to measure the effects of malnutrition on the onset of puberty and the effects of mothers’ eating concerns on the children’s body image when they mature sexually.",
+   "block": 148,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c25"
+  },
+  {
+   "id": "c42",
+   "kind": "recommendation",
+   "statement": "The authors suggest there is a need for early diagnosis and treatment of this infantile feeding disorder within the family context.",
+   "quote": "the findings of this longitudinal study speak to the seriousness of this infantile feeding disorder and the need for early diagnosis and treatment within the family context.",
+   "block": 149,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c26"
+  },
+  {
+   "id": "c43",
+   "kind": "recommendation",
+   "statement": "The authors suggest a comprehensive approach to assessment and treatment of early feeding disorders that covers the child's eating difficulties and also the child's emotional development within the family context.",
+   "quote": "It further confirms the importance of a comprehensive approach to the assessment and treatment of early feeding disorders which not only covers the child’s eating difficulties, but also addresses the child’s emotional development within the family context",
+   "block": 150,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "A:c26 B:c26"
+  },
+  {
+   "id": "c44",
+   "kind": "limitation",
+   "statement": "The authors state that more than half of the mothers and children in the original sample dropped out, which is not uncommon in longitudinal studies, so the results cannot be fully generalized.",
+   "quote": "A limitation of this study is the drop-out of more than half of the mothers and their children of the original sample, which is not uncommon for longitudinal studies.",
+   "block": 149,
+   "more_blocks": [
+    22,
+    23
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c27 A:c27"
+  },
+  {
+   "id": "c45",
+   "kind": "limitation",
+   "statement": "The authors state that the children have not yet reached adolescence.",
+   "quote": "Another limitation of this longitudinal study is that the children have not reached adolescence",
+   "block": 150,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c28 A:c28"
+  },
+  {
+   "id": "c46",
+   "kind": "limitation",
+   "statement": "The authors state that the role of fathers was not systematically investigated.",
+   "quote": "another limitation of this prospective study is the lack of a systematic investigation of the role of fathers",
+   "block": 151,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "from": "B:c29 A:c29"
+  },
+  {
+   "id": "c47",
+   "kind": "cited",
+   "statement": "In a clinical sample treated for infantile anorexia during infancy, two-thirds of children had healthy eating patterns and good growth at follow-up in mid-childhood, whereas one-third continued to show various degrees of poor growth.",
+   "quote": "In a clinical sample that was treated during infancy, two-thirds of children had developed healthy eating patterns and good growth at follow-up during mid-childhood, whereas one-third of the children continued to show various degrees of poor growth (Chatoor, 2013).",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "cites": "Chatoor I. (2013). Infantile anorexia: from diagnosis to treatment and follow-up. In Scientific Proceedings of the Annual Meeting of the American Academy of Child and Adolescent Psychiatry, Orlando, FL, 191-193.",
+   "from": "B:c30 A:c30"
+  },
+  {
+   "id": "c48",
+   "kind": "cited",
+   "statement": "In two earlier longitudinal studies of infantile anorexia, when parents had difficulty following treatment recommendations, the children continued to struggle with eating, showed early satiety and became increasingly fussy about food.",
+   "quote": "if the parents had difficulty following treatment recommendations, the children continued to struggle with eating, showed signs of early satiety, and became increasingly fussy about food",
+   "block": 13,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "cites": "Ammaniti M et al. (2012). Feeding disorders of infancy: a longitudinal study to middle childhood. Int J Eat Disord 45, 272-280; Chatoor I (2013). Infantile anorexia: from diagnosis to treatment and follow-up.",
+   "from": "new"
+  },
+  {
+   "id": "c49",
+   "kind": "cited",
+   "statement": "Earlier studies found that mothers of children with infantile anorexia show a psychopathological profile mainly characterized by anxiety, depression and dysfunctional eating attitudes.",
+   "quote": "mothers of these children show a psychopathological profile, mainly characterized by anxiety, depression, and dysfunctional eating attitudes",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "cites": "Chatoor et al. (1998, 2000); Ammaniti et al. (2004, 2010); Lucarelli et al. (2013)",
+   "from": "new"
+  },
+  {
+   "id": "c50",
+   "kind": "cited",
+   "statement": "Prospective community studies from early childhood to young adulthood are reported to show that child feeding problems, undereating, eating conflicts, female sex, maternal weight and depressive symptoms are risk factors for later anorexia nervosa and other eating disorders such as bulimia nervosa.",
+   "quote": "are risk factors for the later development of Anorexia Nervosa, and other eating disorders such as Bulimia Nervosa, in adolescence and young adulthood (Marchi and Cohen, 1990; Kotler et al., 2001; Nicholls and Viner, 2009).",
+   "block": 12,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other-eating-disorder",
+    "older-feeding-diagnosis"
+   ],
+   "sensitive": false,
+   "cites": "Marchi M, Cohen P (1990). Early childhood eating behaviors and adolescent eating disorders. J Am Acad Child Adolesc Psychiatry 29, 112-117; Kotler LA, Cohen P, Davies M, Pine DS, Walsh BT (2001). Longitudinal relationships between childhood, adolescent, and adult eating disorders. J Am Acad Child Adolesc Psychiatry 40, 1434-1440; Nicholls DE, Viner RM (2009). Childhood risk factors for lifetime anorexia nervosa by age 30 years in a national birth cohort. J Am Acad Child Adolesc Psychiatry 48, 791-799.",
+   "from": "B:c31 A:c31"
+  }
+ ]
+}

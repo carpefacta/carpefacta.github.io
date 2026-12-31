@@ -1,0 +1,1253 @@
+{
+ "paper": {
+  "pmcid": "PMC10311698",
+  "pmid": "37386518",
+  "doi": "10.1186/s40337-023-00831-x",
+  "title": "The prevalence and burden of avoidant/restrictive food intake disorder (ARFID) in a general adolescent population",
+  "year": "2023",
+  "journal": "J Eat Disord",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [
+   "Correction published 29 Aug 2023 (10.1186/s40337-023-00873-1; PMC10466886): review process mistakenly included, removed from article"
+  ],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "Macquarie University Research Fellowship (awarded to DM) and Society for Mental Health Research Project Grant (awarded to DM).",
+  "conflicts": "The authors declare that they have no competing interests.",
+  "terms_used": "possible ARFID (research criteria based on DSM-5 ARFID criteria A, B, C, D applied to a self-report survey item plus coded open-ended reasons, EDE-Q weight/shape concern <4, not meeting research criteria for AN or BN); also anorexia nervosa, bulimia nervosa, binge eating disorder as reported from a previous study of the same sample",
+  "topics": [
+   "arfid",
+   "other-eating-disorder"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract describes the sample as 5072 students who completed the survey. The Methods say a further 176 were excluded for not completing the ARFID questions, leaving a total study sample of 4896.",
+    "blocks": [
+     4,
+     7,
+     15
+    ]
+   },
+   {
+    "note": "The Results text says that within the possible ARFID group 67% identified as female, 33% as male and 2.9% as other gender, which adds up to more than 100%. In Table 1 the counts are 58 girls, 29 boys and 1 other, and 2.9% is the share of the other-gender group that had possible ARFID.",
+    "blocks": [
+     42,
+     30,
+     31,
+     32
+    ]
+   },
+   {
+    "note": "Cramer's V for gender is 0.037 in the Results text and 0.038 in Table 1.",
+    "blocks": [
+     44,
+     30
+    ]
+   },
+   {
+    "note": "The text says prevalence dropped by a little over two thirds when the clinical significance criterion was added; the figures given, 1.98% (n = 97) to 0.76% (n = 37), are a drop of a little under two thirds, and the Discussion says around one third of participants met the criterion.",
+    "blocks": [
+     58,
+     63
+    ]
+   },
+   {
+    "note": "Prevalence of other eating disorders in the same sample, both from the same earlier study, is given as anorexia nervosa 0.5%, bulimia nervosa 3.3% and binge eating disorder 0.8% in one place, and 0.7%, 4.6% and 1.0% in another.",
+    "blocks": [
+     59,
+     65
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Adolescent students analysed (EveryBODY survey wave 1)",
+   "n": "4896",
+   "age": "11 to 19 years",
+   "sex": "46.9% male, 53.1% female (sex); 46.1% male, 53.1% female, 0.8% non-binary (gender)",
+   "country": "Australia (New South Wales: Newcastle/Hunter region and Sydney)",
+   "setting": "13 secondary schools, online survey in 2017",
+   "how_identified": "school-based online survey; possible ARFID assigned by research criteria from questionnaire answers and coded open-ended reasons, no clinical interview"
+  },
+  {
+   "id": "g2",
+   "label": "Students meeting research criteria for possible ARFID",
+   "n": "97",
+   "age": "not stated",
+   "sex": "58 girls, 29 boys, 1 other gender (Table 1)",
+   "country": "Australia",
+   "setting": "13 secondary schools, online survey in 2017",
+   "how_identified": "research criteria based on DSM-5 from survey questions and coded open-ended answers"
+  },
+  {
+   "id": "g3",
+   "label": "Students not meeting criteria for possible ARFID (comparison; may include students with other eating disorders)",
+   "n": "not stated",
+   "age": "11 to 19 years",
+   "sex": "not stated",
+   "country": "Australia",
+   "setting": "13 secondary schools, online survey in 2017",
+   "how_identified": "did not meet research criteria for possible ARFID"
+  },
+  {
+   "id": "g4",
+   "label": "Possible ARFID with added post-hoc clinical significance criterion (K-10 >=30 and/or HRQoL at least 1 SD below mean)",
+   "n": "37",
+   "age": "mean 14.8 years (SD 1.7)",
+   "sex": "25 girls, 11 boys, 1 agender",
+   "country": "Australia",
+   "setting": "13 secondary schools, online survey in 2017",
+   "how_identified": "possible ARFID plus post-hoc distress/impairment criterion"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "The point prevalence of possible ARFID was 1.98% (95% CI 1.63 to 2.41%), 97 of 4896 school students aged 11 to 19 in New South Wales, Australia.",
+   "quote": "This left a final sample of n = 97 participants who were operationally categorised as meeting criteria for possible ARFID and a point prevalence of 1.98% (95% CI 1.63 to 2.41%).",
+   "block": 26,
+   "more_blocks": [
+    3,
+    15
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "point prevalence of possible ARFID",
+     "value": "1.98%",
+     "ci": "1.63 to 2.41%",
+     "p": "not stated",
+     "group": "g1",
+     "count": "97/4896"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Of 144 participants who met the first three research criteria for possible ARFID, 47 were excluded after their written reasons for restricting food were read, for example weight and shape concerns (13) or other dietary reasons such as health or concern for animal cruelty (20).",
+   "quote": "When applying research criteria a, b and c above for possible ARFID, n = 144 participants were identified. However, after applying criterion d, 47 of these participants were excluded.",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "excluded: other dietary reasons",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "20/47"
+    },
+    {
+     "measure": "excluded: weight and shape concerns",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "13/47"
+    },
+    {
+     "measure": "excluded: no reason given",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "11/47"
+    },
+    {
+     "measure": "excluded: nonsensical response",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "2/47"
+    },
+    {
+     "measure": "excluded: cultural reasons",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "count": "1/47"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Of the 97 adolescents classed as possible ARFID, most gave dislike of the taste or texture of certain foods as the reason for restriction (75, 77%), then fear of aversive consequences such as vomiting or becoming unwell (9, 9%), and lack of appetite or interest in eating (7, 7%).",
+   "quote": "the vast majority reported their reason was a dislike of the taste or texture of certain foods (n = 75; 77%). Other reasons included fear of aversive consequences such as vomiting or becoming unwell (n = 9; 9%), and lack of appetite or interest in eating (n = 7; 7%).",
+   "block": 26,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "dislike of taste or texture",
+     "value": "77%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "75/97"
+    },
+    {
+     "measure": "fear of aversive consequences",
+     "value": "9%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "9/97"
+    },
+    {
+     "measure": "lack of appetite or interest in eating",
+     "value": "7%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "7/97"
+    },
+    {
+     "measure": "did not know why",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "4/97"
+    },
+    {
+     "measure": "vague response",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "2/97"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Girls were statistically more likely than boys to meet criteria for possible ARFID (2.5% against 1.4%; p = 0.016), with a Cramer's V of 0.037, which the authors call a very small effect.",
+   "quote": "The overall effect of gender was significant. Girls were statistically more likely than boys to meet criteria for possible ARFID (p = 0.016, Cramer’s V = 0.037).",
+   "block": 44,
+   "more_blocks": [
+    28,
+    30,
+    31,
+    62
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "boys",
+   "result": [
+    {
+     "measure": "prevalence of possible ARFID, girls",
+     "value": "2.5%",
+     "ci": "1.90–3.16",
+     "p": "not stated",
+     "count": "58"
+    },
+    {
+     "measure": "prevalence of possible ARFID, boys",
+     "value": "1.4%",
+     "ci": "0.98–2.02",
+     "p": "not stated",
+     "count": "29"
+    },
+    {
+     "measure": "girls vs boys, Cramer's V",
+     "value": "0.037",
+     "ci": "not stated",
+     "p": "0.016"
+    },
+    {
+     "measure": "gender overall, chi-square (df)",
+     "value": "6.27 (2)",
+     "ci": "not stated",
+     "p": "not stated"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Possible ARFID was found in 2.9% (1 participant) of the other-gender group, which was not statistically significantly different from boys (p = 0.400) or girls (p = 0.584).",
+   "quote": "Although there was a trend for ARFID to be highest among the non-binary gender group, the rate compared to boys (p = 0.400) or girls (p = 0.584) was not statistically significantly different.",
+   "block": 44,
+   "more_blocks": [
+    32
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "boys; girls",
+   "result": [
+    {
+     "measure": "prevalence of possible ARFID, other gender",
+     "value": "2.9%",
+     "ci": "0.51–14.53",
+     "p": "not stated",
+     "count": "1"
+    },
+    {
+     "measure": "other gender vs boys",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.400"
+    },
+    {
+     "measure": "other gender vs girls",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.584"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "The prevalence of possible ARFID did not vary significantly across school-year groups (p = 0.275), though it was numerically highest in years 7-8 (2.3%) compared with years 9-10 (1.6%) and 11-12 (1.9%).",
+   "quote": "The prevalence of possible ARFID did not vary significantly across age groups (p = 0.275, Cramer’s V = 0.023), although there was a trend for possible ARFID to be more common among early adolescent participants in years 7–8 (2.3%), compared to older adolescents in years 9–10 (“middle adolescence”; 1.6%) and 11–12 (“late adolescence”; 1.9%).",
+   "block": 45,
+   "more_blocks": [
+    28,
+    34,
+    35,
+    36
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "school year groups",
+   "result": [
+    {
+     "measure": "prevalence, years 7-8",
+     "value": "2.3%",
+     "ci": "1.76–3.09",
+     "p": "not stated",
+     "count": "48"
+    },
+    {
+     "measure": "prevalence, years 9-10",
+     "value": "1.6%",
+     "ci": "1.16–2.30",
+     "p": "not stated",
+     "count": "32"
+    },
+    {
+     "measure": "prevalence, years 11-12",
+     "value": "1.9%",
+     "ci": "1.20–3.04",
+     "p": "not stated",
+     "count": "17"
+    },
+    {
+     "measure": "across year groups, Cramer's V",
+     "value": "0.023",
+     "ci": "not stated",
+     "p": "0.275"
+    },
+    {
+     "measure": "across year groups, chi-square (df)",
+     "value": "2.58 (2)",
+     "ci": "not stated",
+     "p": "0.275"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Possible ARFID prevalence was not statistically significantly associated with weight status category (p = 0.399); it was numerically highest in the underweight (3.0%) and obese (2.6%) groups compared with healthy (2.1%) and overweight (1.4%).",
+   "quote": "The prevalence of possible ARFID was not statistically significantly associated with weight status categories (p = 0.399, Cramer’s V = 0.026). However, a trend emerged whereby the highest prevalence of possible ARFID was found in participants classified as \"underweight” (3.0%) or “obese” (2.6%) compared to the middle categories of “healthy” or “overweight” (2.1% and 1.4%, respectively).",
+   "block": 46,
+   "more_blocks": [
+    28,
+    38,
+    39,
+    40,
+    41
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "weight status categories (CDC, self-reported height and weight)",
+   "result": [
+    {
+     "measure": "prevalence, under 5th BMI percentile",
+     "value": "3%",
+     "ci": "1.67–5.25",
+     "p": "not stated",
+     "count": "11"
+    },
+    {
+     "measure": "prevalence, 5th-85th BMI percentile",
+     "value": "2.1%",
+     "ci": "1.69–2.70",
+     "p": "not stated",
+     "count": "68"
+    },
+    {
+     "measure": "prevalence, 85th-95th BMI percentile",
+     "value": "1.4%",
+     "ci": "0.76–2.72",
+     "p": "not stated",
+     "count": "9"
+    },
+    {
+     "measure": "prevalence, over 95th BMI percentile",
+     "value": "2.6%",
+     "ci": "1.35–4.78",
+     "p": "not stated",
+     "count": "9"
+    },
+    {
+     "measure": "across weight categories, Cramer's V",
+     "value": "0.026",
+     "ci": "not stated",
+     "p": "0.399"
+    },
+    {
+     "measure": "across weight categories, chi-square (df)",
+     "value": "2.95 (3)",
+     "ci": "not stated",
+     "p": "0.399"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": true,
+   "from": "A:c6 B:c5"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "In a logistic regression with age, weight status and gender, only gender was significant: girls had 1.72 (95% CI 1.10-2.17) higher odds of meeting criteria for possible ARFID than boys.",
+   "quote": "The model was statistically significant, χ2(7) = 14.251, p = 0.047. Of the three predictor variables, only gender was significant (p = 0.018), where girls had 1.72 (95% CI 1.10–2.17) higher odds of meeting criteria for possible ARFID compared to boys.",
+   "block": 47,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "boys",
+   "result": [
+    {
+     "measure": "odds of possible ARFID, girls vs boys",
+     "value": "1.72",
+     "ci": "1.10–2.17",
+     "p": "0.018",
+     "p_note": "adjusted for age and weight status"
+    },
+    {
+     "measure": "whole model, chi-square (df)",
+     "value": "14.251 (7)",
+     "ci": "not stated",
+     "p": "0.047"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c6"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Physical health-related quality of life did not differ significantly between adolescents with and without possible ARFID (p = 0.778; after adjustment for age, sex and weight status p = 0.741).",
+   "quote": "The unadjusted ANOVAs examining the association of possible ARFID with physical HRQoL scores (F(1, 4340) = 0.08, p = 0.778, partial η2 = 0.000) [...] found no effects of possible ARFID on scores. This remained the case after adjustment",
+   "block": 48,
+   "more_blocks": [
+    50,
+    52,
+    53,
+    55,
+    56
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "adolescents without possible ARFID",
+   "result": [
+    {
+     "measure": "physical HRQoL, mean (SD), unadjusted",
+     "value": "85.33 (17.20)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "physical HRQoL, mean (SD), unadjusted",
+     "value": "85.90 (18.89)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "physical HRQoL, mean (SD), adjusted",
+     "value": "85.00 (17.82)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "physical HRQoL, mean (SD), adjusted",
+     "value": "85.63 (19.13)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "physical HRQoL, ANOVA",
+     "value": "F(1, 4340) = 0.08",
+     "ci": "not stated",
+     "p": "0.778",
+     "p_note": "unadjusted"
+    },
+    {
+     "measure": "physical HRQoL, ANCOVA",
+     "value": "F(1, 3620) = 0.109",
+     "ci": "not stated",
+     "p": "0.741",
+     "p_note": "adjusted for age, sex and weight status"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 A:c9 B:c7"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Psychosocial health-related quality of life did not differ significantly between adolescents with and without possible ARFID (p = 0.135; after adjustment for age, sex and weight status p = 0.189).",
+   "quote": "psychosocial HRQoL scores (F(1, 4340) = 2.236, p = 0.135, partial η2 = 0.000) [...] found no effects of possible ARFID on scores. This remained the case after adjustment",
+   "block": 48,
+   "more_blocks": [
+    50,
+    52,
+    53,
+    55,
+    56
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "adolescents without possible ARFID",
+   "result": [
+    {
+     "measure": "psychosocial HRQoL, mean (SD), unadjusted",
+     "value": "73.03 (21.71)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "psychosocial HRQoL, mean (SD), unadjusted",
+     "value": "76.73 (23.15)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "psychosocial HRQoL, mean (SD), adjusted",
+     "value": "72.68 (22.3)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "psychosocial HRQoL, mean (SD), adjusted",
+     "value": "76.43 (23.30)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "psychosocial HRQoL, ANOVA",
+     "value": "F(1, 4340) = 2.236",
+     "ci": "not stated",
+     "p": "0.135",
+     "p_note": "unadjusted"
+    },
+    {
+     "measure": "psychosocial HRQoL, ANCOVA",
+     "value": "F(1, 3620) = 1.723",
+     "ci": "not stated",
+     "p": "0.189",
+     "p_note": "adjusted for age, sex and weight status"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 A:c9 B:c8"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Psychological distress did not differ significantly between adolescents with and without possible ARFID (p = 0.132; after adjustment for age, sex and weight status p = 0.186).",
+   "quote": "psychological distress scores (F(1, 4701) = 2.272, p = 0.132, partial η2 = 0.000) however found no effects of possible ARFID on scores. This remained the case after adjustment",
+   "block": 48,
+   "more_blocks": [
+    50,
+    52,
+    53,
+    55,
+    56
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "adolescents without possible ARFID",
+   "result": [
+    {
+     "measure": "psychological distress (K-10), mean (SD), unadjusted",
+     "value": "22.47 (8.90)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "psychological distress (K-10), mean (SD), unadjusted",
+     "value": "20.89 (10.14)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "psychological distress (K-10), mean (SD), adjusted",
+     "value": "22.55 (9.00)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2"
+    },
+    {
+     "measure": "psychological distress (K-10), mean (SD), adjusted",
+     "value": "21.04 (10.20)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g3"
+    },
+    {
+     "measure": "psychological distress (K-10), ANOVA",
+     "value": "F(1, 4701) = 2.272",
+     "ci": "not stated",
+     "p": "0.132",
+     "p_note": "unadjusted"
+    },
+    {
+     "measure": "psychological distress (K-10), ANCOVA",
+     "value": "F(1, 3916) = 1.752",
+     "ci": "not stated",
+     "p": "0.186",
+     "p_note": "adjusted for age, sex and weight status"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c8 A:c9 B:c9"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "When a clinical significance criterion was added after the fact (K-10 distress score of 30 or higher and/or a quality of life score at least 1 SD below the sample mean), the prevalence of possible ARFID went from 1.98% (n = 97) to 0.76% (n = 37).",
+   "quote": "When this clinical significance criterion was applied, the prevalence of possible ARFID dropped by a little over two thirds from 1.98% (n = 97) to 0.76% (n = 37).",
+   "block": 58,
+   "more_blocks": [
+    15
+   ],
+   "groups": [
+    "g2",
+    "g4"
+   ],
+   "comparison": "possible ARFID without the added criterion",
+   "result": [
+    {
+     "measure": "prevalence with clinical significance criterion",
+     "value": "0.76%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g4",
+     "count": "37",
+     "p_note": "post-hoc"
+    },
+    {
+     "measure": "prevalence without it",
+     "value": "1.98%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g2",
+     "count": "97"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c10"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The 37 adolescents with possible ARFID plus distress and/or impairment were on average 14.8 years old (SD 1.7); 25 were girls, 11 were boys and 1 was agender.",
+   "quote": "This new group of 37 participants with possible ARFID associated with distress and/or impairment were on average 14.8 years (SD = 1.7); 25 were girls, 11 were boys, and 1 was agender",
+   "block": 58,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "mean age (SD), years",
+     "value": "14.8 (1.7)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g4"
+    },
+    {
+     "measure": "girls",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g4",
+     "count": "25/37"
+    },
+    {
+     "measure": "boys",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g4",
+     "count": "11/37"
+    },
+    {
+     "measure": "agender",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g4",
+     "count": "1/37"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c14",
+   "kind": "interpretation",
+   "statement": "The authors conclude that the prevalence of possible ARFID is similar to that of anorexia nervosa and binge eating disorder in the general adolescent population.",
+   "quote": "The prevalence of possible ARFID was found to be similar to that of anorexia nervosa and binge eating disorder in the general adolescent population.",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c11 A:c12 B:c11"
+  },
+  {
+   "id": "c15",
+   "kind": "interpretation",
+   "statement": "The authors say the 1.98% prevalence is within the range reported by earlier studies with similar criteria in general child populations (0.35-3.2%) and adult populations (0.3-3.1%).",
+   "quote": "The prevalence rate of possible ARFID in this population was 1.98%, which is within the range reported by previous studies that applied similar diagnostic criteria to assess the prevalence of ARFID in general child populations (0.35–3.2%; [24, 28] and adult populations globally (0.3–3.1%; [21, 22, 27].",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c16",
+   "kind": "interpretation",
+   "statement": "The authors say the lack of a significant weight difference is consistent with the DSM-5 concept of ARFID, which does not necessitate significant weight loss.",
+   "quote": "This finding is consistent with the DSM-5 diagnostic conceptualisation of ARFID, which does not necessitate significant weight loss and emphasises the varied nutritional and functional impact of ARFID on the individual",
+   "block": 60,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13"
+  },
+  {
+   "id": "c17",
+   "kind": "interpretation",
+   "statement": "The authors say the lack of difference in prevalence across age groups supports earlier reports that ARFID onset is mainly in childhood.",
+   "quote": "Consistent with our hypotheses was the finding that the prevalence of ARFID did not differ across age groups. This supports previous findings that the onset of ARFID is predominantly in childhood",
+   "block": 61,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14"
+  },
+  {
+   "id": "c18",
+   "kind": "interpretation",
+   "statement": "The authors suggest that adolescents who identify as girls rather than boys may be more likely to develop ARFID, and say replication with new samples is required; they note the effect size was very small.",
+   "quote": "Adolescents who identify as girls rather than boys may be more likely to develop ARFID, replication with new samples is required to confirm these findings.",
+   "block": 6,
+   "more_blocks": [
+    62
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c12"
+  },
+  {
+   "id": "c19",
+   "kind": "interpretation",
+   "statement": "The authors note that girls may be more likely than boys to disclose mental health problems on self-report measures, and that this study grouped people by gender, whereas earlier community studies used sex assigned at birth and found equal distribution.",
+   "quote": "girls may be more likely to disclose mental health problems on self-report measures than boys, including in responses to an online survey such as implemented in this study",
+   "block": 62,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "boys",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c15"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors suggest that quality of life impairment may become more significant the longer someone is affected by ARFID, since earlier studies found psychosocial impairment in adults with ARFID while this study examined adolescents.",
+   "quote": "This may suggest that quality of life impairment becomes more significant the longer someone is impacted by ARFID, as previous studies have shown psychosocial quality of life impairment in adults with ARFID, whereas the present study examined an adolescent population",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors say the impact of ARFID on health-related quality of life may be minimal in adolescence and become more significant in adulthood, and that further longitudinal research is required.",
+   "quote": "The impact of ARFID on HRQoL may be minimal in adolescence and become more significant in adulthood, further research using longitudinal design, healthy control groups and/or diagnostic interviews is required.",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c13"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "The authors say the 0.76% subgroup of possible ARFID with clinical impairment may come closer to reflecting the adolescents with ARFID who present to clinical settings.",
+   "quote": "The prevalence of this subgroup of possible ARFID with clinical impairment was 0.76% and may come closer to reflecting the nature and prevalence of adolescents with ARFID who present to clinical settings.",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors say the impairment associated with ARFID appears to be milder in the community than in clinical settings.",
+   "quote": "the impairment associated with ARFID appears to be milder in the community compared to clinical settings",
+   "block": 67,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": "clinical settings",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors say that other eating disorders not being screened out of the comparison group may partly explain why no group differences in quality of life and distress were observed.",
+   "quote": "These eating disorders were not screened out of the comparison (non-ARFID) group in the present study and given their known association with mental health impairment [22, 43–45], this may partly explain the lack of group differences we observed.",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c15"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The authors say it is possible that the preponderance of self-reported sensory reasons may in part explain the relationship with weight seen in this study, if sensory avoidance did not lead to overall caloric restriction for some individuals.",
+   "quote": "it is possible that the preponderance of self-reported sensory reasons for ARFID behaviour may in part explain the relationship observed with weight in this study, if for instance sensory avoidance did not lead to an overall caloric restriction for some individuals",
+   "block": 66,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c26",
+   "kind": "recommendation",
+   "statement": "The authors suggest that weight should not be relied upon when screening for possible ARFID in adolescent populations.",
+   "quote": "These findings indicate that, as with other eating disorders [40], weight should not be relied upon when screening for possible ARFID adolescent populations.",
+   "block": 60,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c14"
+  },
+  {
+   "id": "c27",
+   "kind": "recommendation",
+   "statement": "The authors suggest that greater awareness at community and clinical level may be needed so that adolescents with ARFID are identified and can access early intervention.",
+   "quote": "Greater awareness at a community and clinical level may be needed to ensure that these children are identified and able to access early intervention to reduce the chance of prolonged adverse health outcomes.",
+   "block": 63,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c28",
+   "kind": "recommendation",
+   "statement": "The authors suggest that longitudinal designs would help show whether psychosocial quality of life impairment varies across the life span for individuals with ARFID.",
+   "quote": "A longitudinal study design would help to examine whether psychosocial quality of life impairment varies across the life span for individuals with ARFID.",
+   "block": 68,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c16"
+  },
+  {
+   "id": "c29",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future studies use unstructured or semi-structured interviews to ensure accurate diagnosis of ARFID.",
+   "quote": "Future studies are also encouraged to utilise unstructured or semi-structured interviews with participants to ensure accurate diagnosis of ARFID in participants.",
+   "block": 68,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c16"
+  },
+  {
+   "id": "c30",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future studies capture and control for comorbid psychiatric illness in the control group, to reduce the likelihood of overlooking significant impairment with possible ARFID.",
+   "quote": "future studies should capture and control for comorbid psychiatric illness in the control group to reduce the likelihood of overlooking significant impairment in the possible ARFID group",
+   "block": 68,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c16"
+  },
+  {
+   "id": "c31",
+   "kind": "limitation",
+   "statement": "Reported reasons for food restriction often gave too little information for accurate diagnostic decisions, which may have excluded genuine possible ARFID cases and included non-ARFID cases; the authors say a clinical interview would have been more accurate.",
+   "quote": "a limitation is that the participants’ reported reasons for food restriction often did not provide enough information to make accurate diagnostic decisions.",
+   "block": 64,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c17"
+  },
+  {
+   "id": "c32",
+   "kind": "limitation",
+   "statement": "The initial screening question asked about restriction and its negative consequences together, and the authors say it could have been misunderstood.",
+   "quote": "the complexity of the initial screening question (participants were asked to identify with both the restrictive/avoidant food intake behaviour as well as the negative consequences of this behaviour), which had the potential to be misunderstood.",
+   "block": 64,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c18"
+  },
+  {
+   "id": "c33",
+   "kind": "limitation",
+   "statement": "People with other eating disorder and mental health diagnoses were present in the non-ARFID comparison group, which the authors say may have contributed to the unexpected findings on impairment.",
+   "quote": "A limitation that may have contributed to the unexpected findings regarding impairment is the presence of individuals with other eating disorder and mental health diagnoses in the non-ARFID group.",
+   "block": 65,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c19"
+  },
+  {
+   "id": "c34",
+   "kind": "limitation",
+   "statement": "The authors could not statistically examine the association between self-reported reasons for restriction and outcomes.",
+   "quote": "we could not statistically examine the association between reasons for ARFID behaviour and outcomes of interest.",
+   "block": 66,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c20"
+  },
+  {
+   "id": "c35",
+   "kind": "limitation",
+   "statement": "The authors say the quality-of-life and distress result should be interpreted with caution because there was no healthy control group.",
+   "quote": "The finding that quality of life and psychological distress did not differ significantly between adolescents with and without possible ARFID should be interpreted with caution due to the lack of a healthy control group.",
+   "block": 67,
+   "more_blocks": [],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c21"
+  },
+  {
+   "id": "c36",
+   "kind": "cited",
+   "statement": "In community-based studies, reported ARFID prevalence estimates have ranged from 0.3 to 15.5%.",
+   "quote": "In community-based studies, reported ARFID prevalence estimates have also ranged considerably, from 0.3 to 15.5%",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "refs 21 and 24-28: Zickgraf et al. 2016; Chen et al. 2020; Chua et al. 2021; Goncalves et al. 2019; Hilbert et al. 2021; Kurz et al. 2015",
+   "from": "B:c22"
+  },
+  {
+   "id": "c37",
+   "kind": "cited",
+   "statement": "In clinical samples, ARFID prevalence estimates have been reported between 1.5 and 64%.",
+   "quote": "In clinical samples, ARFID prevalence estimates have been reported between 1.5 and 64%",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "no reference attached to this sentence in the text",
+   "from": "B:c24"
+  },
+  {
+   "id": "c38",
+   "kind": "cited",
+   "statement": "ARFID also co-occurs commonly with neurodevelopmental conditions such as attention-deficit-hyperactivity-disorder and autism.",
+   "quote": "ARFID also co-occurs commonly with neurodevelopmental conditions such as attention-deficit-hyperactivity-disorder and autism",
+   "block": 10,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "refs 16-21: Cermak et al. 2010; Lucarelli et al. 2017; Nicely et al. 2014; Norris et al. 2021; Okereke 2018; Zickgraf et al. 2016",
+   "from": "B:c23"
+  },
+  {
+   "id": "c39",
+   "kind": "cited",
+   "statement": "An earlier study of the same student sample is cited for prevalences of 0.5% for anorexia nervosa, 3.3% for bulimia nervosa and 0.8% for binge eating disorder.",
+   "quote": "The prevalence of ARFID appears to be similar to other eating disorders in the same sample populations, such as anorexia nervosa (0.5%), bulimia nervosa (3.3%) and binge eating disorder (0.8%)",
+   "block": 59,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "ref 30: Mitchison et al. 2020, Psychol Med",
+   "from": "A:c11 B:c11"
+  }
+ ]
+}

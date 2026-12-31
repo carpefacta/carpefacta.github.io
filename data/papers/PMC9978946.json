@@ -1,0 +1,1195 @@
+{
+ "paper": {
+  "pmcid": "PMC9978946",
+  "pmid": "36723946",
+  "doi": "10.1001/jamapsychiatry.2022.4612",
+  "title": "Etiology of the Broad Avoidant Restrictive Food Intake Disorder Phenotype in Swedish Twins Aged 6 to 12 Years",
+  "year": "2023",
+  "journal": "JAMA Psychiatry",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cohort",
+  "subjects": "human",
+  "funding": "National Institute of Mental Health; Brain and Behavior Research Foundation; Swedish Research Council; Lundbeck Foundation; Mental Health Foundation; Fredrik and Ingrid Thurings Foundation",
+  "conflicts": "not stated",
+  "terms_used": "Avoidant restrictive food intake disorder (ARFID), \"broad ARFID phenotype\", identified by an algorithm from parent reports and registers against DSM-5 ARFID criteria (criterion B could not be assessed; D only partly)",
+  "topics": [
+   "arfid",
+   "autism",
+   "other-eating-disorder"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "Heritability range given for binge-eating disorder: Introduction says 0.39-0.45, Discussion says 0.39-0.57 (both cite the same reference 22).",
+    "blocks": [
+     21,
+     120
+    ]
+   },
+   {
+    "note": "Abstract (Meaning) says ARFID heritability was comparable with that of other eating disorders; Discussion says it was higher than that of anorexia nervosa, bulimia nervosa and binge-eating disorder.",
+    "blocks": [
+     11,
+     120
+    ]
+   },
+   {
+    "note": "The Results say the confidence intervals for the A and D components in the sex-limitation models included zero for all case definitions; Table 4 gives an A interval of 0.04-0.81 for females under definition 2 and 0.16 to 0.91 for males under definition 3.",
+    "blocks": [
+     74,
+     116,
+     117
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Swedish twins aged 6 to 12 years in the Child and Adolescent Twin Study in Sweden (CATSS), linked to national registers",
+   "n": "33 902 children (16 951 pairs)",
+   "age": "6 to 12 years (parent report at age 9 or 12)",
+   "sex": "17 151 male (50.6%), 16 751 female",
+   "country": "Sweden",
+   "setting": "population-based twin cohort, parents participated at twin age 9 or 12; response rate approximately 69%",
+   "how_identified": "parent report plus National Patient Register and Prescribed Drug Register data"
+  },
+  {
+   "id": "g2",
+   "label": "Children with the ARFID phenotype (case definition 2: DSM-5 criteria A and C)",
+   "n": "682",
+   "age": "6 to 12 years",
+   "sex": "267 female (39.1%), 415 male",
+   "country": "Sweden",
+   "setting": "CATSS twins",
+   "how_identified": "algorithm combining parent-reported items, diagnoses, procedures and prescribed drugs; not validated by clinical assessment"
+  },
+  {
+   "id": "g3",
+   "label": "Monozygotic and dizygotic twin pairs (5184 MZ, 5936 DZ same-sex, 5831 DZ opposite-sex pairs)",
+   "n": "16 951 pairs",
+   "age": "6 to 12 years",
+   "sex": "both",
+   "country": "Sweden",
+   "setting": "CATSS",
+   "how_identified": "zygosity by genetic panel (47 variants) or a 5-question algorithm"
+  },
+  {
+   "id": "g4",
+   "label": "Children meeting case definition 1 (DSM-5 ARFID criterion A)",
+   "n": "801",
+   "age": "6 to 12 years",
+   "sex": "342 female, 459 male",
+   "country": "Sweden",
+   "setting": "CATSS twins",
+   "how_identified": "algorithm combining parent-reported items and register data; not validated by clinical assessment"
+  },
+  {
+   "id": "g5",
+   "label": "Children meeting case definition 3 (criteria A, C and partly D, excluding comorbid medical conditions)",
+   "n": "552",
+   "age": "6 to 12 years",
+   "sex": "210 female, 342 male",
+   "country": "Sweden",
+   "setting": "CATSS twins",
+   "how_identified": "algorithm combining parent-reported items and register data; not validated by clinical assessment"
+  },
+  {
+   "id": "g6",
+   "label": "Children meeting case definition 4 (criteria A, C and partly D, excluding comorbid autism)",
+   "n": "554",
+   "age": "6 to 12 years",
+   "sex": "229 female, 325 male",
+   "country": "Sweden",
+   "setting": "CATSS twins",
+   "how_identified": "algorithm combining parent-reported items and register data; not validated by clinical assessment"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "Using an algorithm based on parent reports and registers, 682 of 33 902 Swedish twins aged 6 to 12 years (2.0%) were classified as having the broad ARFID phenotype (case definition 2, DSM-5 criteria A and C).",
+   "quote": "After excluding children with parent-reported fear of weight gain, 682 children were classified as having the ARFID phenotype (case definition 2), corresponding to a population prevalence of 2.0% (267 of 682 [39.1%] female).",
+   "block": 73,
+   "more_blocks": [
+    26
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "ARFID phenotype, case definition 2",
+     "value": "2.0%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "682/33 902"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Under the other case definitions, 801 children (2.4%) met criterion A alone (definition 1), 552 (1.6%) met criteria A, C and partly D excluding comorbid medical conditions (definition 3), and 554 (1.6%) met A, C and partly D excluding comorbid autism (definition 4).",
+   "quote": "Total sample | 801/33 902 (2.4) | 682/33 902 (2.0) | 552/33 902 (1.6) | 554/33 902 (1.6)",
+   "block": 37,
+   "more_blocks": [
+    73,
+    56
+   ],
+   "groups": [
+    "g1",
+    "g4",
+    "g5",
+    "g6"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "case definition 1",
+     "value": "2.4%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "801/33 902"
+    },
+    {
+     "measure": "case definition 3",
+     "value": "1.6%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "552/33 902"
+    },
+    {
+     "measure": "case definition 4",
+     "value": "1.6%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "554/33 902"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "The broad ARFID phenotype (case definition 2) was identified in 415 of 17 151 boys (2.4%) and 267 of 16 751 girls (1.6%), so 39.1% of the identified children were female.",
+   "quote": "Male | 459/17 151 (2.7) | 415/17 151 (2.4) | 342/17 151 (2.0) | 325/17 151 (2.0)",
+   "block": 40,
+   "more_blocks": [
+    39,
+    73
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": "girls",
+   "result": [
+    {
+     "measure": "boys, case definition 2",
+     "value": "2.4%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "415/17 151"
+    },
+    {
+     "measure": "girls, case definition 2",
+     "value": "1.6%",
+     "ci": null,
+     "p": null,
+     "group": "g1",
+     "count": "267/16 751"
+    },
+    {
+     "measure": "female share of children with the phenotype",
+     "value": "39.1%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "count": "267/682"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c3 A:c1 B:c1"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "Among the 682 children with the ARFID phenotype, 458 (67.2%) met DSM-5 criterion A1 (weight loss or failure to gain weight/grow) and 345 (50.6%) met A4 (psychosocial interference); only 4 (0.6%) met A2 (nutritional deficiency) and 58 (8.5%) met A3 (dependence on supplements/enteral nutrition).",
+   "quote": "Of these, 458 (67.2%) met DSM-5 ARFID criterion A1 (weight loss or failure to gain weight/grow) and 345 (50.6%) met DSM-5 ARFID criterion A4 (interference with psychosocial functioning; Table 1).",
+   "block": 73,
+   "more_blocks": [
+    52,
+    53,
+    54,
+    55
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "criterion A1 (weight loss or failure to gain weight/grow)",
+     "value": "67.2%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "count": "458/682"
+    },
+    {
+     "measure": "criterion A4 (interference with psychosocial functioning)",
+     "value": "50.6%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "count": "345/682"
+    },
+    {
+     "measure": "criterion A2 (nutritional deficiency)",
+     "value": "0.6%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "count": "4/682"
+    },
+    {
+     "measure": "criterion A3 (dependence on supplements/enteral nutrition)",
+     "value": "8.5%",
+     "ci": null,
+     "p": null,
+     "group": "g2",
+     "count": "58/682"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c3"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Most children meeting criterion A (760 of 801 [94.9%]) were identified through parent-reported items about eating only particular types of food or sensitivity to flavours, smells or consistencies, rather than through a feeding or eating disorder diagnosis between age 6 and 12 years.",
+   "quote": "Most cases (760 of 801 [94.9%]) were identified via the parent-reported gate items",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "identified via parent-reported gate items",
+     "value": "94.9%",
+     "ci": null,
+     "p": null,
+     "group": "g4",
+     "count": "760/801"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c11"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "In twins aged 6 to 12 years, heritability of the broad ARFID phenotype (case definition 2) was estimated at 0.79 (95% CI, 0.70-0.85), with a smaller, significant nonshared environment contribution of 0.21 (95% CI, 0.15-0.30).",
+   "quote": "Heritability of the ARFID phenotype (case definition 2) was 0.79 (95% CI, 0.70-0.85), with small but statistically significant contribution from nonshared environment (0.21; 95% CI, 0.15-0.30) and sibling contrast effects (−0.10; 95% CI, −0.15 to −0.05; Table 4).",
+   "block": 74,
+   "more_blocks": [
+    116,
+    26
+   ],
+   "groups": [
+    "g1",
+    "g2"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "heritability (A), case definition 2",
+     "value": "0.79",
+     "ci": "0.70-0.85",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "nonshared environment (E), case definition 2",
+     "value": "0.21",
+     "ci": "0.15-0.30",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c4"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "The best-fitting model for case definition 2 included a significant sibling contrast effect of −0.10 (95% CI, −0.15 to −0.05).",
+   "quote": "with small but statistically significant contribution from nonshared environment (0.21; 95% CI, 0.15-0.30) and sibling contrast effects (−0.10; 95% CI, −0.15 to −0.05; Table 4).",
+   "block": 74,
+   "more_blocks": [
+    116
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "sibling contrast effect (-s), case definition 2",
+     "value": "−0.10",
+     "ci": "−0.15 to −0.05",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c4"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Modeling sibling contrast effects raised the ARFID heritability estimate from 0.67 (AE model) to 0.79 (AE-s model).",
+   "quote": "Modeling these contrast effects led to an increase in the heritability estimate from 0.67 (in the AE model) to 0.79 (in the AE-s model).",
+   "block": 121,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "AE model without sibling contrast effects",
+   "result": [
+    {
+     "measure": "heritability, AE model",
+     "value": "0.67",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "heritability, AE-s model",
+     "value": "0.79",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c10"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "Heritability estimates were very similar across all 4 ARFID case definitions, with point estimates from 0.77 to 0.79.",
+   "quote": "Heritability was very similar across all 4 case definitions (point estimate range, 0.77 to 0.79).",
+   "block": 74,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "heritability, range of point estimates over 4 case definitions",
+     "value": "0.77 to 0.79",
+     "ci": null,
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c4 B:c5"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "The AE-s model (additive genetics, nonshared environment and sibling contrast effects) had the best fit for all 4 ARFID case definitions.",
+   "quote": "AE-s models showed the best fit for all 4 case definitions (Table 3).",
+   "block": 74,
+   "more_blocks": [
+    90,
+    109
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "AE-s vs ADE-s, case definition 2, change in χ2",
+     "value": "0.07",
+     "ci": null,
+     "p": ".80",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c4"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "When children with autism were excluded from the ARFID phenotype (case definition 4), the heritability estimate was very similar, at 0.77 (95% CI, 0.67-0.84).",
+   "quote": "Heritability was very similar when excluding children with autism (0.77; 95% CI, 0.67-0.84)",
+   "block": 17,
+   "more_blocks": [
+    118
+   ],
+   "groups": [
+    "g1",
+    "g6"
+   ],
+   "comparison": "case definition 2",
+   "result": [
+    {
+     "measure": "heritability (A), case definition 4",
+     "value": "0.77",
+     "ci": "0.67-0.84",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "nonshared environment (E), case definition 4",
+     "value": "0.23",
+     "ci": "0.16-0.33",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c5"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "When children with medical illnesses that could account for the eating disturbance were excluded (case definition 3), the heritability estimate for the ARFID phenotype was very similar, at 0.79 (95% CI, 0.70-0.86).",
+   "quote": "or medical illnesses that could account for the eating disturbance (0.79; 95% CI, 0.70-0.86).",
+   "block": 17,
+   "more_blocks": [
+    117
+   ],
+   "groups": [
+    "g1",
+    "g5"
+   ],
+   "comparison": "case definition 2",
+   "result": [
+    {
+     "measure": "heritability (A), case definition 3",
+     "value": "0.79",
+     "ci": "0.70-0.86",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "nonshared environment (E), case definition 3",
+     "value": "0.21",
+     "ci": "0.14-0.30",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c5"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "For case definition 1 (criterion A only), heritability was 0.78 (95% CI, 0.69 to 0.84) and the nonshared environment contribution was 0.22 (0.16-0.31).",
+   "quote": "0.78 (0.69 to 0.84) | 0.22 (0.16-0.31) | −0.09 (−0.13 to −0.04)",
+   "block": 115,
+   "more_blocks": [
+    111,
+    112,
+    113,
+    114
+   ],
+   "groups": [
+    "g1",
+    "g4"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "heritability (A), case definition 1",
+     "value": "0.78",
+     "ci": "0.69 to 0.84",
+     "p": null,
+     "group": "g1"
+    },
+    {
+     "measure": "nonshared environment (E), case definition 1",
+     "value": "0.22",
+     "ci": "0.16-0.31",
+     "p": null,
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c6"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "For the broad ARFID phenotype (case definition 2), twin correlations were 0.66 (95% CI 0.49 to 0.79) in monozygotic and 0.27 (0.05 to 0.48) in dizygotic same-sex female pairs, 0.77 (0.64 to 0.85) in monozygotic and 0.16 (−0.06 to 0.36) in dizygotic same-sex male pairs, and 0.19 (0.01 to 0.35) in opposite-sex pairs.",
+   "quote": "2 | 0.66 (0.49 to 0.79) | 0.27 (0.05 to 0.48) | 0.77 (0.64 to 0.85) | 0.16 (−0.06 to 0.36) | 0.19 (0.01 to 0.35)",
+   "block": 64,
+   "more_blocks": [
+    58,
+    59,
+    60
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "monozygotic versus dizygotic pairs",
+   "result": [
+    {
+     "measure": "twin correlation r, monozygotic female pairs",
+     "value": "0.66",
+     "ci": "0.49 to 0.79",
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "twin correlation r, dizygotic same-sex female pairs",
+     "value": "0.27",
+     "ci": "0.05 to 0.48",
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "twin correlation r, monozygotic male pairs",
+     "value": "0.77",
+     "ci": "0.64 to 0.85",
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "twin correlation r, dizygotic same-sex male pairs",
+     "value": "0.16",
+     "ci": "−0.06 to 0.36",
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "twin correlation r, dizygotic opposite-sex pairs",
+     "value": "0.19",
+     "ci": "0.01 to 0.35",
+     "p": null,
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c7 A:c10"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "For the broad ARFID phenotype (case definition 2), probandwise concordance was 0.25 in monozygotic and 0.08 in dizygotic same-sex female pairs, 0.35 in monozygotic and 0.05 in dizygotic same-sex male pairs, and 0.05 in opposite-sex pairs.",
+   "quote": "2 | 0.25 | 0.08 | 0.35 | 0.05 | 0.05",
+   "block": 69,
+   "more_blocks": [
+    59,
+    60,
+    67,
+    72
+   ],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "monozygotic versus dizygotic pairs",
+   "result": [
+    {
+     "measure": "probandwise concordance, monozygotic female pairs",
+     "value": "0.25",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "probandwise concordance, dizygotic same-sex female pairs",
+     "value": "0.08",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "probandwise concordance, monozygotic male pairs",
+     "value": "0.35",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "probandwise concordance, dizygotic same-sex male pairs",
+     "value": "0.05",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    },
+    {
+     "measure": "probandwise concordance, dizygotic opposite-sex pairs",
+     "value": "0.05",
+     "ci": null,
+     "p": null,
+     "group": "g3"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "All dizygotic same-sex twin correlations for ARFID were less than half of the monozygotic ones, which the authors say indicates either dominant genetics or sibling contrast effects.",
+   "quote": "All dizygotic same-sex twin correlations were less than half of the monozygotic twin correlations, indicating either dominant genetics or sibling contrast effects (ie, parental emphasis on within-pair differences; Table 2).",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g3"
+   ],
+   "comparison": "monozygotic versus dizygotic same-sex pairs",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c8 A:c10"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "Dropping sex differences in the size of genetic and environmental influences (quantitative sex limitation) did not significantly worsen model fit for the ARFID phenotype (case definition 2: P = .31).",
+   "quote": "According to likelihood ratio tests, model fits did not deteriorate significantly when quantitative sex limitation was dropped (Table 3).",
+   "block": 74,
+   "more_blocks": [
+    88
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "models with quantitative sex limitation",
+   "result": [
+    {
+     "measure": "ADE-s with vs without quantitative sex limitation, case definition 2, change in χ2",
+     "value": "5.93",
+     "ci": null,
+     "p": ".31",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c9"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "There was some indication of higher ARFID heritability in male than in female twins, but it was not significant and the models including sex limitation were underpowered.",
+   "quote": "whereas there was some indication for a higher heritability in male twins (ie, quantitative sex difference). Although these were not significant, our models including sex limitations were underpowered",
+   "block": 121,
+   "more_blocks": [
+    74
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "female twins",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c11 B:c9"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Qualitative sex differences (different genetic and environmental influences in female and male twins) were indicated only for case definition 3.",
+   "quote": "Qualitative sex differences were only indicated for case definition 3",
+   "block": 33,
+   "more_blocks": [
+    32
+   ],
+   "groups": [
+    "g3",
+    "g5"
+   ],
+   "comparison": "female versus male twins",
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "B:c9"
+  },
+  {
+   "id": "c20",
+   "kind": "interpretation",
+   "statement": "The authors conclude that the ARFID phenotype is highly heritable, and that its estimated heritability of 0.79 places it among the most heritable of psychiatric disorders.",
+   "quote": "ARFID heritability was 0.79 (95% CI, 0.70-0.85), placing it among the most heritable of psychiatric disorders",
+   "block": 120,
+   "more_blocks": [
+    124
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "published heritability ranges for psychiatric disorders",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c12"
+  },
+  {
+   "id": "c21",
+   "kind": "interpretation",
+   "statement": "The authors say the heritability of the ARFID phenotype was higher than published estimates for anorexia nervosa (0.48-0.74), bulimia nervosa (0.55-0.61) and binge-eating disorder (0.39-0.57).",
+   "quote": "the heritability of the ARFID phenotype was higher than that of other eating disorders, namely anorexia nervosa (0.48-0.74), bulimia nervosa (0.55-0.61), and binge-eating disorder (0.39-0.57).",
+   "block": 120,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "published heritability ranges for other eating disorders",
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c12"
+  },
+  {
+   "id": "c22",
+   "kind": "interpretation",
+   "statement": "In the abstract the authors say the heritability of ARFID was comparable with that of other eating disorders and similar to that of neurodevelopmental disorders.",
+   "quote": "the heritability of ARFID was comparable with the heritability of other eating disorders and similar to heritability of neurodevelopmental disorders.",
+   "block": 11,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors say the twin-based heritability of ARFID was higher than the heritability estimated from common genetic variants, in line with other psychiatric phenotypes.",
+   "quote": "we found the twin-based heritability of ARFID to be higher than the heritability estimated based on common genetic variants.",
+   "block": 120,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c14"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors say that the minor change in heritability after excluding autism and medical conditions suggests these conditions did not account for the high heritability.",
+   "quote": "Excluding individuals with autism and medical conditions that could potentially explain the eating disturbance led to only very minor changes in heritability estimates, suggesting that these conditions did not account for the high heritability.",
+   "block": 121,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c13"
+  },
+  {
+   "id": "c25",
+   "kind": "interpretation",
+   "statement": "The authors say the sibling contrast effects suggest that parents' ratings of their twins' eating problems might amplify differences between the twins.",
+   "quote": "suggesting that parents’ ratings of their twins’ eating problems might amplify differences between their twins.",
+   "block": 121,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c14"
+  },
+  {
+   "id": "c26",
+   "kind": "interpretation",
+   "statement": "The authors say the ARFID phenotype in this study is likely to reflect cases that include a sensory-based avoidance component, typically associated with selective eating.",
+   "quote": "Therefore, the ARFID phenotype derived in this study is likely to reflect cases that include a sensory-based avoidance component (typically associated with selective eating).",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c15"
+  },
+  {
+   "id": "c27",
+   "kind": "interpretation",
+   "statement": "The authors say genetic and environmental influences might differ across ARFID presentations; for instance, ARFID after an adverse experience such as choking might have a larger environmental contribution.",
+   "quote": "genetic and environmental influences might be differentially implicated across predominant ARFID presentations, for instance, the ARFID phenotype in people who had adverse conditioning experiences, such as choking on food, might have a larger environmental contribution.",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c15"
+  },
+  {
+   "id": "c28",
+   "kind": "interpretation",
+   "statement": "The authors say that, given similar prevalence and sex distribution to earlier studies, existing register-based epidemiological data may be used to approximate ARFID.",
+   "quote": "existing register-based epidemiological data may be used to approximate ARFID and that the resulting broad ARFID phenotype is highly heritable",
+   "block": 124,
+   "more_blocks": [
+    18
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c16"
+  },
+  {
+   "id": "c29",
+   "kind": "interpretation",
+   "statement": "The authors conclude that the broad ARFID phenotype is distinguishable from other eating disorders characterized by fear of weight gain and older average age of onset.",
+   "quote": "distinguishable from other eating disorders characterized by fear of weight gain and older average age of onset.",
+   "block": 124,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "from": "A:c18"
+  },
+  {
+   "id": "c30",
+   "kind": "recommendation",
+   "statement": "The authors suggest that the high heritability of the ARFID phenotype strongly supports future twin and molecular genetic studies of ARFID.",
+   "quote": "The high heritability of the ARFID phenotype provides strong support for future twin and molecular genetic studies of ARFID.",
+   "block": 124,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c12"
+  },
+  {
+   "id": "c31",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future research estimate ARFID heritability in even larger samples that include older individuals, using validated measures suited to epidemiological studies.",
+   "quote": "Future research should estimate ARFID heritability in even larger samples including older individuals by using validated measures appropriate for epidemiological studies",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c22"
+  },
+  {
+   "id": "c32",
+   "kind": "recommendation",
+   "statement": "The authors suggest that sex differences in ARFID heritability be tested in future studies with larger samples.",
+   "quote": "sex differences need to be tested in future studies with larger sample sizes.",
+   "block": 121,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c20"
+  },
+  {
+   "id": "c33",
+   "kind": "limitation",
+   "statement": "The algorithm-derived definition of ARFID was not validated by clinical assessments, although prevalence and sex distribution were consistent with published estimates.",
+   "quote": "Although it is a limitation that our algorithm-derived definition of ARFID has not been validated by clinical assessments, prevalence and sex distribution were consistent with available published estimates",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c17"
+  },
+  {
+   "id": "c34",
+   "kind": "limitation",
+   "statement": "DSM-5 ARFID criterion B (not better explained by lack of food or a culturally sanctioned practice) could not be considered because the information was not available.",
+   "quote": "Criterion B (eating disturbance is not better explained by lack of available food or an associated culturally sanctioned practice) could not be considered, as such information was not available",
+   "block": 27,
+   "more_blocks": [
+    24
+   ],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c22 B:c18"
+  },
+  {
+   "id": "c35",
+   "kind": "limitation",
+   "statement": "The study covered children aged 6 to 12 years only, although the disorder is not confined to childhood.",
+   "quote": "Our study focused on ARFID in children aged 6 to 12 years, yet the disorder is not confined to the childhood years.",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c19"
+  },
+  {
+   "id": "c36",
+   "kind": "limitation",
+   "statement": "Few children were identified via criteria A2 (nutritional deficiency) and A3 (dependence on supplements); the register's lack of primary care diagnoses might have contributed to this.",
+   "quote": "Few cases were identified via DSM-5 ARFID criteria A2 (nutritional deficiency) and A3 (dependence on supplements).",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c20"
+  },
+  {
+   "id": "c37",
+   "kind": "limitation",
+   "statement": "Even with about 34 000 twins, the analyses were underpowered for testing sex differences.",
+   "quote": "Finally, even with a sample of approximately 34 000 twins, analyses were underpowered for testing sex differences.",
+   "block": 123,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c21"
+  },
+  {
+   "id": "c38",
+   "kind": "cited",
+   "statement": "ARFID has an estimated prevalence of 1% to 5%, which makes it at least as common as autism.",
+   "quote": "With an estimated prevalence of 1% to 5%, ARFID is at least as common as autism",
+   "block": 19,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "Refs 7 (Schmidt R et al., Appetite 2018;127:257-265) and 8 (Dinkler L et al., Appetite 2022;168:105735); autism comparison ref 9 (Baio J et al., MMWR 2018)",
+   "from": "A:c26 B:c23"
+  },
+  {
+   "id": "c39",
+   "kind": "cited",
+   "statement": "Heritability ranges of other eating disorders are cited as 0.48-0.74 for anorexia nervosa, 0.55-0.61 for bulimia nervosa and 0.39-0.45 for binge-eating disorder.",
+   "quote": "anorexia nervosa: range, 0.48-0.74; bulimia nervosa: range, 0.55-0.61; binge-eating disorder: range, 0.39-0.45",
+   "block": 21,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "other-eating-disorder"
+   ],
+   "sensitive": false,
+   "cites": "Ref 22: Yilmaz Z, Hardaway JA, Bulik CM. Genetics and epigenetics of eating disorders. Adv Genomics Genet 2015;5:131-150",
+   "from": "A:c27"
+  },
+  {
+   "id": "c40",
+   "kind": "cited",
+   "statement": "Heritability of being at high risk of ARFID was significant when estimated from common genetic variants in autistic individuals.",
+   "quote": "heritability of being at high risk of ARFID was significant when estimated from common genetic variants in autistic individuals.",
+   "block": 20,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "Ref 21: Koomar T et al. Estimating the prevalence and genetic risk mechanisms of ARFID in a large autism cohort. Front Psychiatry 2021;12:668297",
+   "from": "A:c28 B:c24"
+  },
+  {
+   "id": "c41",
+   "kind": "cited",
+   "statement": "Sensory-based avoidance is cited as the most common presentation of ARFID in children (62% to 73%).",
+   "quote": "Sensory-based avoidance is the most common presentation (62% to 73%) of ARFID in children",
+   "block": 122,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "arfid"
+   ],
+   "sensitive": false,
+   "cites": "Refs 6 and 8: Reilly EE et al. Eur Eat Disord Rev 2019;27(4):429-435; Dinkler L et al. Appetite 2022;168:105735",
+   "from": "new"
+  }
+ ]
+}

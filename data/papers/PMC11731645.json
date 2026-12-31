@@ -1,0 +1,1643 @@
+{
+ "paper": {
+  "pmcid": "PMC11731645",
+  "pmid": "39816896",
+  "doi": "10.3389/frcha.2023.1099527",
+  "title": "Pica in childhood: Prevalence and developmental comorbidity",
+  "year": "2023",
+  "journal": "Front Child Adolesc Psychiatry",
+  "coverage": "full-text",
+  "version": "published",
+  "related": [],
+  "study_type": "cross-sectional",
+  "subjects": "human",
+  "funding": "not stated",
+  "conflicts": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+  "terms_used": "pica; pica disorder (ICD-10-AM F98.3 and F50.8, ICD-11 mentioned; DSM-5 criterion mentioned only in limitations); criteria not stated for the study's measure, which was a single parent yes/no question on eating inedible things",
+  "topics": [
+   "pica",
+   "other"
+  ],
+  "conflicts_inside": [
+   {
+    "note": "The abstract says children with increased sensitivity to sounds (p = 0.008), visual stimuli (p < 0.001) and skin contact (p = 0.006) ate significantly more non-food substances. Table 3 gives p = 0.357 for sounds, 0.026 for visual stimuli and 0.018 for skin, and the results text and discussion name only visual stimuli and skin. In the results text p = 0.008 is the boy/girl comparison.",
+    "blocks": [
+     6,
+     32,
+     41,
+     44,
+     45,
+     46,
+     74
+    ]
+   },
+   {
+    "note": "The conclusions say children with increased sensory sensitivity traits in general were more picky about food; the results text and Table 4 show this only for skin and smells, with no significant difference for sounds (p = 0.291) or visual stimuli (p = 0.808).",
+    "blocks": [
+     7,
+     81,
+     48,
+     51,
+     52,
+     53,
+     54
+    ]
+   },
+   {
+    "note": "The abstract and results text name sounds, visual stimuli and skin contact as the sensitivities with higher internalizing scores and do not mention smells; Table 6 gives p = 0.025 for smells.",
+    "blocks": [
+     6,
+     63,
+     69,
+     70
+    ]
+   },
+   {
+    "note": "The Table 5 overall-scale mean rank for children without eating difficulties is printed as 93.29, while the other two rows of that column are about 295.",
+    "blocks": [
+     60,
+     61,
+     62
+    ]
+   },
+   {
+    "note": "The final sample is 614, but the respondents add up to 615 (594 mothers/caregivers and 21 fathers/caregivers).",
+    "blocks": [
+     10,
+     17
+    ]
+   },
+   {
+    "note": "The methods include only children from 36 months; the results give an age range of 22-83 months.",
+    "blocks": [
+     10,
+     17
+    ]
+   },
+   {
+    "note": "Table 2 gives 43 children with increased sensitivity to smells; in Table 3 the children who eat non-food substances (2) and those who do not (22) add up to 24.",
+    "blocks": [
+     40,
+     47
+    ]
+   },
+   {
+    "note": "The Table 4 columns are picky (n = 228) and non-picky (n = 368), which add up to 596, not 614.",
+    "blocks": [
+     10,
+     50
+    ]
+   },
+   {
+    "note": "The methods announce five closed-ended eating questions but list four.",
+    "blocks": [
+     12
+    ]
+   },
+   {
+    "note": "The methods say the SDQ was previously validated in a Lithuanian-speaking population, and also that the Hebrew translation has been used in the Lithuanian population.",
+    "blocks": [
+     14
+    ]
+   }
+  ],
+  "review": {
+   "readers": 2,
+   "settled_by": "third reader",
+   "date": "2026-12-30"
+  }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "label": "Kindergarten children aged 3-6 years, each described by one parent/guardian (final sample)",
+   "n": "614",
+   "age": "children mean 58.14 months (SD 13.59, range 22-83 as printed); respondents mean 34.06 years",
+   "sex": "children 301 boys, 313 girls; respondents 594 mothers/caregivers, 21 fathers/caregivers",
+   "how_identified": "parent report by questionnaire; non-probability convenience and snowball sampling",
+   "country": "Lithuania",
+   "setting": "kindergartens; anonymous online questionnaire"
+  },
+  {
+   "id": "g2",
+   "label": "Children whose parent reported that they ate inedible substances",
+   "n": "23",
+   "age": "3-6 years",
+   "sex": "5 boys, 18 girls",
+   "how_identified": "parent report, one question (\"Does your child eat inedible things?\"); not clinically tested",
+   "country": "Lithuania",
+   "setting": "kindergartens; anonymous online questionnaire"
+  },
+  {
+   "id": "g3",
+   "label": "Children whose parent did not report eating of inedible substances",
+   "n": "591",
+   "age": "3-6 years",
+   "sex": "not stated",
+   "how_identified": "parent report, one question",
+   "country": "Lithuania",
+   "setting": "kindergartens; anonymous online questionnaire"
+  },
+  {
+   "id": "g4",
+   "label": "Children whose parent reported eating-related difficulties",
+   "n": "134",
+   "age": "3-6 years",
+   "sex": "66 boys, 68 girls",
+   "how_identified": "parent report, one yes/no question",
+   "country": "Lithuania",
+   "setting": "kindergartens; anonymous online questionnaire"
+  },
+  {
+   "id": "g5",
+   "label": "Children whose parent reported no eating-related difficulties",
+   "n": "480",
+   "age": "3-6 years",
+   "sex": "not stated",
+   "how_identified": "parent report, one yes/no question",
+   "country": "Lithuania",
+   "setting": "kindergartens; anonymous online questionnaire"
+  },
+  {
+   "id": "g6",
+   "label": "Children reported to be very picky about food",
+   "n": "228",
+   "age": "3-6 years",
+   "sex": "109 boys, 119 girls",
+   "how_identified": "parent report, one yes/no question",
+   "country": "Lithuania",
+   "setting": "kindergartens; anonymous online questionnaire"
+  },
+  {
+   "id": "g7",
+   "label": "Children not reported to be very picky about food",
+   "n": "368",
+   "age": "3-6 years",
+   "sex": "not stated",
+   "how_identified": "parent report, one yes/no question",
+   "country": "Lithuania",
+   "setting": "kindergartens; anonymous online questionnaire"
+  },
+  {
+   "id": "g8",
+   "label": "Boys in the sample",
+   "n": "301",
+   "age": "3-6 years",
+   "sex": "male",
+   "how_identified": "parent report",
+   "country": "Lithuania",
+   "setting": "kindergartens; anonymous online questionnaire"
+  },
+  {
+   "id": "g9",
+   "label": "Girls in the sample",
+   "n": "313",
+   "age": "3-6 years",
+   "sex": "female",
+   "how_identified": "parent report",
+   "country": "Lithuania",
+   "setting": "kindergartens; anonymous online questionnaire"
+  }
+ ],
+ "claims": [
+  {
+   "id": "c1",
+   "kind": "finding",
+   "statement": "In a parent-report online questionnaire of 614 parents/guardians of Lithuanian kindergarten children aged 3-6 years, 23 (3.7%) said their child ate inedible substances.",
+   "quote": "A total of 23 (3.7%) participants noted that their children ate inedible substances.",
+   "block": 32,
+   "more_blocks": [
+    10
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "children reported to eat inedible substances",
+     "value": "3.7%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "23"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c1 B:c1"
+  },
+  {
+   "id": "c2",
+   "kind": "finding",
+   "statement": "Parent-reported eating of inedible substances was more common in girls (5.8%, n = 18) than boys (1.7%, n = 5), p = 0.008.",
+   "quote": "There was significant difference (p = 0.008) in the prevalence of eating inedible substances between boys [n = 5 (1.7%)] and girls [n = 18 (5.8%)].",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g8",
+    "g9"
+   ],
+   "comparison": "boys vs girls",
+   "result": [
+    {
+     "measure": "children reported to eat inedible substances",
+     "value": "1.7%",
+     "ci": "not stated",
+     "p": "0.008",
+     "group": "g8",
+     "count": "5"
+    },
+    {
+     "measure": "children reported to eat inedible substances",
+     "value": "5.8%",
+     "ci": "not stated",
+     "p": "0.008",
+     "group": "g9",
+     "count": "18"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c2 B:c2"
+  },
+  {
+   "id": "c3",
+   "kind": "finding",
+   "statement": "Parent-reported eating of non-nutritious, non-food substances differed by age group (p = 0.043): 5.4% of 3-year-olds, 2.4% of 4-year-olds, 6.2% of 5-year-olds (the highest) and 0.7% of 6-year-olds.",
+   "quote": "it was found that the highest prevalence of this was among 5-year-old children (60–71 months) [n = 10 (6.2%)], (p = 0.043) (Table 1).",
+   "block": 32,
+   "more_blocks": [
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "age groups 3, 4, 5 and 6 years",
+   "result": [
+    {
+     "measure": "eating non-food substances, 3 years",
+     "value": "5.4%",
+     "ci": "not stated",
+     "p": "0.043",
+     "group": "g1",
+     "count": "8",
+     "p_note": "across the four age groups"
+    },
+    {
+     "measure": "eating non-food substances, 4 years",
+     "value": "2.4%",
+     "ci": "not stated",
+     "p": "0.043",
+     "group": "g1",
+     "count": "4",
+     "p_note": "across the four age groups"
+    },
+    {
+     "measure": "eating non-food substances, 5 years",
+     "value": "6.2%",
+     "ci": "not stated",
+     "p": "0.043",
+     "group": "g1",
+     "count": "10",
+     "p_note": "across the four age groups"
+    },
+    {
+     "measure": "eating non-food substances, 6 years",
+     "value": "0.7%",
+     "ci": "not stated",
+     "p": "0.043",
+     "group": "g1",
+     "count": "1",
+     "p_note": "across the four age groups"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c3 B:c3"
+  },
+  {
+   "id": "c4",
+   "kind": "finding",
+   "statement": "The non-food substances parents recorded were grouped as household items (toilet paper), stationery (pencils, plasticine, eraser, paper) and other items (toys, snow, underwear).",
+   "quote": "(1) Household items—toilet paper; (2) Stationery—pencils, plasticine, eraser, paper; (3) Other—toys, snow, underwear.",
+   "block": 33,
+   "more_blocks": [],
+   "groups": [
+    "g2"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c4 B:c4"
+  },
+  {
+   "id": "c5",
+   "kind": "finding",
+   "statement": "Parents reported eating-related difficulties in 134 of 614 children (21.8%), with no significant difference between boys (21.9%) and girls (21.7%; p = 0.952).",
+   "quote": "Of the 614 respondents, 134 (21.8%) indicated that their child had eating-related difficulties, and 480 (78.2%) said that their child did not have eating-related difficulties. There was no significant difference (p = 0.952) in the prevalence of eating difficulties between boys [n = 66 (21.9%)] and girls [n = 68 (21.7%)].",
+   "block": 18,
+   "more_blocks": [],
+   "groups": [
+    "g1",
+    "g8",
+    "g9"
+   ],
+   "comparison": "boys versus girls",
+   "result": [
+    {
+     "measure": "eating-related difficulties",
+     "value": "21.8%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "134/614"
+    },
+    {
+     "measure": "eating-related difficulties",
+     "value": "21.9%",
+     "ci": "not stated",
+     "p": "0.952",
+     "group": "g8",
+     "count": "66"
+    },
+    {
+     "measure": "eating-related difficulties",
+     "value": "21.7%",
+     "ci": "not stated",
+     "p": "0.952",
+     "group": "g9",
+     "count": "68"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c5 B:c5"
+  },
+  {
+   "id": "c6",
+   "kind": "finding",
+   "statement": "Parent-reported eating-related difficulties differed by age group (p = 0.022): 25.8% at 3 years, 15.1% at 4 years, 19.8% at 5 years and 28.1% at 6 years.",
+   "quote": "Most eating difficulties were observed among children aged 6 years (72–83 months) [n = 39 (28.1%)] (Table 1).",
+   "block": 18,
+   "more_blocks": [
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "age groups",
+   "result": [
+    {
+     "measure": "eating-related difficulties, 3 years",
+     "value": "25.8%",
+     "ci": "not stated",
+     "p": "0.022",
+     "group": "g1",
+     "count": "38",
+     "p_note": "across the four age groups"
+    },
+    {
+     "measure": "eating-related difficulties, 4 years",
+     "value": "15.1%",
+     "ci": "not stated",
+     "p": "0.022",
+     "group": "g1",
+     "count": "25",
+     "p_note": "across the four age groups"
+    },
+    {
+     "measure": "eating-related difficulties, 5 years",
+     "value": "19.8%",
+     "ci": "not stated",
+     "p": "0.022",
+     "group": "g1",
+     "count": "32",
+     "p_note": "across the four age groups"
+    },
+    {
+     "measure": "eating-related difficulties, 6 years",
+     "value": "28.1%",
+     "ci": "not stated",
+     "p": "0.022",
+     "group": "g1",
+     "count": "39",
+     "p_note": "across the four age groups"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c6 B:c6"
+  },
+  {
+   "id": "c7",
+   "kind": "finding",
+   "statement": "Parents said 589 children (95.9%) could eat by themselves and 25 (4.1%) did not eat on their own.",
+   "quote": "589 (95.9%) said that their child could eat by themselves, and 25 (4.1%) that they did not eat on their own.",
+   "block": 32,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "child does not eat on their own",
+     "value": "4.1%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "25"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c8",
+   "kind": "finding",
+   "statement": "Parents reported increased sensory sensitivity to sounds in 13.8% (85), to skin contact in 9.8% (60), to smells in 7.0% (43) and to visual stimuli in 4.1% (25) of the 614 children.",
+   "quote": "Sounds | 13.8% (85) | 86.2% (529)",
+   "block": 37,
+   "more_blocks": [
+    38,
+    39,
+    40,
+    10
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "increased sensitivity to sounds",
+     "value": "13.8%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "85"
+    },
+    {
+     "measure": "increased sensitivity to visual stimuli",
+     "value": "4.1%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "25"
+    },
+    {
+     "measure": "increased sensitivity to skin contact",
+     "value": "9.8%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "60"
+    },
+    {
+     "measure": "increased sensitivity to smells",
+     "value": "7.0%",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1",
+     "count": "43"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c7 B:c7"
+  },
+  {
+   "id": "c9",
+   "kind": "finding",
+   "statement": "No statistically significant differences were found between boys and girls in the presence of increased sensory sensitivity traits.",
+   "quote": "No statistically significant differences were found between sex and the presence of increased sensory sensitivity traits.",
+   "block": 41,
+   "more_blocks": [
+    44,
+    45,
+    46,
+    47
+   ],
+   "groups": [
+    "g8",
+    "g9"
+   ],
+   "comparison": "boys vs girls",
+   "result": [
+    {
+     "measure": "increased sensitivity to sounds",
+     "value": "13.6%",
+     "ci": "not stated",
+     "p": "0.511",
+     "group": "g8",
+     "count": "41"
+    },
+    {
+     "measure": "increased sensitivity to sounds",
+     "value": "14.0%",
+     "ci": "not stated",
+     "p": "0.511",
+     "group": "g9",
+     "count": "44"
+    },
+    {
+     "measure": "increased sensitivity to visual stimuli",
+     "value": "3.3%",
+     "ci": "not stated",
+     "p": "0.349",
+     "group": "g8",
+     "count": "10"
+    },
+    {
+     "measure": "increased sensitivity to visual stimuli",
+     "value": "4.8%",
+     "ci": "not stated",
+     "p": "0.349",
+     "group": "g9",
+     "count": "15"
+    },
+    {
+     "measure": "increased sensitivity to skin",
+     "value": "8.0%",
+     "ci": "not stated",
+     "p": "0.144",
+     "group": "g8",
+     "count": "24"
+    },
+    {
+     "measure": "increased sensitivity to skin",
+     "value": "11.5%",
+     "ci": "not stated",
+     "p": "0.144",
+     "group": "g9",
+     "count": "36"
+    },
+    {
+     "measure": "increased sensitivity to smells",
+     "value": "8.0%",
+     "ci": "not stated",
+     "p": "0.259",
+     "group": "g8",
+     "count": "24"
+    },
+    {
+     "measure": "increased sensitivity to smells",
+     "value": "6.7%",
+     "ci": "not stated",
+     "p": "0.259",
+     "group": "g9",
+     "count": "19"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c12 B:c8"
+  },
+  {
+   "id": "c10",
+   "kind": "finding",
+   "statement": "Parent-reported increased sensitivity to visual stimuli was present in 13.0% (3 of 23) of children who ate non-nutritious, non-food substances and 3.7% (22 of 591) of those who did not (p = 0.026 in the table).",
+   "quote": "Visual stimuli | 3.3% (10) | 4.8% (15) | 0.349 | 13.0% (3) | 3.7% (22) | 0.026",
+   "block": 45,
+   "more_blocks": [
+    43,
+    41
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children who eat non-food substances (n = 23) versus those who do not (n = 591)",
+   "result": [
+    {
+     "measure": "increased sensitivity to visual stimuli",
+     "value": "13.0%",
+     "ci": "not stated",
+     "p": "0.026",
+     "group": "g2",
+     "count": "3/23"
+    },
+    {
+     "measure": "increased sensitivity to visual stimuli",
+     "value": "3.7%",
+     "ci": "not stated",
+     "p": "0.026",
+     "group": "g3",
+     "count": "22/591"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c8 B:c9"
+  },
+  {
+   "id": "c11",
+   "kind": "finding",
+   "statement": "Parent-reported increased skin sensitivity was present in 26.0% (6 of 23) of children who ate non-nutritious, non-food substances and 9.1% (54 of 591) of those who did not (p = 0.018 in the table).",
+   "quote": "Skin sensitivity | 8.0% (24) | 11.5% (36) | 0.144 | 26.0% (6) | 9.1% (54) | 0.018",
+   "block": 46,
+   "more_blocks": [
+    43,
+    41
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children who eat non-food substances (n = 23) versus those who do not (n = 591)",
+   "result": [
+    {
+     "measure": "increased sensitivity to skin contact",
+     "value": "26.0%",
+     "ci": "not stated",
+     "p": "0.018",
+     "group": "g2",
+     "count": "6/23"
+    },
+    {
+     "measure": "increased sensitivity to skin contact",
+     "value": "9.1%",
+     "ci": "not stated",
+     "p": "0.018",
+     "group": "g3",
+     "count": "54/591"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c9 B:c10"
+  },
+  {
+   "id": "c12",
+   "kind": "finding",
+   "statement": "In the table, parent-reported sensitivity to sounds (17.4% vs 13.7%, p = 0.357) and to smells (8.7% vs 3.7%, p = 0.225) did not differ significantly between children who ate non-food substances and those who did not.",
+   "quote": "Sounds | 13.6% (41) | 14.0% (44) | 0.511 | 17.4% (4) | 13.7% (81) | 0.357",
+   "block": 44,
+   "more_blocks": [
+    43,
+    47
+   ],
+   "groups": [
+    "g2",
+    "g3"
+   ],
+   "comparison": "children who eat non-food substances (n = 23) versus those who do not (n = 591)",
+   "result": [
+    {
+     "measure": "increased sensitivity to sounds",
+     "value": "17.4%",
+     "ci": "not stated",
+     "p": "0.357",
+     "group": "g2",
+     "count": "4/23"
+    },
+    {
+     "measure": "increased sensitivity to sounds",
+     "value": "13.7%",
+     "ci": "not stated",
+     "p": "0.357",
+     "group": "g3",
+     "count": "81/591"
+    },
+    {
+     "measure": "increased sensitivity to smells",
+     "value": "8.7%",
+     "ci": "not stated",
+     "p": "0.225",
+     "group": "g2",
+     "count": "2/23"
+    },
+    {
+     "measure": "increased sensitivity to smells",
+     "value": "3.7%",
+     "ci": "not stated",
+     "p": "0.225",
+     "group": "g3",
+     "count": "22/591"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c10 B:c11"
+  },
+  {
+   "id": "c13",
+   "kind": "finding",
+   "statement": "The abstract states that children with increased sensitivity to sounds (p = 0.008), visual stimuli (p < 0.001) and skin contact (p = 0.006) ate significantly more non-nutritious non-food substances.",
+   "quote": "Children with increased sensory sensitivity traits in response to sounds (p = 0.008), visual stimuli (p < 0.001), and skin contact (p = 0.006) ate significantly more non-nutritious non-food substances.",
+   "block": 6,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children with versus without increased sensitivity",
+   "result": [
+    {
+     "measure": "sounds",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.008"
+    },
+    {
+     "measure": "visual stimuli",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "<0.001"
+    },
+    {
+     "measure": "skin contact",
+     "value": "not stated",
+     "ci": "not stated",
+     "p": "0.006"
+    }
+   ],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c11"
+  },
+  {
+   "id": "c14",
+   "kind": "finding",
+   "statement": "Of the children reported to be picky eaters, 109 (47.8%) were boys and 119 (52.2%) were girls (p = 0.581).",
+   "quote": "Of those who were picky eaters, 109 (47.8%) were boys, 119 (52.2%) were girls, (p = 0.581).",
+   "block": 48,
+   "more_blocks": [],
+   "groups": [
+    "g6"
+   ],
+   "comparison": "boys versus girls",
+   "result": [
+    {
+     "measure": "boys among picky eaters",
+     "value": "47.8%",
+     "ci": "not stated",
+     "p": "0.581",
+     "group": "g6",
+     "count": "109"
+    },
+    {
+     "measure": "girls among picky eaters",
+     "value": "52.2%",
+     "ci": "not stated",
+     "p": "0.581",
+     "group": "g6",
+     "count": "119"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c15",
+   "kind": "finding",
+   "statement": "Picky eaters more often had parent-reported increased sensitivity of the skin (14.0% vs 7.6% of non-picky eaters, p < 0.001) and to smells (9.2% vs 5.9%, p = 0.012).",
+   "quote": "Children who had increased sensory sensitivity in the skin [n = 32 (14.0%)] or smells [n = 21 (9.2%)] were significantly more picky (p < 0.05) about food than those who did not have increased sensory sensitivity (Table 4).",
+   "block": 48,
+   "more_blocks": [
+    50,
+    53,
+    54
+   ],
+   "groups": [
+    "g6",
+    "g7"
+   ],
+   "comparison": "picky versus non-picky eaters",
+   "result": [
+    {
+     "measure": "increased sensitivity to skin contact",
+     "value": "14.0%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g6",
+     "count": "32"
+    },
+    {
+     "measure": "increased sensitivity to skin contact",
+     "value": "7.6%",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g7",
+     "count": "28"
+    },
+    {
+     "measure": "increased sensitivity to smells",
+     "value": "9.2%",
+     "ci": "not stated",
+     "p": "0.012",
+     "group": "g6",
+     "count": "21"
+    },
+    {
+     "measure": "increased sensitivity to smells",
+     "value": "5.9%",
+     "ci": "not stated",
+     "p": "0.012",
+     "group": "g7",
+     "count": "22"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c12"
+  },
+  {
+   "id": "c16",
+   "kind": "finding",
+   "statement": "Parent-reported sensitivity to sounds (17.5% of picky vs 12.3% of non-picky eaters, p = 0.291) and to visual stimuli (3.5% vs 4.6%, p = 0.808) did not differ significantly between picky and non-picky eaters.",
+   "quote": "Sounds | 17.5% (40) | 12.3% (45) | 0.291",
+   "block": 51,
+   "more_blocks": [
+    50,
+    52
+   ],
+   "groups": [
+    "g6",
+    "g7"
+   ],
+   "comparison": "picky vs non-picky eaters",
+   "result": [
+    {
+     "measure": "increased sensitivity to sounds",
+     "value": "17.5%",
+     "ci": "not stated",
+     "p": "0.291",
+     "group": "g6",
+     "count": "40"
+    },
+    {
+     "measure": "increased sensitivity to sounds",
+     "value": "12.3%",
+     "ci": "not stated",
+     "p": "0.291",
+     "group": "g7",
+     "count": "45"
+    },
+    {
+     "measure": "increased sensitivity to visual stimuli",
+     "value": "3.5%",
+     "ci": "not stated",
+     "p": "0.808",
+     "group": "g6",
+     "count": "8"
+    },
+    {
+     "measure": "increased sensitivity to visual stimuli",
+     "value": "4.6%",
+     "ci": "not stated",
+     "p": "0.808",
+     "group": "g7",
+     "count": "17"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c13 B:c13"
+  },
+  {
+   "id": "c17",
+   "kind": "finding",
+   "statement": "The mean score on the parent-rated Strengths and Difficulties Questionnaire (SDQ) was 8.86 (SD 4.75) for total difficulties, 3.20 (SD 2.64) for internalizing and 5.66 (SD 3.04) for externalizing difficulties; the scores were not normally distributed.",
+   "quote": "the total average of the sample was 8.86 (SD = 4.75; median- 8.0, (minimum estimate - 0, maximum - 30).",
+   "block": 55,
+   "more_blocks": [
+    56,
+    57
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [
+    {
+     "measure": "SDQ total, mean (SD)",
+     "value": "8.86 (4.75)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    },
+    {
+     "measure": "SDQ internalizing, mean (SD)",
+     "value": "3.20 (2.64)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    },
+    {
+     "measure": "SDQ externalizing, mean (SD)",
+     "value": "5.66 (3.04)",
+     "ci": "not stated",
+     "p": "not stated",
+     "group": "g1"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c17 B:c14"
+  },
+  {
+   "id": "c18",
+   "kind": "finding",
+   "statement": "Children with parent-reported eating-related difficulties had significantly higher SDQ scores than children without them on the total scale (median 10 vs 8, p < 0.001), internalizing (4 vs 3, p = 0.002) and externalizing (6 vs 5, p = 0.001) scales.",
+   "quote": "Children who had eating-related difficulties also had statistically significantly (p < 0.05) higher SDQ scores on both the total scale and the internalizing and externalizing difficulties scales.",
+   "block": 57,
+   "more_blocks": [
+    60,
+    61,
+    62
+   ],
+   "groups": [
+    "g4",
+    "g5"
+   ],
+   "comparison": "children without eating-related difficulties",
+   "result": [
+    {
+     "measure": "SDQ total, median",
+     "value": "10",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g4"
+    },
+    {
+     "measure": "SDQ total, median",
+     "value": "8",
+     "ci": "not stated",
+     "p": "<0.001",
+     "group": "g5"
+    },
+    {
+     "measure": "SDQ internalizing, median",
+     "value": "4",
+     "ci": "not stated",
+     "p": "0.002",
+     "group": "g4"
+    },
+    {
+     "measure": "SDQ internalizing, median",
+     "value": "3",
+     "ci": "not stated",
+     "p": "0.002",
+     "group": "g5"
+    },
+    {
+     "measure": "SDQ externalizing, median",
+     "value": "6",
+     "ci": "not stated",
+     "p": "0.001",
+     "group": "g4"
+    },
+    {
+     "measure": "SDQ externalizing, median",
+     "value": "5",
+     "ci": "not stated",
+     "p": "0.001",
+     "group": "g5"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c14 B:c15"
+  },
+  {
+   "id": "c19",
+   "kind": "finding",
+   "statement": "Children with parent-reported increased sensitivity to sounds, visual stimuli or skin contact had significantly higher SDQ internalizing scores than children without that sensitivity (p = 0.001 for each in the table).",
+   "quote": "Children who had increased sensory sensitivity to sounds, visual stimuli, or skin contact had significantly higher scores for internalizing difficulties (p < 0.05).",
+   "block": 63,
+   "more_blocks": [
+    69,
+    70
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children without the sensitivity",
+   "result": [
+    {
+     "measure": "SDQ internalizing, median, children with increased sensitivity to sounds",
+     "value": "4",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "SDQ internalizing, median, children without increased sensitivity to sounds",
+     "value": "2",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "SDQ internalizing, median, children with increased sensitivity to visual stimuli",
+     "value": "5.5",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "SDQ internalizing, median, children without increased sensitivity to visual stimuli",
+     "value": "3",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "SDQ internalizing, median, children with increased sensitivity to skin contact",
+     "value": "4.5",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "SDQ internalizing, median, children without increased sensitivity to skin contact",
+     "value": "3",
+     "ci": "not stated",
+     "p": "0.001"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c16"
+  },
+  {
+   "id": "c20",
+   "kind": "finding",
+   "statement": "In the table, children with parent-reported increased sensitivity to smells had a median SDQ internalizing score of 4, against 3 in children without it (p = 0.025).",
+   "quote": "Internalizing difficulties | 4 (400.64) | 2 (292.74) | 5.5 (430.23) | 3 (302.51) | 4.5 (422.66) | 3 (295.49) | 4 (366.21) | 3 (303.19)",
+   "block": 69,
+   "more_blocks": [
+    66,
+    70
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children without the sensitivity",
+   "result": [
+    {
+     "measure": "SDQ internalizing, median, children with increased sensitivity to smells",
+     "value": "4",
+     "ci": "not stated",
+     "p": "0.025"
+    },
+    {
+     "measure": "SDQ internalizing, median, children without increased sensitivity to smells",
+     "value": "3",
+     "ci": "not stated",
+     "p": "0.025"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c15 B:c17"
+  },
+  {
+   "id": "c21",
+   "kind": "finding",
+   "statement": "No statistically significant differences in SDQ externalizing scores were found for sensitivity to sounds, visual stimuli, skin contact or smells (p > 0.05).",
+   "quote": "There were no statistically significant differences between higher externalizing difficulties and increased sensory sensitivity to sounds, visual stimuli, skin contact, or smells (p > 0.05) (Table 6).",
+   "block": 63,
+   "more_blocks": [
+    66,
+    71,
+    72
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children without the sensitivity",
+   "result": [
+    {
+     "measure": "SDQ externalizing, median, children with increased sensitivity to sounds",
+     "value": "5",
+     "ci": "not stated",
+     "p": "0.262"
+    },
+    {
+     "measure": "SDQ externalizing, median, children without increased sensitivity to sounds",
+     "value": "5",
+     "ci": "not stated",
+     "p": "0.262"
+    },
+    {
+     "measure": "SDQ externalizing, median, children with increased sensitivity to visual stimuli",
+     "value": "5.5",
+     "ci": "not stated",
+     "p": "0.317"
+    },
+    {
+     "measure": "SDQ externalizing, median, children without increased sensitivity to visual stimuli",
+     "value": "5",
+     "ci": "not stated",
+     "p": "0.317"
+    },
+    {
+     "measure": "SDQ externalizing, median, children with increased sensitivity to skin contact",
+     "value": "6",
+     "ci": "not stated",
+     "p": "0.098"
+    },
+    {
+     "measure": "SDQ externalizing, median, children without increased sensitivity to skin contact",
+     "value": "5",
+     "ci": "not stated",
+     "p": "0.098"
+    },
+    {
+     "measure": "SDQ externalizing, median, children with increased sensitivity to smells",
+     "value": "5.5",
+     "ci": "not stated",
+     "p": "0.366"
+    },
+    {
+     "measure": "SDQ externalizing, median, children without increased sensitivity to smells",
+     "value": "5",
+     "ci": "not stated",
+     "p": "0.366"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c16 B:c18"
+  },
+  {
+   "id": "c22",
+   "kind": "finding",
+   "statement": "In the table, median SDQ total scores were higher in children with parent-reported increased sensitivity to sounds (10 vs 8, p = 0.001), visual stimuli (11 vs 8, p = 0.003) and skin contact (11 vs 8, p = 0.001); for smells they were 9 vs 8 (p = 0.050).",
+   "quote": "Overall scale | 10 (376.52) | 8 (296.56) | 11 (411.92) | 8 (303.25) | 11 (393.60) | 8 (298.82) | 9 (359.13) | 8 (303.71)",
+   "block": 67,
+   "more_blocks": [
+    65,
+    66,
+    68
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "children without the sensitivity",
+   "result": [
+    {
+     "measure": "SDQ total, median, children with increased sensitivity to sounds",
+     "value": "10",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "SDQ total, median, children without increased sensitivity to sounds",
+     "value": "8",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "SDQ total, median, children with increased sensitivity to visual stimuli",
+     "value": "11",
+     "ci": "not stated",
+     "p": "0.003"
+    },
+    {
+     "measure": "SDQ total, median, children without increased sensitivity to visual stimuli",
+     "value": "8",
+     "ci": "not stated",
+     "p": "0.003"
+    },
+    {
+     "measure": "SDQ total, median, children with increased sensitivity to skin contact",
+     "value": "11",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "SDQ total, median, children without increased sensitivity to skin contact",
+     "value": "8",
+     "ci": "not stated",
+     "p": "0.001"
+    },
+    {
+     "measure": "SDQ total, median, children with increased sensitivity to smells",
+     "value": "9",
+     "ci": "not stated",
+     "p": "0.050"
+    },
+    {
+     "measure": "SDQ total, median, children without increased sensitivity to smells",
+     "value": "8",
+     "ci": "not stated",
+     "p": "0.050"
+    }
+   ],
+   "topics": [
+    "other"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c23",
+   "kind": "interpretation",
+   "statement": "The authors conclude that children with increased sensory sensitivity traits were more likely to eat inedible substances than those without, were significantly more picky about food and had more internalizing difficulties.",
+   "quote": "Children with increased sensory sensitivity traits were more likely to eat inedible substances than those without. Furthermore, children who had increased sensory sensitivity traits were significantly more picky about food and had more internalizing difficulties.",
+   "block": 81,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c18 B:c19"
+  },
+  {
+   "id": "c24",
+   "kind": "interpretation",
+   "statement": "The authors hypothesize that if a larger sample had been interviewed, the proportions of girls and boys eating non-food substances would be more similar.",
+   "quote": "It can be hypothesized that if a larger sample was interviewed, the proportion of girls and boys would be more similar.",
+   "block": 75,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": "girls versus boys",
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c20 B:c20"
+  },
+  {
+   "id": "c25",
+   "kind": "recommendation",
+   "statement": "The authors recommend that specialists combine clinical data on a child's development, including sensory, eating and emotional health aspects.",
+   "quote": "It is of importance for specialists to combine clinical data on the characteristics of a child's development, including sensory, eating, and emotional health aspects.",
+   "block": 81,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "other"
+   ],
+   "sensitive": false,
+   "from": "A:c21 B:c21"
+  },
+  {
+   "id": "c26",
+   "kind": "recommendation",
+   "statement": "The authors suggest that future research include questions on the frequency, duration and circumstances of eating non-nutritious, non-food substances, and study clinical samples and change over time in longitudinal studies.",
+   "quote": "In future research, it would be important to include questions regarding the frequency, duration, and circumstances of eating non-nutritious, non-food substances.",
+   "block": 77,
+   "more_blocks": [
+    80
+   ],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c22"
+  },
+  {
+   "id": "c27",
+   "kind": "recommendation",
+   "statement": "The authors recommend that pica be recognized and diagnosed as early as possible, because its complications can be life threatening.",
+   "quote": "As the complications of this disorder can be life threatening, it is important that pica disorder be recognized and diagnosed as early as possible",
+   "block": 78,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c28",
+   "kind": "recommendation",
+   "statement": "The authors recommend that history taking for possible pica check for other disorders, the family's economic situation, and neglect or abuse.",
+   "quote": "it is important to pay attention to whether the patient has any other disorder, and when collecting social information during the anamnesis, one should determine the economic situation of the family, and assess whether the patient experiences neglect or abuse",
+   "block": 78,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c29",
+   "kind": "recommendation",
+   "statement": "The authors recommend that an interdisciplinary team work with the patient, because this increases the likelihood that signs or symptoms of pica are noticed.",
+   "quote": "it is important for an interdisciplinary team to work with the patient, as it increases the likelihood that specialists will notice or pay attention to the signs or symptoms",
+   "block": 78,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "new"
+  },
+  {
+   "id": "c30",
+   "kind": "limitation",
+   "statement": "Participants were not clinically tested, so the results may not be an accurate diagnosis of pica.",
+   "quote": "The study participants were not clinically tested; thus, the obtained research results may not be an accurate diagnosis of pica.",
+   "block": 79,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c22"
+  },
+  {
+   "id": "c31",
+   "kind": "limitation",
+   "statement": "The question asked ('does your child eat inedible things') did not refer to persistence of the behaviour (DSM-5 requires at least 1 month), so a behavior may be confused with a disorder.",
+   "quote": "In our questionnaire the question is “does your child eat inedible things” without any reference to the persistence of the behaviour or follow up questions. The risk is to confuse a behavior with a disorder.",
+   "block": 79,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c23 B:c23"
+  },
+  {
+   "id": "c32",
+   "kind": "limitation",
+   "statement": "The authors say the opt-in volunteer sample may have biased participation: parents more concerned about their children's eating difficulties and pica may be more likely to respond, or less likely because of perceived stigma.",
+   "quote": "It is acknowledged that the use of an opt-in volunteer sample may have biased study participants' engagement in the study.",
+   "block": 79,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c24 B:c24"
+  },
+  {
+   "id": "c33",
+   "kind": "limitation",
+   "statement": "The number of preschoolers with autism spectrum disorder or intellectual disability in the sample is not known, so the authors say a direct comparison of its pica prevalence with earlier studies that included such children is not fully correct.",
+   "quote": "In our study, the number of preschoolers who have an autism spectrum disorder or intellectual disability is not known. Therefore, a direct comparison of pica prevalence is not fully correct.",
+   "block": 73,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "autism",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "from": "A:c19 B:c25"
+  },
+  {
+   "id": "c34",
+   "kind": "limitation",
+   "statement": "The study did not look at how eating of non-nutritious, non-food substances changes through childhood development.",
+   "quote": "It is important to conduct longitudinal studies and observe how the consumption of non-nutritious, non-food substances changes throughout childhood development, which this study did not look at.",
+   "block": 80,
+   "more_blocks": [],
+   "groups": [
+    "g1"
+   ],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "from": "A:c25 B:c26"
+  },
+  {
+   "id": "c35",
+   "kind": "cited",
+   "statement": "A prospective population-based cohort study is cited as reporting preschooler pica behavior of 2.3% at 38 months and 0.7% at 54 months.",
+   "quote": "Prospective population-based cohort study reported that preschooler's pica behavior at 38 and 54 months were 2.3% and 0.7% (13).",
+   "block": 73,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "13. Emond A, Emmett P, Steer C, Golding J. Feeding symptoms, dietary patterns, and growth in young children with autism spectrum disorders. Pediatrics. (2010) 126:337–42.",
+   "from": "A:c28 B:c27"
+  },
+  {
+   "id": "c36",
+   "kind": "cited",
+   "statement": "A similar study is cited as finding a pica prevalence of 3.5% among preschoolers aged 30 to 68 months.",
+   "quote": "in a similar study, the prevalence of pica among preschoolers (30 to 68 months of age) was 3.5% (5).",
+   "block": 73,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "5. Fields VL, Soke GN, Reynolds A, et al. Pica, autism, and other disabilities. Pediatrics. (2021) 147(2):e20200462.",
+   "from": "A:c28 B:c28"
+  },
+  {
+   "id": "c37",
+   "kind": "cited",
+   "statement": "Two earlier preschool studies are cited as clarifying that pica is more common in young children with autism spectrum disorder or intellectual disability.",
+   "quote": "Both studies clarified that Pica is more common in young children with autism spectrum disorder or intellectual disability.",
+   "block": 73,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "autism",
+    "intellectual-disability"
+   ],
+   "sensitive": false,
+   "cites": "13. Emond A, Emmett P, Steer C, Golding J. Feeding symptoms, dietary patterns, and growth in young children with autism spectrum disorders. Pediatrics. (2010) 126:337–42.; 5. Fields VL, Soke GN, Reynolds A, et al. Pica, autism, and other disabilities. Pediatrics. (2021) 147(2):e20200462.",
+   "from": "new"
+  },
+  {
+   "id": "c38",
+   "kind": "cited",
+   "statement": "Pica is cited as more common in individuals with autism spectrum disorder, attention deficit hyperactivity disorder, schizophrenia, obsessive-compulsive disorder, and depression.",
+   "quote": "Pica is more common in individuals with autism spectrum disorder, attention deficit hyperactivity disorder, schizophrenia, obsessive-compulsive disorder, and depression (2, 5).",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "2. Leung AKC, Hon KL. Pica: a common condition that is commonly missed—an update review. Curr Pediatr Rev. (2019) 15:164–9; 5. Fields VL et al. Pica, autism, and other disabilities. Pediatrics. (2021)",
+   "from": "A:c27 B:c29"
+  },
+  {
+   "id": "c39",
+   "kind": "cited",
+   "statement": "A meta-analysis of approximately 70 studies is cited as finding the overall prevalence of pica during pregnancy and postpartum is close to 30%.",
+   "quote": "a meta-analysis of approximately 70 studies found that the overall prevalence of pica during pregnancy and postpartum is close to 30% (2).",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "pregnancy"
+   ],
+   "sensitive": false,
+   "cites": "2. Leung AKC, Hon KL. Pica: a common condition that is commonly missed—an update review. Curr Pediatr Rev. (2019) 15:164–9.",
+   "from": "A:c26 B:c30"
+  },
+  {
+   "id": "c40",
+   "kind": "cited",
+   "statement": "Pica is described as often associated with iron deficiency.",
+   "quote": "Pica is an eating disorder that is often associated with iron deficiency (2).",
+   "block": 8,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "iron-deficiency"
+   ],
+   "sensitive": false,
+   "cites": "2. Leung AKC, Hon KL. Pica: a common condition that is commonly missed—an update review. Curr Pediatr Rev. (2019) 15:164–9.",
+   "from": "B:c31"
+  },
+  {
+   "id": "c41",
+   "kind": "cited",
+   "statement": "Sensory processing difficulties, especially tactile sensitivity, are cited as commonly reported in children with autism and as possibly resulting in atypical eating and pica behavior.",
+   "quote": "sensory processing difficulties, and especially when it comes to tactile sensitivity, are commonly reported in children with Autism disorder and may result in atypical eating and pica behavior (14).",
+   "block": 74,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica",
+    "autism"
+   ],
+   "sensitive": false,
+   "cites": "14. Provost B, Crowe TK, Osbourn PL, McClain C, Skipper BJ. Mealtime behaviors of preschool children: comparison of children with autism spectrum disorder and children with typical development. Phys Occup Ther Pediatr. (2010) 30:220–33.",
+   "from": "A:c29 B:c32"
+  },
+  {
+   "id": "c42",
+   "kind": "cited",
+   "statement": "Research is cited as showing that behavioral therapy is an effective way to treat pica.",
+   "quote": "research shows that behavioral therapy is an effective way to treat pica (17, 18).",
+   "block": 78,
+   "more_blocks": [],
+   "groups": [],
+   "comparison": null,
+   "result": [],
+   "topics": [
+    "pica"
+   ],
+   "sensitive": false,
+   "cites": "17. Moline R, Hou S, Chevrier J, Thomassin KA. Systematic review of the effectiveness of behavioral treatments for pica in youths. Clin Psychol Psychother. (2020); 18. Ledford JR et al. Functional analysis and treatment of pica on a preschool playground. Behav Anal Pract. (2018) 12:176–81.",
+   "from": "B:c33"
+  }
+ ]
+}
