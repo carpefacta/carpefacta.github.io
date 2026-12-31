@@ -98,7 +98,7 @@
     ]
    },
    {
-    "note": "The discussion says the patients were not treated with oral iron supplements; the methods say many were given intravenous iron because oral iron was not tolerated or had not worked.",
+    "note": "The discussion says the patients were not treated with oral iron supplements; the methods list failed trials of oral iron, or not tolerating it, among the reasons patients were given intravenous iron.",
     "blocks": [
      10,
      188
@@ -109,6 +109,25 @@
     "blocks": [
      40,
      159
+    ]
+   },
+   {
+    "note": "The discussion lists sex, common variable immunodeficiency, diabetes mellitus and hemochromatosis among the factors that were significant in the univariable comparisons; the results text and Table 3 show no significant difference for any of them.",
+    "blocks": [
+     63,
+     113,
+     143,
+     144,
+     145,
+     185
+    ]
+   },
+   {
+    "note": "The text gives pica in 41.1% of white patients; the counts in Tables 1 and 3 (89 of 215) work out to 41.4%.",
+    "blocks": [
+     25,
+     63,
+     114
     ]
    }
   ],

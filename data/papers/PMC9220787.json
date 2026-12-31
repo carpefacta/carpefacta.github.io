@@ -78,12 +78,20 @@
     ]
    },
    {
-    "note": "Table 3 lists standardised coefficients of 0.83 and 0.60 for depressive and anxiety symptoms, much larger than the other rows (for example 0.16 for ARFID symptoms) although their T values are smaller.",
+    "note": "Table 3 lists standardised coefficients of 0.83 and 0.60 for depressive and anxiety symptoms, much larger than the 0.16 for ARFID symptoms, although their T values (4.08 and 2.92) are smaller than the one for ARFID symptoms (7.89).",
     "blocks": [
      57,
      60,
      61,
      62
+    ]
+   },
+   {
+    "note": "The results text says all overall tests for recurrent pica behaviour gave p of 0.42 or more; in Table 2 the single comparisons give p = 0.17 for weight status and 0.09 for education.",
+    "blocks": [
+     36,
+     47,
+     50
     ]
    }
   ],

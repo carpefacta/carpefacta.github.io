@@ -1034,13 +1034,14 @@
   {
    "id": "c13",
    "kind": "finding",
-   "statement": "The bulimia nervosa group scored significantly higher than the binge-eating disorder group on the Fear subscale with a medium effect size; all other pairwise comparisons between the current eating disorder groups on NIAS total and subscale scores had small effect sizes.",
+   "statement": "The bulimia nervosa group scored significantly higher than the binge-eating disorder group on the Fear subscale with a medium effect size; the remaining comparisons among the current bulimia nervosa, binge-eating disorder and OSFED groups on NIAS total and subscale scores had small effect sizes.",
    "quote": "The BN group demonstrated significantly higher scores than the BED group on the Fear subscale with a medium effect size. All other pairwise comparisons between threshold eating disorder groups on NIAS total and subscale scores were of small effect sizes.",
    "block": 21,
    "more_blocks": [],
    "groups": [
     "g3",
-    "g4"
+    "g4",
+    "g5"
    ],
    "comparison": "pairwise",
    "result": [],

@@ -32,11 +32,12 @@
     ]
    },
    {
-    "note": "The Results report a significant rise in MAO-A with [6]-gingerol for mRNA in ileum and, at high dose, for protein in medulla oblongata. The Abstract says the cisplatin-induced alterations in protein/mRNA levels were restored, and the Discussion says the MAO-A reduction in ileum and medulla oblongata was reversed.",
+    "note": "The Results report a significant rise in MAO-A with [6]-gingerol for mRNA in ileum and, at high dose, for protein in medulla oblongata. The Abstract says the cisplatin-induced alterations in protein/mRNA levels were restored, and the Discussion says the MAO-A reduction in ileum and medulla oblongata was reversed. The immunostaining results do say that [6]-gingerol reversed the MAO-A changes in both tissues.",
     "blocks": [
      6,
      39,
      42,
+     45,
      52
     ]
    },

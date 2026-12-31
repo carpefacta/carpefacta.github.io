@@ -87,6 +87,14 @@
      127,
      128
     ]
+   },
+   {
+    "note": "The text says mothers' symptoms were significantly correlated with their children's emotional and behavioral problems at all assessments; Table 6 shows this for maternal depression, but not for maternal anxiety at Assessment 2 (r = 0.17).",
+    "blocks": [
+     120,
+     126,
+     127
+    ]
    }
   ],
   "review": {
@@ -1511,7 +1519,7 @@
   {
    "id": "c25",
    "kind": "finding",
-   "statement": "Mothers' psychopathological symptoms were significantly correlated with their children's emotional/behavioral problems at all four assessments (maternal depression r = 0.39, 0.27, 0.55 and 0.58).",
+   "statement": "Mothers' depression symptoms were significantly correlated with their children's emotional/behavioral problems at all four assessments (r = 0.39, 0.27, 0.55 and 0.58). The text says the same of mothers' symptoms in general.",
    "quote": "Significant correlations between maternal psychopathological symptoms and the emotional/behavioral problems of their children emerged at all assessments.",
    "block": 120,
    "more_blocks": [

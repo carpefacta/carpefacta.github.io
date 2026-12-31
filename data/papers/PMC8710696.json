@@ -62,10 +62,10 @@
     ]
    },
    {
-    "note": "The study is described as a prospective longitudinal study in the abstract, while the Methods say retrospective analyses of the collected data were performed.",
+    "note": "The methods say ESSENCE-Q answers were scored so that totals could run from 0 to 12; the average totals reported (13.9 and 11.5, ranges up to 22) only fit the original 0 to 24 scoring.",
     "blocks": [
-     6,
-     14
+     18,
+     48
     ]
    }
   ],

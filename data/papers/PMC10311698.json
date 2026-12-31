@@ -58,6 +58,15 @@
      59,
      65
     ]
+   },
+   {
+    "note": "The results text says the models were adjusted for age, sex and weight status; the methods and Table 2 say gender. The study recorded sex and gender separately.",
+    "blocks": [
+     18,
+     25,
+     48,
+     54
+    ]
    }
   ],
   "review": {

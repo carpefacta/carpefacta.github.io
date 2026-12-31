@@ -104,6 +104,22 @@
      38,
      73
     ]
+   },
+   {
+    "note": "At 54 months the overall row gives 74 of 9,497 children with pica; the male and female rows of the same table add up to 75 of the same 9,497.",
+    "blocks": [
+     68,
+     69,
+     70
+    ]
+   },
+   {
+    "note": "The text gives the 54-month odds ratio as 20.63, but the counts in Table 2 (7 of 63 autistic children, 66 of 9,418 others) work out to about 17.7. The odds ratios at the other ages match or nearly match the table.",
+    "blocks": [
+     27,
+     71,
+     72
+    ]
    }
   ],
   "review": {

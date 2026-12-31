@@ -1144,7 +1144,7 @@
   },
   {
    "id": "c37",
-   "kind": "interpretation",
+   "kind": "cited",
    "statement": "The authors note that an earlier general population study found significantly more OCD symptoms in its ARFID group, with a small effect size and greater statistical power because it used a parent-reported continuous measure rather than clinical diagnoses.",
    "quote": "significantly more OCD symptoms were reported for the ARFID group. However, the effect size was small and the statistical power was greater due to the use of a parent-reported continuous measure (rather than clinical diagnoses in the current study).",
    "block": 41,
@@ -1159,7 +1159,8 @@
     "arfid"
    ],
    "sensitive": false,
-   "from": "A:c22"
+   "from": "A:c22",
+   "cites": "ref 25: Sader M et al. JAACAP Open 2023;1(2):116-27"
   },
   {
    "id": "c38",
